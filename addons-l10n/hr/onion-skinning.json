@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Uključi ljuštenje luka",
+  "onion-skinning/settings": "Postavke ljuštenja luka",
+  "onion-skinning/previous": "Prethodni kostimi",
+  "onion-skinning/next": "Sljedeći kostimi",
+  "onion-skinning/opacity": "Neprozirnost (%)",
+  "onion-skinning/opacityStep": "Korak neprozirnosti (%)",
+  "onion-skinning/mode": "Način rada",
+  "onion-skinning/merge": "Spojiti",
+  "onion-skinning/tint": "Nijansa",
+  "onion-skinning/layering": "Slojevitost",
+  "onion-skinning/front": "Prednja strana",
+  "onion-skinning/behind": "Iza"
+}

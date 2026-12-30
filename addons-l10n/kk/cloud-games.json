@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Қосымшалар - бұлттық ойындар",
+  "cloud-games/no-users": "Қазіргі уақытта ойнап жатқан пайдаланушылар жоқ",
+  "cloud-games/loading": "Жүктелуде...",
+  "cloud-games/general-error": "Жобалар жүктелмеді.",
+  "cloud-games/server-error": "Scratch серверінде ақаулық бар сияқты.",
+  "cloud-games/no-projects": "Көрсетілетін жобалар жоқ.",
+  "cloud-games/change-display": "Мұнда {settings} ішінде көрсетілетін жобаларды немесе студияларды таңдауға болады.",
+  "cloud-games/change-display-open": "Сондай-ақ, ағымдағы қойындыдан қосу үшін төмендегі \"{buttonName}\" түймесін басуға болады.",
+  "cloud-games/change-display-2": "Сондай-ақ жобаны немесе студияны ашып, осы қалқымалы терезеде «Осы жобаны қосу» немесе «Осы студияны қосу» түймесін басуға болады.",
+  "cloud-games/addon-settings": "қосымша параметрлері",
+  "cloud-games/add-project": "Осы жобаны қосыңыз",
+  "cloud-games/add-project-desc": "Жобаны ағымдағы қойындыдан тізімге қосу үшін басыңыз.",
+  "cloud-games/add-studio": "Осы студияны қосыңыз",
+  "cloud-games/add-studio-desc": "Студияны ағымдағы қойындыдан тізімге қосу үшін басыңыз.",
+  "cloud-games/added": "Қосылды!",
+  "cloud-games/fetch-error": "Бұл жоба үшін бұлттық деректерді жүктеу мүмкін болмады:"
+}

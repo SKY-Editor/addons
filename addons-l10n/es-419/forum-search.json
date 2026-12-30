@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Cargando...",
+  "forum-search/error": "¡Error al cargar desde ScratchDB!",
+  "forum-search/none": "Su búsqueda no arrojó resultados",
+  "forum-search/username": "Nombre de usuario:",
+  "forum-search/posts-here": "Publicaciones de usuarios aquí",
+  "forum-search/posts-sitewide": "Publicaciones de usuarios en todo el sitio",
+  "forum-search/last-edited-by": "Última edición por {username} ({datetime})",
+  "forum-search/placeholder": "Buscar publicaciones",
+  "forum-search/relevance": "relevancia",
+  "forum-search/newest": "más nuevo",
+  "forum-search/oldest": "mayor",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

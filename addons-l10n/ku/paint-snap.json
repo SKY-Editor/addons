@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Bişkojka Snapping",
+  "paint-snap/settings": "Mîhengên Snap",
+  "paint-snap/snapTo": "Snap to:",
+  "paint-snap/pageEdges": "Kevirên rûpelê",
+  "paint-snap/pageCenter": "Navenda rûpelê",
+  "paint-snap/pageAxes": "Rûpel x û y eksê",
+  "paint-snap/pageCorners": "Kûçikên rûpelê",
+  "paint-snap/objectEdges": "Kevirên tiştan",
+  "paint-snap/objectCenters": "Navendên tiştan",
+  "paint-snap/objectMidlines": "Midlines of objects",
+  "paint-snap/objectCorners": "Kuncên tiştan",
+  "paint-snap/snapFrom": "Snap ji:",
+  "paint-snap/boxCenter": "Navenda hilbijartinê",
+  "paint-snap/boxCorners": "Quncikên hilbijartinê",
+  "paint-snap/boxEdgeMids": "Midpoints qiraxa Hilbijartinê",
+  "paint-snap/threshold": "Dûr kişandin",
+  "paint-snap/on": "Li ser",
+  "paint-snap/off": "Off"
+}

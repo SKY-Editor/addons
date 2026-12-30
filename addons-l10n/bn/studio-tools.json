@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "কিউরেটরদের প্রচার করুন",
+  "studio-tools/remove-new": "কিউরেটর সরান",
+  "studio-tools/leave": "ছেড়ে দিন",
+  "studio-tools/leave-new": "স্টুডিও ছেড়ে যান",
+  "studio-tools/promote-btn": "প্রচার করুন",
+  "studio-tools/remove-btn": "সরান",
+  "studio-tools/leave-confirm": "আপনি কি এই স্টুডিও ছেড়ে যাওয়ার বিষয়ে নিশ্চিত?",
+  "studio-tools/added-by": "Scratch অ্যাডঅন ব্রাউজার এক্সটেনশন দ্বারা যোগ করা বোতাম",
+  "studio-tools/invalid-username": "ব্যবহারকারীর নাম বৈধ নয়।",
+  "studio-tools/not-curator": "ব্যবহারকারী একজন কিউরেটর নয়।",
+  "studio-tools/401": "হুম, মনে হচ্ছে আপনি এটি করতে পারবেন না। আপনি লগ ইন করেছেন নিশ্চিত করুন.",
+  "studio-tools/server-down": "মনে হচ্ছে Scratch সার্ভার ডাউন।",
+  "studio-tools/unknown-error": "কিছু ভুল হয়েছে, আবার চেষ্টা করুন।",
+  "studio-tools/promoted": "ম্যানেজার হিসেবে পদোন্নতি {username}।",
+  "studio-tools/removed": "স্টুডিও থেকে {username} সরানো হয়েছে।",
+  "studio-tools/max-managers-reached": "এই স্টুডিওটি পরিচালকদের সীমাতে পৌঁছেছে।",
+  "studio-tools/too-many-managers": "প্রচার করার আগে আপনাকে কিছু পরিচালককে অপসারণ করতে হবে।"
+}

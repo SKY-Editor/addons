@@ -1,0 +1,13 @@
+{
+  "_locale": "ga",
+  "_locale_name": "Beurla",
+  "_general/blocks/green-flag": "bratach",
+  "_general/blocks/clockwise": "deiseal",
+  "_general/blocks/anticlockwise": "tuathal",
+  "_general/restore/sprites": "Thoir air ais sprites",
+  "_general/restore/costumes": "Thoir air ais aodach",
+  "_general/restore/sounds": "Ath-bheothaich Fuaimean",
+  "_general/meta/managedBySa": "Air a riaghladh le Scratch Addons",
+  "_general/meta/addonSettings": "Roghainnean Addon",
+  "_general/meta/message-from-sa": "Teachdaireachd o Scratch Addons"
+}

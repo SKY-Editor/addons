@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Встановити мініатюру",
+  "animated-thumb/dropdown-upload": "Завантажте спеціальний ескіз",
+  "animated-thumb/added-by": "Кнопка додана розширенням для браузера Scratch Addons",
+  "animated-thumb/close": "Закрити",
+  "animated-thumb/successful": "Мініатюру завантажено.",
+  "animated-thumb/server-error": "Ескіз не вдалося завантажити через Scratch помилку сервера. Спробуйте пізніше.",
+  "animated-thumb/error": "Не вдалося завантажити мініатюру.",
+  "animated-thumb/too-big": "Файл завеликий.",
+  "animated-thumb/gif": "Проекти з анімованою мініатюрою можуть не відображатися на головній сторінці Scratch і в результатах пошуку. Усе одно завантажити?",
+  "animated-thumb/if-unsuccessful": "Якщо це не ескіз, який ви щойно завантажили, можливо, на сервері Scratch виникла проблема. Зачекайте кілька годин і повторіть спробу."
+}

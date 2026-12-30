@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "عرض الرسائل من:",
+  "message-filters/studio": "نشاط الاستوديو",
+  "message-filters/comment": "التعليقات",
+  "message-filters/favorite": "المفضلة",
+  "message-filters/love": "يحب",
+  "message-filters/remix": "ريمكسات",
+  "message-filters/follow": "يتبع",
+  "message-filters/invite": "يدعو الاستوديو",
+  "message-filters/forum": "نشاط المنتدى",
+  "message-filters/promotion": "ترقيات الاستوديو"
+}

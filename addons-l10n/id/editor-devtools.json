@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Variabel itu tidak ada...",
+  "editor-devtools/replace": "Alat pengembang: Ganti semua {name} di sprite ini untuk variabel bernama:",
+  "editor-devtools/paste": "Tempel",
+  "editor-devtools/copy-all": "Salin Semua",
+  "editor-devtools/copy-block": "Salin Blok",
+  "editor-devtools/cut-block": "Potong Blok",
+  "editor-devtools/make-space": "Buat Ruang",
+  "editor-devtools/swap": "Tukar {var} di Sprite",
+  "editor-devtools/lists": "daftar",
+  "editor-devtools/variables": "variabel"
+}

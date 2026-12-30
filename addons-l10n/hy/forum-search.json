@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Բեռնվում է...",
+  "forum-search/error": "Սխալ՝ ScratchDB-ից բեռնելիս:",
+  "forum-search/none": "Ձեր որոնումը արդյունք չտվեց",
+  "forum-search/username": "Մականուն:",
+  "forum-search/posts-here": "Օգտատիրոջ գրառումները այստեղ",
+  "forum-search/posts-sitewide": "Օգտագործողի գրառումները ամբողջ կայքում",
+  "forum-search/last-edited-by": "Վերջին անգամ խմբագրվել է {username}-ի կողմից ({datetime})",
+  "forum-search/placeholder": "Փնտրեք գրառումներ",
+  "forum-search/relevance": "համապատասխանություն",
+  "forum-search/newest": "նորագույն",
+  "forum-search/oldest": "ամենահին",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

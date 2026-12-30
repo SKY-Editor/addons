@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "यहां से संदेश दिखाएं:",
+  "message-filters/studio": "स्टूडियो गतिविधि",
+  "message-filters/comment": "टिप्पणियाँ",
+  "message-filters/favorite": "पसंदीदा",
+  "message-filters/love": "प्यार करता है",
+  "message-filters/remix": "रीमिक्स",
+  "message-filters/follow": "अनुसरण करता है",
+  "message-filters/invite": "स्टूडियो आमंत्रित करता है",
+  "message-filters/forum": "फोरम गतिविधि",
+  "message-filters/promotion": "स्टूडियो प्रचार"
+}

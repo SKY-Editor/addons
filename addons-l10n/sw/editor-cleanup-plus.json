@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Kusafisha Pamoja: Je, ungependa kufuta kizuizi 1 cha ripota yatima?} other {Zana za msanidi: Je, ungependa kufuta vizuizi # vya ripota yatima?}}",
+  "editor-cleanup-plus/unused-var": "{hesabu, wingi, moja {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} nyingine {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{hesabu, wingi, moja {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} nyingine {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Safisha Vitalu +"
+}

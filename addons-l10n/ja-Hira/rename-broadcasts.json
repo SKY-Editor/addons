@@ -1,0 +1,5 @@
+{
+  "rename-broadcasts/RENAME_BROADCAST": "メッセージの名前を変更する",
+  "rename-broadcasts/RENAME_BROADCAST_TITLE": "すべての「{name}」メッセージの名前を次のように変更します。",
+  "rename-broadcasts/RENAME_BROADCAST_MODAL_TITLE": "メッセージの名前を変更"
+}

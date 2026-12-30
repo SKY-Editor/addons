@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: 1 өнчин сурвалжлагч блок устгах уу?} other {Хөгжүүлэгчийн хэрэгсэл: # өнчин сурвалжлагчийн блокуудыг устгах уу?}}",
+  "editor-cleanup-plus/unused-var": "{тоо, олон тоо, нэг {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} өөр {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{тоо, олон тоо, нэг {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} өөр {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Блокуудыг цэвэрлэх +"
+}

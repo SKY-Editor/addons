@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Dala okuhlukile \"{name}\" kuwo wonke ama-sprites",
+  "editor-searchable-dropdowns/createLocalVariable": "Dala okuhlukile \"{name}\" kule sprite kuphela",
+  "editor-searchable-dropdowns/createGlobalList": "Dala uhlu \"{name}\" lwawo wonke ama-sprites",
+  "editor-searchable-dropdowns/createLocalList": "Dala uhlu \"{name}\" lwale sprite kuphela",
+  "editor-searchable-dropdowns/createBroadcast": "Dala umlayezo \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Ayikho imiphumela"
+}

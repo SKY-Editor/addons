@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Превключване на прихващане",
+  "paint-snap/settings": "Настройки на Snap",
+  "paint-snap/snapTo": "Прилепване към:",
+  "paint-snap/pageEdges": "Ръбове на страницата",
+  "paint-snap/pageCenter": "Център на страницата",
+  "paint-snap/pageAxes": "Страница x и y оси",
+  "paint-snap/pageCorners": "Ъглите на страницата",
+  "paint-snap/objectEdges": "Ръбове на обекти",
+  "paint-snap/objectCenters": "Центрове на обекти",
+  "paint-snap/objectMidlines": "Средни линии на обекти",
+  "paint-snap/objectCorners": "Ъгли на предмети",
+  "paint-snap/snapFrom": "Снимка от:",
+  "paint-snap/boxCenter": "Център за селекция",
+  "paint-snap/boxCorners": "Ъгли за избор",
+  "paint-snap/boxEdgeMids": "Средни точки на ръба на селекцията",
+  "paint-snap/threshold": "Разстояние за прихващане",
+  "paint-snap/on": "включено",
+  "paint-snap/off": "Изкл"
+}

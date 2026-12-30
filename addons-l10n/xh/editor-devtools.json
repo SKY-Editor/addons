@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Olo tshintsho alukho...",
+  "editor-devtools/replace": "Developer Izixhobo: Tshintshela zonke {name} kule sprite kuguquko olunegama:",
+  "editor-devtools/paste": "Ncamathelisa",
+  "editor-devtools/copy-all": "Khuphela Konke",
+  "editor-devtools/copy-block": "Khuphela ibhlokhi",
+  "editor-devtools/cut-block": "Sika Block",
+  "editor-devtools/make-space": "Yenza isithuba",
+  "editor-devtools/swap": "Tshintsha {var} kwi-Sprite",
+  "editor-devtools/lists": "uluhlu",
+  "editor-devtools/variables": "ezahlukeneyo"
+}

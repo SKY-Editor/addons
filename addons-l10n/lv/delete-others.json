@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "dzēst citus",
+  "delete-others/confirmTitle": "Dzēst citus",
+  "delete-others/infoCostume": "Vai tiešām vēlaties dzēst visus pārējos tērpus?\nIzdzēstos tērpus var atjaunot, dodoties uz Rediģēt → Atjaunot kostīmus.",
+  "delete-others/infoSound": "Vai tiešām vēlaties dzēst visas pārējās skaņas?\nIzdzēstās skaņas var atjaunot, dodoties uz Rediģēt → Atjaunot skaņas."
+}

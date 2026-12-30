@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Convertir a \"Per aqueste sprite solament\".",
+  "swap-local-global/to-global": "Convertir a \"Per totes los sprites\".",
+  "swap-local-global/cant-convert-to-local": "Pòt pas convertir perque es utilizat per mantun esprit : {sprites}",
+  "swap-local-global/cant-convert-cloud": "Las variablas de nívol pòdon pas èsser convertidas en aqueste sprite sonque.",
+  "swap-local-global/cant-convert-stage": "L'estadi pòt pas aver de variablas per aqueste sprite sonque.",
+  "swap-local-global/cant-convert-conflict": "Pòt pas convertir perque seriá en conflicte amb de variablas dins un autre sprite : {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Pòt pas convertir perque es utilizat per un autre sprite : {sprite}",
+  "swap-local-global/edit-variable-option": "Renomenar o modificar la variabla",
+  "swap-local-global/edit-list-option": "Renomenar o modificar la lista",
+  "swap-local-global/edit-variable-header": "Modificar la variabla",
+  "swap-local-global/edit-list-header": "Modificar la lista",
+  "swap-local-global/edit": "Modificar las proprietats :"
+}

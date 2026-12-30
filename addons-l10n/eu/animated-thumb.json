@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Ezarri miniatura",
+  "animated-thumb/dropdown-upload": "Kargatu miniatura pertsonalizatua",
+  "animated-thumb/added-by": "Scratch Gehigarrien arakatzailearen luzapenak gehitutako botoia",
+  "animated-thumb/close": "Itxi",
+  "animated-thumb/successful": "Irudi txikia kargatu da.",
+  "animated-thumb/server-error": "Ezin izan da irudi txikia kargatu Scratch zerbitzariaren errorea dela eta. Saiatu berriro geroago.",
+  "animated-thumb/error": "Ezin izan da koadro txikia kargatu.",
+  "animated-thumb/too-big": "Fitxategia handiegia da.",
+  "animated-thumb/gif": "Baliteke animaziozko irudi txikia duten proiektuak Scratch hasierako orrian eta bilaketa-emaitzetan ez agertzea. Hala ere igo nahi duzu?",
+  "animated-thumb/if-unsuccessful": "Hau ez bada oraintxe kargatu duzun miniatura, baliteke Scratch zerbitzariak arazoren bat izatea. Mesedez, itxaron ordu batzuk eta saiatu berriro."
+}

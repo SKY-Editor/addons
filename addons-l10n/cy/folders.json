@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Agorwyd",
+  "folders/closed-folder": "Ffolder",
+  "folders/create-folder": "creu ffolder",
+  "folders/add-to-folder": "ychwanegu at ffolder: {folder}",
+  "folders/rename-folder": "ailenwi ffolder",
+  "folders/remove-folder": "dileu ffolder",
+  "folders/remove-from-folder": "tynnu o'r ffolder",
+  "folders/rename-folder-prompt-title": "Ail-enwi Ffolder",
+  "folders/rename-folder-prompt": "Ail-enwi ffolder i:",
+  "folders/name-prompt-title": "Creu Ffolder",
+  "folders/name-prompt": "Enw'r ffolder:",
+  "folders/name-not-allowed": "Enw ffolder annilys",
+  "folders/confirm-backpack-folder": "Cadw'r ffolder cyfan yn sach gefn?",
+  "folders/delete-folder-contents": "dileu popeth yn y ffolder",
+  "folders/delete-folder-contents-prompt-title": "Dileu Popeth yn y Ffolder",
+  "folders/delete-sprites-folder-contents-prompt": "A ydych yn siŵr eich bod am ddileu'r holl sprites yn y ffolder?\n\nMae modd adfer y sprites sydd wedi'u dileu drwy fynd i Golygu → Adfer Sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "A ydych yn siŵr eich bod am ddileu pob gwisg yn y ffolder?\n\nMae modd adfer y gwisgoedd sydd wedi'u dileu drwy fynd i Golygu → Adfer Gwisgoedd.",
+  "folders/delete-sounds-folder-contents-prompt": "A ydych yn siŵr eich bod am ddileu pob sain yn y ffolder?\n\nMae modd adfer y synau sydd wedi'u dileu drwy fynd i Golygu → Adfer Seiniau."
+}

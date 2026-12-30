@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Рецорд",
+  "mediarecorder/stop": "Заустави снимање",
+  "mediarecorder/option-title": "Опције снимања",
+  "mediarecorder/record-duration": "Заврши снимање након:",
+  "mediarecorder/start-delay": "Започните снимање након:",
+  "mediarecorder/seconds": "секунди",
+  "mediarecorder/starting-in": "Почевши од {secs}...",
+  "mediarecorder/record-audio": "Снимите звук пројекта",
+  "mediarecorder/record-mic": "Снимите звук микрофона",
+  "mediarecorder/record-audio-description": "Ово не укључује претварање текста у говор.",
+  "mediarecorder/record-after-flag": "Сачекајте док се не кликне зелена заставица",
+  "mediarecorder/record-until-stop": "Завршите снимање када се пројекат заустави",
+  "mediarecorder/record-description": "Снимите видео са бине и сачувајте га на рачунару као {extension} фајл након што се снимање заврши.",
+  "mediarecorder/record-note": "Напомена: Монитори променљивих, листа и репортера, као и упити за питања неће бити видљиви на снимку.",
+  "mediarecorder/start": "Почни",
+  "mediarecorder/cancel": "Откажи",
+  "mediarecorder/added-by": "Додао Scratch Додатни додатак за прегледач",
+  "mediarecorder/click-flag": "Чека се...",
+  "mediarecorder/click-flag-description": "Кликните на зелену заставицу да бисте започели снимање. Кликните овде да бисте прекинули снимање.",
+  "mediarecorder/record-until-stop-disabled": "Морате омогућити „{afterFlagOption}“ да бисте користили ову опцију."
+}

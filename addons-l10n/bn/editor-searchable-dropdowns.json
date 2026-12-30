@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "সমস্ত স্প্রাইটের জন্য \"{name}\" পরিবর্তনশীল তৈরি করুন",
+  "editor-searchable-dropdowns/createLocalVariable": "শুধুমাত্র এই স্প্রাইটের জন্য পরিবর্তনশীল \"{name}\" তৈরি করুন",
+  "editor-searchable-dropdowns/createGlobalList": "সমস্ত স্প্রাইটের জন্য \"{name}\" তালিকা তৈরি করুন",
+  "editor-searchable-dropdowns/createLocalList": "শুধুমাত্র এই স্প্রাইটের জন্য \"{name}\" তালিকা তৈরি করুন",
+  "editor-searchable-dropdowns/createBroadcast": "বার্তা তৈরি করুন \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "কোনো ফলাফল নেই"
+}

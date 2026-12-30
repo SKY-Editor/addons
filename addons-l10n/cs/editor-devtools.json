@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Ta proměnná neexistuje...",
+  "editor-devtools/replace": "Vývojářské nástroje: Přepněte všechny {name} v tomto spritu pro proměnnou s názvem:",
+  "editor-devtools/paste": "Vložit",
+  "editor-devtools/copy-all": "Kopírovat vše",
+  "editor-devtools/copy-block": "Kopírovat blok",
+  "editor-devtools/cut-block": "Cut Block",
+  "editor-devtools/make-space": "Vytvořte prostor",
+  "editor-devtools/swap": "Vyměňte {var} ve Sprite",
+  "editor-devtools/lists": "seznamy",
+  "editor-devtools/variables": "proměnné"
+}

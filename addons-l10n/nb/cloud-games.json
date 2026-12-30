@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons – Cloud-spill",
+  "cloud-games/no-users": "Ingen brukere som spiller for øyeblikket",
+  "cloud-games/loading": "Laster inn...",
+  "cloud-games/general-error": "Kunne ikke laste inn prosjekter.",
+  "cloud-games/server-error": "Det ser ut til at Scratch-serveren har et problem.",
+  "cloud-games/no-projects": "Det er ingen prosjekter å vise.",
+  "cloud-games/change-display": "Du kan velge hvilke prosjekter eller studioer som skal vises her i {settings}.",
+  "cloud-games/change-display-open": "Du kan også klikke \"{buttonName}\" nedenfor for å legge til fra gjeldende fane.",
+  "cloud-games/change-display-2": "Du kan også åpne et prosjekt eller et studio og klikke på \"Legg til dette prosjektet\" eller \"Legg til dette studioet\"-knappen i denne popup-vinduet.",
+  "cloud-games/addon-settings": "tilleggsinnstillinger",
+  "cloud-games/add-project": "Legg til dette prosjektet",
+  "cloud-games/add-project-desc": "Klikk for å legge til prosjektet fra gjeldende fane i listen.",
+  "cloud-games/add-studio": "Legg til dette studioet",
+  "cloud-games/add-studio-desc": "Klikk for å legge til studioet fra gjeldende fane til listen.",
+  "cloud-games/added": "Lagt til!",
+  "cloud-games/fetch-error": "Kunne ikke laste skydata for dette prosjektet:"
+}

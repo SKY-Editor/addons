@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Tāpiri - Keemu kapua",
+  "cloud-games/no-users": "Karekau he kaiwhakamahi e purei ana",
+  "cloud-games/loading": "Uta ana...",
+  "cloud-games/general-error": "Kaore i taea te uta i nga kaupapa.",
+  "cloud-games/server-error": "Te ahua nei kei te raru te Scratch tūmau.",
+  "cloud-games/no-projects": "Karekau he kaupapa hei whakaatu.",
+  "cloud-games/change-display": "Ka taea e koe te kowhiri ko wai nga kaupapa, whare wananga ranei hei whakaatu i konei i te {settings}.",
+  "cloud-games/change-display-open": "Ka taea hoki e koe te paato \"{buttonName}\" ki raro hei taapiri mai i te ripa o naianei.",
+  "cloud-games/change-display-2": "Ka taea hoki e koe te whakatuwhera i tetahi kaupapa, i tetahi taiwhanga ranei ka paato i te paatene \"Taapirihia tenei kaupapa\" ranei te paatene \"Taapirihia tenei studio\" ki tenei pahū-ake.",
+  "cloud-games/addon-settings": "tautuhinga taapiri",
+  "cloud-games/add-project": "Tāpirihia tēnei kaupapa",
+  "cloud-games/add-project-desc": "Pāwhiri ki te tāpiri i te kaupapa mai i te ripa onāianei ki te rārangi.",
+  "cloud-games/add-studio": "Tāpirihia tēnei taiwhanga",
+  "cloud-games/add-studio-desc": "Pāwhiri ki te tāpiri i te taiwhanga mai i te ripa onāianei ki te rārangi.",
+  "cloud-games/added": "Kua taapiri!",
+  "cloud-games/fetch-error": "Kāore i taea te uta raraunga kapua mō tēnei kaupapa:"
+}

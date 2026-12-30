@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Tsenya ka ntle le Rename",
+  "asset-conflict-dialog/replace": "Tsenya ka ntle le go Tšea Sebaka",
+  "asset-conflict-dialog/skip": "Tlola gomme O se ke wa Tsenya ka Ntle",
+  "asset-conflict-dialog/applyToAll": "Dira se bakeng sa dithulano ka moka",
+  "asset-conflict-dialog/dialogText": "Letlotlo leo le bitšwago {fileName} le šetše le le gona.",
+  "asset-conflict-dialog/title": "Rena leina, Tšea Legato goba Tlolela Matlotlo"
+}

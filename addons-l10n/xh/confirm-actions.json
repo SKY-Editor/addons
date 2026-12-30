@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ewe",
+  "confirm-actions/no": "Hayi",
+  "confirm-actions/share": "Ngaba ukulungele ukwabelana ngeprojekthi yakho?",
+  "confirm-actions/unshare": "Uqinisekile ufuna ukungabelani?",
+  "confirm-actions/follow": "Uqinisekile ufuna ukulandela lo msebenzisi?",
+  "confirm-actions/unfollow": "Uqinisekile ufuna ukungamlandeli lo msebenzisi?",
+  "confirm-actions/accept-invite": "Yamkela isimemo",
+  "confirm-actions/joinstudio": "Uqinisekile ukuba uyafuna ukujoyina esi studio?",
+  "confirm-actions/closetopic-title": "Vala Umxholo",
+  "confirm-actions/closetopic": "Uqinisekile ufuna ukuwuvala lo mxholo?",
+  "confirm-actions/cancelcomment-title": "Lahla Izimvo",
+  "confirm-actions/cancelcomment": "Uqinisekile ufuna ukulahla izimvo zakho?",
+  "confirm-actions/removeproject-title": "Cima iProjekthi",
+  "confirm-actions/removeproject": "Uqinisekile ufuna ukucima le projekthi?"
+}

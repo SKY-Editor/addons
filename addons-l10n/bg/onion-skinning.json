@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Превключване на лющенето на лук",
+  "onion-skinning/settings": "Настройки за лющене на лук",
+  "onion-skinning/previous": "Предишни костюми",
+  "onion-skinning/next": "Следващи костюми",
+  "onion-skinning/opacity": "Непрозрачност (%)",
+  "onion-skinning/opacityStep": "Стъпка на непрозрачност (%)",
+  "onion-skinning/mode": "Режим",
+  "onion-skinning/merge": "Обединяване",
+  "onion-skinning/tint": "Тониране",
+  "onion-skinning/layering": "Напластяване",
+  "onion-skinning/front": "Отпред",
+  "onion-skinning/behind": "Отзад"
+}

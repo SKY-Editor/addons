@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Tiu variablo ne ekzistas...",
+  "editor-devtools/replace": "Programiloj: Ŝanĝu ĉiujn {name} en ĉi tiu sprite por la variablo nomata:",
+  "editor-devtools/paste": "Alglui",
+  "editor-devtools/copy-all": "Kopiu Ĉion",
+  "editor-devtools/copy-block": "Kopiu Bloko",
+  "editor-devtools/cut-block": "Tranĉi Bloko",
+  "editor-devtools/make-space": "Faru Spacon",
+  "editor-devtools/swap": "Interŝanĝu {var} en Sprite",
+  "editor-devtools/lists": "listoj",
+  "editor-devtools/variables": "variabloj"
+}

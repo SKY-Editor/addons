@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Hyrwyddo Curaduron",
+  "studio-tools/remove-new": "Dileu Curaduron",
+  "studio-tools/leave": "Gadael",
+  "studio-tools/leave-new": "Gadael y Stiwdio",
+  "studio-tools/promote-btn": "Hyrwyddo",
+  "studio-tools/remove-btn": "Dileu",
+  "studio-tools/leave-confirm": "Ydych chi'n siŵr eich bod am adael y stiwdio hon?",
+  "studio-tools/added-by": "Botwm wedi'i ychwanegu gan Scratch estyniad porwr Addons",
+  "studio-tools/invalid-username": "Nid yw'r enw defnyddiwr yn ddilys.",
+  "studio-tools/not-curator": "Nid yw'r defnyddiwr yn guradur.",
+  "studio-tools/401": "Hmm, mae'n ymddangos nad ydych chi'n cael gwneud hynny. Gwnewch yn siŵr eich bod wedi mewngofnodi.",
+  "studio-tools/server-down": "Mae'n ymddangos bod y gweinydd Scratch i lawr.",
+  "studio-tools/unknown-error": "Aeth rhywbeth o'i le, ceisiwch eto.",
+  "studio-tools/promoted": "Hyrwyddwyd {username} i'r rheolwr.",
+  "studio-tools/removed": "Wedi'i dynnu {username} o'r stiwdio.",
+  "studio-tools/max-managers-reached": "Mae'r stiwdio hon wedi cyrraedd y terfyn {max} o reolwyr.",
+  "studio-tools/too-many-managers": "Mae'n rhaid i chi gael gwared ar rai rheolwyr cyn hyrwyddo."
+}

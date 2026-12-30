@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: حذف 1 بلاک خبرنگار یتیم؟} other {ابزارهای توسعه دهنده: # بلوک گزارشگر یتیم حذف شود؟}}",
+  "editor-cleanup-plus/unused-var": "{شمار، جمع، یکی {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} دیگری {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{شمار، جمع، یکی {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} دیگری {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "پاک کردن بلوک ها +"
+}

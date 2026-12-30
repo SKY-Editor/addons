@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Iestatīt sīktēlu",
+  "animated-thumb/dropdown-upload": "Augšupielādējiet pielāgotu sīktēlu",
+  "animated-thumb/added-by": "Pogu pievienoja Scratch Addons pārlūkprogrammas paplašinājums",
+  "animated-thumb/close": "Aizvērt",
+  "animated-thumb/successful": "Sīktēls tika augšupielādēts.",
+  "animated-thumb/server-error": "Sīktēlu nevarēja augšupielādēt Scratch servera kļūdas dēļ. Lūdzu, vēlāk mēģiniet vēlreiz.",
+  "animated-thumb/error": "Sīktēlu nevarēja augšupielādēt.",
+  "animated-thumb/too-big": "Fails ir pārāk liels.",
+  "animated-thumb/gif": "Projekti ar animētu sīktēlu var neparādīties Scratch pirmajā lapā un meklēšanas rezultātos. Vai tomēr augšupielādēt?",
+  "animated-thumb/if-unsuccessful": "Ja šis nav sīktēls, ko tikko augšupielādējāt, iespējams, Scratch serverim ir radusies problēma. Lūdzu, uzgaidiet dažas stundas un mēģiniet vēlreiz."
+}

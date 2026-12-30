@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Biến đó không tồn tại...",
+  "editor-devtools/replace": "Công cụ dành cho nhà phát triển: Chuyển đổi tất cả {name} trong sprite này cho biến có tên:",
+  "editor-devtools/paste": "Dán",
+  "editor-devtools/copy-all": "Sao chép tất cả",
+  "editor-devtools/copy-block": "Sao chép khối",
+  "editor-devtools/cut-block": "Cắt khối",
+  "editor-devtools/make-space": "Tạo không gian",
+  "editor-devtools/swap": "Hoán đổi {var} trong Sprite",
+  "editor-devtools/lists": "danh sách",
+  "editor-devtools/variables": "biến"
+}

@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Qeyd",
+  "mediarecorder/stop": "Qeydi dayandırın",
+  "mediarecorder/option-title": "Qeyd Seçimləri",
+  "mediarecorder/record-duration": "Yazmanı bitirdikdən sonra:",
+  "mediarecorder/start-delay": "Sonra qeyd etməyə başlayın:",
+  "mediarecorder/seconds": "saniyə",
+  "mediarecorder/starting-in": "{secs} tarixindən başlayaraq...",
+  "mediarecorder/record-audio": "Layihənin səsini qeyd edin",
+  "mediarecorder/record-mic": "Mikrofonun səsini yazın",
+  "mediarecorder/record-audio-description": "Buraya Text-to-Speech daxil deyil.",
+  "mediarecorder/record-after-flag": "Yaşıl bayraq tıklayana qədər gözləyin",
+  "mediarecorder/record-until-stop": "Layihə dayandırıldıqda qeydi bitirin",
+  "mediarecorder/record-description": "Səhnənin videosunu yazın və çəkiliş başa çatdıqdan sonra onu {extension} faylı kimi kompüterinizdə saxlayın.",
+  "mediarecorder/record-note": "Qeyd: Dəyişən, siyahı və reportyor monitorları, eləcə də sual sorğuları qeyddə görünməyəcək.",
+  "mediarecorder/start": "Başlayın",
+  "mediarecorder/cancel": "Ləğv et",
+  "mediarecorder/added-by": "Scratch Əlavələr brauzer genişləndirilməsi tərəfindən əlavə edilmişdir",
+  "mediarecorder/click-flag": "Gözlənir...",
+  "mediarecorder/click-flag-description": "Yazmağa başlamaq üçün yaşıl bayrağa klikləyin. Qeydi dayandırmaq üçün bura klikləyin.",
+  "mediarecorder/record-until-stop-disabled": "Bu seçimi istifadə etmək üçün \"{afterFlagOption}\" funksiyasını aktiv etməlisiniz."
+}

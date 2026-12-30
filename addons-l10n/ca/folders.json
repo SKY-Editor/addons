@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Obert",
+  "folders/closed-folder": "Carpeta",
+  "folders/create-folder": "crear una carpeta",
+  "folders/add-to-folder": "afegir a la carpeta: {folder}",
+  "folders/rename-folder": "canviar el nom de la carpeta",
+  "folders/remove-folder": "eliminar la carpeta",
+  "folders/remove-from-folder": "eliminar de la carpeta",
+  "folders/rename-folder-prompt-title": "Canvia el nom de la carpeta",
+  "folders/rename-folder-prompt": "Canvia el nom de la carpeta a:",
+  "folders/name-prompt-title": "Crea una carpeta",
+  "folders/name-prompt": "Nom de la carpeta:",
+  "folders/name-not-allowed": "Nom de carpeta no vàlid",
+  "folders/confirm-backpack-folder": "Deseu la carpeta sencera a la motxilla?",
+  "folders/delete-folder-contents": "esborrar-ho tot a la carpeta",
+  "folders/delete-folder-contents-prompt-title": "Suprimeix-ho tot a la carpeta",
+  "folders/delete-sprites-folder-contents-prompt": "Esteu segur que voleu suprimir tots els sprites de la carpeta?\n\nEls sprites suprimits es poden restaurar anant a Edita → Restaura els sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Esteu segur que voleu suprimir tots els vestits de la carpeta?\n\nEls vestits suprimits es poden restaurar si aneu a Edita → Restaura els vestits.",
+  "folders/delete-sounds-folder-contents-prompt": "Esteu segur que voleu suprimir tots els sons de la carpeta?\n\nEls sons suprimits es poden restaurar anant a Edita → Restaurar sons."
+}

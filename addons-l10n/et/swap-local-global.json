@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Teisenda \"Ainult selle spraidi jaoks\"",
+  "swap-local-global/to-global": "Teisenda \"Kõigi spraitide jaoks\"",
+  "swap-local-global/cant-convert-to-local": "Ei saa teisendada, kuna seda kasutavad mitu spraiti: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Pilvemuutujaid ei saa teisendada ainult sellele spraitile.",
+  "swap-local-global/cant-convert-stage": "Laval ei saa olla muutujaid ainult selle spraidi jaoks.",
+  "swap-local-global/cant-convert-conflict": "Ei saa teisendada, kuna see oleks vastuolus teise spraidi muutujatega: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Ei saa teisendada, kuna seda kasutab teine sprai: {sprite}",
+  "swap-local-global/edit-variable-option": "Muutuja ümbernimetamine või muutmine",
+  "swap-local-global/edit-list-option": "Nimetage või muutke loendit",
+  "swap-local-global/edit-variable-header": "Muutuja muutmine",
+  "swap-local-global/edit-list-header": "Redigeeri loendit",
+  "swap-local-global/edit": "Redigeeri atribuute:"
+}

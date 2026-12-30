@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Konvertearje nei \"Allinich foar dizze sprite\"",
+  "swap-local-global/to-global": "Konvertearje nei \"Foar alle sprites\"",
+  "swap-local-global/cant-convert-to-local": "Kin net konvertearje omdat it wurdt brûkt troch meardere sprites: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Wolkfariabelen kinne net allinich yn dizze sprite konvertearre wurde.",
+  "swap-local-global/cant-convert-stage": "It poadium kin gjin fariabelen hawwe allinich foar dizze sprite.",
+  "swap-local-global/cant-convert-conflict": "Kin net konvertearje omdat it konflikt soe mei fariabelen yn in oare sprite: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Kin net konvertearje omdat it wurdt brûkt troch in oare sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Omneame of bewurkje fariabele",
+  "swap-local-global/edit-list-option": "Omneame of bewurkje list",
+  "swap-local-global/edit-variable-header": "Fariabele bewurkje",
+  "swap-local-global/edit-list-header": "List bewurkje",
+  "swap-local-global/edit": "Eigenskippen bewurkje:"
+}

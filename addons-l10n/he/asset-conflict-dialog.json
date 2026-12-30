@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "ייבוא ושנה שם",
+  "asset-conflict-dialog/replace": "ייבוא והחלפה",
+  "asset-conflict-dialog/skip": "דלג ואל תייבא",
+  "asset-conflict-dialog/applyToAll": "עשה זאת עבור כל הקונפליקטים",
+  "asset-conflict-dialog/dialogText": "נכס בשם {fileName} כבר קיים.",
+  "asset-conflict-dialog/title": "שנה שם, החלף או דלג על נכסים"
+}

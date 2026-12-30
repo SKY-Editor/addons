@@ -1,1 +1,22 @@
-{"mediarecorder/record":"Nagrywaj","mediarecorder/stop":"Przestań Nagrywać","mediarecorder/option-title":"Opcje nagrywania","mediarecorder/starting-in":"Rozpoczęcie w {secs}...","mediarecorder/record-audio-description":"Nie dotyczy to zamiany tekstu na mowę.","mediarecorder/cancel":"Anuluj","mediarecorder/added-by":"Dodane przez rozszerzenie Scratch Addons","mediarecorder/click-flag":"Czekanie...","mediarecorder/record-until-stop-disabled":"Aby korzystać z tej opcji, musisz włączyć opcję \"{afterFlagOption}\".","mediarecorder/@name":"Nagrywanie Video z projektu"}
+{
+  "mediarecorder/record": "Nagrywaj",
+  "mediarecorder/stop": "Przestań Nagrywać",
+  "mediarecorder/option-title": "Opcje nagrywania",
+  "mediarecorder/record-duration": "Zakończ nagrywanie po:",
+  "mediarecorder/start-delay": "Rozpocznij nagrywanie po:",
+  "mediarecorder/seconds": "sekundy",
+  "mediarecorder/starting-in": "Rozpoczęcie w {secs}...",
+  "mediarecorder/record-audio": "Nagraj dźwięk projektu",
+  "mediarecorder/record-mic": "Nagraj dźwięk z mikrofonu",
+  "mediarecorder/record-audio-description": "Nie dotyczy to zamiany tekstu na mowę.",
+  "mediarecorder/record-after-flag": "Poczekaj, aż zostanie kliknięta zielona flaga",
+  "mediarecorder/record-until-stop": "Zakończ nagrywanie po zatrzymaniu projektu",
+  "mediarecorder/record-description": "Nagraj wideo ze sceny i zapisz je na komputerze jako plik {extension} po zakończeniu nagrywania.",
+  "mediarecorder/record-note": "Uwaga: monitory zmiennych, list i reporterów, a także monity z pytaniami nie będą widoczne w nagraniu.",
+  "mediarecorder/start": "Zacznij",
+  "mediarecorder/cancel": "Anuluj",
+  "mediarecorder/added-by": "Dodane przez rozszerzenie Scratch Addons",
+  "mediarecorder/click-flag": "Czekanie...",
+  "mediarecorder/click-flag-description": "Kliknij zieloną flagę, aby rozpocząć nagrywanie. Kliknij tutaj, aby przerwać nagrywanie.",
+  "mediarecorder/record-until-stop-disabled": "Aby korzystać z tej opcji, musisz włączyć opcję \"{afterFlagOption}\"."
+}

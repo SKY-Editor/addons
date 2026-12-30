@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Taip",
+  "confirm-actions/no": "Nr",
+  "confirm-actions/share": "Ar esate pasirengęs pasidalinti savo projektu?",
+  "confirm-actions/unshare": "Ar tikrai norite atšaukti bendrinimą?",
+  "confirm-actions/follow": "Ar tikrai norite sekti šį naudotoją?",
+  "confirm-actions/unfollow": "Ar tikrai norite nebestebėti šio vartotojo?",
+  "confirm-actions/accept-invite": "Priimti kvietimą",
+  "confirm-actions/joinstudio": "Ar tikrai norite prisijungti prie šios studijos?",
+  "confirm-actions/closetopic-title": "Uždaryti temą",
+  "confirm-actions/closetopic": "Ar tikrai norite uždaryti šią temą?",
+  "confirm-actions/cancelcomment-title": "Atmesti komentarą",
+  "confirm-actions/cancelcomment": "Ar tikrai norite atmesti savo komentarą?",
+  "confirm-actions/removeproject-title": "Ištrinti projektą",
+  "confirm-actions/removeproject": "Ar tikrai norite ištrinti šį projektą?"
+}

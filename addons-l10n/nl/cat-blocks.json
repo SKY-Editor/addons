@@ -1,1 +1,3 @@
-{"cat-blocks/@name":"Katblokken","cat-blocks/@description":"Brengt de katblokken terug die voor het eerst geïntroduceerd werden op 1 April 2020.","cat-blocks/@info-watch":"De instelling \"Kijk naar muisaanwijzer\" vermindert mogelijk prestaties wanneer de editor is geopend.","cat-blocks/@settings-name-watch":"Kijk naar muisaanwijzer"}
+{
+  "cat-blocks/disable-message": "Gebruik het menu Instellingen van Scratch om kattenblokkeringen uit te schakelen."
+}

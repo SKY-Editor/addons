@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "გაიხსნა",
+  "folders/closed-folder": "საქაღალდე",
+  "folders/create-folder": "საქაღალდის შექმნა",
+  "folders/add-to-folder": "საქაღალდეში დამატება: {folder}",
+  "folders/rename-folder": "საქაღალდის გადარქმევა",
+  "folders/remove-folder": "საქაღალდის ამოღება",
+  "folders/remove-from-folder": "საქაღალდიდან ამოღება",
+  "folders/rename-folder-prompt-title": "საქაღალდის გადარქმევა",
+  "folders/rename-folder-prompt": "საქაღალდის გადარქმევა შემდეგში:",
+  "folders/name-prompt-title": "საქაღალდის შექმნა",
+  "folders/name-prompt": "საქაღალდის სახელი:",
+  "folders/name-not-allowed": "საქაღალდის არასწორი სახელი",
+  "folders/confirm-backpack-folder": "შეინახოთ მთელი საქაღალდე ზურგჩანთაში?",
+  "folders/delete-folder-contents": "წაშალე ყველა საქაღალდეში",
+  "folders/delete-folder-contents-prompt-title": "წაშალე ყველა საქაღალდეში",
+  "folders/delete-sprites-folder-contents-prompt": "დარწმუნებული ხართ, რომ გსურთ წაშალოთ ყველა სპრაიტი საქაღალდეში?\n\nწაშლილი სპრაიტების აღდგენა შესაძლებელია რედაქტირება → სპრაიტების აღდგენა.",
+  "folders/delete-costumes-folder-contents-prompt": "დარწმუნებული ხართ, რომ გსურთ წაშალოთ ყველა კოსტუმი საქაღალდეში?\n\nწაშლილი კოსტიუმების აღდგენა შესაძლებელია რედაქტირება → კოსტიუმების აღდგენა.",
+  "folders/delete-sounds-folder-contents-prompt": "დარწმუნებული ხართ, რომ გსურთ საქაღალდეში არსებული ყველა ბგერის წაშლა?\n\nწაშლილი ხმების აღდგენა შესაძლებელია რედაქტირება → ხმების აღდგენა."
+}

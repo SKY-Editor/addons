@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Отворено",
+  "folders/closed-folder": "Фолдер",
+  "folders/create-folder": "креирајте фасциклу",
+  "folders/add-to-folder": "додај у фасциклу: {folder}",
+  "folders/rename-folder": "преименуј фасциклу",
+  "folders/remove-folder": "уклоните фасциклу",
+  "folders/remove-from-folder": "уклонити из фасцикле",
+  "folders/rename-folder-prompt-title": "Преименуј фасциклу",
+  "folders/rename-folder-prompt": "Преименујте фолдер у:",
+  "folders/name-prompt-title": "Цреате Фолдер",
+  "folders/name-prompt": "Назив фасцикле:",
+  "folders/name-not-allowed": "Неважећи назив фасцикле",
+  "folders/confirm-backpack-folder": "Сачувати цео фолдер у ранац?",
+  "folders/delete-folder-contents": "избришите све у фасцикли",
+  "folders/delete-folder-contents-prompt-title": "Избриши све у фасцикли",
+  "folders/delete-sprites-folder-contents-prompt": "Да ли сте сигурни да желите да избришете све спрајтове у фасцикли?\n\nИзбрисане спрајтове можете вратити тако што ћете отићи на Уреди → Врати спрајтове.",
+  "folders/delete-costumes-folder-contents-prompt": "Да ли сте сигурни да желите да избришете све костиме у фасцикли?\n\nИзбрисане костиме можете да вратите тако што ћете отићи на Уреди → Врати костиме.",
+  "folders/delete-sounds-folder-contents-prompt": "Да ли сте сигурни да желите да избришете све звукове у фасцикли?\n\nИзбрисане звукове можете вратити тако што ћете отићи на Уреди → Врати звукове."
+}

@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Osclaíodh",
+  "folders/closed-folder": "Fillteán",
+  "folders/create-folder": "cruthaigh fillteán",
+  "folders/add-to-folder": "cuir leis an bhfillteán: {folder}",
+  "folders/rename-folder": "fillteán a athainmniú",
+  "folders/remove-folder": "bain fillteán",
+  "folders/remove-from-folder": "bhaint as an bhfillteán",
+  "folders/rename-folder-prompt-title": "Athainmnigh Fillteán",
+  "folders/rename-folder-prompt": "Athainmnigh an fillteán go:",
+  "folders/name-prompt-title": "Cruthaigh Fillteán",
+  "folders/name-prompt": "Ainm an fhillteáin:",
+  "folders/name-not-allowed": "Ainm fillteáin neamhbhailí",
+  "folders/confirm-backpack-folder": "Sábháil an fillteán iomlán ina mhála droma?",
+  "folders/delete-folder-contents": "scrios go léir san fhillteán",
+  "folders/delete-folder-contents-prompt-title": "Scrios Uile san Fhillteán",
+  "folders/delete-sprites-folder-contents-prompt": "An bhfuil tú cinnte gur mian leat gach sprites san fhillteán a scriosadh?\n\nIs féidir na sprites scriosta a chur ar ais trí dul chuig Edit → Restore Sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "An bhfuil tú cinnte gur mian leat na cultacha go léir san fhillteán a scriosadh?\n\nIs féidir na cultacha scriosta a chur ar ais trí dul chuig Edit → Restore Costumes.",
+  "folders/delete-sounds-folder-contents-prompt": "An bhfuil tú cinnte gur mian leat gach fuaim san fhillteán a scriosadh?\n\nIs féidir na fuaimeanna scriosta a chur ar ais trí dul chuig Edit → Restore Sounds."
+}

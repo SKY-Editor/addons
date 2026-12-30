@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: Hapus 1 blok reporter yatim piatu?} other {Alat pengembang: Hapus # blok reporter yatim piatu?}}",
+  "editor-cleanup-plus/unused-var": "{hitungan, jamak, satu {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} lainnya {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{hitungan, jamak, satu {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} lainnya {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Bersihkan Blok +"
+}

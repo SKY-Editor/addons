@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Slå løgflåd til/fra",
+  "onion-skinning/settings": "Løgskinningsindstillinger",
+  "onion-skinning/previous": "Tidligere kostumer",
+  "onion-skinning/next": "Næste kostumer",
+  "onion-skinning/opacity": "Opacitet (%)",
+  "onion-skinning/opacityStep": "Opacitetstrin (%)",
+  "onion-skinning/mode": "tilstand",
+  "onion-skinning/merge": "Flet sammen",
+  "onion-skinning/tint": "Farve",
+  "onion-skinning/layering": "Lagdeling",
+  "onion-skinning/front": "Foran",
+  "onion-skinning/behind": "Bagved"
+}

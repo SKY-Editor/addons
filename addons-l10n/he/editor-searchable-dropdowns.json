@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "צור משתנה \"{name}\" עבור כל הספרייטים",
+  "editor-searchable-dropdowns/createLocalVariable": "צור משתנה \"{name}\" עבור ספרייט זה בלבד",
+  "editor-searchable-dropdowns/createGlobalList": "צור רשימה \"{name}\" עבור כל הספרייטים",
+  "editor-searchable-dropdowns/createLocalList": "צור רשימה \"{name}\" עבור ספרייט זה בלבד",
+  "editor-searchable-dropdowns/createBroadcast": "צור הודעה \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "אין תוצאות"
+}

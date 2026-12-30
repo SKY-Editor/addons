@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "ใช่",
+  "confirm-actions/no": "ไม่",
+  "confirm-actions/share": "คุณพร้อมที่จะแบ่งปันโครงการของคุณแล้วหรือยัง?",
+  "confirm-actions/unshare": "คุณแน่ใจหรือไม่ว่าต้องการยกเลิกการแชร์",
+  "confirm-actions/follow": "คุณแน่ใจหรือไม่ว่าต้องการติดตามผู้ใช้รายนี้?",
+  "confirm-actions/unfollow": "คุณแน่ใจหรือไม่ว่าต้องการเลิกติดตามผู้ใช้รายนี้",
+  "confirm-actions/accept-invite": "ยอมรับคำเชิญ",
+  "confirm-actions/joinstudio": "คุณแน่ใจหรือไม่ว่าต้องการเข้าร่วมสตูดิโอนี้",
+  "confirm-actions/closetopic-title": "ปิดกระทู้",
+  "confirm-actions/closetopic": "คุณแน่ใจหรือไม่ว่าต้องการปิดหัวข้อนี้?",
+  "confirm-actions/cancelcomment-title": "ยกเลิกความคิดเห็น",
+  "confirm-actions/cancelcomment": "คุณแน่ใจหรือไม่ว่าต้องการยกเลิกความคิดเห็นของคุณ?",
+  "confirm-actions/removeproject-title": "ลบโครงการ",
+  "confirm-actions/removeproject": "คุณแน่ใจหรือไม่ว่าต้องการลบโครงการนี้"
+}

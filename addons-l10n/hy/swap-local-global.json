@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Փոխարկել «Միայն այս ոգու համար»",
+  "swap-local-global/to-global": "Փոխարկել «Բոլոր ոգիների համար»",
+  "swap-local-global/cant-convert-to-local": "Հնարավոր չէ փոխարկել, քանի որ այն օգտագործվում է բազմաթիվ սփրայթների կողմից. {sprites}",
+  "swap-local-global/cant-convert-cloud": "Ամպային փոփոխականները չեն կարող փոխարկվել միայն այս սփրայթին:",
+  "swap-local-global/cant-convert-stage": "Բեմը չի կարող փոփոխականներ ունենալ միայն այս sprite-ի համար:",
+  "swap-local-global/cant-convert-conflict": "Հնարավոր չէ փոխարկել, քանի որ այն կհակասի մեկ այլ սփրայթի փոփոխականների հետ՝ {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Հնարավոր չէ փոխարկել, քանի որ այն օգտագործվում է մեկ այլ սփրայթի կողմից. {sprite}",
+  "swap-local-global/edit-variable-option": "Վերանվանել կամ խմբագրել փոփոխականը",
+  "swap-local-global/edit-list-option": "Վերանվանել կամ խմբագրել ցուցակը",
+  "swap-local-global/edit-variable-header": "Խմբագրել փոփոխականը",
+  "swap-local-global/edit-list-header": "Խմբագրել ցուցակը",
+  "swap-local-global/edit": "Խմբագրել հատկությունները."
+}

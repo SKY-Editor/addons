@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Бичлэг",
+  "mediarecorder/stop": "Бичлэгээ зогсоох",
+  "mediarecorder/option-title": "Бичлэг хийх сонголтууд",
+  "mediarecorder/record-duration": "Бичлэгийг дараах дараа дуусгах:",
+  "mediarecorder/start-delay": "Дараахын дараа бичлэг хийж эхэлнэ үү:",
+  "mediarecorder/seconds": "секунд",
+  "mediarecorder/starting-in": "{secs}-аас эхлэн...",
+  "mediarecorder/record-audio": "Төслийн аудио бичлэг хийх",
+  "mediarecorder/record-mic": "Микрофоны дууг бичих",
+  "mediarecorder/record-audio-description": "Үүнд Text-to-Speech хамаарахгүй.",
+  "mediarecorder/record-after-flag": "Ногоон туг дарах хүртэл хүлээнэ үү",
+  "mediarecorder/record-until-stop": "Төсөл зогссон үед бичлэгийг дуусгах",
+  "mediarecorder/record-description": "Тайзны бичлэгийг хийж, бичлэг хийж дууссаны дараа компьютер дээрээ {extension} файл болгон хадгална уу.",
+  "mediarecorder/record-note": "Жич: Хувьсагч, жагсаалт, сурвалжлагч мониторууд, түүнчлэн асуух сануулгууд бичлэгт харагдахгүй.",
+  "mediarecorder/start": "Эхлэх",
+  "mediarecorder/cancel": "Цуцлах",
+  "mediarecorder/added-by": "Scratch Addons хөтчийн өргөтгөлөөр нэмсэн",
+  "mediarecorder/click-flag": "Хүлээж байна...",
+  "mediarecorder/click-flag-description": "Бичлэг хийж эхлэхийн тулд ногоон туг дээр дарна уу. Бичлэгийг цуцлахын тулд энд дарна уу.",
+  "mediarecorder/record-until-stop-disabled": "Та энэ сонголтыг ашиглахын тулд \"{afterFlagOption}\"-г идэвхжүүлэх хэрэгтэй."
+}

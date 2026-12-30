@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "متغیر \"{name}\" را برای همه sprites ایجاد کنید",
+  "editor-searchable-dropdowns/createLocalVariable": "متغیر \"{name}\" را فقط برای این sprite ایجاد کنید",
+  "editor-searchable-dropdowns/createGlobalList": "لیست \"{name}\" را برای همه جن ها ایجاد کنید",
+  "editor-searchable-dropdowns/createLocalList": "لیست \"{name}\" را فقط برای این اسپرایت ایجاد کنید",
+  "editor-searchable-dropdowns/createBroadcast": "ایجاد پیام \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "هیچ نتیجه ای وجود ندارد"
+}

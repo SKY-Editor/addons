@@ -1,0 +1,9 @@
+{
+  "blocks2image/saveAll": "सभी को छवि के रूप में सहेजें",
+  "blocks2image/save": "छवि के रूप में सहेजें",
+  "blocks2image/modalTitle": "छवि के रूप में सहेजें",
+  "blocks2image/clipboard": "प्रतिलिपि",
+  "blocks2image/svg": "SVG के रूप में डाउनलोड करें",
+  "blocks2image/png": "PNG के रूप में डाउनलोड करें",
+  "blocks2image/loading": "पूर्वावलोकन लोड हो रहा है..."
+}

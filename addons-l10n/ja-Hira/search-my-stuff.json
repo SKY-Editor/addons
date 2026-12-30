@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "プロジェクトを検索する",
+  "search-my-stuff/studio-placeholder": "スタジオを検索",
+  "search-my-stuff/trash-placeholder": "ゴミ箱の検索",
+  "search-my-stuff/search-by": "検索条件",
+  "search-my-stuff/progress-header": "検索中...",
+  "search-my-stuff/progress-tip": "{number, plural, one {これまでに 1 件の商品が検索されました。} other {これまでに # 件のアイテムが検索されました。}}",
+  "search-my-stuff/load-more-header": "これまでに見つかったのはこれだけです。",
+  "search-my-stuff/load-more-tip": "探しているものが見つからなかった場合は、さらに読み込むか、[検索方法] ドロップダウンを変更して、さまざまなプロジェクトのセットを検索してみてください。\n 望ましくない結果が多数得られる場合は、検索をより具体的にしてみてください。",
+  "search-my-stuff/end-header": "検索で見つかったのはこれだけです。",
+  "search-my-stuff/end-tip": "探しているものが見つからなかった場合は、タイプミスがないか確認するか、検索の文言を変更してください。",
+  "search-my-stuff/no-results-header": "検索に一致するものが見つかりませんでした。",
+  "search-my-stuff/no-results-tip": "タイプミスがないか確認するか、検索用語を変更してみてください。"
+}

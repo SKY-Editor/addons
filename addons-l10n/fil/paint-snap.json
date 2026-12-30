@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "I-toggle ang Snapping",
+  "paint-snap/settings": "Mga Setting ng Snap",
+  "paint-snap/snapTo": "Mag-snap sa:",
+  "paint-snap/pageEdges": "Mga gilid ng pahina",
+  "paint-snap/pageCenter": "Gitna ng pahina",
+  "paint-snap/pageAxes": "Pahina x at y axes",
+  "paint-snap/pageCorners": "Mga sulok ng pahina",
+  "paint-snap/objectEdges": "Mga gilid ng mga bagay",
+  "paint-snap/objectCenters": "Mga sentro ng mga bagay",
+  "paint-snap/objectMidlines": "Midline ng mga bagay",
+  "paint-snap/objectCorners": "Mga sulok ng mga bagay",
+  "paint-snap/snapFrom": "Kumuha mula sa:",
+  "paint-snap/boxCenter": "Sentro ng pagpili",
+  "paint-snap/boxCorners": "Mga sulok ng pagpili",
+  "paint-snap/boxEdgeMids": "Mga midpoint sa gilid ng pagpili",
+  "paint-snap/threshold": "Distansya ng pag-snap",
+  "paint-snap/on": "Naka-on",
+  "paint-snap/off": "Naka-off"
+}

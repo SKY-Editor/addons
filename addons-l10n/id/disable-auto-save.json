@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Keluar ke Halaman Proyek",
+  "disable-auto-save/alert-subtitle": "Pesan dari addon \"Nonaktifkan simpan otomatis\".",
+  "disable-auto-save/unsaved-changes": "Apakah Anda ingin menyimpan perubahan Anda sebelum meninggalkan editor?",
+  "disable-auto-save/save": "Simpan",
+  "disable-auto-save/discard": "Jangan simpan",
+  "disable-auto-save/cancel": "Kembali"
+}

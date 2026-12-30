@@ -1,0 +1,16 @@
+{
+  "forum-toolbar/link": "Връзка към:",
+  "forum-toolbar/wp": "Уикипедия",
+  "forum-toolbar/prompt-wp": "Заглавие в Уикипедия:",
+  "forum-toolbar/wiki": "Scratch Wiki",
+  "forum-toolbar/prompt-wiki": "Заглавие в Scratch Wiki:",
+  "forum-toolbar/google": "Google Търсене",
+  "forum-toolbar/prompt-google": "Ключова дума за търсене:",
+  "forum-toolbar/dictionary": "Dictionary.com",
+  "forum-toolbar/prompt-dictionary": "дума:",
+  "forum-toolbar/center": "Център",
+  "forum-toolbar/code": "Код",
+  "forum-toolbar/prompt-code": "Език (за подчертаване):",
+  "forum-toolbar/color": "Цвят",
+  "forum-toolbar/prompt-color": "цвят:"
+}

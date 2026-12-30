@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Jah",
+  "confirm-actions/no": "Ei",
+  "confirm-actions/share": "Kas olete valmis oma projekti jagama?",
+  "confirm-actions/unshare": "Kas olete kindel, et soovite jagamise tühistada?",
+  "confirm-actions/follow": "Kas olete kindel, et soovite seda kasutajat jälgida?",
+  "confirm-actions/unfollow": "Kas olete kindel, et soovite selle kasutaja jälgimise lõpetada?",
+  "confirm-actions/accept-invite": "Nõustu kutsega",
+  "confirm-actions/joinstudio": "Kas olete kindel, et soovite selle stuudioga liituda?",
+  "confirm-actions/closetopic-title": "Sule teema",
+  "confirm-actions/closetopic": "Kas olete kindel, et soovite selle teema sulgeda?",
+  "confirm-actions/cancelcomment-title": "Loobu kommentaarist",
+  "confirm-actions/cancelcomment": "Kas olete kindel, et soovite oma kommentaarist loobuda?",
+  "confirm-actions/removeproject-title": "Kustuta projekt",
+  "confirm-actions/removeproject": "Kas olete kindel, et soovite selle projekti kustutada?"
+}

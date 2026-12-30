@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Piyoz po‘stlog‘ini tozalash-ni yoqing",
+  "onion-skinning/settings": "Piyoz terisini tozalash sozlamalari",
+  "onion-skinning/previous": "Oldingi kostyumlar",
+  "onion-skinning/next": "Keyingi kostyumlar",
+  "onion-skinning/opacity": "Shaffoflik (%)",
+  "onion-skinning/opacityStep": "Shaffoflik bosqichi (%)",
+  "onion-skinning/mode": "Rejim",
+  "onion-skinning/merge": "Birlashtirish",
+  "onion-skinning/tint": "Rang",
+  "onion-skinning/layering": "Qatlamlash",
+  "onion-skinning/front": "Old",
+  "onion-skinning/behind": "Orqada"
+}

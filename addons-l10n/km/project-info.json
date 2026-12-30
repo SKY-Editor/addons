@@ -1,0 +1,4 @@
+{
+  "project-info/sprite": "{num, plural, one {1 ស្ព្រីត} other {# ស្ព្រីត}}",
+  "project-info/script": "{num, plural, one {1 ស្គ្រីប} other {# ស្គ្រីប}}"
+}

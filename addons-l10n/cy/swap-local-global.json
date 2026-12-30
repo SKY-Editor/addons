@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Trosi i \"Ar gyfer y corlun hwn yn unig\"",
+  "swap-local-global/to-global": "Trosi i \"Ar gyfer pob sprites\"",
+  "swap-local-global/cant-convert-to-local": "Methu trosi oherwydd ei fod yn cael ei ddefnyddio gan sprites lluosog: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Ni ellir trosi newidynnau cwmwl i'r corlun hwn yn unig.",
+  "swap-local-global/cant-convert-stage": "Ni all y llwyfan gael newidynnau ar gyfer y corlun hwn yn unig.",
+  "swap-local-global/cant-convert-conflict": "Methu trosi oherwydd byddai'n gwrthdaro â newidynnau mewn corlun arall: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Methu trosi oherwydd ei fod yn cael ei ddefnyddio gan corlun arall: {sprite}",
+  "swap-local-global/edit-variable-option": "Ail-enwi neu olygu newidyn",
+  "swap-local-global/edit-list-option": "Ailenwi neu olygu rhestr",
+  "swap-local-global/edit-variable-header": "Golygu Newidyn",
+  "swap-local-global/edit-list-header": "Golygu Rhestr",
+  "swap-local-global/edit": "Golygu priodweddau:"
+}

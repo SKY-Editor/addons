@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Abierto",
+  "folders/closed-folder": "Carpeta",
+  "folders/create-folder": "crear carpeta",
+  "folders/add-to-folder": "agregar a la carpeta: {folder}",
+  "folders/rename-folder": "cambiar el nombre de la carpeta",
+  "folders/remove-folder": "eliminar carpeta",
+  "folders/remove-from-folder": "eliminar de la carpeta",
+  "folders/rename-folder-prompt-title": "Cambiar nombre de carpeta",
+  "folders/rename-folder-prompt": "Cambie el nombre de la carpeta a:",
+  "folders/name-prompt-title": "Crear carpeta",
+  "folders/name-prompt": "Nombre de la carpeta:",
+  "folders/name-not-allowed": "Nombre de carpeta no válido",
+  "folders/confirm-backpack-folder": "¿Guardar toda la carpeta en la mochila?",
+  "folders/delete-folder-contents": "eliminar todo en la carpeta",
+  "folders/delete-folder-contents-prompt-title": "Eliminar todo en la carpeta",
+  "folders/delete-sprites-folder-contents-prompt": "¿Estás seguro de que deseas eliminar todos los sprites de la carpeta?\n\nLos sprites eliminados se pueden restaurar yendo a Editar → Restaurar Sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "¿Estás seguro de que deseas eliminar todos los disfraces de la carpeta?\n\nLos disfraces eliminados se pueden restaurar yendo a Editar → Restaurar disfraces.",
+  "folders/delete-sounds-folder-contents-prompt": "¿Está seguro de que desea eliminar todos los sonidos de la carpeta?\n\nLos sonidos eliminados se pueden restaurar yendo a Editar → Restaurar sonidos."
+}

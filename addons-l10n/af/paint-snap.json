@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Wissel Snapping",
+  "paint-snap/settings": "Snap-instellings",
+  "paint-snap/snapTo": "Snap na:",
+  "paint-snap/pageEdges": "Edges of the page",
+  "paint-snap/pageCenter": "Center of the page",
+  "paint-snap/pageAxes": "Bladsy x- en y-asse",
+  "paint-snap/pageCorners": "Corners of the page",
+  "paint-snap/objectEdges": "Kante van voorwerpe",
+  "paint-snap/objectCenters": "Centers of objects",
+  "paint-snap/objectMidlines": "Midlines of objects",
+  "paint-snap/objectCorners": "Corners of objects",
+  "paint-snap/snapFrom": "Snap van:",
+  "paint-snap/boxCenter": "Sentrum van keuring",
+  "paint-snap/boxCorners": "Hoeke van seleksie",
+  "paint-snap/boxEdgeMids": "Seleksie rand middelpunte",
+  "paint-snap/threshold": "Snapping distance",
+  "paint-snap/on": "Aan",
+  "paint-snap/off": "Af"
+}

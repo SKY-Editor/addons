@@ -1,0 +1,13 @@
+{
+  "_locale": "af",
+  "_locale_name": "Engels",
+  "_general/blocks/green-flag": "vlag",
+  "_general/blocks/clockwise": "kloksgewys",
+  "_general/blocks/anticlockwise": "antikloksgewys",
+  "_general/restore/sprites": "Herstel Sprites",
+  "_general/restore/costumes": "Herstel kostuums",
+  "_general/restore/sounds": "Herstel klanke",
+  "_general/meta/managedBySa": "Bestuur deur Scratch Addons",
+  "_general/meta/addonSettings": "Addon-instellings",
+  "_general/meta/message-from-sa": "Boodskap van Scratch Addons"
+}

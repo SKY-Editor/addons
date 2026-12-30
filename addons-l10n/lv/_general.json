@@ -1,0 +1,13 @@
+{
+  "_locale": "lv",
+  "_locale_name": "angļu valoda",
+  "_general/blocks/green-flag": "karogs",
+  "_general/blocks/clockwise": "pulksteņrādītāja virzienā",
+  "_general/blocks/anticlockwise": "pretēji pulksteņrādītāja virzienam",
+  "_general/restore/sprites": "Atjaunot Sprites",
+  "_general/restore/costumes": "Atjaunot kostīmus",
+  "_general/restore/sounds": "Atjaunot skaņas",
+  "_general/meta/managedBySa": "Pārvalda Scratch Addons",
+  "_general/meta/addonSettings": "Papildinājuma iestatījumi",
+  "_general/meta/message-from-sa": "Ziņojums no Scratch Addons"
+}

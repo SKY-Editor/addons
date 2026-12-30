@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Curadores nisqakunata kallpachay",
+  "studio-tools/remove-new": "Curadores nisqakunata hurquy",
+  "studio-tools/leave": "Ripuy",
+  "studio-tools/leave-new": "Estudiomanta lluqsiy",
+  "studio-tools/promote-btn": "Promover",
+  "studio-tools/remove-btn": "Qulluy",
+  "studio-tools/leave-confirm": "¿Segurochu kanki kay estudiomanta lluqsiyta munasqaykimanta?",
+  "studio-tools/added-by": "Scratch nisqawan yapasqa ñit'ina Addons maskaq mast'ariy",
+  "studio-tools/invalid-username": "Ruraqpa sutinqa manam allinchu.",
+  "studio-tools/not-curator": "Usuarioqa manam curadorchu.",
+  "studio-tools/401": "Hmm, manapas chayta ruwanaykipaq permitisqachu hinam kachkan. Aseguray yaykusqa kasqaykita.",
+  "studio-tools/server-down": "Scratch sirwiqpas pisiyasqa hinam.",
+  "studio-tools/unknown-error": "Imapas mana allintachu rirqa, hukmanta kallpanchakuy.",
+  "studio-tools/promoted": "{username} kamachiqman wicharisqa.",
+  "studio-tools/removed": "{username} estudiomanta hurqusqa.",
+  "studio-tools/max-managers-reached": "Kay estudioqa {max} kamachiqkunap limite nisqamanmi chayarun.",
+  "studio-tools/too-many-managers": "Wakin kamachiqkunata manaraq promocionachkaspa hurqunayki tiyan."
+}

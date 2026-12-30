@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - Cluichí scamall",
+  "cloud-games/no-users": "Níl aon úsáideoirí ag imirt faoi láthair",
+  "cloud-games/loading": "Á lódáil...",
+  "cloud-games/general-error": "Níorbh fhéidir na tionscadail a lódáil.",
+  "cloud-games/server-error": "Is cosúil go bhfuil fadhb ag an bhfreastalaí Scratch.",
+  "cloud-games/no-projects": "Níl aon tionscadail le taispeáint.",
+  "cloud-games/change-display": "Is féidir leat na tionscadail nó na stiúideonna atá le taispeáint anseo a roghnú sa {settings}.",
+  "cloud-games/change-display-open": "Is féidir leat \"{buttonName}\" a chliceáil thíos freisin chun cur leis ón gcluaisín reatha.",
+  "cloud-games/change-display-2": "Is féidir leat tionscadal nó stiúideo a oscailt freisin agus cliceáil ar an gcnaipe \"Cuir an tionscadal seo leis\" nó \"Cuir an stiúideo seo leis\" sa phreabfhuinneog seo.",
+  "cloud-games/addon-settings": "socruithe addon",
+  "cloud-games/add-project": "Cuir an tionscadal seo leis",
+  "cloud-games/add-project-desc": "Cliceáil chun an tionscadal ón gcluaisín reatha a chur leis an liosta.",
+  "cloud-games/add-studio": "Cuir leis an stiúideo seo",
+  "cloud-games/add-studio-desc": "Cliceáil chun an stiúideo ón gcluaisín reatha a chur leis an liosta.",
+  "cloud-games/added": "Curtha leis!",
+  "cloud-games/fetch-error": "Níorbh fhéidir sonraí néil a lódáil don tionscadal seo:"
+}

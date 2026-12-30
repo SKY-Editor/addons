@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Zapis",
+  "mediarecorder/stop": "Zaustavi snimanje",
+  "mediarecorder/option-title": "Mogućnosti snimanja",
+  "mediarecorder/record-duration": "Završi snimanje nakon:",
+  "mediarecorder/start-delay": "Počnite snimati nakon:",
+  "mediarecorder/seconds": "sekundi",
+  "mediarecorder/starting-in": "Počevši od {secs}...",
+  "mediarecorder/record-audio": "Snimite zvuk projekta",
+  "mediarecorder/record-mic": "Snimanje zvuka mikrofona",
+  "mediarecorder/record-audio-description": "Ovo ne uključuje pretvaranje teksta u govor.",
+  "mediarecorder/record-after-flag": "Pričekajte dok se ne klikne zelena zastavica",
+  "mediarecorder/record-until-stop": "Završite snimanje kada se projekt zaustavi",
+  "mediarecorder/record-description": "Snimite video pozornice i spremite ga na svoje računalo kao {extension} datoteku nakon što snimanje završi.",
+  "mediarecorder/record-note": "Napomena: Monitori varijabli, popisa i reportera, kao ni upita neće biti vidljivi u snimci.",
+  "mediarecorder/start": "Start",
+  "mediarecorder/cancel": "Odustani",
+  "mediarecorder/added-by": "Dodano Scratch proširenjem preglednika Addons",
+  "mediarecorder/click-flag": "Čekanje...",
+  "mediarecorder/click-flag-description": "Pritisnite zelenu zastavicu za početak snimanja. Kliknite ovdje za prekid snimanja.",
+  "mediarecorder/record-until-stop-disabled": "Za korištenje ove opcije morate omogućiti \"{afterFlagOption}\"."
+}

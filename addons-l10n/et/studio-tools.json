@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Reklaamige kuraatoreid",
+  "studio-tools/remove-new": "Eemalda kuraatorid",
+  "studio-tools/leave": "Lahku",
+  "studio-tools/leave-new": "Lahkuge stuudiost",
+  "studio-tools/promote-btn": "Edendada",
+  "studio-tools/remove-btn": "Eemalda",
+  "studio-tools/leave-confirm": "Kas olete kindel, et soovite sellest stuudiost lahkuda?",
+  "studio-tools/added-by": "Nupu lisas Scratch Addons brauserilaiendus",
+  "studio-tools/invalid-username": "Kasutajanimi ei kehti.",
+  "studio-tools/not-curator": "Kasutaja ei ole kuraator.",
+  "studio-tools/401": "Hmm, tundub, et sul pole seda lubatud teha. Veenduge, et oleksite sisse logitud.",
+  "studio-tools/server-down": "Näib, et Scratch server on maas.",
+  "studio-tools/unknown-error": "Midagi läks valesti, proovige uuesti.",
+  "studio-tools/promoted": "Ülendati {username} mänedžeriks.",
+  "studio-tools/removed": "Eemaldati {username} stuudiost.",
+  "studio-tools/max-managers-reached": "Selles stuudios on täis {max} haldurite limiit.",
+  "studio-tools/too-many-managers": "Enne edutamist peate eemaldama mõned haldurid."
+}

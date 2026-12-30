@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Εισαγωγή και μετονομασία",
+  "asset-conflict-dialog/replace": "Εισαγωγή και αντικατάσταση",
+  "asset-conflict-dialog/skip": "Παράλειψη και μη εισαγωγή",
+  "asset-conflict-dialog/applyToAll": "Κάντε αυτό για όλες τις συγκρούσεις",
+  "asset-conflict-dialog/dialogText": "Ένα στοιχείο με το όνομα {fileName} υπάρχει ήδη.",
+  "asset-conflict-dialog/title": "Μετονομασία, Αντικατάσταση ή Παράλειψη στοιχείων"
+}

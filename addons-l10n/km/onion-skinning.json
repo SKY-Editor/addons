@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "បិទ/បើក​ការ​ខាត់ស្បែក​ខ្ទឹមបារាំង",
+  "onion-skinning/settings": "ការកំណត់ស្បែកខ្ទឹមបារាំង",
+  "onion-skinning/previous": "សំលៀកបំពាក់ពីមុន",
+  "onion-skinning/next": "សំលៀកបំពាក់បន្ទាប់",
+  "onion-skinning/opacity": "ភាពស្រអាប់ (%)",
+  "onion-skinning/opacityStep": "ជំហាននៃភាពស្រអាប់ (%)",
+  "onion-skinning/mode": "របៀប",
+  "onion-skinning/merge": "បញ្ចូលគ្នា",
+  "onion-skinning/tint": "ពណ៌",
+  "onion-skinning/layering": "ស្រទាប់",
+  "onion-skinning/front": "ខាងមុខ",
+  "onion-skinning/behind": "នៅខាងក្រោយ"
+}

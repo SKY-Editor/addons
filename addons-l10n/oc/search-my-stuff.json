@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Recèrca de projèctes",
+  "search-my-stuff/studio-placeholder": "Cercar los estudis",
+  "search-my-stuff/trash-placeholder": "Cercar l'escobilhièr",
+  "search-my-stuff/search-by": "Cercar per",
+  "search-my-stuff/progress-header": "Cercar...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 article cercat fins ara.} other {# elements cercats fins ara.}}",
+  "search-my-stuff/load-more-header": "Es tot çò qu'avèm trobat fins ara.",
+  "search-my-stuff/load-more-tip": "Se avètz pas trobat çò que cercatz, ensajatz de ne cargar mai o de cambiar la menú desenrotlanta Recèrca Per per recercar diferents ensembles de projèctes.\nS'obtenètz fòrça resultats indesirables, ensajatz de far vòstra recèrca mai especifica.",
+  "search-my-stuff/end-header": "Es tot çò qu'avèm trobat per vòstra recèrca.",
+  "search-my-stuff/end-tip": "Se avètz pas trobat çò que cercatz, verificatz las fautas d'escritura o cambiatz la redaccion de vòstra recèrca.",
+  "search-my-stuff/no-results-header": "Avèm pas trobat cap de correspondéncia per vòstra recèrca.",
+  "search-my-stuff/no-results-tip": "Verificatz las errors d'escritura o ensajatz de cambiar vòstres tèrmes de recèrca."
+}

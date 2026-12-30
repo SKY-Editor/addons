@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Hiển thị tin nhắn từ:",
+  "message-filters/studio": "Hoạt động trường quay",
+  "message-filters/comment": "Bình luận",
+  "message-filters/favorite": "Yêu thích",
+  "message-filters/love": "yêu thích",
+  "message-filters/remix": "Bản phối lại",
+  "message-filters/follow": "Theo dõi",
+  "message-filters/invite": "Lời mời đến studio",
+  "message-filters/forum": "Hoạt động diễn đàn",
+  "message-filters/promotion": "Khuyến mãi studio"
+}

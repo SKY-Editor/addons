@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Doplnky – Cloudové hry",
+  "cloud-games/no-users": "Momentálne nehrajú žiadni používatelia",
+  "cloud-games/loading": "Načítava sa...",
+  "cloud-games/general-error": "Nepodarilo sa načítať projekty.",
+  "cloud-games/server-error": "Zdá sa, že server Scratch má problém.",
+  "cloud-games/no-projects": "Neexistujú žiadne projekty na zobrazenie.",
+  "cloud-games/change-display": "Tu v {settings} si môžete vybrať, ktoré projekty alebo štúdiá chcete zobraziť.",
+  "cloud-games/change-display-open": "Môžete tiež kliknúť na „{buttonName}“ nižšie a pridať ho z aktuálnej karty.",
+  "cloud-games/change-display-2": "Môžete tiež otvoriť projekt alebo štúdio a kliknúť na tlačidlo „Pridať tento projekt“ alebo „Pridať toto štúdio“ v tomto vyskakovacom okne.",
+  "cloud-games/addon-settings": "nastavenia doplnku",
+  "cloud-games/add-project": "Pridajte tento projekt",
+  "cloud-games/add-project-desc": "Kliknutím pridáte projekt z aktuálnej karty do zoznamu.",
+  "cloud-games/add-studio": "Pridajte toto štúdio",
+  "cloud-games/add-studio-desc": "Kliknutím pridáte štúdio z aktuálnej karty do zoznamu.",
+  "cloud-games/added": "Pridané!",
+  "cloud-games/fetch-error": "Nepodarilo sa načítať údaje z cloudu pre tento projekt:"
+}

@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Sykje projekten",
+  "search-my-stuff/studio-placeholder": "Sykje studios",
+  "search-my-stuff/trash-placeholder": "Sykje jiskefet",
+  "search-my-stuff/search-by": "Sykje troch",
+  "search-my-stuff/progress-header": "It sykjen...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 item socht oant no.} other {# items oant no socht.}}",
+  "search-my-stuff/load-more-header": "Dat is alles wat wy oant no ta fûn hawwe.",
+  "search-my-stuff/load-more-tip": "As jo ​​net fûnen wêr't jo nei sochten, besykje dan mear te laden of feroarje it útklapmenu Sykje op om ferskate sets fan projekten te sykjen.\nAs jo ​​in protte net winske resultaten krije, besykje dan jo sykopdracht mear spesifyk te meitsjen.",
+  "search-my-stuff/end-header": "Dat is alles wat wy fûnen foar jo sykjen.",
+  "search-my-stuff/end-tip": "As jo ​​​​net fûnen wêr't jo nei sochten, kontrolearje dan op typfouten of feroarje de wurdearring fan jo sykopdracht.",
+  "search-my-stuff/no-results-header": "Wy koenen gjin oerienkomsten fine foar jo sykopdracht.",
+  "search-my-stuff/no-results-tip": "Kontrolearje op typfouten of besykje jo syktermen te feroarjen."
+}

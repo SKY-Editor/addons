@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Meklēt projektus",
+  "search-my-stuff/studio-placeholder": "Meklēt studijas",
+  "search-my-stuff/trash-placeholder": "Meklēt miskastē",
+  "search-my-stuff/search-by": "Meklēt pēc",
+  "search-my-stuff/progress-header": "Notiek meklēšana...",
+  "search-my-stuff/progress-tip": "{number, plural, one {Līdz šim meklēta 1 prece.} other {Līdz šim meklēts # preces.}}",
+  "search-my-stuff/load-more-header": "Tas ir viss, ko līdz šim esam atraduši.",
+  "search-my-stuff/load-more-tip": "Ja neatradāt to, ko meklējāt, mēģiniet ielādēt vairāk vai mainīt nolaižamo izvēlni Meklēt pēc, lai meklētu dažādās projektu kopās.\nJa saņemat daudz nevēlamu rezultātu, mēģiniet padarīt meklēšanu precīzāku.",
+  "search-my-stuff/end-header": "Tas ir viss, ko mēs atradām jūsu meklēšanai.",
+  "search-my-stuff/end-tip": "Ja neatradāt to, ko meklējāt, pārbaudiet, vai nav drukas kļūdu, vai mainiet meklēšanas teksta formulējumu.",
+  "search-my-stuff/no-results-header": "Mēs nevarējām atrast nevienu atbilstību jūsu meklēšanas vaicājumam.",
+  "search-my-stuff/no-results-tip": "Pārbaudiet, vai nav drukas kļūdu, vai mēģiniet mainīt meklēšanas vienumus."
+}

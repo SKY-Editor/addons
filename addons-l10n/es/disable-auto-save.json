@@ -1,1 +1,8 @@
-{"disable-auto-save/save-and-leave":"Mensaje del addon \"deshabilitar auto-guardado\" de Scratch Addons: ir a la página del proyecto guardará sus cambios. ¿Desea guardar el proyecto y abandonar el editor?","disable-auto-save/@name":"Desactivar auto-guardado","disable-auto-save/@description":"Desactiva el guardado automático de proyectos mientras edita.","disable-auto-save/@info-manuallysave":"Esto desactivará todos los tipos de autoguardado. Asegúrese de guardar sus cambios manualmente de forma frecuente para evitar perderlos."}
+{
+  "disable-auto-save/alert-title": "Salir a la página del proyecto",
+  "disable-auto-save/alert-subtitle": "Mensaje del complemento \"Desactivar guardado automático\"",
+  "disable-auto-save/unsaved-changes": "¿Quieres guardar tus cambios antes de salir del editor?",
+  "disable-auto-save/save": "Guardar",
+  "disable-auto-save/discard": "no guardar",
+  "disable-auto-save/cancel": "Atrás"
+}

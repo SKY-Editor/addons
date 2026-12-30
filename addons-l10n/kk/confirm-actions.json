@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Иә",
+  "confirm-actions/no": "Жоқ",
+  "confirm-actions/share": "Жобаңызбен бөлісуге дайынсыз ба?",
+  "confirm-actions/unshare": "Бөлісуден бас тартқыңыз келетініне сенімдісіз бе?",
+  "confirm-actions/follow": "Осы пайдаланушыға жазылғыңыз келетініне сенімдісіз бе?",
+  "confirm-actions/unfollow": "Осы пайдаланушыға жазылудан бас тартқыңыз келетініне сенімдісіз бе?",
+  "confirm-actions/accept-invite": "Шақыруды қабылдаңыз",
+  "confirm-actions/joinstudio": "Осы студияға қосылғыңыз келетініне сенімдісіз бе?",
+  "confirm-actions/closetopic-title": "Тақырыпты жабу",
+  "confirm-actions/closetopic": "Бұл тақырыпты шынымен жапқыңыз келе ме?",
+  "confirm-actions/cancelcomment-title": "Пікірді алып тастау",
+  "confirm-actions/cancelcomment": "Пікірден бас тартқыңыз келетініне сенімдісіз бе?",
+  "confirm-actions/removeproject-title": "Жобаны жою",
+  "confirm-actions/removeproject": "Бұл жобаны шынымен жойғыңыз келе ме?"
+}

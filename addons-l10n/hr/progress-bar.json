@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "Učitavanje sredstava ({loaded}/{loading})...",
+  "progress-bar/loading-project": "Učitavanje podataka o projektu..."
+}

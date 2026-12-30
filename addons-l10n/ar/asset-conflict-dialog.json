@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "استيراد وإعادة تسمية",
+  "asset-conflict-dialog/replace": "استيراد واستبدال",
+  "asset-conflict-dialog/skip": "تخطي وعدم الاستيراد",
+  "asset-conflict-dialog/applyToAll": "افعل هذا لجميع الصراعات",
+  "asset-conflict-dialog/dialogText": "الأصل المسمى {fileName} موجود بالفعل.",
+  "asset-conflict-dialog/title": "إعادة تسمية الأصول أو استبدالها أو تخطيها"
+}

@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Ubah menjadi \"Hanya untuk sprite ini\"",
+  "swap-local-global/to-global": "Konversikan ke \"Untuk semua sprite\"",
+  "swap-local-global/cant-convert-to-local": "Tidak dapat mengonversi karena digunakan oleh banyak sprite: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Variabel cloud tidak dapat dikonversi ke sprite ini saja.",
+  "swap-local-global/cant-convert-stage": "Panggung tidak boleh memiliki variabel hanya untuk sprite ini.",
+  "swap-local-global/cant-convert-conflict": "Tidak dapat mengkonversi karena akan bertentangan dengan variabel di sprite lain: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Tidak dapat dikonversi karena digunakan oleh sprite lain: {sprite}",
+  "swap-local-global/edit-variable-option": "Ganti nama atau edit variabel",
+  "swap-local-global/edit-list-option": "Ganti nama atau edit daftar",
+  "swap-local-global/edit-variable-header": "Sunting Variabel",
+  "swap-local-global/edit-list-header": "Sunting Daftar",
+  "swap-local-global/edit": "Sunting properti:"
+}

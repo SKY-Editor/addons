@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ja",
+  "confirm-actions/no": "Nei",
+  "confirm-actions/share": "Er du klar til å dele prosjektet ditt?",
+  "confirm-actions/unshare": "Er du sikker på at du vil avslutte deling?",
+  "confirm-actions/follow": "Er du sikker på at du vil følge denne brukeren?",
+  "confirm-actions/unfollow": "Er du sikker på at du vil slutte å følge denne brukeren?",
+  "confirm-actions/accept-invite": "Godta invitasjon",
+  "confirm-actions/joinstudio": "Er du sikker på at du vil bli med i dette studioet?",
+  "confirm-actions/closetopic-title": "Lukk emne",
+  "confirm-actions/closetopic": "Er du sikker på at du vil lukke dette emnet?",
+  "confirm-actions/cancelcomment-title": "Forkast kommentar",
+  "confirm-actions/cancelcomment": "Er du sikker på at du vil forkaste kommentaren din?",
+  "confirm-actions/removeproject-title": "Slett prosjekt",
+  "confirm-actions/removeproject": "Er du sikker på at du vil slette dette prosjektet?"
+}

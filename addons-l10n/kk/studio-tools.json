@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Кураторларды алға жылжытыңыз",
+  "studio-tools/remove-new": "Кураторларды жою",
+  "studio-tools/leave": "Кетіңіз",
+  "studio-tools/leave-new": "Studio-дан шығыңыз",
+  "studio-tools/promote-btn": "Көтермелеу",
+  "studio-tools/remove-btn": "Жою",
+  "studio-tools/leave-confirm": "Осы студиядан шынымен кеткіңіз келе ме?",
+  "studio-tools/added-by": "Scratch Қосымша браузер кеңейтімі арқылы қосылған түйме",
+  "studio-tools/invalid-username": "Пайдаланушы аты жарамсыз.",
+  "studio-tools/not-curator": "Пайдаланушы куратор емес.",
+  "studio-tools/401": "Хмм, сізге бұлай істеуге рұқсат жоқ сияқты. Жүйеге кіргеніңізге көз жеткізіңіз.",
+  "studio-tools/server-down": "Scratch сервері істен шыққан сияқты.",
+  "studio-tools/unknown-error": "Бірдеңе дұрыс болмады, әрекетті қайталаңыз.",
+  "studio-tools/promoted": "Менеджерге {username} көтерілді.",
+  "studio-tools/removed": "{username} студиядан жойылды.",
+  "studio-tools/max-managers-reached": "Бұл студия {max} менеджерлер шегіне жетті.",
+  "studio-tools/too-many-managers": "Көтермес бұрын кейбір менеджерлерді алып тастау керек."
+}

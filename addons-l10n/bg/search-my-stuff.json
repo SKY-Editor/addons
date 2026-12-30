@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Търсене на проекти",
+  "search-my-stuff/studio-placeholder": "Търсене на студия",
+  "search-my-stuff/trash-placeholder": "Търсене в кошчето",
+  "search-my-stuff/search-by": "Търсене по",
+  "search-my-stuff/progress-header": "Търсене...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 търсен артикул досега.} other {# търсени артикула досега.}}",
+  "search-my-stuff/load-more-header": "Това е всичко, което открихме досега.",
+  "search-my-stuff/load-more-tip": "Ако не сте намерили това, което търсите, опитайте да заредите още или да промените падащото меню Търсене по, за да търсите различни набори от проекти.\nАко получавате много нежелани резултати, опитайте да направите търсенето си по-конкретно.",
+  "search-my-stuff/end-header": "Това е всичко, което намерихме за вашето търсене.",
+  "search-my-stuff/end-tip": "Ако не сте намерили това, което търсите, проверете за правописни грешки или променете формулировката на вашето търсене.",
+  "search-my-stuff/no-results-header": "Не успяхме да намерим съвпадения за вашето търсене.",
+  "search-my-stuff/no-results-tip": "Проверете за правописни грешки или опитайте да промените думите си за търсене."
+}

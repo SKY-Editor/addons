@@ -1,0 +1,5 @@
+{
+  "rename-broadcasts/RENAME_BROADCAST": "Byt namn på meddelandet",
+  "rename-broadcasts/RENAME_BROADCAST_TITLE": "Byt namn på alla \"{name}\"-meddelanden till:",
+  "rename-broadcasts/RENAME_BROADCAST_MODAL_TITLE": "Byt namn på meddelande"
+}

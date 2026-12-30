@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "ହଁ",
+  "confirm-actions/no": "ନା",
+  "confirm-actions/share": "ତୁମେ ତୁମର ପ୍ରୋଜେକ୍ଟ ଅଂଶୀଦାର କରିବାକୁ ପ୍ରସ୍ତୁତ କି?",
+  "confirm-actions/unshare": "ଆପଣ ନିଶ୍ଚିତ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?",
+  "confirm-actions/follow": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ଏହି ଉପଭୋକ୍ତାଙ୍କୁ ଅନୁସରଣ କରିବାକୁ ଚାହୁଁଛନ୍ତି?",
+  "confirm-actions/unfollow": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ଏହି ଉପଭୋକ୍ତାଙ୍କୁ ଅନୁସରଣ କରିବାକୁ ଚାହୁଁଛନ୍ତି?",
+  "confirm-actions/accept-invite": "ନିମନ୍ତ୍ରଣ ଗ୍ରହଣ କରନ୍ତୁ |",
+  "confirm-actions/joinstudio": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ଏହି ଷ୍ଟୁଡିଓରେ ଯୋଗ ଦେବାକୁ ଚାହୁଁଛନ୍ତି?",
+  "confirm-actions/closetopic-title": "ବିଷୟ ବନ୍ଦ କରନ୍ତୁ |",
+  "confirm-actions/closetopic": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ଏହି ବିଷୟ ବନ୍ଦ କରିବାକୁ ଚାହୁଁଛନ୍ତି?",
+  "confirm-actions/cancelcomment-title": "ମନ୍ତବ୍ୟ ପରିତ୍ୟାଗ କରନ୍ତୁ |",
+  "confirm-actions/cancelcomment": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ଆପଣଙ୍କର ମନ୍ତବ୍ୟକୁ ପରିତ୍ୟାଗ କରିବାକୁ ଚାହୁଁଛନ୍ତି?",
+  "confirm-actions/removeproject-title": "ପ୍ରୋଜେକ୍ଟ ବିଲୋପ କରନ୍ତୁ |",
+  "confirm-actions/removeproject": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ଏହି ପ୍ରକଳ୍ପ ବିଲୋପ କରିବାକୁ ଚାହୁଁଛନ୍ତି?"
+}

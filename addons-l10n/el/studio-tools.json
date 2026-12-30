@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Προώθηση Επιμελητών",
+  "studio-tools/remove-new": "Κατάργηση Επιμελητών",
+  "studio-tools/leave": "Φύγε",
+  "studio-tools/leave-new": "Αφήστε το Studio",
+  "studio-tools/promote-btn": "Προώθηση",
+  "studio-tools/remove-btn": "Αφαίρεση",
+  "studio-tools/leave-confirm": "Είστε βέβαιοι ότι θέλετε να φύγετε από αυτό το στούντιο;",
+  "studio-tools/added-by": "Το κουμπί προστέθηκε από Scratch Επέκταση προγράμματος περιήγησης Addons",
+  "studio-tools/invalid-username": "Το όνομα χρήστη δεν είναι έγκυρο.",
+  "studio-tools/not-curator": "Ο χρήστης δεν είναι επιμελητής.",
+  "studio-tools/401": "Χμ, φαίνεται ότι δεν επιτρέπεται να το κάνεις αυτό. Βεβαιωθείτε ότι είστε συνδεδεμένοι.",
+  "studio-tools/server-down": "Φαίνεται ότι ο διακομιστής Scratch είναι εκτός λειτουργίας.",
+  "studio-tools/unknown-error": "Κάτι πήγε στραβά, δοκιμάστε ξανά.",
+  "studio-tools/promoted": "Προαγωγή {username} στον διαχειριστή.",
+  "studio-tools/removed": "Καταργήθηκε το {username} από το στούντιο.",
+  "studio-tools/max-managers-reached": "Αυτό το στούντιο έχει φτάσει το όριο των {max} διαχειριστών.",
+  "studio-tools/too-many-managers": "Πρέπει να αφαιρέσετε ορισμένους διαχειριστές πριν προωθήσετε."
+}

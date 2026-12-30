@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "Načítavajú sa aktíva ({loaded}/{loading})...",
+  "progress-bar/loading-project": "Načítavajú sa údaje projektu..."
+}

@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Sortida cap a la pagina del projècte",
+  "disable-auto-save/alert-subtitle": "Messatge de l'addon \"Desactivar l'enregistrament automatic\"",
+  "disable-auto-save/unsaved-changes": "Volètz enregistrar vòstras modificacions abans de daissar l'editor ?",
+  "disable-auto-save/save": "Enregistrar",
+  "disable-auto-save/discard": "Enregistratz pas",
+  "disable-auto-save/cancel": "Enrè"
+}

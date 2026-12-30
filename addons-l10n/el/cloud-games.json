@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Πρόσθετα - Παιχνίδια Cloud",
+  "cloud-games/no-users": "Δεν παίζουν χρήστες αυτήν τη στιγμή",
+  "cloud-games/loading": "Φόρτωση...",
+  "cloud-games/general-error": "Δεν ήταν δυνατή η φόρτωση έργων.",
+  "cloud-games/server-error": "Φαίνεται ότι ο διακομιστής Scratch έχει πρόβλημα.",
+  "cloud-games/no-projects": "Δεν υπάρχουν έργα προς εμφάνιση.",
+  "cloud-games/change-display": "Μπορείτε να επιλέξετε ποια έργα ή στούντιο θα εμφανίζονται εδώ στο {settings}.",
+  "cloud-games/change-display-open": "Μπορείτε επίσης να κάνετε κλικ στο \"{buttonName}\" παρακάτω για προσθήκη από την τρέχουσα καρτέλα.",
+  "cloud-games/change-display-2": "Μπορείτε επίσης να ανοίξετε ένα έργο ή ένα στούντιο και να κάνετε κλικ στο κουμπί \"Προσθήκη αυτού του έργου\" ή \"Προσθήκη αυτού του στούντιο\" σε αυτό το αναδυόμενο παράθυρο.",
+  "cloud-games/addon-settings": "ρυθμίσεις πρόσθετου",
+  "cloud-games/add-project": "Προσθέστε αυτό το έργο",
+  "cloud-games/add-project-desc": "Κάντε κλικ για να προσθέσετε το έργο από την τρέχουσα καρτέλα στη λίστα.",
+  "cloud-games/add-studio": "Προσθέστε αυτό το στούντιο",
+  "cloud-games/add-studio-desc": "Κάντε κλικ για να προσθέσετε το στούντιο από την τρέχουσα καρτέλα στη λίστα.",
+  "cloud-games/added": "Προστέθηκε!",
+  "cloud-games/fetch-error": "Δεν ήταν δυνατή η φόρτωση δεδομένων cloud για αυτό το έργο:"
+}

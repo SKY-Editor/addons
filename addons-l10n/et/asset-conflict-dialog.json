@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importimine ja ümbernimetamine",
+  "asset-conflict-dialog/replace": "Import ja asenda",
+  "asset-conflict-dialog/skip": "Jäta vahele ja ära impordi",
+  "asset-conflict-dialog/applyToAll": "Tehke seda kõigi konfliktide korral",
+  "asset-conflict-dialog/dialogText": "Vara nimega {fileName} on juba olemas.",
+  "asset-conflict-dialog/title": "Nimetage ümber, asendage või jätke varad vahele"
+}

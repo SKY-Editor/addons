@@ -1,1 +1,4 @@
-{"jump-to-def/@name":"移至函式定義積木"}
+{
+  "jump-to-def/@name": "移至函式定義積木",
+  "jump-to-def/to-def": "跳到定義"
+}

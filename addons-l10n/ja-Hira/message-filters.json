@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "次からのメッセージを表示します:",
+  "message-filters/studio": "スタジオ活動",
+  "message-filters/comment": "コメント",
+  "message-filters/favorite": "お気に入り",
+  "message-filters/love": "大好き",
+  "message-filters/remix": "リミックス",
+  "message-filters/follow": "フォローします",
+  "message-filters/invite": "スタジオへの招待",
+  "message-filters/forum": "フォーラム活動",
+  "message-filters/promotion": "スタジオのプロモーション"
+}

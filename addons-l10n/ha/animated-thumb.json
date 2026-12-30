@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Saita Thumbnail",
+  "animated-thumb/dropdown-upload": "Loda Thumbnail na Musamman",
+  "animated-thumb/added-by": "Maɓallin ƙarawa ta Scratch Ƙarar mashigar Addons",
+  "animated-thumb/close": "Kusa",
+  "animated-thumb/successful": "An loda thumbnail",
+  "animated-thumb/server-error": "An kasa loda thumbnail saboda kuskuren uwar garken Scratch. Da fatan za a sake gwadawa daga baya.",
+  "animated-thumb/error": "An kasa loda thumbnail.",
+  "animated-thumb/too-big": "Fayil ɗin ya yi girma da yawa.",
+  "animated-thumb/gif": "Ayyuka tare da ɗan yatsa mai rai bazai bayyana a shafin farko na Scratch da sakamakon bincike ba. Loda ko ta yaya?",
+  "animated-thumb/if-unsuccessful": "Idan wannan ba shine babban ɗan takaitaccen bayani da kuka ɗora a yanzu ba, sabar Scratch na iya samun matsala. Da fatan za a jira 'yan sa'o'i kuma a sake gwadawa."
+}

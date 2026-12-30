@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Wrthi'n llwytho...",
+  "forum-search/error": "Gwall wrth lwytho o ScratchDB!",
+  "forum-search/none": "Ni ddaeth eich chwiliad yn ôl unrhyw ganlyniadau",
+  "forum-search/username": "Enw defnyddiwr:",
+  "forum-search/posts-here": "Postiadau Defnyddwyr Yma",
+  "forum-search/posts-sitewide": "Postiadau Defnyddwyr Ledled y Safle",
+  "forum-search/last-edited-by": "Golygwyd ddiwethaf gan {username} ({datetime})",
+  "forum-search/placeholder": "Chwilio postiadau",
+  "forum-search/relevance": "perthnasedd",
+  "forum-search/newest": "mwyaf newydd",
+  "forum-search/oldest": "hynaf",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

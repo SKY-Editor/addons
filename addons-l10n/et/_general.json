@@ -1,0 +1,13 @@
+{
+  "_locale": "et",
+  "_locale_name": "inglise keel",
+  "_general/blocks/green-flag": "lipp",
+  "_general/blocks/clockwise": "päripäeva",
+  "_general/blocks/anticlockwise": "vastupäeva",
+  "_general/restore/sprites": "Taastage Sprites",
+  "_general/restore/costumes": "Taastage kostüümid",
+  "_general/restore/sounds": "Helide taastamine",
+  "_general/meta/managedBySa": "Haldaja Scratch Addons",
+  "_general/meta/addonSettings": "Lisaseaded",
+  "_general/meta/message-from-sa": "Sõnum kasutajalt Scratch Addons"
+}

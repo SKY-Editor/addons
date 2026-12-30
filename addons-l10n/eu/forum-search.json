@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Kargatzen...",
+  "forum-search/error": "Errore bat gertatu da ScratchDB-tik kargatzean!",
+  "forum-search/none": "Zure bilaketak ez du emaitzarik eman",
+  "forum-search/username": "Erabiltzaile izena:",
+  "forum-search/posts-here": "Erabiltzaileen argitalpenak Hemen",
+  "forum-search/posts-sitewide": "Erabiltzaileen argitalpenak Gune osoan",
+  "forum-search/last-edited-by": "{username}-k azkenekoz editatu du ({datetime})",
+  "forum-search/placeholder": "Bilatu mezuak",
+  "forum-search/relevance": "garrantzia",
+  "forum-search/newest": "berriena",
+  "forum-search/oldest": "zaharrena",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

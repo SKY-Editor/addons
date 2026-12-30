@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "प्रोजेक्ट पेज से बाहर निकलें",
+  "disable-auto-save/alert-subtitle": "\"ऑटो-सेव अक्षम करें\" ऐडऑन से संदेश",
+  "disable-auto-save/unsaved-changes": "क्या आप संपादक छोड़ने से पहले अपने परिवर्तन सहेजना चाहते हैं?",
+  "disable-auto-save/save": "सहेजें",
+  "disable-auto-save/discard": "बचाओ मत",
+  "disable-auto-save/cancel": "वापस"
+}

@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Ацҵақәа - Аԥсҭҳәатә хәмаррақәа",
+  "cloud-games/no-users": "Уажәазы ихәмаруа ахархәаҩцәа ыҟаӡам",
+  "cloud-games/loading": "Аҭагалара...",
+  "cloud-games/general-error": "Апроектқәа рҭагалара ауам.",
+  "cloud-games/server-error": "Scratch асервер аҿы апроблема ыҟоуп ҳәа угәы иаанагоит.",
+  "cloud-games/no-projects": "Иаарԥштәу апроектқәа ыҟаӡам.",
+  "cloud-games/change-display": "Абра {settings} аҟны иаарԥштәу апроектқәа ма астудиақәа ралхра ҟалоит.",
+  "cloud-games/change-display-open": "Уажәтәи аҭаӡҩыра аҟынтәи ацҵаразы ҵаҟа \"{buttonName}\" шәақәыӷәӷәар шәылшоит.",
+  "cloud-games/change-display-2": "Иара убас шәара ишәылшоит апроект ма астудиа аартны \"Ари апроект ацҵа\" мамзаргьы \"Ари астудиа ацҵа\" аҟәардә ақәыӷәӷәара.",
+  "cloud-games/addon-settings": "аддон архиарақәа",
+  "cloud-games/add-project": "Ари апроект ацҵатәуп",
+  "cloud-games/add-project-desc": "Уажәтәи аҭаӡҩыра аҟынтәи апроект ахьӡынҵахь ацҵаразы ақәыӷәӷәара.",
+  "cloud-games/add-studio": "Ари астудиа ацҵатәуп",
+  "cloud-games/add-studio-desc": "Уажәтәи аҭаӡҩыра аҟынтәи астудиа ацҵаразы ақәыӷәӷәара.",
+  "cloud-games/added": "Иацҵоуп!",
+  "cloud-games/fetch-error": "Ари апроект азы аԥсҭҳәа адыррақәа рҭагалара ауам:"
+}

@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Import agus Ath-ainmich",
+  "asset-conflict-dialog/replace": "Cuir a-steach agus cuir na àite",
+  "asset-conflict-dialog/skip": "Thoir leum agus Na cuir a-steach",
+  "asset-conflict-dialog/applyToAll": "Dèan seo airson a h-uile còmhstri",
+  "asset-conflict-dialog/dialogText": "Tha so-mhaoin ainmichte {fileName} ann mu thràth.",
+  "asset-conflict-dialog/title": "Ath-ainmich, cuir an àite no leum air maoin"
+}

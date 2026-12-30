@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Tlhama \"{name}\" ya di-sprite tsotlhe",
+  "editor-searchable-dropdowns/createLocalVariable": "Tlhama \"{name}\" ya sprite eno fela",
+  "editor-searchable-dropdowns/createGlobalList": "Tlhama lenaane \"{name}\" la di-sprite tsotlhe",
+  "editor-searchable-dropdowns/createLocalList": "Tlhama lenaane la \"{name}\" la sprite eno fela",
+  "editor-searchable-dropdowns/createBroadcast": "Tlhama molaetsa \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Ga gona dipholo"
+}

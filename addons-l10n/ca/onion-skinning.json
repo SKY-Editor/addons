@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Commuta la pell de la ceba",
+  "onion-skinning/settings": "Configuració de la pell de la ceba",
+  "onion-skinning/previous": "Vestuaris anteriors",
+  "onion-skinning/next": "Propers vestits",
+  "onion-skinning/opacity": "Opacitat (%)",
+  "onion-skinning/opacityStep": "Pas d'opacitat (%)",
+  "onion-skinning/mode": "Mode",
+  "onion-skinning/merge": "Fusionar",
+  "onion-skinning/tint": "Tint",
+  "onion-skinning/layering": "Capes",
+  "onion-skinning/front": "Davant",
+  "onion-skinning/behind": "Darrere"
+}

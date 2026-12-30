@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "هذا المتغير غير موجود..",
+  "editor-devtools/replace": "أدوات المطور: قم بتبديل كل {name} في هذا الكائن للمتغير المسمى:",
+  "editor-devtools/paste": "لصق",
+  "editor-devtools/copy-all": "نسخ الكل",
+  "editor-devtools/copy-block": "نسخ الكتلة",
+  "editor-devtools/cut-block": "قطع الكتلة",
+  "editor-devtools/make-space": "إفساح المجال",
+  "editor-devtools/swap": "مبادلة {var} في العفريت",
+  "editor-devtools/lists": "القوائم",
+  "editor-devtools/variables": "المتغيرات"
+}

@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Comutați Snapping",
+  "paint-snap/settings": "Setări Snap",
+  "paint-snap/snapTo": "Snap la:",
+  "paint-snap/pageEdges": "Marginile paginii",
+  "paint-snap/pageCenter": "Centrul paginii",
+  "paint-snap/pageAxes": "Axele x și y ale paginii",
+  "paint-snap/pageCorners": "Colțurile paginii",
+  "paint-snap/objectEdges": "Marginile obiectelor",
+  "paint-snap/objectCenters": "Centrele obiectelor",
+  "paint-snap/objectMidlines": "Liniile mediane ale obiectelor",
+  "paint-snap/objectCorners": "Colțurile obiectelor",
+  "paint-snap/snapFrom": "Snap de la:",
+  "paint-snap/boxCenter": "Centru de selecție",
+  "paint-snap/boxCorners": "Colțuri de selecție",
+  "paint-snap/boxEdgeMids": "Punctele de mijloc ale marginii de selecție",
+  "paint-snap/threshold": "Distanța de clipire",
+  "paint-snap/on": "Pornit",
+  "paint-snap/off": "Oprit"
+}

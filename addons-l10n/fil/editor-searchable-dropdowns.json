@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Gumawa ng variable na \"{name}\" para sa lahat ng sprite",
+  "editor-searchable-dropdowns/createLocalVariable": "Lumikha ng variable na \"{name}\" para sa sprite na ito lamang",
+  "editor-searchable-dropdowns/createGlobalList": "Gumawa ng listahan na \"{name}\" para sa lahat ng sprite",
+  "editor-searchable-dropdowns/createLocalList": "Gumawa ng listahang \"{name}\" para sa sprite na ito lamang",
+  "editor-searchable-dropdowns/createBroadcast": "Lumikha ng mensahe \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Walang resulta"
+}

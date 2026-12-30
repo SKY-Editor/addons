@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - Cloud imidlalo",
+  "cloud-games/no-users": "Akukho basebenzisi badlalayo ngoku",
+  "cloud-games/loading": "Iyalayisha...",
+  "cloud-games/general-error": "Ayikwazanga ukulayisha iiprojekthi.",
+  "cloud-games/server-error": "Kubonakala ngathi umncedisi we Scratch unengxaki.",
+  "cloud-games/no-projects": "Akukho ziprojekthi zokubonisa.",
+  "cloud-games/change-display": "Ungakhetha ukuba zeziphi iiprojekthi okanye izitudiyo eziza kubonisa apha kwi- {settings}.",
+  "cloud-games/change-display-open": "Ungaphinda ucofe u-\"{buttonName}\" ngezantsi ukongeza kwithebhu yangoku.",
+  "cloud-games/change-display-2": "Unako kwakhona ukuvula iprojekthi okanye isitudiyo kwaye ucofe \"Yongeza le projekthi\" okanye \"Yongeza le studio\" iqhosha kule popup.",
+  "cloud-games/addon-settings": "useto lwe-addon",
+  "cloud-games/add-project": "Yongeza le projekthi",
+  "cloud-games/add-project-desc": "Cofa ukongeza iprojekthi kwisithuba sangoku kuluhlu.",
+  "cloud-games/add-studio": "Yongeza esi studio",
+  "cloud-games/add-studio-desc": "Cofa ukongeza istudiyo ukusuka kwithebhu yangoku kuluhlu.",
+  "cloud-games/added": "Yongeziwe!",
+  "cloud-games/fetch-error": "Ayikwazanga ukulayisha idatha yelifu yale projekthi:"
+}

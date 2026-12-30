@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importovať a premenovať",
+  "asset-conflict-dialog/replace": "Importovať a nahradiť",
+  "asset-conflict-dialog/skip": "Preskočiť a neimportovať",
+  "asset-conflict-dialog/applyToAll": "Urobte to pri všetkých konfliktoch",
+  "asset-conflict-dialog/dialogText": "Dielo s názvom {fileName} už existuje.",
+  "asset-conflict-dialog/title": "Premenovať, nahradiť alebo preskočiť aktíva"
+}

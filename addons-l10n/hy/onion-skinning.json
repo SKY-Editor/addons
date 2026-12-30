@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Փոխարկել սոխի երեսպատումը",
+  "onion-skinning/settings": "Սոխի երեսպատման կարգավորումներ",
+  "onion-skinning/previous": "Նախկին զգեստները",
+  "onion-skinning/next": "Հաջորդ զգեստները",
+  "onion-skinning/opacity": "Անթափանցիկություն (%)",
+  "onion-skinning/opacityStep": "Անթափանցիկության քայլ (%)",
+  "onion-skinning/mode": "Ռեժիմ",
+  "onion-skinning/merge": "Միաձուլել",
+  "onion-skinning/tint": "Երանգ",
+  "onion-skinning/layering": "Շերտավորում",
+  "onion-skinning/front": "Ճակատ",
+  "onion-skinning/behind": "Հետևում"
+}

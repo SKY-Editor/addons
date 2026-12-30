@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "สลับการจัดชิด",
+  "paint-snap/settings": "การตั้งค่าสแนป",
+  "paint-snap/snapTo": "สแน็ปไปที่:",
+  "paint-snap/pageEdges": "ขอบของหน้า",
+  "paint-snap/pageCenter": "ศูนย์กลางของหน้า",
+  "paint-snap/pageAxes": "แกนหน้า x และ y",
+  "paint-snap/pageCorners": "มุมของหน้า",
+  "paint-snap/objectEdges": "ขอบของวัตถุ",
+  "paint-snap/objectCenters": "ศูนย์กลางของวัตถุ",
+  "paint-snap/objectMidlines": "เส้นกึ่งกลางของวัตถุ",
+  "paint-snap/objectCorners": "มุมของวัตถุ",
+  "paint-snap/snapFrom": "สแนปจาก:",
+  "paint-snap/boxCenter": "ศูนย์กลางของการคัดเลือก",
+  "paint-snap/boxCorners": "มุมของการเลือก",
+  "paint-snap/boxEdgeMids": "จุดกึ่งกลางของขอบการเลือก",
+  "paint-snap/threshold": "ระยะสแนป",
+  "paint-snap/on": "เปิด",
+  "paint-snap/off": "ปิด"
+}

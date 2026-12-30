@@ -1,1 +1,14 @@
-{"swap-local-global/edit-variable-header":"Editează Variabila","swap-local-global/edit-list-header":"Editează lista"}
+{
+  "swap-local-global/to-local": "Convertiți în „Numai pentru acest sprite”",
+  "swap-local-global/to-global": "Convertiți în „Pentru toate sprite-urile”",
+  "swap-local-global/cant-convert-to-local": "Nu se poate converti deoarece este folosit de mai multe sprite-uri: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Variabilele cloud nu pot fi convertite numai în acest sprite.",
+  "swap-local-global/cant-convert-stage": "Scena nu poate avea variabile doar pentru acest sprite.",
+  "swap-local-global/cant-convert-conflict": "Nu se poate face conversia deoarece ar intra în conflict cu variabilele dintr-un alt sprite: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Nu se poate converti deoarece este folosit de un alt sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Redenumiți sau editați variabila",
+  "swap-local-global/edit-list-option": "Redenumiți sau editați lista",
+  "swap-local-global/edit-variable-header": "Editează Variabila",
+  "swap-local-global/edit-list-header": "Editează lista",
+  "swap-local-global/edit": "Editați proprietăți:"
+}

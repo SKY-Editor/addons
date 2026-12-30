@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Бүх спрайтуудад \"{name}\" хувьсагч үүсгэ",
+  "editor-searchable-dropdowns/createLocalVariable": "Зөвхөн энэ спрайтад \"{name}\" хувьсагч үүсгэ",
+  "editor-searchable-dropdowns/createGlobalList": "Бүх спрайтуудад \"{name}\" жагсаалтыг үүсгэ",
+  "editor-searchable-dropdowns/createLocalList": "Зөвхөн энэ спрайтад зориулж \"{name}\" жагсаалтыг үүсгэ",
+  "editor-searchable-dropdowns/createBroadcast": "\"{name}\" мессеж үүсгэх",
+  "editor-searchable-dropdowns/noResults": "Үр дүн алга"
+}

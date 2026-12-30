@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Аҭагалара...",
+  "forum-search/error": "ScratchДБ аҟынтәи аҭагалараан агха!",
+  "forum-search/none": "Уԥшаара алҵшәа аанамгеит",
+  "forum-search/username": "Ахархәаҩ ихьӡ:",
+  "forum-search/posts-here": "Ахархәаҩ иҭыжьрақәа Абра",
+  "forum-search/posts-sitewide": "Ахархәаҩ иҭыжьымҭақәа Асаит зегьы аҿы",
+  "forum-search/last-edited-by": "Аҵыхәтәантәи аредакциа ҟазҵаз {username} ({datetime})",
+  "forum-search/placeholder": "Апостқәа рыԥшаара",
+  "forum-search/relevance": "Актуалра",
+  "forum-search/newest": "Иҿыцу",
+  "forum-search/oldest": "Зегь реиҳа ижәытәӡоу",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

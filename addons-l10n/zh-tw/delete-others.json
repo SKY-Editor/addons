@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "刪除其他",
+  "delete-others/confirmTitle": "刪除其他",
+  "delete-others/infoCostume": "確定要刪除其他所有造型嗎？\n刪除的造型可以透過「編輯 → 還原造型」來復原",
+  "delete-others/infoSound": "確定要刪除其他所有音效嗎？\n刪除的音效可以透過「編輯 → 還原音效」來復原"
+}

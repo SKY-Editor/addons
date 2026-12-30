@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Ireki",
+  "folders/closed-folder": "Karpeta",
+  "folders/create-folder": "karpeta sortu",
+  "folders/add-to-folder": "gehitu karpetara: {folder}",
+  "folders/rename-folder": "izena aldatu karpeta",
+  "folders/remove-folder": "kendu karpeta",
+  "folders/remove-from-folder": "kendu karpetatik",
+  "folders/rename-folder-prompt-title": "Karpeta izena aldatu",
+  "folders/rename-folder-prompt": "Aldatu karpeta honetara:",
+  "folders/name-prompt-title": "Sortu Karpeta",
+  "folders/name-prompt": "Karpeta izena:",
+  "folders/name-not-allowed": "Karpeta izen baliogabea",
+  "folders/confirm-backpack-folder": "Karpeta osoa motxilan gorde nahi duzu?",
+  "folders/delete-folder-contents": "ezabatu karpetako guztiak",
+  "folders/delete-folder-contents-prompt-title": "Ezabatu guztiak karpetan",
+  "folders/delete-sprites-folder-contents-prompt": "Ziur karpetako sprite guztiak ezabatu nahi dituzula?\n\nEzabatutako spriteak leheneratu daitezke Editatu → Berreskuratu Sprites atalera.",
+  "folders/delete-costumes-folder-contents-prompt": "Ziur karpetako mozorro guztiak ezabatu nahi dituzula?\n\nEzabatutako jantziak leheneratu daitezke Editatu → Berreskuratu jantziak atalera.",
+  "folders/delete-sounds-folder-contents-prompt": "Ziur karpetako soinu guztiak ezabatu nahi dituzula?\n\nEzabatutako soinuak leheneratu daitezke Editatu → Leheneratu soinuak atalera."
+}

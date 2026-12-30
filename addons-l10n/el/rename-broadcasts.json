@@ -1,0 +1,5 @@
+{
+  "rename-broadcasts/RENAME_BROADCAST": "Μετονομασία μηνύματος",
+  "rename-broadcasts/RENAME_BROADCAST_TITLE": "Μετονομάστε όλα τα μηνύματα \"{name}\" σε:",
+  "rename-broadcasts/RENAME_BROADCAST_MODAL_TITLE": "Μετονομασία μηνύματος"
+}

@@ -1,0 +1,9 @@
+{
+  "blocks2image/saveAll": "Salvesta kõik pildina",
+  "blocks2image/save": "Salvesta pildina",
+  "blocks2image/modalTitle": "Salvesta pildina",
+  "blocks2image/clipboard": "Kopeeri",
+  "blocks2image/svg": "Laadi alla kui SVG",
+  "blocks2image/png": "Laadi alla kui PNG",
+  "blocks2image/loading": "Eelvaate laadimine..."
+}

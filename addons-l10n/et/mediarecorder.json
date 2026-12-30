@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Salvestus",
+  "mediarecorder/stop": "Lõpeta salvestamine",
+  "mediarecorder/option-title": "Salvestusvalikud",
+  "mediarecorder/record-duration": "Lõpetage salvestamine pärast:",
+  "mediarecorder/start-delay": "Alustage salvestamist pärast:",
+  "mediarecorder/seconds": "sekundit",
+  "mediarecorder/starting-in": "Alates {secs}...",
+  "mediarecorder/record-audio": "Salvestage projekti heli",
+  "mediarecorder/record-mic": "Salvestage mikrofoni heli",
+  "mediarecorder/record-audio-description": "See ei hõlma kõneks muutmist.",
+  "mediarecorder/record-after-flag": "Oodake, kuni klõpsatakse rohelisele lipule",
+  "mediarecorder/record-until-stop": "Lõpetage salvestamine, kui projekt on peatatud",
+  "mediarecorder/record-description": "Salvestage lavast video ja salvestage see pärast salvestamise lõppu {extension}-failina oma arvutisse.",
+  "mediarecorder/record-note": "Märkus. Muutujate, loendite ja reporteri monitorid ega küsiviibad ei ole salvestusel nähtavad.",
+  "mediarecorder/start": "Alusta",
+  "mediarecorder/cancel": "Tühista",
+  "mediarecorder/added-by": "Lisas Scratch Addonsi brauserilaiendus",
+  "mediarecorder/click-flag": "Ootan...",
+  "mediarecorder/click-flag-description": "Salvestamise alustamiseks klõpsake rohelist lippu. Salvestamise katkestamiseks klõpsake siin.",
+  "mediarecorder/record-until-stop-disabled": "Selle valiku kasutamiseks peate lubama \"{afterFlagOption}\"."
+}

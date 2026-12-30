@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "دروستکردنی گۆڕاوەی \"{name}\" بۆ هەموو سپرایتەکان",
+  "editor-searchable-dropdowns/createLocalVariable": "گۆڕاوەی \"{name}\" تەنها بۆ ئەم سپرایت دروست بکە",
+  "editor-searchable-dropdowns/createGlobalList": "دروستکردنی لیستی \"{name}\" بۆ هەموو سپرایتەکان",
+  "editor-searchable-dropdowns/createLocalList": "دروستکردنی لیستی \"{name}\" تەنها بۆ ئەم سپرایت",
+  "editor-searchable-dropdowns/createBroadcast": "دروستکردنی پەیام \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "هیچ ئەنجامێک نییە"
+}

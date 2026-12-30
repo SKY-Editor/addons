@@ -1,1 +1,3 @@
-{"fps/@description":"Contador de FPS"}
+{
+  "fps/fpsCounter": "FPS: {fps}"
+}

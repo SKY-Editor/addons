@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Rapu kaupapa",
+  "search-my-stuff/studio-placeholder": "Rapu taiwhanga",
+  "search-my-stuff/trash-placeholder": "Rapu paru",
+  "search-my-stuff/search-by": "Rapua ma",
+  "search-my-stuff/progress-header": "Kei te rapu...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 te mea i rapua i tenei wa.} other {# nga mea i rapua i tenei wa.}}",
+  "search-my-stuff/load-more-header": "Heoi ano i kitea e matou i tenei wa.",
+  "search-my-stuff/load-more-tip": "Ki te kore i kitea e koe te mea e rapu ana koe, ngana ki te uta atu, ki te huri ranei i te Rapu Ma te takaiho ki te rapu i nga huinga kaupapa rereke.\nMena he maha nga hua karekau e hiahiatia ana, ngana ki te whakarite i to rapunga ake.",
+  "search-my-stuff/end-header": "Heoi ano i kitea e matou mo to rapunga.",
+  "search-my-stuff/end-tip": "Mena kaore i kitea e koe te mea e rapu ana koe, tirohia mo nga hapa, whakarereke ranei i nga kupu rapu.",
+  "search-my-stuff/no-results-header": "Kare i kitea e matou etahi taurite mo to rapunga.",
+  "search-my-stuff/no-results-tip": "Takina mo nga hapa, me huri ranei i o kupu rapu."
+}

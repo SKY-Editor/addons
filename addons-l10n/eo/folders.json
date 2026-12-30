@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Malfermita",
+  "folders/closed-folder": "Dosierujo",
+  "folders/create-folder": "krei dosierujon",
+  "folders/add-to-folder": "aldoni al dosierujo: {folder}",
+  "folders/rename-folder": "renomi dosierujon",
+  "folders/remove-folder": "forigi dosierujon",
+  "folders/remove-from-folder": "forigi el dosierujo",
+  "folders/rename-folder-prompt-title": "Renomi dosierujon",
+  "folders/rename-folder-prompt": "Alinomi dosierujon al:",
+  "folders/name-prompt-title": "Krei Dosierujon",
+  "folders/name-prompt": "Nomo de dosierujo:",
+  "folders/name-not-allowed": "Nevalida dosierujo nomo",
+  "folders/confirm-backpack-folder": "Ĉu konservi tutan dosierujon en tornistro?",
+  "folders/delete-folder-contents": "forigu ĉion en dosierujo",
+  "folders/delete-folder-contents-prompt-title": "Forigi Ĉion en Dosierujo",
+  "folders/delete-sprites-folder-contents-prompt": "Ĉu vi certas, ke vi volas forigi ĉiujn spritojn en la dosierujo?\n\nLa forigitaj spritoj povas esti restarigitaj irante al Redakti → Restarigi Spritojn.",
+  "folders/delete-costumes-folder-contents-prompt": "Ĉu vi certas, ke vi volas forigi ĉiujn kostumojn en la dosierujo?\n\nLa forigitaj kostumoj povas esti restarigitaj irante al Redakti → Restarigi Kostumojn.",
+  "folders/delete-sounds-folder-contents-prompt": "Ĉu vi certas, ke vi volas forigi ĉiujn sonojn en la dosierujo?\n\nLa forigitaj sonoj povas esti restarigitaj irante al Redakti → Restarigi Sonojn."
+}

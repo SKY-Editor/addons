@@ -1,1 +1,6 @@
-{"editor-cleanup-plus/clean-plus":"Rendrakás +","editor-cleanup-plus/@name":"Még jobb rendrakó algoritmus","editor-cleanup-plus/@description":"Fejleszti a Rendrakást, több opcióval pl. nem használt változók, listák törlése, szebb elrendezés."}
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: Töröl 1 árva riporterblokkot?} other {Fejlesztői eszközök: Töröl # árva riporterblokkot?}}",
+  "editor-cleanup-plus/unused-var": "{szám, többes szám, egy {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} másik {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{szám, többes szám, egy {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} másik {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Rendrakás +"
+}

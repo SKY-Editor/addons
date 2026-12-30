@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Lokho kuguquguquka akukho...",
+  "editor-devtools/replace": "Amathuluzi kanjiniyela: Shintsha konke {name} kule sprite ngokuhlukile okuqanjwe ngokuthi:",
+  "editor-devtools/paste": "Namathisela",
+  "editor-devtools/copy-all": "Kopisha Konke",
+  "editor-devtools/copy-block": "Kopisha Block",
+  "editor-devtools/cut-block": "Sika Block",
+  "editor-devtools/make-space": "Yenza Isikhala",
+  "editor-devtools/swap": "Shintsha {var} ku-Sprite",
+  "editor-devtools/lists": "uhlu",
+  "editor-devtools/variables": "eziguquguqukayo"
+}

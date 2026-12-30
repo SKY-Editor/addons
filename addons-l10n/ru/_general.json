@@ -1,1 +1,13 @@
-{"_locale":"ru","_locale_name":"русский"}
+{
+  "_locale": "ru",
+  "_locale_name": "русский",
+  "_general/blocks/green-flag": "флаг",
+  "_general/blocks/clockwise": "по часовой стрелке",
+  "_general/blocks/anticlockwise": "против часовой стрелки",
+  "_general/restore/sprites": "Восстановить спрайты",
+  "_general/restore/costumes": "Восстановить костюмы",
+  "_general/restore/sounds": "Восстановить звуки",
+  "_general/meta/managedBySa": "Управляется Scratch Addons",
+  "_general/meta/addonSettings": "Настройки дополнений",
+  "_general/meta/message-from-sa": "Сообщение от Scratch Addons"
+}

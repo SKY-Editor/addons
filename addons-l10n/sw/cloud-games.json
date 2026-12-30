@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - Cloud michezo",
+  "cloud-games/no-users": "Hakuna watumiaji wanaocheza kwa sasa",
+  "cloud-games/loading": "Inapakia...",
+  "cloud-games/general-error": "Haikuweza kupakia miradi.",
+  "cloud-games/server-error": "Inaonekana kama seva ya Scratch ina tatizo.",
+  "cloud-games/no-projects": "Hakuna miradi ya kuonyesha.",
+  "cloud-games/change-display": "Unaweza kuchagua ni miradi au studio zipi zitaonyeshwa hapa kwenye {settings}.",
+  "cloud-games/change-display-open": "Unaweza pia kubofya \"{buttonName}\" hapa chini ili kuongeza kutoka kwa kichupo cha sasa.",
+  "cloud-games/change-display-2": "Unaweza pia kufungua mradi au studio na ubofye kitufe cha \"Ongeza mradi huu\" au \"Ongeza studio hii\" kwenye kidukizo hiki.",
+  "cloud-games/addon-settings": "mipangilio ya addon",
+  "cloud-games/add-project": "Ongeza mradi huu",
+  "cloud-games/add-project-desc": "Bofya ili kuongeza mradi kutoka kwa kichupo cha sasa hadi kwenye orodha.",
+  "cloud-games/add-studio": "Ongeza studio hii",
+  "cloud-games/add-studio-desc": "Bofya ili kuongeza studio kutoka kwa kichupo cha sasa hadi kwenye orodha.",
+  "cloud-games/added": "Imeongezwa!",
+  "cloud-games/fetch-error": "Haikuweza kupakia data ya wingu ya mradi huu:"
+}

@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Välju projekti lehele",
+  "disable-auto-save/alert-subtitle": "Sõnum lisandmoodulilt \"Keela automaatne salvestamine\".",
+  "disable-auto-save/unsaved-changes": "Kas soovite muudatused enne redaktorist lahkumist salvestada?",
+  "disable-auto-save/save": "Salvesta",
+  "disable-auto-save/discard": "Ära salvesta",
+  "disable-auto-save/cancel": "Tagasi"
+}

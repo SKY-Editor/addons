@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Snapping-г асаах/унтраах",
+  "paint-snap/settings": "Snap тохиргоо",
+  "paint-snap/snapTo": "Товчлох:",
+  "paint-snap/pageEdges": "Хуудасны ирмэгүүд",
+  "paint-snap/pageCenter": "Хуудасны төв",
+  "paint-snap/pageAxes": "Х болон у тэнхлэгүүд",
+  "paint-snap/pageCorners": "Хуудасны булангууд",
+  "paint-snap/objectEdges": "Объектуудын ирмэгүүд",
+  "paint-snap/objectCenters": "Объектуудын төвүүд",
+  "paint-snap/objectMidlines": "Объектуудын дунд шугам",
+  "paint-snap/objectCorners": "Объектуудын булангууд",
+  "paint-snap/snapFrom": "Дараахаас авах:",
+  "paint-snap/boxCenter": "Сонголт хийх төв",
+  "paint-snap/boxCorners": "Сонголт хийх булангууд",
+  "paint-snap/boxEdgeMids": "Захын дунд цэгүүдийг сонгох",
+  "paint-snap/threshold": "Бусдын зай",
+  "paint-snap/on": "Асаалттай",
+  "paint-snap/off": "Унтраах"
+}

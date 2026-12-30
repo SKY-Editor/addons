@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Bəli",
+  "confirm-actions/no": "yox",
+  "confirm-actions/share": "Layihənizi paylaşmağa hazırsınız?",
+  "confirm-actions/unshare": "Paylaşımı ləğv etmək istədiyinizə əminsiniz?",
+  "confirm-actions/follow": "Bu istifadəçini izləmək istədiyinizə əminsiniz?",
+  "confirm-actions/unfollow": "Bu istifadəçini izləməyi dayandırmaq istədiyinizə əminsiniz?",
+  "confirm-actions/accept-invite": "Dəvəti qəbul edin",
+  "confirm-actions/joinstudio": "Bu studiyaya qoşulmaq istədiyinizə əminsiniz?",
+  "confirm-actions/closetopic-title": "Mövzunu bağlayın",
+  "confirm-actions/closetopic": "Bu mövzunu bağlamaq istədiyinizə əminsiniz?",
+  "confirm-actions/cancelcomment-title": "Şərhi ləğv edin",
+  "confirm-actions/cancelcomment": "Şərhinizi ləğv etmək istədiyinizə əminsiniz?",
+  "confirm-actions/removeproject-title": "Layihəni silin",
+  "confirm-actions/removeproject": "Bu layihəni silmək istədiyinizə əminsiniz?"
+}

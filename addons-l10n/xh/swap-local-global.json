@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Guqula ku \"Kule sprite kuphela\"",
+  "swap-local-global/to-global": "Guqula ku \"Kuyo yonke i-sprites\"",
+  "swap-local-global/cant-convert-to-local": "Ayikwazi ukuguqula kuba isetyenziswa ngamaqela amaninzi: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Uguquguquko lwamafu alunakuguqulelwa kule sprite kuphela.",
+  "swap-local-global/cant-convert-stage": "Iqonga alinakuba nezinto eziguquguqukayo kule sprite kuphela.",
+  "swap-local-global/cant-convert-conflict": "Ayikwazi ukuguqula kuba iya kungqubana nezinto eziguquguqukayo kwenye i-sprite: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Ayikwazi ukuguqula kuba isetyenziswa yenye i-sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Thiya ngokutsha okanye uhlele ukwahluka",
+  "swap-local-global/edit-list-option": "Thiya ngokutsha okanye uhlele uluhlu",
+  "swap-local-global/edit-variable-header": "Hlela iguquguquko",
+  "swap-local-global/edit-list-header": "Hlela uLuhlu",
+  "swap-local-global/edit": "Hlela iimpawu:"
+}

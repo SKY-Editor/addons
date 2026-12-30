@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Avslutt til prosjektsiden",
+  "disable-auto-save/alert-subtitle": "Melding fra tillegget \"Deaktiver automatisk lagring\".",
+  "disable-auto-save/unsaved-changes": "Vil du lagre endringene dine før du forlater redigeringsprogrammet?",
+  "disable-auto-save/save": "Lagre",
+  "disable-auto-save/discard": "Ikke spar",
+  "disable-auto-save/cancel": "Tilbake"
+}

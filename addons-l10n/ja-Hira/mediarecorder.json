@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "記録",
+  "mediarecorder/stop": "録音を停止する",
+  "mediarecorder/option-title": "記録オプション",
+  "mediarecorder/record-duration": "次の後に録音を終了します:",
+  "mediarecorder/start-delay": "次の後に録音を開始します。",
+  "mediarecorder/seconds": "秒",
+  "mediarecorder/starting-in": "{secs} から始まります...",
+  "mediarecorder/record-audio": "プロジェクトの音声を録音する",
+  "mediarecorder/record-mic": "マイクの音声を録音する",
+  "mediarecorder/record-audio-description": "これにはテキスト読み上げは含まれません。",
+  "mediarecorder/record-after-flag": "緑色のフラグがクリックされるまで待ちます",
+  "mediarecorder/record-until-stop": "プロジェクトが停止したら記録を終了する",
+  "mediarecorder/record-description": "ステージのビデオを録画し、録画終了後に {extension} ファイルとしてコンピュータに保存します。",
+  "mediarecorder/record-note": "注: 変数、リスト、レポーターのモニター、および質問プロンプトは記録には表示されません。",
+  "mediarecorder/start": "スタート",
+  "mediarecorder/cancel": "キャンセル",
+  "mediarecorder/added-by": "Scratch アドオン ブラウザ拡張機能によって追加されました",
+  "mediarecorder/click-flag": "待っています...",
+  "mediarecorder/click-flag-description": "緑色の旗をクリックして記録を開始します。録音を中止するにはここをクリックしてください。",
+  "mediarecorder/record-until-stop-disabled": "このオプションを使用するには、「{afterFlagOption}」を有効にする必要があります。"
+}

@@ -1,1 +1,5 @@
-{"search-profile/profile":"Профиль","search-profile/@description":"Позволяет перейти к профилю пользователя при поиске его имени пользователя."}
+{
+  "search-profile/profile": "Профиль",
+  "search-profile/@description": "Позволяет перейти к профилю пользователя при поиске его имени пользователя.",
+  "search-profile/invalid-username": "«{username}» — недопустимое имя пользователя или такой учётной записи не существует"
+}

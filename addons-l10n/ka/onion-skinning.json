@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "გადართეთ ხახვის კანი",
+  "onion-skinning/settings": "ხახვის გაწმენდის პარამეტრები",
+  "onion-skinning/previous": "წინა კოსტიუმები",
+  "onion-skinning/next": "შემდეგი კოსტიუმები",
+  "onion-skinning/opacity": "გამჭვირვალობა (%)",
+  "onion-skinning/opacityStep": "გამჭვირვალობის ნაბიჯი (%)",
+  "onion-skinning/mode": "რეჟიმი",
+  "onion-skinning/merge": "შერწყმა",
+  "onion-skinning/tint": "ელფერი",
+  "onion-skinning/layering": "ფენების დალაგება",
+  "onion-skinning/front": "წინა",
+  "onion-skinning/behind": "უკან"
+}

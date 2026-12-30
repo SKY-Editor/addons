@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Энэ хувьсагч байхгүй ...",
+  "editor-devtools/replace": "Хөгжүүлэгчийн хэрэгсэл: Энэ спрайт доторх бүх {name}-г нэрлэсэн хувьсагчийн хувьд сэлгэнэ үү:",
+  "editor-devtools/paste": "Буулгах",
+  "editor-devtools/copy-all": "Бүгдийг хуулах",
+  "editor-devtools/copy-block": "Хуулах блок",
+  "editor-devtools/cut-block": "Блок хайч",
+  "editor-devtools/make-space": "Зай хийх",
+  "editor-devtools/swap": "Sprite дээр {var}-г солих",
+  "editor-devtools/lists": "жагсаалтууд",
+  "editor-devtools/variables": "хувьсагч"
+}

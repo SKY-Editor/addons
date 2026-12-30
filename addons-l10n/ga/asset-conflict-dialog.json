@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Iompórtáil agus Athainmnigh",
+  "asset-conflict-dialog/replace": "Iompórtáil agus Ionadaigh",
+  "asset-conflict-dialog/skip": "Scipeáil agus Ná Iompórtáil",
+  "asset-conflict-dialog/applyToAll": "Déan é seo do gach coinbhleachtaí",
+  "asset-conflict-dialog/dialogText": "Tá sócmhainn darb ainm {fileName} ann cheana féin.",
+  "asset-conflict-dialog/title": "Athainmnigh, Ionadaigh nó Scipeáil Sócmhainní"
+}

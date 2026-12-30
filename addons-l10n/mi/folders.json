@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Whakatuwheratia",
+  "folders/closed-folder": "Kōpaki",
+  "folders/create-folder": "hanga kōpaki",
+  "folders/add-to-folder": "tāpiri ki te kōpaki: {folder}",
+  "folders/rename-folder": "whakaingoatia kōpaki",
+  "folders/remove-folder": "tango kōpaki",
+  "folders/remove-from-folder": "tango mai i te kōpaki",
+  "folders/rename-folder-prompt-title": "Whakaingoa ano te Kōpaki",
+  "folders/rename-folder-prompt": "Whakaingoa ano te kōpaki ki:",
+  "folders/name-prompt-title": "Waihanga Kōpaki",
+  "folders/name-prompt": "Ingoa o te kōpaki:",
+  "folders/name-not-allowed": "He muhu te ingoa kōpaki",
+  "folders/confirm-backpack-folder": "Tiakina te kōpaki katoa ki te peketua?",
+  "folders/delete-folder-contents": "muku katoa i roto i te kōpaki",
+  "folders/delete-folder-contents-prompt-title": "Mukua Katoa i te Kōpaki",
+  "folders/delete-sprites-folder-contents-prompt": "E tino hiahia ana koe ki te muku i nga sprites katoa i roto i te kōpaki?\n\nKa taea te whakaora i nga sprites kua mukua ma te haere ki te Whakatika → Whakaora i nga Sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "E tino hiahia ana koe ki te muku i nga kakahu katoa i roto i te kōpaki?\n\nKa taea te whakahoki mai i nga kakahu kua mukua ma te haere ki te Whakatika → Whakaora i nga kakahu.",
+  "folders/delete-sounds-folder-contents-prompt": "E tino hiahia ana koe ki te muku i nga oro katoa i roto i te kōpaki?\n\nKa taea te whakahoki mai i nga oro kua mukua ma te haere ki te Whakatika → Whakaora i nga Oro."
+}

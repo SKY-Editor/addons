@@ -1,1 +1,13 @@
-{"_locale":"zh-tw","_locale_name":"中文（台灣）"}
+{
+  "_locale": "zh-tw",
+  "_locale_name": "中文（台灣）",
+  "_general/blocks/green-flag": "綠旗",
+  "_general/blocks/clockwise": "順時針",
+  "_general/blocks/anticlockwise": "逆時針",
+  "_general/restore/sprites": "還原角色",
+  "_general/restore/costumes": "還原造型",
+  "_general/restore/sounds": "還原音效",
+  "_general/meta/managedBySa": "由 Scratch Addons 管理",
+  "_general/meta/addonSettings": "插件設定",
+  "_general/meta/message-from-sa": "來自 Scratch Addons 的訊息"
+}

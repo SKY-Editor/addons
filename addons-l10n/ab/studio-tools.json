@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Акураторцәа раларҵәара",
+  "studio-tools/remove-new": "Ианыхтәуп акураторцәа",
+  "studio-tools/leave": "Адәылҵра",
+  "studio-tools/leave-new": "Астудиа ааныжьра",
+  "studio-tools/promote-btn": "Аӡыргара",
+  "studio-tools/remove-btn": "Аныхра",
+  "studio-tools/leave-confirm": "Агәра ганы уҟоума ари астудиа аанужьырц шуҭаху?",
+  "studio-tools/added-by": "Агәыҵха ацҵоуп Scratch Абраузер анарҭбаара Ацҵақәа",
+  "studio-tools/invalid-username": "Ахархәаҩ ихьӡ иашам.",
+  "studio-tools/not-curator": "Ахархәаҩ кураторӡам.",
+  "studio-tools/401": "Ҳм, уи аҟаҵара азин умамшәа убоит. Уахьҭалаз еилкаа.",
+  "studio-tools/server-down": "Scratch асервер еилаҳазшәоуп ишыҟоу.",
+  "studio-tools/unknown-error": "Акы еиқәымшәеит, даҽазнык шәҽазышәшәа.",
+  "studio-tools/promoted": "Анапхгаҩы иҟынӡа дхагалан {username}.",
+  "studio-tools/removed": "Ианыхуп {username} астудиа аҟынтәи.",
+  "studio-tools/max-managers-reached": "Ари астудиа {max} анапхгаҩцәа рҳәаа инаӡеит.",
+  "studio-tools/too-many-managers": "Аизҳара ҟашәҵаанӡа анапхгаҩцәа шьоукы шәықәгатәуп."
+}

@@ -1,1 +1,23 @@
-{"mediarecorder/record":"녹화","mediarecorder/stop":"녹화 종료","mediarecorder/option-title":"녹화 설정","mediarecorder/starting-in":"{secs} 후에 시작합니다... ","mediarecorder/record-audio-description":"이것은 TTS가 포함되지 않습니다.","mediarecorder/start":"시작","mediarecorder/cancel":"취소","mediarecorder/added-by":"스크래치 애드온 추가 기능에 의해서 추가됨","mediarecorder/click-flag":"기다려 주세요...","mediarecorder/record-until-stop-disabled":"당신은 이 설정을 사용하기 위해선 \"{afterFlagOption}\"을(를) 켜야 합니다.","mediarecorder/@name":"프로젝트 영상 녹화기"}
+{
+  "mediarecorder/record": "녹화",
+  "mediarecorder/stop": "녹화 종료",
+  "mediarecorder/option-title": "녹화 설정",
+  "mediarecorder/starting-in": "{secs} 후에 시작합니다... ",
+  "mediarecorder/record-audio-description": "이것은 TTS가 포함되지 않습니다.",
+  "mediarecorder/start": "시작",
+  "mediarecorder/cancel": "취소",
+  "mediarecorder/added-by": "스크래치 애드온 추가 기능에 의해서 추가됨",
+  "mediarecorder/click-flag": "기다려 주세요...",
+  "mediarecorder/record-until-stop-disabled": "당신은 이 설정을 사용하기 위해선 \"{afterFlagOption}\"을(를) 켜야 합니다.",
+  "mediarecorder/@name": "프로젝트 영상 녹화기",
+  "mediarecorder/record-duration": "녹화 종료:",
+  "mediarecorder/start-delay": "녹화 시작:",
+  "mediarecorder/seconds": "초",
+  "mediarecorder/record-audio": "프로젝트 소리 녹음",
+  "mediarecorder/record-mic": "마이크 소리 녹음",
+  "mediarecorder/record-after-flag": "초록 깃발을 누를 때까지 기다리기",
+  "mediarecorder/record-until-stop": "프로젝트가 멈추면 녹화 종료",
+  "mediarecorder/record-description": "무대 영상을 녹화하고, 녹화가 끝나면 {extension} 파일로 컴퓨터에 저장합니다.",
+  "mediarecorder/record-note": "참고: 변수, 리스트, 리포터 모니터와 질문 창은 녹화에 나타나지 않습니다.",
+  "mediarecorder/click-flag-description": "초록 깃발을 눌러 녹화를 시작하세요. 여기를 누르면 녹화를 중단합니다."
+}

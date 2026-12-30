@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Näita sõnumeid:",
+  "message-filters/studio": "Stuudiotegevus",
+  "message-filters/comment": "Kommentaarid",
+  "message-filters/favorite": "Lemmikud",
+  "message-filters/love": "Armastab",
+  "message-filters/remix": "Remiksid",
+  "message-filters/follow": "Jälgib",
+  "message-filters/invite": "Stuudio kutsub",
+  "message-filters/forum": "Foorumi tegevus",
+  "message-filters/promotion": "Stuudiokampaaniad"
+}

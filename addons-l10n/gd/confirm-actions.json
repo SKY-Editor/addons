@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Seadh",
+  "confirm-actions/no": "Chan eil",
+  "confirm-actions/share": "A bheil thu deiseil airson do phròiseact a cho-roinn?",
+  "confirm-actions/unshare": "A bheil thu cinnteach gu bheil thu airson a cho-roinneadh?",
+  "confirm-actions/follow": "A bheil thu cinnteach gu bheil thu airson an cleachdaiche seo a leantainn?",
+  "confirm-actions/unfollow": "A bheil thu cinnteach gu bheil thu airson an cleachdaiche seo a thoirt air falbh?",
+  "confirm-actions/accept-invite": "Gabh ris an cuireadh",
+  "confirm-actions/joinstudio": "A bheil thu cinnteach gu bheil thu airson a dhol dhan stiùidio seo?",
+  "confirm-actions/closetopic-title": "Dùin Cuspair",
+  "confirm-actions/closetopic": "A bheil thu cinnteach gu bheil thu airson an cuspair seo a dhùnadh?",
+  "confirm-actions/cancelcomment-title": "Thoir air falbh beachd",
+  "confirm-actions/cancelcomment": "A bheil thu cinnteach gu bheil thu airson do bheachd a chuir air falbh?",
+  "confirm-actions/removeproject-title": "Sguab às Pròiseact",
+  "confirm-actions/removeproject": "A bheil thu cinnteach gu bheil thu airson am pròiseact seo a sguabadh às?"
+}

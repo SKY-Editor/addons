@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "នាំចូល និងប្តូរឈ្មោះ",
+  "asset-conflict-dialog/replace": "នាំចូលនិងជំនួស",
+  "asset-conflict-dialog/skip": "រំលង និងកុំនាំចូល",
+  "asset-conflict-dialog/applyToAll": "ធ្វើបែបនេះសម្រាប់ជម្លោះទាំងអស់។",
+  "asset-conflict-dialog/dialogText": "ទ្រព្យសកម្មដែលមានឈ្មោះ {fileName} មានរួចហើយ។",
+  "asset-conflict-dialog/title": "ប្តូរឈ្មោះ ជំនួស ឬរំលងទ្រព្យសកម្ម"
+}

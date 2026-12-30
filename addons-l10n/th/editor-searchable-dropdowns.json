@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "สร้างตัวแปร \"{name}\" สำหรับสไปรท์ทั้งหมด",
+  "editor-searchable-dropdowns/createLocalVariable": "สร้างตัวแปร \"{name}\" สำหรับสไปรท์นี้เท่านั้น",
+  "editor-searchable-dropdowns/createGlobalList": "สร้างรายการ \"{name}\" สำหรับสไปรท์ทั้งหมด",
+  "editor-searchable-dropdowns/createLocalList": "สร้างรายการ \"{name}\" สำหรับสไปรท์นี้เท่านั้น",
+  "editor-searchable-dropdowns/createBroadcast": "สร้างข้อความ \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "ไม่มีผลลัพธ์"
+}

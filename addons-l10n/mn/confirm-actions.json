@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Тиймээ",
+  "confirm-actions/no": "Үгүй",
+  "confirm-actions/share": "Та төслөө хуваалцахад бэлэн үү?",
+  "confirm-actions/unshare": "Та хуваалцахыг болиулахдаа итгэлтэй байна уу?",
+  "confirm-actions/follow": "Та энэ хэрэглэгчийг дагахдаа итгэлтэй байна уу?",
+  "confirm-actions/unfollow": "Та энэ хэрэглэгчийг дагахаа болихыг хүсэж байна уу?",
+  "confirm-actions/accept-invite": "Урилгыг хүлээн авах",
+  "confirm-actions/joinstudio": "Та энэ студид элсэхдээ итгэлтэй байна уу?",
+  "confirm-actions/closetopic-title": "Сэдвийг хаах",
+  "confirm-actions/closetopic": "Та энэ сэдвийг хаахдаа итгэлтэй байна уу?",
+  "confirm-actions/cancelcomment-title": "Сэтгэгдэл бичихгүй байх",
+  "confirm-actions/cancelcomment": "Та сэтгэгдэлээ устгахдаа итгэлтэй байна уу?",
+  "confirm-actions/removeproject-title": "Төслийг устгах",
+  "confirm-actions/removeproject": "Та энэ төслийг устгахдаа итгэлтэй байна уу?"
+}

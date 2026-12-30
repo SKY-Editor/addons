@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "ضبط کنید",
+  "mediarecorder/stop": "ضبط را متوقف کنید",
+  "mediarecorder/option-title": "گزینه های ضبط",
+  "mediarecorder/record-duration": "پایان ضبط پس از:",
+  "mediarecorder/start-delay": "شروع ضبط بعد از:",
+  "mediarecorder/seconds": "ثانیه",
+  "mediarecorder/starting-in": "شروع در {secs}...",
+  "mediarecorder/record-audio": "ضبط صدای پروژه",
+  "mediarecorder/record-mic": "ضبط صدای میکروفون",
+  "mediarecorder/record-audio-description": "این شامل متن به گفتار نمی شود.",
+  "mediarecorder/record-after-flag": "صبر کنید تا پرچم سبز کلیک شود",
+  "mediarecorder/record-until-stop": "هنگامی که پروژه متوقف شد، ضبط را پایان دهید",
+  "mediarecorder/record-description": "یک ویدیو از مرحله ضبط کنید و پس از پایان ضبط، آن را به عنوان یک فایل {extension} در رایانه خود ذخیره کنید.",
+  "mediarecorder/record-note": "توجه: مانیتورهای متغیر، فهرست و گزارشگر و همچنین درخواست‌های درخواست در ضبط قابل مشاهده نخواهد بود.",
+  "mediarecorder/start": "شروع کنید",
+  "mediarecorder/cancel": "لغو کنید",
+  "mediarecorder/added-by": "اضافه شده توسط Scratch افزونه مرورگر Addons",
+  "mediarecorder/click-flag": "در انتظار...",
+  "mediarecorder/click-flag-description": "برای شروع ضبط، روی پرچم سبز کلیک کنید. برای لغو ضبط اینجا را کلیک کنید.",
+  "mediarecorder/record-until-stop-disabled": "برای استفاده از این گزینه باید \"{afterFlagOption}\" را فعال کنید."
+}

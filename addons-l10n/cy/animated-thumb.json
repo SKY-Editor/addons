@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Gosod Mân-lun",
+  "animated-thumb/dropdown-upload": "Llwythwch i fyny Mân-lun Personol",
+  "animated-thumb/added-by": "Botwm wedi'i ychwanegu gan Scratch estyniad porwr Addons",
+  "animated-thumb/close": "Cau",
+  "animated-thumb/successful": "Cafodd bawdlun ei uwchlwytho.",
+  "animated-thumb/server-error": "Ni fu modd uwchlwytho'r mân-lun oherwydd Scratch gwall gweinydd. Ceisiwch eto yn nes ymlaen.",
+  "animated-thumb/error": "Ni fu modd uwchlwytho'r mân-lun.",
+  "animated-thumb/too-big": "Mae'r ffeil yn rhy fawr.",
+  "animated-thumb/gif": "Mae'n bosibl na fydd prosiectau gyda mân-lun wedi'u hanimeiddio yn ymddangos ar y dudalen flaen Scratch a'r canlyniadau chwilio. Llwytho i fyny beth bynnag?",
+  "animated-thumb/if-unsuccessful": "Os nad dyma'r llun bach rydych chi wedi'i uwchlwytho nawr, efallai bod y gweinydd Scratch yn cael problem. Arhoswch ychydig oriau a rhowch gynnig arall arni."
+}

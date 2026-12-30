@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importar e renomear",
+  "asset-conflict-dialog/replace": "Importar e substituír",
+  "asset-conflict-dialog/skip": "Saltar e non importar",
+  "asset-conflict-dialog/applyToAll": "Fai isto para todos os conflitos",
+  "asset-conflict-dialog/dialogText": "Xa existe un recurso chamado {fileName}.",
+  "asset-conflict-dialog/title": "Cambiar o nome, substituír ou saltar recursos"
+}

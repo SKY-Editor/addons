@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Изађите на страницу пројекта",
+  "disable-auto-save/alert-subtitle": "Порука додатка „Онемогући аутоматско чување“.",
+  "disable-auto-save/unsaved-changes": "Да ли желите да сачувате промене пре него што напустите уређивач?",
+  "disable-auto-save/save": "Сачувај",
+  "disable-auto-save/discard": "Не штедите",
+  "disable-auto-save/cancel": "Назад"
+}

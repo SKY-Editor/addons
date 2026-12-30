@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "\"କେବଳ ଏହି ସ୍ପ୍ରିଟ୍ ପାଇଁ\" କୁ ରୂପାନ୍ତର କରନ୍ତୁ |",
+  "swap-local-global/to-global": "\"ସମସ୍ତ ସ୍ପ୍ରିଟ୍ସ ପାଇଁ\" କୁ ରୂପାନ୍ତର କରନ୍ତୁ |",
+  "swap-local-global/cant-convert-to-local": "ରୂପାନ୍ତର କରିପାରିବ ନାହିଁ କାରଣ ଏହା ଏକାଧିକ ସ୍ପ୍ରିଟ୍ ଦ୍ୱାରା ବ୍ୟବହୃତ: {sprites}",
+  "swap-local-global/cant-convert-cloud": "କ୍ଲାଉଡ୍ ଭେରିଏବଲ୍ ଗୁଡିକ କେବଳ ଏହି ସ୍ପ୍ରିଟ୍ ରେ ରୂପାନ୍ତର ହୋଇପାରିବ ନାହିଁ |",
+  "swap-local-global/cant-convert-stage": "କେବଳ ଏହି ସ୍ପ୍ରିଟ୍ ପାଇଁ ଷ୍ଟେଜ୍ ଭେରିଏବଲ୍ ହୋଇପାରିବ ନାହିଁ |",
+  "swap-local-global/cant-convert-conflict": "ରୂପାନ୍ତର କରିପାରିବ ନାହିଁ କାରଣ ଏହା ଅନ୍ୟ ଏକ ସ୍ପ୍ରିଟ୍ ରେ ଭେରିଏବଲ୍ ସହିତ ବିବାଦ କରିବ: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "ରୂପାନ୍ତର କରିପାରିବ ନାହିଁ କାରଣ ଏହା ଅନ୍ୟ ଏକ ସ୍ପ୍ରିଟ୍ ଦ୍ୱାରା ବ୍ୟବହୃତ: {sprite}",
+  "swap-local-global/edit-variable-option": "ଭେରିଏବଲ୍ ର ନାମ ପରିବର୍ତ୍ତନ କିମ୍ବା ଏଡିଟ୍ କରନ୍ତୁ |",
+  "swap-local-global/edit-list-option": "ତାଲିକାର ନାମ ପରିବର୍ତ୍ତନ କିମ୍ବା ସଂପାଦନ କରନ୍ତୁ |",
+  "swap-local-global/edit-variable-header": "ଭେରିଏବଲ୍ ଏଡିଟ୍ କରନ୍ତୁ |",
+  "swap-local-global/edit-list-header": "ତାଲିକା ସଂପାଦନ କରନ୍ତୁ |",
+  "swap-local-global/edit": "ଗୁଣଧର୍ମ ସଂପାଦନ କରନ୍ତୁ:"
+}

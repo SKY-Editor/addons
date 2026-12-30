@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Import û Rename",
+  "asset-conflict-dialog/replace": "Import û Replace",
+  "asset-conflict-dialog/skip": "Skip û ne Import",
+  "asset-conflict-dialog/applyToAll": "Ji bo hemû pevçûnan vê yekê bikin",
+  "asset-conflict-dialog/dialogText": "Taybetmendiyek bi navê {fileName} jixwe heye.",
+  "asset-conflict-dialog/title": "Navnîşan bikin, Biguherînin an Bihêlin Assets"
+}

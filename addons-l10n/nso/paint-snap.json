@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Toggle Snapping",
+  "paint-snap/settings": "Dipeakanyo tša Snap",
+  "paint-snap/snapTo": "Snap go:",
+  "paint-snap/pageEdges": "Metshetshe ya letlakala",
+  "paint-snap/pageCenter": "Setsi sa leqephe",
+  "paint-snap/pageAxes": "Letlakala x le y dilepe",
+  "paint-snap/pageCorners": "Dikhutlo tša letlakala",
+  "paint-snap/objectEdges": "Metshetshe ya dintho",
+  "paint-snap/objectCenters": "Disenthara tša dilo",
+  "paint-snap/objectMidlines": "Methaladi ya magareng ya dilo",
+  "paint-snap/objectCorners": "Dikhutlo tša dilo",
+  "paint-snap/snapFrom": "Snap go tšwa go:",
+  "paint-snap/boxCenter": "Setsi sa kgetho",
+  "paint-snap/boxCorners": "Dikhutlo tša kgetho",
+  "paint-snap/boxEdgeMids": "Kgetho bohale midpoints",
+  "paint-snap/threshold": "Snapping sekgala",
+  "paint-snap/on": "On",
+  "paint-snap/off": "Tima"
+}

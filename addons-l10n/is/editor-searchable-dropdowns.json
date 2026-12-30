@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Búðu til breytu \"{name}\" fyrir alla sprites",
+  "editor-searchable-dropdowns/createLocalVariable": "Búðu til breytu \"{name}\" fyrir þennan sprite eingöngu",
+  "editor-searchable-dropdowns/createGlobalList": "Búðu til lista \"{name}\" fyrir alla sprites",
+  "editor-searchable-dropdowns/createLocalList": "Búðu til lista „{name}“ fyrir þennan sprite eingöngu",
+  "editor-searchable-dropdowns/createBroadcast": "Búa til skilaboð \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Engar niðurstöður"
+}

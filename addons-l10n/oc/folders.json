@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Dobèrt",
+  "folders/closed-folder": "Dosièr",
+  "folders/create-folder": "crear un dorsièr",
+  "folders/add-to-folder": "apondre al dorsièr : {folder}",
+  "folders/rename-folder": "renomenar lo dorsièr",
+  "folders/remove-folder": "suprimir lo dorsièr",
+  "folders/remove-from-folder": "suprimir del dorsièr",
+  "folders/rename-folder-prompt-title": "Renomenar lo dorsièr",
+  "folders/rename-folder-prompt": "Renomenar lo dorsièr a :",
+  "folders/name-prompt-title": "Crear un dorsièr",
+  "folders/name-prompt": "Nom del dorsièr :",
+  "folders/name-not-allowed": "Nom de dorsièr invalid",
+  "folders/confirm-backpack-folder": "Enregistrar lo dorsièr entièr dins lo dorsièr?",
+  "folders/delete-folder-contents": "suprimir tot dins lo dorsièr",
+  "folders/delete-folder-contents-prompt-title": "Suprimir tot dins lo dorsièr",
+  "folders/delete-sprites-folder-contents-prompt": "Sètz segur que volètz suprimir totes los sprites dins lo dorsièr ?\n\nLos sprites suprimits pòdon èsser restaurats en anant a Modificar → Restaurar los sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Sètz segur que volètz suprimir totes los costumes dins lo dorsièr ?\n\nLos costumes suprimits pòdon èsser restablits en anant a Modificar → Restaurar los costumes.",
+  "folders/delete-sounds-folder-contents-prompt": "Sètz segur que volètz suprimir totes los sons dins lo dorsièr ?\n\nLos sons suprimits pòdon èsser restablits en anant a Modificar → Restaurar los sons."
+}

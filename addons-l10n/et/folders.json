@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Avatud",
+  "folders/closed-folder": "Kaust",
+  "folders/create-folder": "luua kaust",
+  "folders/add-to-folder": "lisa kausta: {folder}",
+  "folders/rename-folder": "kaust ümber nimetada",
+  "folders/remove-folder": "eemalda kaust",
+  "folders/remove-from-folder": "eemalda kaustast",
+  "folders/rename-folder-prompt-title": "Nimeta kaust ümber",
+  "folders/rename-folder-prompt": "Nimetage kaust ümber:",
+  "folders/name-prompt-title": "Loo kaust",
+  "folders/name-prompt": "Kausta nimi:",
+  "folders/name-not-allowed": "Vale kausta nimi",
+  "folders/confirm-backpack-folder": "Kas salvestada kogu kaust seljakotti?",
+  "folders/delete-folder-contents": "kustuta kõik kaustast",
+  "folders/delete-folder-contents-prompt-title": "Kustuta kõik kaustas",
+  "folders/delete-sprites-folder-contents-prompt": "Kas olete kindel, et soovite kõik kaustas olevad spraidid kustutada?\n\nKustutatud spraite saab taastada, valides Redigeerimine → Taasta spraidid.",
+  "folders/delete-costumes-folder-contents-prompt": "Kas olete kindel, et soovite kõik kaustas olevad kostüümid kustutada?\n\nKustutatud kostüümid saab taastada, valides Redigeerimine → Taasta kostüümid.",
+  "folders/delete-sounds-folder-contents-prompt": "Kas olete kindel, et soovite kõik kaustas olevad helid kustutada?\n\nKustutatud helid saab taastada, valides Redigeerimine → Taasta helid."
+}

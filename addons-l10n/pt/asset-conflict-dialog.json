@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importar e renomear",
+  "asset-conflict-dialog/replace": "Importar e substituir",
+  "asset-conflict-dialog/skip": "Ignorar e não importar",
+  "asset-conflict-dialog/applyToAll": "Faça isso para todos os conflitos",
+  "asset-conflict-dialog/dialogText": "Um ativo chamado {fileName} já existe.",
+  "asset-conflict-dialog/title": "Renomear, substituir ou ignorar ativos"
+}

@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Snapping nisqapi tikray",
+  "paint-snap/settings": "Snap Ajustes nisqa",
+  "paint-snap/snapTo": "Snap kayman:",
+  "paint-snap/pageEdges": "P’anqap kantunkuna",
+  "paint-snap/pageCenter": "P’anqap chawpinpi",
+  "paint-snap/pageAxes": "Página x y y ejes nisqakuna",
+  "paint-snap/pageCorners": "P’anqap k’uchunkuna",
+  "paint-snap/objectEdges": "Imakunapa kantunkuna",
+  "paint-snap/objectCenters": "Imakunapa chawpinkuna",
+  "paint-snap/objectMidlines": "Imakunapas chawpi chirukuna",
+  "paint-snap/objectCorners": "Imakunapas k’uchukuna",
+  "paint-snap/snapFrom": "Snap kaymanta:",
+  "paint-snap/boxCenter": "Akllaypa chawpin",
+  "paint-snap/boxCorners": "Akllanapaq k’uchukuna",
+  "paint-snap/boxEdgeMids": "Akllana kantu chawpikuna",
+  "paint-snap/threshold": "Snapping karunchakuynin",
+  "paint-snap/on": "On",
+  "paint-snap/off": "Off"
+}

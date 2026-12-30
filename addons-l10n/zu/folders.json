@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Ivuliwe",
+  "folders/closed-folder": "Ifolda",
+  "folders/create-folder": "dala ifolda",
+  "folders/add-to-folder": "engeza kufolda: {folder}",
+  "folders/rename-folder": "qamba kabusha ifolda",
+  "folders/remove-folder": "khipha ifolda",
+  "folders/remove-from-folder": "khipha kufolda",
+  "folders/rename-folder-prompt-title": "Qamba Kabusha Ifolda",
+  "folders/rename-folder-prompt": "Qamba kabusha ifolda ku:",
+  "folders/name-prompt-title": "Dala Ifolda",
+  "folders/name-prompt": "Igama lefolda:",
+  "folders/name-not-allowed": "Igama lefolda elingavumelekile",
+  "folders/confirm-backpack-folder": "Londoloza yonke ifolda ku-backpack?",
+  "folders/delete-folder-contents": "susa konke kufolda",
+  "folders/delete-folder-contents-prompt-title": "Susa Konke Kufolda",
+  "folders/delete-sprites-folder-contents-prompt": "Uqinisekile ukuthi ufuna ukususa wonke ama-sprites kufolda?\n\nAma-sprites asusiwe angabuyiswa ngokuya kokuthi Hlela → Buyisela Ama-Sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Uqinisekile ukuthi ufuna ukususa zonke izingubo kufolda?\n\nIzingubo ezisusiwe zingabuyiswa ngokuya kokuthi Hlela → Buyisela Izingubo.",
+  "folders/delete-sounds-folder-contents-prompt": "Uqinisekile ukuthi ufuna ukususa yonke imisindo kufolda?\n\nImisindo esusiwe ingabuyiswa ngokuya kokuthi Hlela → Buyisela Imisindo."
+}

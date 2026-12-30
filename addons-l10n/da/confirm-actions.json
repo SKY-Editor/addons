@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ja",
+  "confirm-actions/no": "Nej",
+  "confirm-actions/share": "Er du klar til at dele dit projekt?",
+  "confirm-actions/unshare": "Er du sikker på, at du vil annullere deling?",
+  "confirm-actions/follow": "Er du sikker på, at du vil følge denne bruger?",
+  "confirm-actions/unfollow": "Er du sikker på, at du ikke vil følge denne bruger?",
+  "confirm-actions/accept-invite": "Accepter invitation",
+  "confirm-actions/joinstudio": "Er du sikker på, at du vil deltage i dette studie?",
+  "confirm-actions/closetopic-title": "Luk emne",
+  "confirm-actions/closetopic": "Er du sikker på, at du vil lukke dette emne?",
+  "confirm-actions/cancelcomment-title": "Kassér kommentar",
+  "confirm-actions/cancelcomment": "Er du sikker på, at du vil kassere din kommentar?",
+  "confirm-actions/removeproject-title": "Slet projekt",
+  "confirm-actions/removeproject": "Er du sikker på, at du vil slette dette projekt?"
+}

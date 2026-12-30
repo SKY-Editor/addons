@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "ئەو گۆڕاوە بوونی نییە...",
+  "editor-devtools/replace": "ئامرازەکانی گەشەپێدەر: هەموو {name} لەم سپرایتەدا بگۆڕە بۆ گۆڕاوەکە بە ناوی:",
+  "editor-devtools/paste": "هەویر بکە",
+  "editor-devtools/copy-all": "هەمووی کۆپی بکە",
+  "editor-devtools/copy-block": "کۆپی بلۆک",
+  "editor-devtools/cut-block": "بڕینی بلۆک",
+  "editor-devtools/make-space": "فەزا دروست بکە",
+  "editor-devtools/swap": "{var} لە سپرایتدا بگۆڕە",
+  "editor-devtools/lists": "لیستەکان",
+  "editor-devtools/variables": "گۆڕاوەکان"
+}

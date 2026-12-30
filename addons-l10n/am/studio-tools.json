@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "ተቆጣጣሪዎችን ያስተዋውቁ",
+  "studio-tools/remove-new": "ተቆጣጣሪዎችን ያስወግዱ",
+  "studio-tools/leave": "ተወው",
+  "studio-tools/leave-new": "ከስቱዲዮ ይውጡ",
+  "studio-tools/promote-btn": "ያስተዋውቁ",
+  "studio-tools/remove-btn": "አስወግድ",
+  "studio-tools/leave-confirm": "እርግጠኛ ነህ ከዚህ ስቱዲዮ መውጣት ትፈልጋለህ?",
+  "studio-tools/added-by": "በ Scratch Addons አሳሽ ቅጥያ የታከለ አዝራር",
+  "studio-tools/invalid-username": "የተጠቃሚ ስም ልክ ያልሆነ ነው።",
+  "studio-tools/not-curator": "ተጠቃሚው ተቆጣጣሪ አይደለም.",
+  "studio-tools/401": "እም፡ እንደዚያ እንዲያደርጉ ያልተፈቀዱ ይመስላሉ። መግባትህን አረጋግጥ።",
+  "studio-tools/server-down": "Scratch አገልጋይ የወረደ ይመስላል።",
+  "studio-tools/unknown-error": "የሆነ ችግር ተፈጥሯል፣ እንደገና ይሞክሩ።",
+  "studio-tools/promoted": "{username} ለአስተዳዳሪው ከፍ ብሏል።",
+  "studio-tools/removed": "{username} ከስቱዲዮ ተወግዷል።",
+  "studio-tools/max-managers-reached": "ይህ ስቱዲዮ የ {max} አስተዳዳሪዎች ገደብ ላይ ደርሷል።",
+  "studio-tools/too-many-managers": "ከማስተዋወቅዎ በፊት አንዳንድ አስተዳዳሪዎችን ማስወገድ አለብዎት።"
+}

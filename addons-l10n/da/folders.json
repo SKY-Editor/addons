@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Åbnet",
+  "folders/closed-folder": "Mappe",
+  "folders/create-folder": "oprette mappe",
+  "folders/add-to-folder": "føj til mappe: {folder}",
+  "folders/rename-folder": "omdøbe mappe",
+  "folders/remove-folder": "fjerne mappe",
+  "folders/remove-from-folder": "fjerne fra mappe",
+  "folders/rename-folder-prompt-title": "Omdøb mappe",
+  "folders/rename-folder-prompt": "Omdøb mappe til:",
+  "folders/name-prompt-title": "Opret mappe",
+  "folders/name-prompt": "Navn på mappe:",
+  "folders/name-not-allowed": "Ugyldigt mappenavn",
+  "folders/confirm-backpack-folder": "Gem hele mappen i rygsækken?",
+  "folders/delete-folder-contents": "slet alt i mappen",
+  "folders/delete-folder-contents-prompt-title": "Slet alle i mappen",
+  "folders/delete-sprites-folder-contents-prompt": "Er du sikker på, at du vil slette alle sprites i mappen?\n\nDe slettede sprites kan gendannes ved at gå til Rediger → Gendan sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Er du sikker på, at du vil slette alle kostumer i mappen?\n\nDe slettede kostumer kan gendannes ved at gå til Rediger → Gendan kostumer.",
+  "folders/delete-sounds-folder-contents-prompt": "Er du sikker på, at du vil slette alle lyde i mappen?\n\nDe slettede lyde kan gendannes ved at gå til Rediger → Gendan lyde."
+}

@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Shigo da sake suna",
+  "asset-conflict-dialog/replace": "Shigo da Sauya",
+  "asset-conflict-dialog/skip": "Tsallake kuma Kar a Shigo",
+  "asset-conflict-dialog/applyToAll": "Yi wannan don duk rikice-rikice",
+  "asset-conflict-dialog/dialogText": "An riga an sami kadara mai suna {fileName}.",
+  "asset-conflict-dialog/title": "Sake suna, Sauya ko Tsallake Kadari"
+}

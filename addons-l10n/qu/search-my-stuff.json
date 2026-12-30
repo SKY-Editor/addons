@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Proyectokuna maskay",
+  "search-my-stuff/studio-placeholder": "Estudios nisqapi maskay",
+  "search-my-stuff/trash-placeholder": "Basura maskay",
+  "search-my-stuff/search-by": "Maskay kaywan",
+  "search-my-stuff/progress-header": "Maskaspa...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 item searched so far.} other {# items searched so far.}} .",
+  "search-my-stuff/load-more-header": "Chayllatam kunankama tarirqanchik.",
+  "search-my-stuff/load-more-tip": "Sichus mana tarirqankichu maskasqaykita, kallpachakuy aswanta kargayta utaq tikrayta Maskanawan urayk'achiqta hukhina huñusqa llamk'aykunata maskanaykipaq.\nSichus achka mana munasqa ruwaykunata tarinki, maskayniyki aswan sut'i ruwayta kallpachakuy.",
+  "search-my-stuff/end-header": "Chayllatam maskasqaykipaq tarirqayku.",
+  "search-my-stuff/end-tip": "Sichus mana tarirqankichu imatachus maskhasqaykita, qhaway pantasqa qillqanakunata utaq maskasqaykipa simikunata tikray.",
+  "search-my-stuff/no-results-header": "Maskasqaykipaqqa manam ima tupachiytapas tarirqaykuchu.",
+  "search-my-stuff/no-results-tip": "Qillqana pantasqakunata qhaway utaq maskana simikunata tikrayta kallpachakuy."
+}

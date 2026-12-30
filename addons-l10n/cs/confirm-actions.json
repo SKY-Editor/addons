@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ano",
+  "confirm-actions/no": "Ne",
+  "confirm-actions/share": "Jste připraveni sdílet svůj projekt?",
+  "confirm-actions/unshare": "Opravdu chcete zrušit sdílení?",
+  "confirm-actions/follow": "Opravdu chcete tohoto uživatele sledovat?",
+  "confirm-actions/unfollow": "Opravdu chcete přestat sledovat tohoto uživatele?",
+  "confirm-actions/accept-invite": "Přijměte pozvání",
+  "confirm-actions/joinstudio": "Opravdu se chcete připojit k tomuto studiu?",
+  "confirm-actions/closetopic-title": "Zavřít téma",
+  "confirm-actions/closetopic": "Opravdu chcete toto téma uzavřít?",
+  "confirm-actions/cancelcomment-title": "Zahodit komentář",
+  "confirm-actions/cancelcomment": "Opravdu chcete svůj komentář zahodit?",
+  "confirm-actions/removeproject-title": "Smazat projekt",
+  "confirm-actions/removeproject": "Opravdu chcete tento projekt smazat?"
+}

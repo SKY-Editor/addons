@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Увези и преименуј",
+  "asset-conflict-dialog/replace": "Увези и замени",
+  "asset-conflict-dialog/skip": "Прескочи и не увози",
+  "asset-conflict-dialog/applyToAll": "Урадите ово за све сукобе",
+  "asset-conflict-dialog/dialogText": "Имовина под називом {fileName} већ постоји.",
+  "asset-conflict-dialog/title": "Преименујте, замените или прескочите средства"
+}

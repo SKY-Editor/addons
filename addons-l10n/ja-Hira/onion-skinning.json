@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "オニオンスキニングの切り替え",
+  "onion-skinning/settings": "オニオンスキニング設定",
+  "onion-skinning/previous": "以前の衣装",
+  "onion-skinning/next": "次の衣装",
+  "onion-skinning/opacity": "不透明度 (%)",
+  "onion-skinning/opacityStep": "不透明度ステップ (%)",
+  "onion-skinning/mode": "モード",
+  "onion-skinning/merge": "マージ",
+  "onion-skinning/tint": "色合い",
+  "onion-skinning/layering": "レイヤリング",
+  "onion-skinning/front": "フロント",
+  "onion-skinning/behind": "後ろ"
+}

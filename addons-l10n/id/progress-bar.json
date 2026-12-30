@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "Memuat aset ({loaded}/{loading})...",
+  "progress-bar/loading-project": "Memuat data proyek..."
+}

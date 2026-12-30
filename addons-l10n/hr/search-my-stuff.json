@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Pretražite projekte",
+  "search-my-stuff/studio-placeholder": "Pretražite studije",
+  "search-my-stuff/trash-placeholder": "Pretraži smeće",
+  "search-my-stuff/search-by": "Traži po",
+  "search-my-stuff/progress-header": "Pretraživanje...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 stavka pretražena do sada.} other {# stavke su dosad pretražene.}}",
+  "search-my-stuff/load-more-header": "To je sve što smo do sada pronašli.",
+  "search-my-stuff/load-more-tip": "Ako niste pronašli ono što ste tražili, pokušajte učitati više ili promijeniti padajući izbornik Traži po kako biste pretraživali različite skupove projekata.\nAko dobivate mnogo neželjenih rezultata, pokušajte svoju pretragu učiniti preciznijom.",
+  "search-my-stuff/end-header": "To je sve što smo pronašli za vašu pretragu.",
+  "search-my-stuff/end-tip": "Ako niste pronašli ono što ste tražili, provjerite pravopisne pogreške ili promijenite tekst pretraživanja.",
+  "search-my-stuff/no-results-header": "Nismo uspjeli pronaći ništa za vašu pretragu.",
+  "search-my-stuff/no-results-tip": "Provjerite pravopisne pogreške ili pokušajte promijeniti pojmove za pretraživanje."
+}

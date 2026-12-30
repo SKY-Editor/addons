@@ -1,0 +1,4 @@
+{
+  "project-info/sprite": "{num, plural, one {1 سبرايت} other {#العفاريت}}",
+  "project-info/script": "{num, plural, one {1 نص} other {# البرامج النصية}}"
+}

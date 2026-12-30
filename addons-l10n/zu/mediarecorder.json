@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Qopha",
+  "mediarecorder/stop": "Misa Ukuqopha",
+  "mediarecorder/option-title": "Rekhoda Izinketho",
+  "mediarecorder/record-duration": "Qeda ukurekhoda ngemva:",
+  "mediarecorder/start-delay": "Qala ukurekhoda ngemva:",
+  "mediarecorder/seconds": "imizuzwana",
+  "mediarecorder/starting-in": "Iqala ngo-{secs}...",
+  "mediarecorder/record-audio": "Rekhoda umsindo wephrojekthi",
+  "mediarecorder/record-mic": "Rekhoda umsindo wemakrofoni",
+  "mediarecorder/record-audio-description": "Lokhu akubandakanyi Umbhalo-kuya-Enkulumweni.",
+  "mediarecorder/record-after-flag": "Linda kuze kuchofozwe ifulegi eliluhlaza",
+  "mediarecorder/record-until-stop": "Qeda ukurekhoda uma iphrojekthi imiswa",
+  "mediarecorder/record-description": "Rekhoda ividiyo yesiteji bese uyigcina kukhompyutha yakho njengefayela {extension} ngemva kokuqedwa kokurekhoda.",
+  "mediarecorder/record-note": "Qaphela: Iziqapheli eziguquguqukayo, zohlu, nezintatheli, kanye nemiyalo yokubuza ngeke kubonakale ekurekhodeni.",
+  "mediarecorder/start": "Qala",
+  "mediarecorder/cancel": "Khansela",
+  "mediarecorder/added-by": "Kwengezwe i-Scratch Isandiso sesiphequluli se-Addons",
+  "mediarecorder/click-flag": "Ilindile...",
+  "mediarecorder/click-flag-description": "Chofoza ifulegi eliluhlaza ukuze uqale ukurekhoda. Chofoza lapha ukuze umise ukuqopha.",
+  "mediarecorder/record-until-stop-disabled": "Udinga ukunika amandla okuthi \"{afterFlagOption}\" ukuze usebenzise le nketho."
+}

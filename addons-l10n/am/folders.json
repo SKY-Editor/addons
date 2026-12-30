@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "ተከፍቷል።",
+  "folders/closed-folder": "አቃፊ",
+  "folders/create-folder": "አቃፊ መፍጠር",
+  "folders/add-to-folder": "ወደ አቃፊ አክል: {folder}",
+  "folders/rename-folder": "አቃፊን እንደገና ሰይም",
+  "folders/remove-folder": "አቃፊ አስወግድ",
+  "folders/remove-from-folder": "ከአቃፊ ያስወግዱ",
+  "folders/rename-folder-prompt-title": "አቃፊ እንደገና ይሰይሙ",
+  "folders/rename-folder-prompt": "አቃፊውን እንደገና ይሰይሙ፦",
+  "folders/name-prompt-title": "አቃፊ ፍጠር",
+  "folders/name-prompt": "የአቃፊ ስም፡",
+  "folders/name-not-allowed": "የተሳሳተ የአቃፊ ስም",
+  "folders/confirm-backpack-folder": "ሙሉ አቃፊ ወደ ቦርሳ ይቀመጥ?",
+  "folders/delete-folder-contents": "ሁሉንም በአቃፊ ውስጥ ሰርዝ",
+  "folders/delete-folder-contents-prompt-title": "ሁሉንም በአቃፊ ውስጥ ሰርዝ",
+  "folders/delete-sprites-folder-contents-prompt": "እርግጠኛ ነህ በፎልደር ውስጥ ያሉትን ሁሉንም sprites ማጥፋት ትፈልጋለህ?\n\nየተሰረዙት sprites ወደ Edit → Restore Sprites በመሄድ ወደነበሩበት ሊመለሱ ይችላሉ።",
+  "folders/delete-costumes-folder-contents-prompt": "እርግጠኛ ኖት በፎልደሩ ውስጥ ያሉትን ሁሉንም አልባሳት ማጥፋት ይፈልጋሉ?\n\nየተሰረዙት አልባሳት ወደነበሩበት መመለስ የሚቻለው ወደ አርትዕ → ወደነበረበት መመለስ ነው።",
+  "folders/delete-sounds-folder-contents-prompt": "እርግጠኛ ነህ በአቃፊው ውስጥ ያሉትን ሁሉንም ድምጾች መሰረዝ ትፈልጋለህ?\n\nየተሰረዙት ድምጾች ወደ አርትዕ → ድምጾችን ወደነበረበት መልስ በመሄድ ወደነበሩበት ሊመለሱ ይችላሉ።"
+}

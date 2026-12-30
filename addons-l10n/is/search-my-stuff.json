@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Leita að verkefnum",
+  "search-my-stuff/studio-placeholder": "Leitaðu að vinnustofum",
+  "search-my-stuff/trash-placeholder": "Leita í rusli",
+  "search-my-stuff/search-by": "Leitaðu eftir",
+  "search-my-stuff/progress-header": "Leitar...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 atriði leitað hingað til.} other {# atriði leitað hingað til.}}",
+  "search-my-stuff/load-more-header": "Það er allt sem við höfum fundið hingað til.",
+  "search-my-stuff/load-more-tip": "Ef þú fannst ekki það sem þú varst að leita að skaltu prófa að hlaða meira eða breyta fellivalmyndinni Leita eftir til að leita í mismunandi verkefnum.\nEf þú færð margar óæskilegar niðurstöður skaltu reyna að gera leitina nákvæmari.",
+  "search-my-stuff/end-header": "Það er allt sem við fundum fyrir leitina þína.",
+  "search-my-stuff/end-tip": "Ef þú fannst ekki það sem þú varst að leita að skaltu athuga hvort innsláttarvillur eru eða breyta orðalagi leitarinnar.",
+  "search-my-stuff/no-results-header": "Við fundum engar samsvörun fyrir leitina þína.",
+  "search-my-stuff/no-results-tip": "Leitaðu að innsláttarvillum eða reyndu að breyta leitarorðum þínum."
+}

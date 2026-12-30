@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Pārslēgt Snapping",
+  "paint-snap/settings": "Snap iestatījumi",
+  "paint-snap/snapTo": "Piestipriniet pie:",
+  "paint-snap/pageEdges": "Lapas malas",
+  "paint-snap/pageCenter": "Lapas centrs",
+  "paint-snap/pageAxes": "Lapas x un y asis",
+  "paint-snap/pageCorners": "Lapas stūri",
+  "paint-snap/objectEdges": "Objektu malas",
+  "paint-snap/objectCenters": "Objektu centri",
+  "paint-snap/objectMidlines": "Objektu viduslīnijas",
+  "paint-snap/objectCorners": "Objektu stūri",
+  "paint-snap/snapFrom": "Uzņemt no:",
+  "paint-snap/boxCenter": "Atlases centrs",
+  "paint-snap/boxCorners": "Atlases stūri",
+  "paint-snap/boxEdgeMids": "Atlases malu viduspunkti",
+  "paint-snap/threshold": "Sprauslas attālums",
+  "paint-snap/on": "Ieslēgts",
+  "paint-snap/off": "Izslēgts"
+}

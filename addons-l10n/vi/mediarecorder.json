@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Ghi lại",
+  "mediarecorder/stop": "Dừng ghi",
+  "mediarecorder/option-title": "Tùy chọn ghi",
+  "mediarecorder/record-duration": "Kết thúc ghi sau:",
+  "mediarecorder/start-delay": "Bắt đầu ghi sau:",
+  "mediarecorder/seconds": "giây",
+  "mediarecorder/starting-in": "Bắt đầu từ {secs}...",
+  "mediarecorder/record-audio": "Ghi lại âm thanh dự án",
+  "mediarecorder/record-mic": "Ghi lại âm thanh micrô",
+  "mediarecorder/record-audio-description": "Điều này không bao gồm chuyển văn bản thành giọng nói.",
+  "mediarecorder/record-after-flag": "Đợi cho đến khi nhấp vào cờ xanh",
+  "mediarecorder/record-until-stop": "Kết thúc ghi khi dự án dừng",
+  "mediarecorder/record-description": "Quay video sân khấu và lưu vào máy tính của bạn dưới dạng tệp {extension} sau khi ghi xong.",
+  "mediarecorder/record-note": "Lưu ý: Màn hình biến, danh sách và trình báo cáo cũng như lời nhắc hỏi sẽ không hiển thị trong bản ghi.",
+  "mediarecorder/start": "Bắt đầu",
+  "mediarecorder/cancel": "Hủy bỏ",
+  "mediarecorder/added-by": "Được thêm bởi Scratch Tiện ích mở rộng trình duyệt Addons",
+  "mediarecorder/click-flag": "Đang chờ...",
+  "mediarecorder/click-flag-description": "Nhấp vào lá cờ màu xanh lá cây để bắt đầu ghi âm. Bấm vào đây để hủy bỏ việc ghi âm.",
+  "mediarecorder/record-until-stop-disabled": "Bạn cần kích hoạt \"{afterFlagOption}\" để sử dụng tùy chọn này."
+}

@@ -1,0 +1,9 @@
+{
+  "blocks2image/saveAll": "Hammasini rasm sifatida saqlash",
+  "blocks2image/save": "Rasm sifatida saqlash",
+  "blocks2image/modalTitle": "Rasm sifatida saqlash",
+  "blocks2image/clipboard": "Nusxalash",
+  "blocks2image/svg": "SVG sifatida yuklab oling",
+  "blocks2image/png": "PNG sifatida yuklab oling",
+  "blocks2image/loading": "Ko‘rish yuklanmoqda..."
+}

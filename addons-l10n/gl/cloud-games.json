@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Complementos - Xogos na nube",
+  "cloud-games/no-users": "Non hai usuarios xogando actualmente",
+  "cloud-games/loading": "Cargando...",
+  "cloud-games/general-error": "Non se puideron cargar os proxectos.",
+  "cloud-games/server-error": "Parece que o servidor Scratch está a ter un problema.",
+  "cloud-games/no-projects": "Non hai proxectos para mostrar.",
+  "cloud-games/change-display": "Podes seleccionar cales son os proxectos ou estudos que queres mostrar aquí no {settings}.",
+  "cloud-games/change-display-open": "Tamén podes facer clic en \"{buttonName}\" a continuación para engadir desde a pestana actual.",
+  "cloud-games/change-display-2": "Tamén pode abrir un proxecto ou estudo e facer clic no botón \"Engadir este proxecto\" ou \"Engadir este estudo\" nesta ventá emerxente.",
+  "cloud-games/addon-settings": "configuración de complementos",
+  "cloud-games/add-project": "Engade este proxecto",
+  "cloud-games/add-project-desc": "Fai clic para engadir o proxecto da pestana actual á lista.",
+  "cloud-games/add-studio": "Engade este estudo",
+  "cloud-games/add-studio-desc": "Fai clic para engadir o estudo da pestana actual á lista.",
+  "cloud-games/added": "Engadido!",
+  "cloud-games/fetch-error": "Non se puideron cargar os datos da nube para este proxecto:"
+}

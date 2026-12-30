@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - Gemau cwmwl",
+  "cloud-games/no-users": "Dim defnyddwyr yn chwarae ar hyn o bryd",
+  "cloud-games/loading": "Wrthi'n llwytho...",
+  "cloud-games/general-error": "Methu llwytho prosiectau.",
+  "cloud-games/server-error": "Mae'n ymddangos bod y gweinydd Scratch yn cael problem.",
+  "cloud-games/no-projects": "Nid oes unrhyw brosiectau i'w harddangos.",
+  "cloud-games/change-display": "Gallwch ddewis pa brosiectau neu stiwdios i'w dangos yma yn y {settings}.",
+  "cloud-games/change-display-open": "Gallwch hefyd glicio \"{buttonName}\" isod i ychwanegu o'r tab cyfredol.",
+  "cloud-games/change-display-2": "Gallwch hefyd agor prosiect neu stiwdio a chlicio ar y botwm \"Ychwanegu'r prosiect hwn\" neu \"Ychwanegu'r stiwdio hon\" yn y naidlen hon.",
+  "cloud-games/addon-settings": "gosodiadau addon",
+  "cloud-games/add-project": "Ychwanegwch y prosiect hwn",
+  "cloud-games/add-project-desc": "Cliciwch i ychwanegu'r prosiect o'r tab cyfredol i'r rhestr.",
+  "cloud-games/add-studio": "Ychwanegwch y stiwdio hon",
+  "cloud-games/add-studio-desc": "Cliciwch i ychwanegu'r stiwdio o'r tab cyfredol i'r rhestr.",
+  "cloud-games/added": "Ychwanegwyd!",
+  "cloud-games/fetch-error": "Methu llwytho data cwmwl ar gyfer y prosiect hwn:"
+}

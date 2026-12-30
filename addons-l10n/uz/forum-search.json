@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Yuklanmoqda...",
+  "forum-search/error": "ScratchJBdan yuklashda xatolik yuz berdi!",
+  "forum-search/none": "Sizning qidiruvingiz hech qanday natija bermadi",
+  "forum-search/username": "Foydalanuvchi nomi:",
+  "forum-search/posts-here": "Bu yerda foydalanuvchi xabarlari",
+  "forum-search/posts-sitewide": "Sayt bo'ylab foydalanuvchi xabarlari",
+  "forum-search/last-edited-by": "Oxirgi tahrirda {username} ({datetime})",
+  "forum-search/placeholder": "Xabarlarni qidirish",
+  "forum-search/relevance": "dolzarbligi",
+  "forum-search/newest": "eng yangi",
+  "forum-search/oldest": "eng qadimgi",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

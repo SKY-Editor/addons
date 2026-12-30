@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Ƙirƙirar m \"{name}\" don duk sprites",
+  "editor-searchable-dropdowns/createLocalVariable": "Ƙirƙirar m \"{name}\" don wannan sprite kawai",
+  "editor-searchable-dropdowns/createGlobalList": "Ƙirƙiri jeri \"{name}\" don duk sprites",
+  "editor-searchable-dropdowns/createLocalList": "Ƙirƙiri jeri \"{name}\" don wannan sprite kawai",
+  "editor-searchable-dropdowns/createBroadcast": "Ƙirƙiri sako \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Babu sakamako"
+}

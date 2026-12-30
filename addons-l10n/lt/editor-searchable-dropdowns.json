@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Sukurkite kintamąjį „{name}“ visiems sprite",
+  "editor-searchable-dropdowns/createLocalVariable": "Sukurkite kintamąjį „{name}“ tik šiam sprite",
+  "editor-searchable-dropdowns/createGlobalList": "Sukurti sąrašą „{name}“ visiems „spraite“.",
+  "editor-searchable-dropdowns/createLocalList": "Sukurti sąrašą „{name}“ tik šiam spritui",
+  "editor-searchable-dropdowns/createBroadcast": "Sukurti pranešimą „{name}“",
+  "editor-searchable-dropdowns/noResults": "Jokių rezultatų"
+}

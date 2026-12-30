@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Rekam",
+  "mediarecorder/stop": "Berhenti Merekam",
+  "mediarecorder/option-title": "Opsi Rekam",
+  "mediarecorder/record-duration": "Akhiri rekaman setelah:",
+  "mediarecorder/start-delay": "Mulai merekam setelah:",
+  "mediarecorder/seconds": "detik",
+  "mediarecorder/starting-in": "Mulai pada {secs}...",
+  "mediarecorder/record-audio": "Rekam audio proyek",
+  "mediarecorder/record-mic": "Rekam audio mikrofon",
+  "mediarecorder/record-audio-description": "Ini tidak termasuk Text-to-Speech.",
+  "mediarecorder/record-after-flag": "Tunggu sampai bendera hijau diklik",
+  "mediarecorder/record-until-stop": "Akhiri perekaman ketika proyek dihentikan",
+  "mediarecorder/record-description": "Rekam video panggung dan simpan ke komputer Anda sebagai file {extension} setelah perekaman selesai.",
+  "mediarecorder/record-note": "Catatan: Monitor variabel, daftar, dan reporter, serta perintah tanya tidak akan terlihat dalam rekaman.",
+  "mediarecorder/start": "Mulai",
+  "mediarecorder/cancel": "Batalkan",
+  "mediarecorder/added-by": "Ditambahkan oleh Scratch ekstensi browser Addons",
+  "mediarecorder/click-flag": "Menunggu...",
+  "mediarecorder/click-flag-description": "Klik bendera hijau untuk mulai merekam. Klik di sini untuk membatalkan perekaman.",
+  "mediarecorder/record-until-stop-disabled": "Anda harus mengaktifkan \"{afterFlagOption}\" untuk menggunakan opsi ini."
+}

@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Төсөл хайх",
+  "search-my-stuff/studio-placeholder": "Студи хайх",
+  "search-my-stuff/trash-placeholder": "Хогийн сав хайх",
+  "search-my-stuff/search-by": "Хайх",
+  "search-my-stuff/progress-header": "Хайж байна...",
+  "search-my-stuff/progress-tip": "{number, plural, one {Одоогоор 1 зүйл хайсан.} other {Одоогоор # зүйлийг хайсан.}}",
+  "search-my-stuff/load-more-header": "Энэ бол бидний олж мэдсэн бүх зүйл юм.",
+  "search-my-stuff/load-more-tip": "Хэрэв та хайж байсан зүйлээ олсонгүй бол өөр өөр төслүүдийг хайхын тулд илүү их ачаалж эсвэл Хайлтын цэсийг өөрчилнө үү.\nХэрэв та олон хүсээгүй илэрц авч байгаа бол хайлтаа илүү тодорхой болгож үзээрэй.",
+  "search-my-stuff/end-header": "Энэ бол таны хайлтаар бидний олсон бүх зүйл.",
+  "search-my-stuff/end-tip": "Хэрэв та хайж байсан зүйлээ олсонгүй бол үсгийн алдааг шалгана уу эсвэл хайлтын үгээ өөрчилнө үү.",
+  "search-my-stuff/no-results-header": "Бид таны хайлтанд тохирох зүйл олдсонгүй.",
+  "search-my-stuff/no-results-tip": "Үг үсгийн алдаа байгаа эсэхийг шалгах эсвэл хайлтын үгээ өөрчлөхийг оролдоно уу."
+}

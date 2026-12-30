@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Juya zuwa \"Don wannan sprite kawai\"",
+  "swap-local-global/to-global": "Juya zuwa \"Don duk sprites\"",
+  "swap-local-global/cant-convert-to-local": "Ba za a iya jujjuya ba saboda yawancin sprites suna amfani da shi: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Ba za a iya canza masu canjin girgije zuwa wannan sprite kawai ba.",
+  "swap-local-global/cant-convert-stage": "Matakin ba zai iya samun masu canji don wannan sprite kawai ba.",
+  "swap-local-global/cant-convert-conflict": "Ba za a iya tuba ba saboda zai yi karo da masu canji a cikin wani sprite: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Ba za a iya tuba saboda wani sprite ke amfani da shi: {sprite}",
+  "swap-local-global/edit-variable-option": "Sake suna ko gyara mai canzawa",
+  "swap-local-global/edit-list-option": "Sake suna ko gyara lissafin",
+  "swap-local-global/edit-variable-header": "Gyara Sauyawa",
+  "swap-local-global/edit-list-header": "Gyara Jerin",
+  "swap-local-global/edit": "Gyara kaddarorin:"
+}

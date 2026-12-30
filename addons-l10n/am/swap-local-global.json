@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "ወደ \"ለዚህ sprite ብቻ\" ቀይር",
+  "swap-local-global/to-global": "ወደ \"ለሁሉም sprites\" ቀይር",
+  "swap-local-global/cant-convert-to-local": "በብዙ sprites ስለሚጠቀም መለወጥ አይቻልም፡ {sprites}",
+  "swap-local-global/cant-convert-cloud": "የደመና ተለዋዋጮች ወደዚህ sprite ብቻ ሊለወጡ አይችሉም።",
+  "swap-local-global/cant-convert-stage": "ደረጃው ለዚህ sprite ብቻ ተለዋዋጮች ሊኖሩት አይችልም።",
+  "swap-local-global/cant-convert-conflict": "በሌላ sprite ውስጥ ካሉ ተለዋዋጮች ጋር ስለሚጋጭ መለወጥ አይቻልም፡ {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "በሌላ sprite ስለሚጠቀም መቀየር አይቻልም፡ {sprite}",
+  "swap-local-global/edit-variable-option": "ተለዋዋጭ እንደገና ይሰይሙ ወይም ያርትዑ",
+  "swap-local-global/edit-list-option": "ዝርዝርን እንደገና ይሰይሙ ወይም ያርትዑ",
+  "swap-local-global/edit-variable-header": "ተለዋዋጭ አርትዕ",
+  "swap-local-global/edit-list-header": "ዝርዝር አርትዕ",
+  "swap-local-global/edit": "ንብረቶችን ያርትዑ"
+}

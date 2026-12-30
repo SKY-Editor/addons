@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "הגדר תמונה ממוזערת",
+  "animated-thumb/dropdown-upload": "העלה תמונה ממוזערת מותאמת אישית",
+  "animated-thumb/added-by": "כפתור נוסף על ידי Scratch תוסף דפדפן",
+  "animated-thumb/close": "סגור",
+  "animated-thumb/successful": "הועלה תמונה ממוזערת.",
+  "animated-thumb/server-error": "לא ניתן להעלות תמונה ממוזערת עקב שגיאת שרת Scratch. אנא נסה שוב מאוחר יותר.",
+  "animated-thumb/error": "לא ניתן להעלות תמונה ממוזערת.",
+  "animated-thumb/too-big": "הקובץ גדול מדי.",
+  "animated-thumb/gif": "ייתכן שפרויקטים עם תמונה ממוזערת מונפשת לא יופיעו בעמוד הראשון של Scratch ובתוצאות החיפוש. להעלות בכל זאת?",
+  "animated-thumb/if-unsuccessful": "אם זו לא התמונה הממוזערת שהעלית עכשיו, ייתכן שלשרת Scratch יש בעיה. אנא המתן מספר שעות ונסה שוב."
+}

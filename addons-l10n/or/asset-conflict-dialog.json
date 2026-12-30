@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "ଆମଦାନି ଏବଂ ପୁନ ame ନାମ କରନ୍ତୁ |",
+  "asset-conflict-dialog/replace": "ଆମଦାନି ଏବଂ ବଦଳାନ୍ତୁ |",
+  "asset-conflict-dialog/skip": "ପରିତ୍ୟାଗ କରନ୍ତୁ ଏବଂ ଆମଦାନି କରନ୍ତୁ ନାହିଁ |",
+  "asset-conflict-dialog/applyToAll": "ସମସ୍ତ ବିବାଦ ପାଇଁ ଏହା କରନ୍ତୁ |",
+  "asset-conflict-dialog/dialogText": "{fileName} ନାମକ ଏକ ସମ୍ପତ୍ତି ପୂର୍ବରୁ ବିଦ୍ୟମାନ ଅଛି |",
+  "asset-conflict-dialog/title": "ସମ୍ପତ୍ତିର ନାମ ପରିବର୍ତ୍ତନ, ବଦଳାନ୍ତୁ କିମ୍ବା ଛାଡିଦିଅ |"
+}

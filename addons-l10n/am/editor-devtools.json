@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "ያ ተለዋዋጭ የለም...",
+  "editor-devtools/replace": "የገንቢ መሳሪያዎች፡ ሁሉንም {name} በዚህ sprite ውስጥ ለተሰየመው ተለዋዋጭ ይቀይሩ፡-",
+  "editor-devtools/paste": "ለጥፍ",
+  "editor-devtools/copy-all": "ሁሉንም ይቅዱ",
+  "editor-devtools/copy-block": "እገዳን ቅዳ",
+  "editor-devtools/cut-block": "ብሎክን ቁረጥ",
+  "editor-devtools/make-space": "Space አድርግ",
+  "editor-devtools/swap": "በስፕሪት ውስጥ {var} ይቀይሩ",
+  "editor-devtools/lists": "ዝርዝሮች",
+  "editor-devtools/variables": "ተለዋዋጮች"
+}

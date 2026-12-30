@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Chuyển đổi thành \"Chỉ dành cho sprite này\"",
+  "swap-local-global/to-global": "Chuyển đổi thành \"Dành cho tất cả các họa tiết\"",
+  "swap-local-global/cant-convert-to-local": "Không thể chuyển đổi vì nó được sử dụng bởi nhiều họa tiết: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Các biến đám mây không thể chỉ được chuyển đổi thành sprite này.",
+  "swap-local-global/cant-convert-stage": "Giai đoạn không thể chỉ có các biến cho sprite này.",
+  "swap-local-global/cant-convert-conflict": "Không thể chuyển đổi vì nó sẽ xung đột với các biến trong sprite khác: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Không thể chuyển đổi vì nó được sử dụng bởi một sprite khác: {sprite}",
+  "swap-local-global/edit-variable-option": "Đổi tên hoặc chỉnh sửa biến",
+  "swap-local-global/edit-list-option": "Đổi tên hoặc chỉnh sửa danh sách",
+  "swap-local-global/edit-variable-header": "Chỉnh sửa biến",
+  "swap-local-global/edit-list-header": "Chỉnh sửa danh sách",
+  "swap-local-global/edit": "Chỉnh sửa thuộc tính:"
+}

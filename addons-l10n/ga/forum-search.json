@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Á lódáil...",
+  "forum-search/error": "Earráid á lódáil ó ScratchDB!",
+  "forum-search/none": "Níor tháinig aon toradh ar do chuardach",
+  "forum-search/username": "Ainm Úsáideora:",
+  "forum-search/posts-here": "Poist Úsáideoir Anseo",
+  "forum-search/posts-sitewide": "Poist Úsáideoir Ar fud an tsuímh",
+  "forum-search/last-edited-by": "Arna chur in eagar ag {username} ({datetime})",
+  "forum-search/placeholder": "Cuardaigh poist",
+  "forum-search/relevance": "ábharthacht",
+  "forum-search/newest": "is nuaí",
+  "forum-search/oldest": "is sine",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

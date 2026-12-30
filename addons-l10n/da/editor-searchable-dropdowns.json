@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Opret variabel \"{name}\" for alle sprites",
+  "editor-searchable-dropdowns/createLocalVariable": "Opret variabel \"{name}\" kun for denne sprite",
+  "editor-searchable-dropdowns/createGlobalList": "Opret liste \"{name}\" for alle sprites",
+  "editor-searchable-dropdowns/createLocalList": "Opret kun listen \"{name}\" for denne sprite",
+  "editor-searchable-dropdowns/createBroadcast": "Opret besked \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Ingen resultater"
+}

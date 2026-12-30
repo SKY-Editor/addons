@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "חיפוש פרויקטים",
+  "search-my-stuff/studio-placeholder": "חפש באולפנים",
+  "search-my-stuff/trash-placeholder": "חפש באשפה",
+  "search-my-stuff/search-by": "חפש לפי",
+  "search-my-stuff/progress-header": "מחפש...",
+  "search-my-stuff/progress-tip": "{number, plural, one {פריט אחד חיפש עד כה.} other {# פריטים חיפשו עד כה.}}",
+  "search-my-stuff/load-more-header": "זה כל מה שמצאנו עד כה.",
+  "search-my-stuff/load-more-tip": "אם לא מצאת את מה שחיפשת, נסה לטעון עוד או לשנות את התפריט הנפתח 'חיפוש לפי' כדי לחפש קבוצות שונות של פרויקטים.\nאם אתה מקבל הרבה תוצאות לא רצויות, נסה להפוך את החיפוש שלך לספציפי יותר.",
+  "search-my-stuff/end-header": "זה כל מה שמצאנו לחיפוש שלך.",
+  "search-my-stuff/end-tip": "אם לא מצאת את מה שחיפשת, בדוק אם יש שגיאות הקלדה או שנה את ניסוח החיפוש.",
+  "search-my-stuff/no-results-header": "לא מצאנו התאמות לחיפוש שלך.",
+  "search-my-stuff/no-results-tip": "בדוק אם יש שגיאות הקלדה או נסה לשנות את מונחי החיפוש שלך."
+}

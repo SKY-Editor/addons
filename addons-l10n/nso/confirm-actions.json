@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ee",
+  "confirm-actions/no": "Aowa",
+  "confirm-actions/share": "Na o ikemišeditše go abelana ka projeke ya gago?",
+  "confirm-actions/unshare": "Na o na le bonnete bja gore o nyaka go unshare?",
+  "confirm-actions/follow": "Na o na le bonnete bja gore o nyaka go latela modiriši yo?",
+  "confirm-actions/unfollow": "Na o na le bonnete bja gore o nyaka go kgaotša go latela modiriši yo?",
+  "confirm-actions/accept-invite": "Amogela Taletšo",
+  "confirm-actions/joinstudio": "Naa o na le bonnete bja gore o nyaka go tsenela studio se?",
+  "confirm-actions/closetopic-title": "Tswala Sehlogo",
+  "confirm-actions/closetopic": "Na o na le bonnete bja gore o nyaka go tswalela hlogotaba ye?",
+  "confirm-actions/cancelcomment-title": "Lahla Tlhaloso",
+  "confirm-actions/cancelcomment": "Naa o na le bonnete bja gore o nyaka go lahla tshwaelo ya gago?",
+  "confirm-actions/removeproject-title": "Phimola Projeke",
+  "confirm-actions/removeproject": "Na o na le bonnete bja gore o nyaka go phumola projeke ye?"
+}

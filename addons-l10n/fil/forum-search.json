@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Naglo-load...",
+  "forum-search/error": "Error sa paglo-load mula sa ScratchDB!",
+  "forum-search/none": "Walang resulta ang iyong paghahanap",
+  "forum-search/username": "Username:",
+  "forum-search/posts-here": "Mga Post ng User Dito",
+  "forum-search/posts-sitewide": "Mga Post ng User sa buong Site",
+  "forum-search/last-edited-by": "Huling na-edit ni {username} ({datetime})",
+  "forum-search/placeholder": "Maghanap ng mga post",
+  "forum-search/relevance": "kaugnayan",
+  "forum-search/newest": "pinakabago",
+  "forum-search/oldest": "pinakamatanda",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

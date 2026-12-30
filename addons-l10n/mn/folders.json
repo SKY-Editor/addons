@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Нээгдсэн",
+  "folders/closed-folder": "Хавтас",
+  "folders/create-folder": "хавтас үүсгэх",
+  "folders/add-to-folder": "фолдерт нэмэх: {folder}",
+  "folders/rename-folder": "фолдерын нэрийг өөрчлөх",
+  "folders/remove-folder": "хавтас устгах",
+  "folders/remove-from-folder": "хавтаснаас устгах",
+  "folders/rename-folder-prompt-title": "Хавтасны нэрийг өөрчлөх",
+  "folders/rename-folder-prompt": "Фолдерын нэрийг өөрчлөх:",
+  "folders/name-prompt-title": "Хавтас үүсгэх",
+  "folders/name-prompt": "Фолдерын нэр:",
+  "folders/name-not-allowed": "Фолдерын нэр буруу",
+  "folders/confirm-backpack-folder": "Фолдерыг бүхэлд нь үүргэвчиндээ хадгалах уу?",
+  "folders/delete-folder-contents": "хавтас доторх бүгдийг устгана уу",
+  "folders/delete-folder-contents-prompt-title": "Хавтас доторх бүгдийг устгах",
+  "folders/delete-sprites-folder-contents-prompt": "Та хавтсанд байгаа бүх спрайтуудыг устгахдаа итгэлтэй байна уу?\n\nУстгасан спрайтуудыг Засах → Спрайтыг сэргээх хэсэгт очиж сэргээх боломжтой.",
+  "folders/delete-costumes-folder-contents-prompt": "Та хавтсанд байгаа бүх хувцасыг устгахдаа итгэлтэй байна уу?\n\nУстгасан хувцсыг Засах → Хувцасыг сэргээх хэсэгт очиж сэргээх боломжтой.",
+  "folders/delete-sounds-folder-contents-prompt": "Та хавтсанд байгаа бүх дууг устгахдаа итгэлтэй байна уу?\n\nУстгасан дууг Засах → Дууг сэргээх хэсэгт очиж сэргээх боломжтой."
+}

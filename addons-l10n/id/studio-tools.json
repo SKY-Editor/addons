@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Promosikan Kurator",
+  "studio-tools/remove-new": "Hapus Kurator",
+  "studio-tools/leave": "Pergi",
+  "studio-tools/leave-new": "Tinggalkan Studio",
+  "studio-tools/promote-btn": "Promosikan",
+  "studio-tools/remove-btn": "Hapus",
+  "studio-tools/leave-confirm": "Apakah Anda yakin ingin keluar dari studio ini?",
+  "studio-tools/added-by": "Tombol ditambahkan oleh Scratch ekstensi browser Addons",
+  "studio-tools/invalid-username": "Nama pengguna tidak valid.",
+  "studio-tools/not-curator": "Pengguna bukan kurator.",
+  "studio-tools/401": "Hmm, sepertinya Anda tidak diperbolehkan melakukan itu. Pastikan Anda masuk.",
+  "studio-tools/server-down": "Sepertinya server Scratch sedang down.",
+  "studio-tools/unknown-error": "Ada yang tidak beres, coba lagi.",
+  "studio-tools/promoted": "Dipromosikan {username} menjadi manajer.",
+  "studio-tools/removed": "Menghapus {username} dari studio.",
+  "studio-tools/max-managers-reached": "Studio ini telah mencapai batas {max} manajer.",
+  "studio-tools/too-many-managers": "Anda harus menghapus beberapa manajer sebelum melakukan promosi."
+}

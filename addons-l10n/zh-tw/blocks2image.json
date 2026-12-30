@@ -1,1 +1,10 @@
-{"blocks2image/@name":"保存積木為圖像"}
+{
+  "blocks2image/@name": "保存積木為圖像",
+  "blocks2image/saveAll": "全部存成圖片",
+  "blocks2image/save": "存成圖片",
+  "blocks2image/modalTitle": "存成圖片",
+  "blocks2image/clipboard": "複製",
+  "blocks2image/svg": "下載為 SVG",
+  "blocks2image/png": "下載為 PNG",
+  "blocks2image/loading": "正在載入預覽..."
+}

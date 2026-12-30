@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Cruthaich caochladair \"{name}\" airson a h-uile sprites",
+  "editor-searchable-dropdowns/createLocalVariable": "Cruthaich caochladair \"{name}\" airson an sprite seo a-mhàin",
+  "editor-searchable-dropdowns/createGlobalList": "Cruthaich liosta \"{name}\" airson a h-uile sprites",
+  "editor-searchable-dropdowns/createLocalList": "Cruthaich liosta \"{name}\" airson an sprite seo a-mhàin",
+  "editor-searchable-dropdowns/createBroadcast": "Cruthaich teachdaireachd \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Gun toraidhean"
+}

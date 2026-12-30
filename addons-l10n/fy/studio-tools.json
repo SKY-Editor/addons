@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Befoarderje Kurators",
+  "studio-tools/remove-new": "Fuortsmite Kurators",
+  "studio-tools/leave": "Leave",
+  "studio-tools/leave-new": "Studio ferlitte",
+  "studio-tools/promote-btn": "Promovearje",
+  "studio-tools/remove-btn": "Fuortsmite",
+  "studio-tools/leave-confirm": "Binne jo wis dat jo dizze studio ferlitte wolle?",
+  "studio-tools/added-by": "Knop tafoege troch Scratch Addons browser tafoeging",
+  "studio-tools/invalid-username": "De brûkersnamme is net jildich.",
+  "studio-tools/not-curator": "De brûker is gjin kurator.",
+  "studio-tools/401": "Hmm, it liket derop dat jo dat net meie. Soargje derfoar dat jo ynlogd binne.",
+  "studio-tools/server-down": "It liket derop dat de Scratch tsjinner del is.",
+  "studio-tools/unknown-error": "Der gie der mis, besykje it nochris.",
+  "studio-tools/promoted": "Promovearre {username} nei de manager.",
+  "studio-tools/removed": "Fuortsmite {username} út de studio.",
+  "studio-tools/max-managers-reached": "Dizze studio hat de limyt fan {max} managers berikt.",
+  "studio-tools/too-many-managers": "Jo moatte guon managers fuortsmite foardat jo promoatsje."
+}

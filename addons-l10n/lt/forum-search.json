@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Įkeliama...",
+  "forum-search/error": "Įkeliant iš ScratchDB įvyko klaida!",
+  "forum-search/none": "Jūsų paieška nedavė jokių rezultatų",
+  "forum-search/username": "Vartotojo vardas:",
+  "forum-search/posts-here": "Vartotojo įrašai čia",
+  "forum-search/posts-sitewide": "Vartotojo įrašai visoje svetainėje",
+  "forum-search/last-edited-by": "Paskutinį kartą redagavo {username} ({datetime})",
+  "forum-search/placeholder": "Ieškoti įrašų",
+  "forum-search/relevance": "aktualumą",
+  "forum-search/newest": "naujausias",
+  "forum-search/oldest": "seniausias",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "แสดงข้อความจาก:",
+  "message-filters/studio": "กิจกรรมสตูดิโอ",
+  "message-filters/comment": "ความคิดเห็น",
+  "message-filters/favorite": "รายการโปรด",
+  "message-filters/love": "รัก",
+  "message-filters/remix": "รีมิกซ์",
+  "message-filters/follow": "ตามมา.",
+  "message-filters/invite": "สตูดิโอขอเชิญ",
+  "message-filters/forum": "กิจกรรมฟอรั่ม",
+  "message-filters/promotion": "โปรโมชั่นสตูดิโอ"
+}

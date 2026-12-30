@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "انگلیسی",
+  "_general/blocks/green-flag": "پرچم",
+  "_general/blocks/clockwise": "در جهت عقربه های ساعت",
+  "_general/blocks/anticlockwise": "خلاف جهت عقربه های ساعت",
+  "_general/restore/sprites": "Sprites را بازیابی کنید",
+  "_general/restore/costumes": "بازیابی لباس",
+  "_general/restore/sounds": "بازیابی صداها",
+  "_general/meta/managedBySa": "مدیریت شده توسط Scratch Addons",
+  "_general/meta/addonSettings": "تنظیمات افزونه",
+  "_general/meta/message-from-sa": "پیام از Scratch افزونه ها"
+}

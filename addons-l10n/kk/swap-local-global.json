@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "\"Тек осы спрайт үшін\" түрлендіру",
+  "swap-local-global/to-global": "\"Барлық спрайттарға\" түрлендіру",
+  "swap-local-global/cant-convert-to-local": "Түрлендіру мүмкін емес, себебі оны бірнеше спрайт пайдаланады: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Бұлттық айнымалы мәндерді тек осы спрайтқа түрлендіру мүмкін емес.",
+  "swap-local-global/cant-convert-stage": "Кезеңде тек осы спрайт үшін айнымалылар болуы мүмкін емес.",
+  "swap-local-global/cant-convert-conflict": "Түрлендіру мүмкін емес, себебі ол басқа спрайттағы айнымалы мәндерге қайшы келеді: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Түрлендіру мүмкін емес, себебі оны басқа спрайт пайдаланады: {sprite}",
+  "swap-local-global/edit-variable-option": "Айнымалының атын өзгерту немесе өңдеу",
+  "swap-local-global/edit-list-option": "Атын өзгерту немесе тізімді өңдеу",
+  "swap-local-global/edit-variable-header": "Айнымалыны өңдеу",
+  "swap-local-global/edit-list-header": "Тізімді өңдеу",
+  "swap-local-global/edit": "Сипаттарды өңдеу:"
+}

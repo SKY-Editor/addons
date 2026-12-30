@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Iepene",
+  "folders/closed-folder": "Folder",
+  "folders/create-folder": "meitsje map",
+  "folders/add-to-folder": "taheakje oan map: {folder}",
+  "folders/rename-folder": "omneame map",
+  "folders/remove-folder": "fuortsmite map",
+  "folders/remove-from-folder": "fuortsmite út map",
+  "folders/rename-folder-prompt-title": "Omneame map",
+  "folders/rename-folder-prompt": "Omneame map nei:",
+  "folders/name-prompt-title": "Meitsje map",
+  "folders/name-prompt": "Namme fan map:",
+  "folders/name-not-allowed": "Unjildige mapnamme",
+  "folders/confirm-backpack-folder": "Bewarje hiele map te rugzak?",
+  "folders/delete-folder-contents": "wiskje alles yn map",
+  "folders/delete-folder-contents-prompt-title": "Alles yn map wiskje",
+  "folders/delete-sprites-folder-contents-prompt": "Binne jo wis dat jo alle sprites yn de map wiskje wolle?\n\nDe wiske sprites kinne weromset wurde troch te gean nei Bewurkje → Sprites weromsette.",
+  "folders/delete-costumes-folder-contents-prompt": "Binne jo wis dat jo alle kostúms yn de map wiskje wolle?\n\nDe wiske kostúms kinne weromset wurde troch te gean nei Bewurkje → Kostúms weromsette.",
+  "folders/delete-sounds-folder-contents-prompt": "Binne jo wis dat jo alle lûden yn de map wiskje wolle?\n\nDe wiske lûden kinne weromset wurde troch te gean nei Bewurkje → Lûden weromsette."
+}

@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Fetolela go \"Bakeng sa sprite ye fela\".",
+  "swap-local-global/to-global": "Fetolela go \"Bakeng sa di-sprite ka moka\".",
+  "swap-local-global/cant-convert-to-local": "Ga e kgone go fetolela ka gobane e šomišwa ke di-sprite tše ntši: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Diphetogo tša leru di ka se fetolelwe go sprite ye fela.",
+  "swap-local-global/cant-convert-stage": "Mogato o ka se be le diphetogo tša sprite ye fela.",
+  "swap-local-global/cant-convert-conflict": "Ga e kgone go fetolela ka gobane e be e tla thulana le diphetogo ka go sprite ye nngwe: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Ga e kgone go fetolela ka gobane e šomišwa ke sprite ye nngwe: {sprite}",
+  "swap-local-global/edit-variable-option": "Lebiša lefsa goba go rulaganya phetogo",
+  "swap-local-global/edit-list-option": "Leina lefsa goba lenaneo la go rulaganya",
+  "swap-local-global/edit-variable-header": "Edita Phetogo",
+  "swap-local-global/edit-list-header": "Lenaneo la Edita",
+  "swap-local-global/edit": "Edita dithoto: ."
+}

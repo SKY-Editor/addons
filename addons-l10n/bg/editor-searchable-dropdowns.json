@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Създайте променлива \"{name}\" за всички спрайтове",
+  "editor-searchable-dropdowns/createLocalVariable": "Създайте променлива \"{name}\" само за този спрайт",
+  "editor-searchable-dropdowns/createGlobalList": "Създайте списък \"{name}\" за всички спрайтове",
+  "editor-searchable-dropdowns/createLocalList": "Създайте списък \"{name}\" само за този спрайт",
+  "editor-searchable-dropdowns/createBroadcast": "Създаване на съобщение \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Няма резултати"
+}

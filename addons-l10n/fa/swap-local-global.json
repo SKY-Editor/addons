@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "تبدیل به \"فقط برای این اسپرایت\"",
+  "swap-local-global/to-global": "تبدیل به \"برای همه جن ها\"",
+  "swap-local-global/cant-convert-to-local": "نمی توان تبدیل کرد زیرا توسط چندین sprite استفاده می شود: {sprites}",
+  "swap-local-global/cant-convert-cloud": "متغیرهای ابری را نمی توان فقط به این sprite تبدیل کرد.",
+  "swap-local-global/cant-convert-stage": "مرحله فقط برای این sprite نمی تواند متغیر داشته باشد.",
+  "swap-local-global/cant-convert-conflict": "نمی توان تبدیل کرد زیرا با متغیرهای یک sprite دیگر تضاد دارد: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "نمی توان تبدیل کرد زیرا توسط sprite دیگری استفاده می شود: {sprite}",
+  "swap-local-global/edit-variable-option": "تغییر نام یا ویرایش متغیر",
+  "swap-local-global/edit-list-option": "تغییر نام یا ویرایش لیست",
+  "swap-local-global/edit-variable-header": "ویرایش متغیر",
+  "swap-local-global/edit-list-header": "ویرایش لیست",
+  "swap-local-global/edit": "ویرایش خواص:"
+}

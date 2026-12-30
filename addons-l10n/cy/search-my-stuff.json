@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Chwilio prosiectau",
+  "search-my-stuff/studio-placeholder": "Stiwdios chwilio",
+  "search-my-stuff/trash-placeholder": "Chwilio sbwriel",
+  "search-my-stuff/search-by": "Chwiliwch yn ôl",
+  "search-my-stuff/progress-header": "Wrthi'n chwilio...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 eitem wedi'i chwilio hyd yn hyn.} other {Chwiliwyd # eitem hyd yn hyn.}}",
+  "search-my-stuff/load-more-header": "Dyna'r cyfan rydyn ni wedi'i ddarganfod hyd yn hyn.",
+  "search-my-stuff/load-more-tip": "Os na wnaethoch chi ddod o hyd i'r hyn roeddech chi'n chwilio amdano, ceisiwch lwytho mwy neu newid y gwymplen Chwilio Erbyn i chwilio gwahanol setiau o brosiectau.\nOs ydych chi'n cael llawer o ganlyniadau diangen, ceisiwch wneud eich chwiliad yn fwy penodol.",
+  "search-my-stuff/end-header": "Dyna'r cyfan a welsom ar gyfer eich chwiliad.",
+  "search-my-stuff/end-tip": "Os na wnaethoch chi ddod o hyd i'r hyn yr oeddech yn chwilio amdano, gwiriwch am deip neu newidiwch eiriad eich chwiliad.",
+  "search-my-stuff/no-results-header": "Ni allem ddod o hyd i unrhyw gyfatebiaethau ar gyfer eich chwiliad.",
+  "search-my-stuff/no-results-tip": "Gwiriwch am deipos neu ceisiwch newid eich termau chwilio."
+}

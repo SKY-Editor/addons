@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ha",
+  "confirm-actions/no": "Yo'q",
+  "confirm-actions/share": "Loyihangizni baham ko'rishga tayyormisiz?",
+  "confirm-actions/unshare": "Haqiqatan ham ulashishni bekor qilmoqchimisiz?",
+  "confirm-actions/follow": "Haqiqatan ham ushbu foydalanuvchini kuzatishni xohlaysizmi?",
+  "confirm-actions/unfollow": "Haqiqatan ham bu foydalanuvchini kuzatishni bekor qilmoqchimisiz?",
+  "confirm-actions/accept-invite": "Taklifni qabul qiling",
+  "confirm-actions/joinstudio": "Haqiqatan ham ushbu studiyaga qo'shilishni xohlaysizmi?",
+  "confirm-actions/closetopic-title": "Mavzuni yopish",
+  "confirm-actions/closetopic": "Haqiqatan ham bu mavzuni yopmoqchimisiz?",
+  "confirm-actions/cancelcomment-title": "Fikrni bekor qilish",
+  "confirm-actions/cancelcomment": "Fikringizni bekor qilmoqchimisiz?",
+  "confirm-actions/removeproject-title": "Loyihani o'chirish",
+  "confirm-actions/removeproject": "Haqiqatan ham bu loyihani oʻchirib tashlamoqchimisiz?"
+}

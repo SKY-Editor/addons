@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "ସ୍ନାପ୍ ଟୋଗଲ୍ କରନ୍ତୁ |",
+  "paint-snap/settings": "ସ୍ନାପ୍ ସେଟିଂସମୂହ |",
+  "paint-snap/snapTo": "ସ୍ନାପ୍:",
+  "paint-snap/pageEdges": "ପୃଷ୍ଠାର ଧାର",
+  "paint-snap/pageCenter": "ପୃଷ୍ଠାର କେନ୍ଦ୍ର |",
+  "paint-snap/pageAxes": "ପୃଷ୍ଠା x ଏବଂ y ଅକ୍ଷଗୁଡ଼ିକ |",
+  "paint-snap/pageCorners": "ପୃଷ୍ଠାର କୋଣଗୁଡ଼ିକ |",
+  "paint-snap/objectEdges": "ବସ୍ତୁର ଧାର",
+  "paint-snap/objectCenters": "ବସ୍ତୁର କେନ୍ଦ୍ରଗୁଡ଼ିକ |",
+  "paint-snap/objectMidlines": "ବସ୍ତୁର ମଧ୍ୟଭାଗ |",
+  "paint-snap/objectCorners": "ବସ୍ତୁର କୋଣ |",
+  "paint-snap/snapFrom": "ଠାରୁ ସ୍ନାପ୍:",
+  "paint-snap/boxCenter": "ଚୟନ କେନ୍ଦ୍ର |",
+  "paint-snap/boxCorners": "ଚୟନ କୋଣ |",
+  "paint-snap/boxEdgeMids": "ଚୟନ ଧାର ମଧ୍ୟଭାଗ |",
+  "paint-snap/threshold": "ସ୍ନାପିଙ୍ଗ୍ ଦୂରତା |",
+  "paint-snap/on": "ଅନ୍",
+  "paint-snap/off": "ବନ୍ଦ"
+}

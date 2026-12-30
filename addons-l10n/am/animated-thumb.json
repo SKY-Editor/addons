@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "ድንክዬ አዘጋጅ",
+  "animated-thumb/dropdown-upload": "ብጁ ድንክዬ ስቀል",
+  "animated-thumb/added-by": "በ Scratch Addons አሳሽ ቅጥያ የታከለ አዝራር",
+  "animated-thumb/close": "ዝጋ",
+  "animated-thumb/successful": "ድንክዬ ተጭኗል።",
+  "animated-thumb/server-error": "በScratch የአገልጋይ ስህተት ምክንያት ድንክዬ ሊሰቀል አልቻለም። እባክዎ ቆይተው እንደገና ይሞክሩ።",
+  "animated-thumb/error": "ድንክዬ ሊሰቀል አልቻለም።",
+  "animated-thumb/too-big": "ፋይሉ በጣም ትልቅ ነው።",
+  "animated-thumb/gif": "የታነመ ድንክዬ ያላቸው ፕሮጀክቶች በScratch የፊት ገጽ እና የፍለጋ ውጤቶች ላይ ላይታዩ ይችላሉ። ለማንኛውም ይሰቀል?",
+  "animated-thumb/if-unsuccessful": "ይህ አሁን የሰቀሉት ድንክዬ ካልሆነ፣ Scratch አገልጋዩ ችግር እያጋጠመው ሊሆን ይችላል። እባክዎ ጥቂት ሰዓታት ይጠብቁ እና እንደገና ይሞክሩ።"
+}

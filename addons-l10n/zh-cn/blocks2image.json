@@ -1,1 +1,9 @@
-{"blocks2image/@name":"保存积木为图像"}
+{
+  "blocks2image/saveAll": "全部另存为图像",
+  "blocks2image/save": "另存为图像",
+  "blocks2image/modalTitle": "另存为图像",
+  "blocks2image/clipboard": "复制",
+  "blocks2image/svg": "下载为 SVG",
+  "blocks2image/png": "下载为PNG",
+  "blocks2image/loading": "正在加载预览..."
+}

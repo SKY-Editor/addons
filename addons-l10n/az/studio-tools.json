@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Kuratorları təşviq edin",
+  "studio-tools/remove-new": "Kuratorları çıxarın",
+  "studio-tools/leave": "tərk et",
+  "studio-tools/leave-new": "Studiyadan çıxın",
+  "studio-tools/promote-btn": "Təşviq et",
+  "studio-tools/remove-btn": "Sil",
+  "studio-tools/leave-confirm": "Bu studiyanı tərk etmək istədiyinizə əminsiniz?",
+  "studio-tools/added-by": "Düymə Scratch Əlavələr brauzer genişləndirilməsi tərəfindən əlavə edildi",
+  "studio-tools/invalid-username": "İstifadəçi adı etibarlı deyil.",
+  "studio-tools/not-curator": "İstifadəçi kurator deyil.",
+  "studio-tools/401": "Hmm, deyəsən bunu etməyə icazəniz yoxdur. Daxil olmağınızdan əmin olun.",
+  "studio-tools/server-down": "Deyəsən Scratch serveri işləməyib.",
+  "studio-tools/unknown-error": "Xəta baş verdi, yenidən cəhd edin.",
+  "studio-tools/promoted": "{username} müdirliyə yüksəldi.",
+  "studio-tools/removed": "{username} studiyadan silindi.",
+  "studio-tools/max-managers-reached": "Bu studiya {max} menecer limitinə çatıb.",
+  "studio-tools/too-many-managers": "Təqdim etməzdən əvvəl bəzi menecerləri silməlisiniz."
+}

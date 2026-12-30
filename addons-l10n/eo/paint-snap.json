@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Baskuligi klakadon",
+  "paint-snap/settings": "Alklaku Agordojn",
+  "paint-snap/snapTo": "Alklaku al:",
+  "paint-snap/pageEdges": "Randoj de la paĝo",
+  "paint-snap/pageCenter": "Centro de la paĝo",
+  "paint-snap/pageAxes": "Paĝo x kaj y-aksoj",
+  "paint-snap/pageCorners": "Anguloj de la paĝo",
+  "paint-snap/objectEdges": "Randoj de objektoj",
+  "paint-snap/objectCenters": "Centroj de objektoj",
+  "paint-snap/objectMidlines": "Mezlinioj de objektoj",
+  "paint-snap/objectCorners": "Anguloj de objektoj",
+  "paint-snap/snapFrom": "Klaki de:",
+  "paint-snap/boxCenter": "Centro de elekto",
+  "paint-snap/boxCorners": "Anguloj de elekto",
+  "paint-snap/boxEdgeMids": "Elekto rando mezpunktoj",
+  "paint-snap/threshold": "Klaka distanco",
+  "paint-snap/on": "On",
+  "paint-snap/off": "Malŝaltita"
+}

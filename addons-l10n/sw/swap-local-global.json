@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Badilisha kuwa \"Kwa sprite hii pekee\"",
+  "swap-local-global/to-global": "Badilisha kuwa \"Kwa sprites zote\"",
+  "swap-local-global/cant-convert-to-local": "Haiwezi kubadilisha kwa sababu inatumiwa na sprites nyingi: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Vigezo vya wingu haviwezi kubadilishwa kuwa sprite hii pekee.",
+  "swap-local-global/cant-convert-stage": "Jukwaa haliwezi kuwa na viambajengo vya sprite hii pekee.",
+  "swap-local-global/cant-convert-conflict": "Haiwezi kubadilisha kwa sababu ingekinzana na vigeuzo katika hali nyingine: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Haiwezi kubadilisha kwa sababu inatumiwa na sprite nyingine: {sprite}",
+  "swap-local-global/edit-variable-option": "Badilisha jina au hariri kigeu",
+  "swap-local-global/edit-list-option": "Ipe jina upya au uhariri orodha",
+  "swap-local-global/edit-variable-header": "Hariri Kibadala",
+  "swap-local-global/edit-list-header": "Hariri Orodha",
+  "swap-local-global/edit": "Hariri sifa:"
+}

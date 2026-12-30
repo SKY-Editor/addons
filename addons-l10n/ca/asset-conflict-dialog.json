@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importa i canvia el nom",
+  "asset-conflict-dialog/replace": "Importa i substitueix",
+  "asset-conflict-dialog/skip": "Omet i no importis",
+  "asset-conflict-dialog/applyToAll": "Feu això per a tots els conflictes",
+  "asset-conflict-dialog/dialogText": "Ja existeix un recurs anomenat {fileName}.",
+  "asset-conflict-dialog/title": "Canviar el nom, substituir o saltar actius"
+}

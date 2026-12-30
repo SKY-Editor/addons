@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Barkirin...",
+  "forum-search/error": "Di barkirina ScratchDB de çewtî!",
+  "forum-search/none": "Lêgerîna te ti encam negirt",
+  "forum-search/username": "Navê bikarhêner:",
+  "forum-search/posts-here": "Bikarhêner Posts Li vir",
+  "forum-search/posts-sitewide": "Mesajên Bikarhêner li seranserê Malperê",
+  "forum-search/last-edited-by": "Herî dawî ji hêla {username} ve hatî guherandin ({datetime})",
+  "forum-search/placeholder": "Li postan bigerin",
+  "forum-search/relevance": "relevance",
+  "forum-search/newest": "nûtirîn",
+  "forum-search/oldest": "herî kevn",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

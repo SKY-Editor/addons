@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Апроектқәа рыԥшаара",
+  "search-my-stuff/studio-placeholder": "Аԥшаара астудиақәа",
+  "search-my-stuff/trash-placeholder": "Агәамсам аԥшаара",
+  "search-my-stuff/search-by": "Аԥшаара ала",
+  "search-my-stuff/progress-header": "Аԥшаара...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 елемент ԥшаауп уажәраанӡа.} other {# уажәраанӡа иԥшааз амаҭәахәқәа.}}",
+  "search-my-stuff/load-more-header": "Уажәраанӡа иҳаԥшааз уи ауп.",
+  "search-my-stuff/load-more-tip": "Узыԥшаауаз узымԥшаазар, еиҳаны аҭагалара уҽазышәа, мамзаргьы еиуеиԥшым апроектқәа рыԥшааразы аԥшаара ала аҵаҟа иаагоу аԥсахра уҽазышәа.\nИаҭахым аҭакқәа рацәаны иуоузар, уԥшаара еиҳа иҷыданы аҟаҵара уҽазышәа.",
+  "search-my-stuff/end-header": "Убри ауп шәыԥшаараҿы иҳаԥшааз.",
+  "search-my-stuff/end-tip": "Узыԥшаауаз узымԥшаазар, агхақәа ыҟоу-иҟаму гәаҭа, ма уԥшааратә ажәақәа ԥсахтәуп.",
+  "search-my-stuff/no-results-header": "Уԥшаара иақәшәо ​​ҳәа акгьы ҳзыԥшаауамызт.",
+  "search-my-stuff/no-results-tip": "Аҩыратә гхақәа ыҟоу-иҟаму гәашәҭ ма аԥшааратә терминқәа рыԥсахра шәҽазышәшәа."
+}

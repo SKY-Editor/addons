@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Pîvaz Skinning Toggle",
+  "onion-skinning/settings": "Pîvaz Skinning Settings",
+  "onion-skinning/previous": "Cilên berê",
+  "onion-skinning/next": "Cilên paşerojê",
+  "onion-skinning/opacity": "Nerazîbûn (%)",
+  "onion-skinning/opacityStep": "Pêngava nezelaliyê (%)",
+  "onion-skinning/mode": "Mode",
+  "onion-skinning/merge": "Merge",
+  "onion-skinning/tint": "Tint",
+  "onion-skinning/layering": "Layering",
+  "onion-skinning/front": "Pêşî",
+  "onion-skinning/behind": "Behind"
+}

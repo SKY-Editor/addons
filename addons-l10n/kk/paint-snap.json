@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Snapping қосу/өшіру",
+  "paint-snap/settings": "Snap параметрлері",
+  "paint-snap/snapTo": "Түйісу:",
+  "paint-snap/pageEdges": "Беттің шеттері",
+  "paint-snap/pageCenter": "Беттің ортасы",
+  "paint-snap/pageAxes": "Беттің х және у осьтері",
+  "paint-snap/pageCorners": "Беттің бұрыштары",
+  "paint-snap/objectEdges": "Объектілердің шеттері",
+  "paint-snap/objectCenters": "Объектілердің орталықтары",
+  "paint-snap/objectMidlines": "Объектілердің орта сызықтары",
+  "paint-snap/objectCorners": "Объектілердің бұрыштары",
+  "paint-snap/snapFrom": "Суреттен түсіру:",
+  "paint-snap/boxCenter": "Таңдау орталығы",
+  "paint-snap/boxCorners": "Таңдау бұрыштары",
+  "paint-snap/boxEdgeMids": "Жиектің ортаңғы нүктелерін таңдау",
+  "paint-snap/threshold": "Тарту қашықтығы",
+  "paint-snap/on": "Қосулы",
+  "paint-snap/off": "Өшірулі"
+}

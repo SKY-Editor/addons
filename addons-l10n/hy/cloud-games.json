@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Հավելումներ՝ Ամպային խաղեր",
+  "cloud-games/no-users": "Ներկա պահին խաղացողներ չկան",
+  "cloud-games/loading": "Բեռնվում է...",
+  "cloud-games/general-error": "Չհաջողվեց բեռնել նախագծերը:",
+  "cloud-games/server-error": "Թվում է, թե Scratch սերվերը խնդիր ունի:",
+  "cloud-games/no-projects": "Ցուցադրելու նախագծեր չկան:",
+  "cloud-games/change-display": "Դուք կարող եք ընտրել, թե որ նախագծերը կամ ստուդիաները ցուցադրվեն այստեղ {settings}-ում:",
+  "cloud-games/change-display-open": "Կարող եք նաև սեղմել «{buttonName}» ստորև՝ ընթացիկ ներդիրից ավելացնելու համար:",
+  "cloud-games/change-display-2": "Կարող եք նաև բացել նախագիծ կամ ստուդիա և սեղմել «Ավելացնել այս նախագիծը» կամ «Ավելացնել այս ստուդիան» կոճակը այս բացվող պատուհանում:",
+  "cloud-games/addon-settings": "հավելումների կարգավորումներ",
+  "cloud-games/add-project": "Ավելացնել այս նախագիծը",
+  "cloud-games/add-project-desc": "Սեղմեք՝ նախագիծը ընթացիկ ներդիրից ցանկին ավելացնելու համար:",
+  "cloud-games/add-studio": "Ավելացրեք այս ստուդիան",
+  "cloud-games/add-studio-desc": "Սեղմեք՝ ստուդիան ընթացիկ ներդիրից ցանկին ավելացնելու համար:",
+  "cloud-games/added": "Ավելացվեց:",
+  "cloud-games/fetch-error": "Չհաջողվեց բեռնել ամպային տվյալները այս նախագծի համար՝"
+}

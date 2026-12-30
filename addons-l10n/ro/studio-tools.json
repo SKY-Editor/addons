@@ -1,1 +1,19 @@
-{"studio-tools/leave-confirm":"Ești sigur că vrei să părăsești acest studio?","studio-tools/added-by":"Buton adăugat de extensia pentru browser Adaosuri Scratch","studio-tools/@settings-name-mystufftools":"Adaugă buton „părăsește” în secțiunea studiourilor din „Materialele Mele”"}
+{
+  "studio-tools/promote-new": "Promovarea curatorilor",
+  "studio-tools/remove-new": "Eliminați curatorii",
+  "studio-tools/leave": "Pleacă",
+  "studio-tools/leave-new": "Părăsiți Studioul",
+  "studio-tools/promote-btn": "Promovați",
+  "studio-tools/remove-btn": "Eliminați",
+  "studio-tools/leave-confirm": "Ești sigur că vrei să părăsești acest studio?",
+  "studio-tools/added-by": "Buton adăugat de extensia pentru browser Adaosuri Scratch",
+  "studio-tools/invalid-username": "Numele de utilizator nu este valid.",
+  "studio-tools/not-curator": "Utilizatorul nu este curator.",
+  "studio-tools/401": "Hmm, se pare că nu ai voie să faci asta. Asigurați-vă că sunteți autentificat.",
+  "studio-tools/server-down": "Se pare că serverul Scratch este oprit.",
+  "studio-tools/unknown-error": "Ceva a mers prost, încercați din nou.",
+  "studio-tools/promoted": "A promovat {username} la manager.",
+  "studio-tools/removed": "S-a eliminat {username} din studio.",
+  "studio-tools/max-managers-reached": "Acest studio a atins limita de {max} manageri.",
+  "studio-tools/too-many-managers": "Trebuie să eliminați unii manageri înainte de a promova."
+}

@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Сет Тхумбнаил",
+  "animated-thumb/dropdown-upload": "Отпремите прилагођену сличицу",
+  "animated-thumb/added-by": "Дугме које је додао Scratch Додатак за претраживач",
+  "animated-thumb/close": "Затвори",
+  "animated-thumb/successful": "Сличица је отпремљена.",
+  "animated-thumb/server-error": "Сличица није могла да се отпреми због Scratch грешке сервера. Покушајте поново касније.",
+  "animated-thumb/error": "Није могуће отпремити сличицу.",
+  "animated-thumb/too-big": "Фајл је превелик.",
+  "animated-thumb/gif": "Пројекти са анимираном сличицом се можда неће појавити на Scratch насловној страни и резултатима претраге. Ипак отпремити?",
+  "animated-thumb/if-unsuccessful": "Ако ово није сличица коју сте управо отпремили, сервер Scratch можда има проблема. Сачекајте неколико сати и покушајте поново."
+}

@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Ստեղծեք «{name}» փոփոխական բոլոր սփրիտների համար",
+  "editor-searchable-dropdowns/createLocalVariable": "Ստեղծեք «{name}» փոփոխական միայն այս sprite-ի համար",
+  "editor-searchable-dropdowns/createGlobalList": "Ստեղծեք ցուցակ «{name}» բոլոր սփրիտների համար",
+  "editor-searchable-dropdowns/createLocalList": "Ստեղծեք ցուցակ «{name}» միայն այս սփրայթի համար",
+  "editor-searchable-dropdowns/createBroadcast": "Ստեղծել հաղորդագրություն «{name}»",
+  "editor-searchable-dropdowns/noResults": "Ոչ մի արդյունք"
+}

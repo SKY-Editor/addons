@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: ištrinti 1 našlaičių reporterių bloką?} other {Kūrėjo įrankiai: ištrinti # našlaičių reporterių blokų?}}",
+  "editor-cleanup-plus/unused-var": "{skaičiuoti, daugiskaita, vienas {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} kitas {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{skaičiuoti, daugiskaita, vienas {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} kitas {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Išvalykite blokus +"
+}

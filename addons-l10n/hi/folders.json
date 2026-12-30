@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "खोला गया",
+  "folders/closed-folder": "फ़ोल्डर",
+  "folders/create-folder": "फ़ोल्डर बनाएँ",
+  "folders/add-to-folder": "फ़ोल्डर में जोड़ें: {folder}",
+  "folders/rename-folder": "फ़ोल्डर का नाम बदलें",
+  "folders/remove-folder": "फ़ोल्डर हटाएँ",
+  "folders/remove-from-folder": "फ़ोल्डर से हटाएँ",
+  "folders/rename-folder-prompt-title": "फ़ोल्डर का नाम बदलें",
+  "folders/rename-folder-prompt": "फ़ोल्डर का नाम बदलें:",
+  "folders/name-prompt-title": "फ़ोल्डर बनाएँ",
+  "folders/name-prompt": "फ़ोल्डर का नाम:",
+  "folders/name-not-allowed": "अमान्य फ़ोल्डर नाम",
+  "folders/confirm-backpack-folder": "संपूर्ण फ़ोल्डर को बैकपैक में सहेजें?",
+  "folders/delete-folder-contents": "फ़ोल्डर में सभी हटाएँ",
+  "folders/delete-folder-contents-prompt-title": "फ़ोल्डर में सभी हटाएँ",
+  "folders/delete-sprites-folder-contents-prompt": "क्या आप वाकई फ़ोल्डर में सभी स्प्राइट को हटाना चाहते हैं?\n\nहटाए गए स्प्राइट को संपादित करें → स्प्राइट पुनर्स्थापित करें पर जाकर पुनर्स्थापित किया जा सकता है।",
+  "folders/delete-costumes-folder-contents-prompt": "क्या आप वाकई फ़ोल्डर में सभी पोशाकें हटाना चाहते हैं?\n\nहटाए गए परिधानों को संपादित करें → पोशाकें पुनर्स्थापित करें पर जाकर पुनर्स्थापित किया जा सकता है।",
+  "folders/delete-sounds-folder-contents-prompt": "क्या आप वाकई फ़ोल्डर की सभी ध्वनियाँ हटाना चाहते हैं?\n\nहटाई गई ध्वनियों को संपादित करें → ध्वनि पुनर्स्थापित करें पर जाकर पुनर्स्थापित किया जा सकता है।"
+}

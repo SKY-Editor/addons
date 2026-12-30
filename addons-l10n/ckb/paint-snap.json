@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "گۆڕینی سناپینگ",
+  "paint-snap/settings": "ڕێکخستنەکانی سناپ",
+  "paint-snap/snapTo": "سناپ بۆ:",
+  "paint-snap/pageEdges": "لێوارەکانی لاپەڕەکە",
+  "paint-snap/pageCenter": "ناوەندی پەیج",
+  "paint-snap/pageAxes": "لاپەڕە x و y میحوەرەکان",
+  "paint-snap/pageCorners": "گۆشەکانی پەیج",
+  "paint-snap/objectEdges": "لێوارەکانی شتەکان",
+  "paint-snap/objectCenters": "ناوەندەکانی شتەکان",
+  "paint-snap/objectMidlines": "هێڵی ناوەڕاستی شتەکان",
+  "paint-snap/objectCorners": "گۆشەکانی شتەکان",
+  "paint-snap/snapFrom": "سناپ لە:",
+  "paint-snap/boxCenter": "ناوەندی هەڵبژاردن",
+  "paint-snap/boxCorners": "گۆشەکانی هەڵبژاردن",
+  "paint-snap/boxEdgeMids": "خاڵە ناوەڕاستەکانی لێواری هەڵبژاردن",
+  "paint-snap/threshold": "مەودای سناپکردن",
+  "paint-snap/on": "لەسەر",
+  "paint-snap/off": "کوژاوەتەوە"
+}

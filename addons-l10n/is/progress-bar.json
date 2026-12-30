@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "Hleður eignum ({loaded}/{loading})...",
+  "progress-bar/loading-project": "Hleður verkefnisgögnum..."
+}

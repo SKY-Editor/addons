@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Có",
+  "confirm-actions/no": "Không",
+  "confirm-actions/share": "Bạn đã sẵn sàng chia sẻ dự án của mình chưa?",
+  "confirm-actions/unshare": "Bạn có chắc chắn muốn hủy chia sẻ không?",
+  "confirm-actions/follow": "Bạn có chắc chắn muốn theo dõi người dùng này?",
+  "confirm-actions/unfollow": "Bạn có chắc chắn muốn hủy theo dõi người dùng này không?",
+  "confirm-actions/accept-invite": "Chấp nhận lời mời",
+  "confirm-actions/joinstudio": "Bạn có chắc chắn muốn tham gia studio này không?",
+  "confirm-actions/closetopic-title": "Đóng chủ đề",
+  "confirm-actions/closetopic": "Bạn có chắc chắn muốn đóng chủ đề này?",
+  "confirm-actions/cancelcomment-title": "Hủy bình luận",
+  "confirm-actions/cancelcomment": "Bạn có chắc chắn muốn hủy nhận xét của mình không?",
+  "confirm-actions/removeproject-title": "Xóa dự án",
+  "confirm-actions/removeproject": "Bạn có chắc chắn muốn xóa dự án này?"
+}

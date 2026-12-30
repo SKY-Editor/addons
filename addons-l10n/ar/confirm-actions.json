@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "نعم",
+  "confirm-actions/no": "لا",
+  "confirm-actions/share": "هل أنت مستعد لمشاركة مشروعك؟",
+  "confirm-actions/unshare": "هل أنت متأكد أنك تريد إلغاء المشاركة؟",
+  "confirm-actions/follow": "هل أنت متأكد أنك تريد متابعة هذا المستخدم؟",
+  "confirm-actions/unfollow": "هل أنت متأكد أنك تريد إلغاء متابعة هذا المستخدم؟",
+  "confirm-actions/accept-invite": "قبول الدعوة",
+  "confirm-actions/joinstudio": "هل أنت متأكد أنك تريد الانضمام إلى هذا الاستوديو؟",
+  "confirm-actions/closetopic-title": "إغلاق الموضوع",
+  "confirm-actions/closetopic": "هل أنت متأكد أنك تريد إغلاق هذا الموضوع؟",
+  "confirm-actions/cancelcomment-title": "تجاهل التعليق",
+  "confirm-actions/cancelcomment": "هل أنت متأكد أنك تريد تجاهل تعليقك؟",
+  "confirm-actions/removeproject-title": "حذف المشروع",
+  "confirm-actions/removeproject": "هل أنت متأكد أنك تريد حذف هذا المشروع؟"
+}

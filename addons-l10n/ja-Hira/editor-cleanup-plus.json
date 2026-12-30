@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: 孤立したレポーター ブロックを 1 つ削除しますか?} other {開発者ツール: # 個の孤立したレポーター ブロックを削除しますか?}}",
+  "editor-cleanup-plus/unused-var": "{数、複数、one {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} other {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{数、複数、one {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} other {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "ブロックのクリーンアップ +"
+}

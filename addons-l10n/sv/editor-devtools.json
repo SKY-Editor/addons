@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Den variabeln finns inte...",
+  "editor-devtools/replace": "Utvecklarverktyg: Byt alla {name} i denna sprite för variabeln som heter:",
+  "editor-devtools/paste": "Klistra in",
+  "editor-devtools/copy-all": "Kopiera alla",
+  "editor-devtools/copy-block": "Kopiera block",
+  "editor-devtools/cut-block": "Klipp block",
+  "editor-devtools/make-space": "Skapa utrymme",
+  "editor-devtools/swap": "Byt {var} i Sprite",
+  "editor-devtools/lists": "listor",
+  "editor-devtools/variables": "variabler"
+}

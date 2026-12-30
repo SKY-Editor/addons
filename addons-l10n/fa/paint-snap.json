@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Snapping را تغییر دهید",
+  "paint-snap/settings": "Snap Settings",
+  "paint-snap/snapTo": "ضربه زدن به:",
+  "paint-snap/pageEdges": "لبه های صفحه",
+  "paint-snap/pageCenter": "مرکز صفحه",
+  "paint-snap/pageAxes": "محورهای صفحه x و y",
+  "paint-snap/pageCorners": "گوشه های صفحه",
+  "paint-snap/objectEdges": "لبه های اجسام",
+  "paint-snap/objectCenters": "مراکز اشیاء",
+  "paint-snap/objectMidlines": "خطوط وسط اجسام",
+  "paint-snap/objectCorners": "گوشه های اشیاء",
+  "paint-snap/snapFrom": "عکس از:",
+  "paint-snap/boxCenter": "مرکز انتخاب",
+  "paint-snap/boxCorners": "گوشه های انتخاب",
+  "paint-snap/boxEdgeMids": "انتخاب نقاط میانی لبه",
+  "paint-snap/threshold": "فاصله گرفتن",
+  "paint-snap/on": "روشن",
+  "paint-snap/off": "خاموش"
+}

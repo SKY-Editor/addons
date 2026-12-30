@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "بله",
+  "confirm-actions/no": "خیر",
+  "confirm-actions/share": "آیا آماده به اشتراک گذاری پروژه خود هستید؟",
+  "confirm-actions/unshare": "آیا مطمئنید که می‌خواهید اشتراک‌گذاری را لغو کنید؟",
+  "confirm-actions/follow": "آیا مطمئن هستید که می خواهید این کاربر را دنبال کنید؟",
+  "confirm-actions/unfollow": "آیا مطمئن هستید که می خواهید این کاربر را لغو دنبال کنید؟",
+  "confirm-actions/accept-invite": "پذیرش دعوت",
+  "confirm-actions/joinstudio": "آیا مطمئن هستید که می خواهید به این استودیو بپیوندید؟",
+  "confirm-actions/closetopic-title": "بستن موضوع",
+  "confirm-actions/closetopic": "آیا مطمئن هستید که می خواهید این موضوع را ببندید؟",
+  "confirm-actions/cancelcomment-title": "رد کردن نظر",
+  "confirm-actions/cancelcomment": "آیا مطمئن هستید که می خواهید نظر خود را نادیده بگیرید؟",
+  "confirm-actions/removeproject-title": "حذف پروژه",
+  "confirm-actions/removeproject": "آیا مطمئن هستید که می خواهید این پروژه را حذف کنید؟"
+}

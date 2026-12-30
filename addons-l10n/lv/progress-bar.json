@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "Notiek līdzekļu ielāde ({loaded}/{loading})...",
+  "progress-bar/loading-project": "Notiek projekta datu ielāde..."
+}

@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Priedai – debesies žaidimai",
+  "cloud-games/no-users": "Šiuo metu žaidėjų nėra",
+  "cloud-games/loading": "Įkeliama...",
+  "cloud-games/general-error": "Nepavyko įkelti projektų.",
+  "cloud-games/server-error": "Atrodo, kad Scratch serveris turi problemų.",
+  "cloud-games/no-projects": "Nėra projektų, kuriuos būtų galima rodyti.",
+  "cloud-games/change-display": "Čia galite pasirinkti, kuriuos projektus ar studijas rodyti {settings}.",
+  "cloud-games/change-display-open": "Taip pat galite spustelėti toliau pateiktą „{buttonName}“, kad pridėtumėte iš dabartinio skirtuko.",
+  "cloud-games/change-display-2": "Taip pat galite atidaryti projektą ar studiją ir šiame iššokančiajame lange spustelėti mygtuką „Pridėti šį projektą“ arba „Pridėti šią studiją“.",
+  "cloud-games/addon-settings": "priedų nustatymai",
+  "cloud-games/add-project": "Pridėti šį projektą",
+  "cloud-games/add-project-desc": "Spustelėkite norėdami įtraukti projektą iš dabartinio skirtuko į sąrašą.",
+  "cloud-games/add-studio": "Pridėkite šią studiją",
+  "cloud-games/add-studio-desc": "Spustelėkite norėdami įtraukti studiją iš dabartinio skirtuko į sąrašą.",
+  "cloud-games/added": "Pridėta!",
+  "cloud-games/fetch-error": "Nepavyko įkelti šio projekto debesies duomenų:"
+}

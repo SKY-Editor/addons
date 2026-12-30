@@ -1,0 +1,13 @@
+{
+  "_locale": "sw",
+  "_locale_name": "Kiingereza",
+  "_general/blocks/green-flag": "bendera",
+  "_general/blocks/clockwise": "mwendo wa saa",
+  "_general/blocks/anticlockwise": "kinyume na saa",
+  "_general/restore/sprites": "Rejesha Sprites",
+  "_general/restore/costumes": "Rejesha Mavazi",
+  "_general/restore/sounds": "Rejesha Sauti",
+  "_general/meta/managedBySa": "Inasimamiwa na Scratch Addons",
+  "_general/meta/addonSettings": "Mipangilio ya Addon",
+  "_general/meta/message-from-sa": "Ujumbe kutoka kwa Scratch Addons"
+}

@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Показване на съобщения от:",
+  "message-filters/studio": "Студийна дейност",
+  "message-filters/comment": "Коментари",
+  "message-filters/favorite": "Любими",
+  "message-filters/love": "обича",
+  "message-filters/remix": "ремикси",
+  "message-filters/follow": "Следва",
+  "message-filters/invite": "Студио кани",
+  "message-filters/forum": "Форумна дейност",
+  "message-filters/promotion": "Студио промоции"
+}

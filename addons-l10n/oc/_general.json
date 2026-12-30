@@ -1,0 +1,13 @@
+{
+  "_locale": "oc",
+  "_locale_name": "Anglés",
+  "_general/blocks/green-flag": "bandièra",
+  "_general/blocks/clockwise": "dins lo sens orari",
+  "_general/blocks/anticlockwise": "en sens antihorari",
+  "_general/restore/sprites": "Restaurar los sprites",
+  "_general/restore/costumes": "Restaurar los costumes",
+  "_general/restore/sounds": "Restaurar los sons",
+  "_general/meta/managedBySa": "Gestionat per Scratch Addons",
+  "_general/meta/addonSettings": "Paramètres d'addon",
+  "_general/meta/message-from-sa": "Messatge dempuèi Scratch Addons"
+}

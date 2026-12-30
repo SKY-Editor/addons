@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "খুলেছে",
+  "folders/closed-folder": "ফোল্ডার",
+  "folders/create-folder": "ফোল্ডার তৈরি করুন",
+  "folders/add-to-folder": "ফোল্ডারে যোগ করুন: {folder}",
+  "folders/rename-folder": "ফোল্ডারের নাম পরিবর্তন করুন",
+  "folders/remove-folder": "ফোল্ডার সরান",
+  "folders/remove-from-folder": "ফোল্ডার থেকে সরান",
+  "folders/rename-folder-prompt-title": "ফোল্ডারের নাম পরিবর্তন করুন",
+  "folders/rename-folder-prompt": "ফোল্ডার পুনঃনামকরণ করুন:",
+  "folders/name-prompt-title": "ফোল্ডার তৈরি করুন",
+  "folders/name-prompt": "ফোল্ডারের নাম:",
+  "folders/name-not-allowed": "অবৈধ ফোল্ডারের নাম",
+  "folders/confirm-backpack-folder": "পুরো ফোল্ডারটি ব্যাকপ্যাকে সংরক্ষণ করবেন?",
+  "folders/delete-folder-contents": "ফোল্ডারে সব মুছে দিন",
+  "folders/delete-folder-contents-prompt-title": "ফোল্ডারে সব মুছুন",
+  "folders/delete-sprites-folder-contents-prompt": "আপনি কি নিশ্চিত যে আপনি ফোল্ডারের সমস্ত স্প্রাইট মুছে ফেলতে চান?\n\nমুছে ফেলা স্প্রাইটগুলি সম্পাদনা → পুনরুদ্ধার স্প্রাইটগুলিতে গিয়ে পুনরুদ্ধার করা যেতে পারে।",
+  "folders/delete-costumes-folder-contents-prompt": "আপনি কি নিশ্চিত যে আপনি ফোল্ডারে থাকা সমস্ত পোশাক মুছে ফেলতে চান?\n\nমুছে ফেলা পোশাকগুলি সম্পাদনা → পরিচ্ছদ পুনরুদ্ধারে গিয়ে পুনরুদ্ধার করা যেতে পারে৷",
+  "folders/delete-sounds-folder-contents-prompt": "আপনি কি নিশ্চিত যে আপনি ফোল্ডারের সমস্ত সাউন্ড মুছে ফেলতে চান?\n\nএডিট → রিস্টোর সাউন্ডে গিয়ে মুছে ফেলা শব্দগুলি পুনরুদ্ধার করা যেতে পারে।"
+}

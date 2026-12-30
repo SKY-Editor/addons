@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Ieškoti projektų",
+  "search-my-stuff/studio-placeholder": "Ieškokite studijų",
+  "search-my-stuff/trash-placeholder": "Ieškoti šiukšlių",
+  "search-my-stuff/search-by": "Ieškoti pagal",
+  "search-my-stuff/progress-header": "Ieškoma...",
+  "search-my-stuff/progress-tip": "{number, plural, one {Iki šiol ieškota 1 elemento.} other {Iki šiol ieškota # elementų.}}",
+  "search-my-stuff/load-more-header": "Tai viskas, ką iki šiol radome.",
+  "search-my-stuff/load-more-tip": "Jei neradote to, ko ieškojote, pabandykite įkelti daugiau arba pakeiskite išskleidžiamąjį meniu Ieškoti pagal, kad ieškotumėte skirtingų projektų rinkinių.\nJei gaunate daug nepageidaujamų rezultatų, pabandykite konkretizuoti paiešką.",
+  "search-my-stuff/end-header": "Tai viskas, ką radome jūsų paieškai.",
+  "search-my-stuff/end-tip": "Jei neradote to, ko ieškojote, patikrinkite, ar nėra rašybos klaidų, arba pakeiskite paieškos formuluotę.",
+  "search-my-stuff/no-results-header": "Nepavyko rasti atitikmenų pagal jūsų paiešką.",
+  "search-my-stuff/no-results-tip": "Patikrinkite, ar nėra rašybos klaidų, arba pabandykite pakeisti paieškos terminus."
+}

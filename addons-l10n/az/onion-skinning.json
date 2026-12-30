@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Soğan qabığını dəyişdirin",
+  "onion-skinning/settings": "Soğan Soyma Parametrləri",
+  "onion-skinning/previous": "Əvvəlki kostyumlar",
+  "onion-skinning/next": "Növbəti kostyumlar",
+  "onion-skinning/opacity": "Qeyri-şəffaflıq (%)",
+  "onion-skinning/opacityStep": "Qeyri-şəffaflıq addımı (%)",
+  "onion-skinning/mode": "Rejim",
+  "onion-skinning/merge": "Birləşdirin",
+  "onion-skinning/tint": "Rəng",
+  "onion-skinning/layering": "Qatlama",
+  "onion-skinning/front": "Ön",
+  "onion-skinning/behind": "Arxada"
+}

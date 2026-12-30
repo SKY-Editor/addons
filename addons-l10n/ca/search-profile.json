@@ -1,0 +1,4 @@
+{
+  "search-profile/profile": "Perfil",
+  "search-profile/invalid-username": "\"{username}\" no és un nom d'usuari vàlid o el compte no existeix"
+}

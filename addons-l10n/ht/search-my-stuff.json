@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Chèche pwojè yo",
+  "search-my-stuff/studio-placeholder": "Rechèch estidyo",
+  "search-my-stuff/trash-placeholder": "Chèche fatra",
+  "search-my-stuff/search-by": "Chèche pa",
+  "search-my-stuff/progress-header": "Chèche...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 atik chache jiskaprezan.} other {# atik yo te chèche jiskaprezan.}}",
+  "search-my-stuff/load-more-header": "Se tout sa nou jwenn jiskaprezan.",
+  "search-my-stuff/load-more-tip": "Si w pa t jwenn sa w t ap chèche a, eseye chaje plis oswa chanje dewoulman Search By pou chèche diferan pwojè.\nSi w ap jwenn anpil rezilta endezirab, eseye fè rechèch ou an pi espesifik.",
+  "search-my-stuff/end-header": "Se tout sa nou jwenn pou rechèch ou a.",
+  "search-my-stuff/end-tip": "Si w pa t jwenn sa w t ap chèche a, tcheke si w gen fot oswa chanje fòm rechèch ou an.",
+  "search-my-stuff/no-results-header": "Nou pa t 'kapab jwenn okenn alimèt pou rechèch ou an.",
+  "search-my-stuff/no-results-tip": "Tcheke si w genyen fot oswa eseye chanje tèm rechèch ou yo."
+}

@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "「このスプライトのみ」に変換します",
+  "swap-local-global/to-global": "「すべてのスプライト用」に変換します",
+  "swap-local-global/cant-convert-to-local": "複数のスプライトで使用されているため変換できません: {sprites}",
+  "swap-local-global/cant-convert-cloud": "クラウド変数をこのスプライトのみに変換することはできません。",
+  "swap-local-global/cant-convert-stage": "ステージにはこのスプライトのみの変数を含めることはできません。",
+  "swap-local-global/cant-convert-conflict": "別のスプライトの変数と競合するため変換できません: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "別のスプライトで使用されているため変換できません: {sprite}",
+  "swap-local-global/edit-variable-option": "変数の名前変更または編集",
+  "swap-local-global/edit-list-option": "リストの名前変更または編集",
+  "swap-local-global/edit-variable-header": "変数の編集",
+  "swap-local-global/edit-list-header": "リストの編集",
+  "swap-local-global/edit": "プロパティを編集します。"
+}

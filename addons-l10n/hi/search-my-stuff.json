@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "प्रोजेक्ट खोजें",
+  "search-my-stuff/studio-placeholder": "स्टूडियो खोजें",
+  "search-my-stuff/trash-placeholder": "कचरा खोजें",
+  "search-my-stuff/search-by": "द्वारा खोजें",
+  "search-my-stuff/progress-header": "खोज रहे हैं...",
+  "search-my-stuff/progress-tip": "{number, plural, one {अब तक 1 आइटम खोजा गया।} other {अब तक खोजे गए # आइटम.}}",
+  "search-my-stuff/load-more-header": "हमने अब तक बस इतना ही पाया है।",
+  "search-my-stuff/load-more-tip": "यदि आपको वह नहीं मिला जो आप खोज रहे थे, तो अधिक लोड करने का प्रयास करें या प्रोजेक्टों के विभिन्न सेटों को खोजने के लिए ड्रॉपडाउन द्वारा खोज को बदलें।\nयदि आपको बहुत सारे अवांछित परिणाम मिल रहे हैं, तो अपनी खोज को और अधिक विशिष्ट बनाने का प्रयास करें।",
+  "search-my-stuff/end-header": "आपकी खोज के लिए हमें बस इतना ही मिला।",
+  "search-my-stuff/end-tip": "यदि आप जो खोज रहे थे वह आपको नहीं मिला, तो टाइपो की जांच करें या अपनी खोज के शब्दों को बदलें।",
+  "search-my-stuff/no-results-header": "हमें आपकी खोज से कोई मेल नहीं मिला.",
+  "search-my-stuff/no-results-tip": "टाइप संबंधी त्रुटियों की जाँच करें या अपने खोज शब्दों को बदलने का प्रयास करें।"
+}

@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "To kintamojo nėra...",
+  "editor-devtools/replace": "Kūrėjo įrankiai: perjunkite visus {name} šiame sprite kintamajam pavadinimu:",
+  "editor-devtools/paste": "Įklijuoti",
+  "editor-devtools/copy-all": "Kopijuoti viską",
+  "editor-devtools/copy-block": "Kopijuoti bloką",
+  "editor-devtools/cut-block": "Iškirpti bloką",
+  "editor-devtools/make-space": "Padarykite erdvę",
+  "editor-devtools/swap": "Pakeiskite {var} „Sprite“.",
+  "editor-devtools/lists": "sąrašus",
+  "editor-devtools/variables": "kintamieji"
+}

@@ -1,0 +1,5 @@
+{
+  "rename-broadcasts/RENAME_BROADCAST": "संदेश का नाम बदलें",
+  "rename-broadcasts/RENAME_BROADCAST_TITLE": "सभी \"{name}\" संदेशों का नाम बदलें:",
+  "rename-broadcasts/RENAME_BROADCAST_MODAL_TITLE": "संदेश का नाम बदलें"
+}

@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Ankouraje Konsèvatè",
+  "studio-tools/remove-new": "Retire Konsèvatè yo",
+  "studio-tools/leave": "Kite",
+  "studio-tools/leave-new": "Kite Studio",
+  "studio-tools/promote-btn": "Ankouraje",
+  "studio-tools/remove-btn": "Retire",
+  "studio-tools/leave-confirm": "Èske w sèten ou vle kite estidyo sa a?",
+  "studio-tools/added-by": "Bouton te ajoute pa ekstansyon navigatè Scratch Addons",
+  "studio-tools/invalid-username": "Non itilizatè a pa valab.",
+  "studio-tools/not-curator": "Itilizatè a se pa yon konsèvatè.",
+  "studio-tools/401": "Hmm, sanble ou pa gen dwa fè sa. Asire w ke w konekte.",
+  "studio-tools/server-down": "Sanble sèvè Scratch la pa fin.",
+  "studio-tools/unknown-error": "Yon bagay ale mal, eseye ankò.",
+  "studio-tools/promoted": "Pwomosyon {username} bay manadjè a.",
+  "studio-tools/removed": "Retire {username} nan estidyo a.",
+  "studio-tools/max-managers-reached": "Estidyo sa a rive nan limit {max} administratè.",
+  "studio-tools/too-many-managers": "Ou dwe retire kèk administratè anvan ou fè pwomosyon."
+}

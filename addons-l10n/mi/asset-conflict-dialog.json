@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Kawemai me te whakaingoa ano",
+  "asset-conflict-dialog/replace": "Kawemai me te Whakakapi",
+  "asset-conflict-dialog/skip": "Tīpoka, Kaua e Kawemai",
+  "asset-conflict-dialog/applyToAll": "Mahia tenei mo nga pakanga katoa",
+  "asset-conflict-dialog/dialogText": "He taonga kua whakaingoatia ko {fileName} kua noho.",
+  "asset-conflict-dialog/title": "Whakaingoa Whakaingoa, Whakakapi, Tiaki Rawa ranei"
+}

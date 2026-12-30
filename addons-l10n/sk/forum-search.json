@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Načítava sa...",
+  "forum-search/error": "Chyba pri načítavaní z ScratchDB!",
+  "forum-search/none": "Vaše vyhľadávanie neprinieslo žiadne výsledky",
+  "forum-search/username": "Používateľské meno:",
+  "forum-search/posts-here": "Príspevky používateľov tu",
+  "forum-search/posts-sitewide": "Používateľské príspevky na celom webe",
+  "forum-search/last-edited-by": "Naposledy upravil {username} ({datetime})",
+  "forum-search/placeholder": "Vyhľadajte príspevky",
+  "forum-search/relevance": "relevantnosť",
+  "forum-search/newest": "najnovšie",
+  "forum-search/oldest": "najstarší",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

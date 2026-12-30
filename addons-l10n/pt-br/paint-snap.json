@@ -1,1 +1,20 @@
-{"paint-snap/on":"Ativado","paint-snap/off":"Desativado","paint-snap/@settings-name-enable-default":"Ativar por padrão"}
+{
+  "paint-snap/toggle": "Alternar ajuste",
+  "paint-snap/settings": "Configurações instantâneas",
+  "paint-snap/snapTo": "Ajustar para:",
+  "paint-snap/pageEdges": "Bordas da página",
+  "paint-snap/pageCenter": "Centro da página",
+  "paint-snap/pageAxes": "Eixos x e y da página",
+  "paint-snap/pageCorners": "Cantos da página",
+  "paint-snap/objectEdges": "Bordas de objetos",
+  "paint-snap/objectCenters": "Centros de objetos",
+  "paint-snap/objectMidlines": "Linhas médias de objetos",
+  "paint-snap/objectCorners": "Cantos de objetos",
+  "paint-snap/snapFrom": "Tirar de:",
+  "paint-snap/boxCenter": "Centro de seleção",
+  "paint-snap/boxCorners": "Cantos de seleção",
+  "paint-snap/boxEdgeMids": "Pontos médios da borda de seleção",
+  "paint-snap/threshold": "Distância de encaixe",
+  "paint-snap/on": "Ativado",
+  "paint-snap/off": "Desativado"
+}

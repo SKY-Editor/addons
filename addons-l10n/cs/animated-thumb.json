@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Nastavit miniaturu",
+  "animated-thumb/dropdown-upload": "Nahrát vlastní miniaturu",
+  "animated-thumb/added-by": "Tlačítko přidalo rozšíření prohlížeče Scratch Addons",
+  "animated-thumb/close": "Zavřít",
+  "animated-thumb/successful": "Miniatura byla nahrána.",
+  "animated-thumb/server-error": "Miniaturu nebylo možné nahrát kvůli chybě serveru Scratch. Zkuste to znovu později.",
+  "animated-thumb/error": "Miniaturu se nepodařilo nahrát.",
+  "animated-thumb/too-big": "Soubor je příliš velký.",
+  "animated-thumb/gif": "Projekty s animovanou miniaturou se nemusí objevit na Scratch titulní stránce a ve výsledcích vyhledávání. Přesto nahrát?",
+  "animated-thumb/if-unsuccessful": "Pokud toto není miniatura, kterou jste právě nahráli, může mít server Scratch problém. Počkejte prosím několik hodin a zkuste to znovu."
+}

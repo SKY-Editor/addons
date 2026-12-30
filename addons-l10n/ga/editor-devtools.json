@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Níl an athróg sin ann ...",
+  "editor-devtools/replace": "Uirlisí forbróra: Athraigh gach {name} sa sprite seo don athróg ainmnithe:",
+  "editor-devtools/paste": "Greamaigh",
+  "editor-devtools/copy-all": "Cóipeáil Uile",
+  "editor-devtools/copy-block": "Cóipeáil Bloc",
+  "editor-devtools/cut-block": "Bloc Gearr",
+  "editor-devtools/make-space": "Déan Spás",
+  "editor-devtools/swap": "Babhtáil {var} i Sprite",
+  "editor-devtools/lists": "liostaí",
+  "editor-devtools/variables": "athróga"
+}

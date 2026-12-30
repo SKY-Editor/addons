@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Rekoto ya go rekhota",
+  "mediarecorder/stop": "Tlogela go Rekhota",
+  "mediarecorder/option-title": "Dikgetho tša go Rekhota",
+  "mediarecorder/record-duration": "Feletša go rekota ka morago ga:",
+  "mediarecorder/start-delay": "Thoma go rekota ka morago ga:",
+  "mediarecorder/seconds": "metsotswana",
+  "mediarecorder/starting-in": "Go thoma ka {secs}...",
+  "mediarecorder/record-audio": "Rekota porojeke e ne mamelwang",
+  "mediarecorder/record-mic": "Rekota modumo wa maekrofouno",
+  "mediarecorder/record-audio-description": "Se ga se akaretše Sengwalwa-go-Polelo.",
+  "mediarecorder/record-after-flag": "Ema go fihlela folaga ye tala e klika",
+  "mediarecorder/record-until-stop": "Feletša go rekota ge porojeke e emišitšwe",
+  "mediarecorder/record-description": "Rekhota bidio ya sefala gomme o e boloke khomphutheng ya gago e le faele ya {extension} ka morago ga ge go gatiša go fedile.",
+  "mediarecorder/record-note": "Ela hloko: Dimonitara tša go fetoga, lenaneo, le tša mmegi, gammogo le ditšhišinyo tša go botšiša di ka se bonagale ka gare ga rekoto.",
+  "mediarecorder/start": "Thoma",
+  "mediarecorder/cancel": "Khansela",
+  "mediarecorder/added-by": "E okeditšwe ke Scratch Addons sephephediši katoloso",
+  "mediarecorder/click-flag": "Go leta...",
+  "mediarecorder/click-flag-description": "Klika folaga ye tala go thoma go rekota. Tobetsa mo go kgaotša kgatišo.",
+  "mediarecorder/record-until-stop-disabled": "O swanetše go kgontšha \"{afterFlagOption}\" go šomiša kgetho ye."
+}

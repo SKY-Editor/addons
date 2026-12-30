@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ee",
+  "confirm-actions/no": "A'a",
+  "confirm-actions/share": "Shin kuna shirye don raba aikinku?",
+  "confirm-actions/unshare": "Kun tabbata kuna son cirewa?",
+  "confirm-actions/follow": "Shin kun tabbata kuna son bin wannan mai amfani?",
+  "confirm-actions/unfollow": "Shin kun tabbata kuna son cire bin wannan mai amfani?",
+  "confirm-actions/accept-invite": "Karɓi Gayyata",
+  "confirm-actions/joinstudio": "Shin kun tabbata kuna son shiga wannan studio?",
+  "confirm-actions/closetopic-title": "Rufe Take",
+  "confirm-actions/closetopic": "Shin kun tabbata kuna son rufe wannan batu?",
+  "confirm-actions/cancelcomment-title": "Yi watsi da Sharhi",
+  "confirm-actions/cancelcomment": "Kun tabbata kuna son watsar da sharhin ku?",
+  "confirm-actions/removeproject-title": "Share Project",
+  "confirm-actions/removeproject": "Shin kun tabbata kuna son share wannan aikin?"
+}

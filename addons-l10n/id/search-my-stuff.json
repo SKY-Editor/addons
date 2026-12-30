@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Cari proyek",
+  "search-my-stuff/studio-placeholder": "Cari studio",
+  "search-my-stuff/trash-placeholder": "Cari sampah",
+  "search-my-stuff/search-by": "Cari berdasarkan",
+  "search-my-stuff/progress-header": "Mencari...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 item dicari sejauh ini.} other {# item yang dicari sejauh ini.}}",
+  "search-my-stuff/load-more-header": "Hanya itu yang kami temukan sejauh ini.",
+  "search-my-stuff/load-more-tip": "Jika Anda tidak menemukan apa yang Anda cari, coba muat lebih banyak atau ubah dropdown Cari Berdasarkan untuk mencari rangkaian proyek yang berbeda.\nJika Anda mendapatkan banyak hasil yang tidak diinginkan, coba buat pencarian Anda lebih spesifik.",
+  "search-my-stuff/end-header": "Hanya itu yang kami temukan untuk pencarian Anda.",
+  "search-my-stuff/end-tip": "Jika Anda tidak menemukan apa yang Anda cari, periksa kesalahan ketik atau ubah kata-kata pencarian Anda.",
+  "search-my-stuff/no-results-header": "Kami tidak dapat menemukan kecocokan untuk pencarian Anda.",
+  "search-my-stuff/no-results-tip": "Periksa kesalahan ketik atau coba ubah istilah pencarian Anda."
+}

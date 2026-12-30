@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Stvorite varijablu \"{name}\" za sve spriteove",
+  "editor-searchable-dropdowns/createLocalVariable": "Stvorite varijablu \"{name}\" samo za ovaj sprite",
+  "editor-searchable-dropdowns/createGlobalList": "Napravite popis \"{name}\" za sve spriteove",
+  "editor-searchable-dropdowns/createLocalList": "Napravite popis \"{name}\" samo za ovaj sprite",
+  "editor-searchable-dropdowns/createBroadcast": "Napravi poruku \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Nema rezultata"
+}

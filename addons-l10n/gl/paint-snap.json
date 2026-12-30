@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Activar/desactivar axuste",
+  "paint-snap/settings": "Configuración de Snap",
+  "paint-snap/snapTo": "Axustar a:",
+  "paint-snap/pageEdges": "Bordes da páxina",
+  "paint-snap/pageCenter": "Centro da páxina",
+  "paint-snap/pageAxes": "Páxinas eixes x e y",
+  "paint-snap/pageCorners": "Cantos da páxina",
+  "paint-snap/objectEdges": "Bordes dos obxectos",
+  "paint-snap/objectCenters": "Centros de obxectos",
+  "paint-snap/objectMidlines": "Liñas medias de obxectos",
+  "paint-snap/objectCorners": "Cantos dos obxectos",
+  "paint-snap/snapFrom": "Sacar de:",
+  "paint-snap/boxCenter": "Centro de selección",
+  "paint-snap/boxCorners": "Recunchos de selección",
+  "paint-snap/boxEdgeMids": "Puntos medios do bordo de selección",
+  "paint-snap/threshold": "Distancia de captura",
+  "paint-snap/on": "Activado",
+  "paint-snap/off": "Desactivado"
+}

@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Khuthaza iiCurators",
+  "studio-tools/remove-new": "Susa iiCurators",
+  "studio-tools/leave": "Hamba",
+  "studio-tools/leave-new": "Shiya iStudio",
+  "studio-tools/promote-btn": "Yazisa",
+  "studio-tools/remove-btn": "Susa",
+  "studio-tools/leave-confirm": "Uqinisekile ukuba uyafuna ukusishiya esi studio?",
+  "studio-tools/added-by": "Iqhosha longezwe ngu Scratch Isandiso sesikhangeli seAddons",
+  "studio-tools/invalid-username": "Igama lomsebenzisi alisebenzi.",
+  "studio-tools/not-curator": "Umsebenzisi akangomgcini.",
+  "studio-tools/401": "Hmm, kubonakala ngathi akuvumelekanga ukuba wenze loo nto. Qinisekisa ukuba ungenile.",
+  "studio-tools/server-down": "Kubonakala ngathi i Scratch iseva iphantsi.",
+  "studio-tools/unknown-error": "Kukhona okungahambanga kakuhle, zama kwakhona.",
+  "studio-tools/promoted": "Unyusiwe {username} kumphathi.",
+  "studio-tools/removed": "Isusiwe {username} kwisitudiyo.",
+  "studio-tools/max-managers-reached": "Le studio iye yafikelela kumda {max} abaphathi.",
+  "studio-tools/too-many-managers": "Kufuneka ubasuse abanye abaphathi phambi kokuba ubanyuse."
+}

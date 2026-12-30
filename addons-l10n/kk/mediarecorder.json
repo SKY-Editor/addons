@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Жазба",
+  "mediarecorder/stop": "Жазуды тоқтату",
+  "mediarecorder/option-title": "Жазу опциялары",
+  "mediarecorder/record-duration": "Жазуды аяқтағаннан кейін:",
+  "mediarecorder/start-delay": "Жазуды мынадан кейін бастаңыз:",
+  "mediarecorder/seconds": "секунд",
+  "mediarecorder/starting-in": "{secs} бастап...",
+  "mediarecorder/record-audio": "Жоба дыбысын жазу",
+  "mediarecorder/record-mic": "Микрофон дыбысын жазу",
+  "mediarecorder/record-audio-description": "Бұған «Мәтіннен сөйлеуге» кірмейді.",
+  "mediarecorder/record-after-flag": "Жасыл жалауша басылғанша күтіңіз",
+  "mediarecorder/record-until-stop": "Жоба тоқтатылған кезде жазуды аяқтаңыз",
+  "mediarecorder/record-description": "Сахнаның бейнежазбасын жазып алып, жазу аяқталғаннан кейін оны {extension} файлы ретінде компьютеріңізге сақтаңыз.",
+  "mediarecorder/record-note": "Ескертпе: Жазбада айнымалы, тізім және репортер мониторлары, сондай-ақ сұрау сұраулары көрінбейді.",
+  "mediarecorder/start": "Бастау",
+  "mediarecorder/cancel": "Болдырмау",
+  "mediarecorder/added-by": "Scratch Қосымша браузер кеңейтімі арқылы қосылған",
+  "mediarecorder/click-flag": "Күтуде...",
+  "mediarecorder/click-flag-description": "Жазуды бастау үшін жасыл жалаушаны басыңыз. Жазуды тоқтату үшін осы жерді басыңыз.",
+  "mediarecorder/record-until-stop-disabled": "Бұл опцияны пайдалану үшін \"{afterFlagOption}\" параметрін қосу керек."
+}

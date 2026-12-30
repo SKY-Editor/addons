@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Барлық спрайттар үшін \"{name}\" айнымалысын жасаңыз",
+  "editor-searchable-dropdowns/createLocalVariable": "Тек осы спрайт үшін \"{name}\" айнымалысын жасаңыз",
+  "editor-searchable-dropdowns/createGlobalList": "Барлық спрайттар үшін \"{name}\" тізімін жасаңыз",
+  "editor-searchable-dropdowns/createLocalList": "Тек осы спрайт үшін \"{name}\" тізімін жасаңыз",
+  "editor-searchable-dropdowns/createBroadcast": "\"{name}\" хабарын жасау",
+  "editor-searchable-dropdowns/noResults": "Нәтиже жоқ"
+}

@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "開いた",
+  "folders/closed-folder": "フォルダー",
+  "folders/create-folder": "フォルダを作成する",
+  "folders/add-to-folder": "フォルダーに追加: {folder}",
+  "folders/rename-folder": "フォルダの名前を変更する",
+  "folders/remove-folder": "フォルダを削除する",
+  "folders/remove-from-folder": "フォルダから削除する",
+  "folders/rename-folder-prompt-title": "フォルダー名の変更",
+  "folders/rename-folder-prompt": "フォルダーの名前を次のように変更します。",
+  "folders/name-prompt-title": "フォルダーの作成",
+  "folders/name-prompt": "フォルダ名:",
+  "folders/name-not-allowed": "無効なフォルダ名です",
+  "folders/confirm-backpack-folder": "フォルダー全体をバックパックに保存しますか?",
+  "folders/delete-folder-contents": "フォルダ内のすべてを削除する",
+  "folders/delete-folder-contents-prompt-title": "フォルダ内のすべてを削除",
+  "folders/delete-sprites-folder-contents-prompt": "フォルダ内のすべてのスプライトを削除してもよろしいですか?\n\n削除したスプライトは、[編集] → [スプライトの復元] に移動すると復元できます。",
+  "folders/delete-costumes-folder-contents-prompt": "フォルダ内のすべてのコスチュームを削除してもよろしいですか?\n\n削除したコスチュームは、「編集」→「コスチュームの復元」で復元できます。",
+  "folders/delete-sounds-folder-contents-prompt": "フォルダ内のすべてのサウンドを削除してもよろしいですか?\n\n削除したサウンドは、[編集] → [サウンドの復元] に移動すると復元できます。"
+}

@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "ସେହି ଭେରିଏବଲ୍ ବିଦ୍ୟମାନ ନାହିଁ ...",
+  "editor-devtools/replace": "ଡେଭଲପର୍ ଟୁଲ୍ସ: ନାମିତ ଭେରିଏବଲ୍ ପାଇଁ ଏହି ସ୍ପ୍ରିଟ୍ ରେ ସମସ୍ତ {name} ସୁଇଚ୍ କରନ୍ତୁ:",
+  "editor-devtools/paste": "ଲେପନ କରନ୍ତୁ |",
+  "editor-devtools/copy-all": "ସମସ୍ତ କପି କରନ୍ତୁ |",
+  "editor-devtools/copy-block": "ବ୍ଲକ୍ କପି କରନ୍ତୁ |",
+  "editor-devtools/cut-block": "ବ୍ଲକ କାଟ |",
+  "editor-devtools/make-space": "ସ୍ଥାନ ପ୍ରସ୍ତୁତ କରନ୍ତୁ |",
+  "editor-devtools/swap": "ସ୍ପ୍ରିଟ୍ ରେ ସ୍ୱାପ୍ {var} |",
+  "editor-devtools/lists": "ତାଲିକାଗୁଡ଼ିକ |",
+  "editor-devtools/variables": "ଭେରିଏବଲ୍"
+}

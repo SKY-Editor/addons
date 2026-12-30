@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Essa variável não existe...",
+  "editor-devtools/replace": "Ferramentas de desenvolvedor: troque todos {name} neste sprite pela variável chamada:",
+  "editor-devtools/paste": "Colar",
+  "editor-devtools/copy-all": "Copiar tudo",
+  "editor-devtools/copy-block": "Copiar Bloco",
+  "editor-devtools/cut-block": "Bloco cortado",
+  "editor-devtools/make-space": "Abra espaço",
+  "editor-devtools/swap": "Trocar {var} em Sprite",
+  "editor-devtools/lists": "listas",
+  "editor-devtools/variables": "variáveis"
+}

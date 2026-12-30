@@ -1,1 +1,22 @@
-{"mediarecorder/record":"Kayıt","mediarecorder/stop":"Kaydı Durdur","mediarecorder/option-title":"Kayıt Seçenekleri","mediarecorder/starting-in":"{secs} saniye içinde başlıyor...","mediarecorder/record-audio-description":"Bu, Metinden Sese tekniğini desteklemez.","mediarecorder/start":"Başla","mediarecorder/cancel":"İptal","mediarecorder/added-by":"Scratch Eklentileri tarayıcı uzantısı tarafından eklendi","mediarecorder/click-flag":"Bekleniyor...","mediarecorder/record-until-stop-disabled":"Bunu kullanmak için \"{afterFlagOption}\" seçeneğini etkinleştirmeniz gerekiyor.","mediarecorder/@name":"Proje video kaydedicisi","mediarecorder/@update":"Maksimum kayıt süresi 10 dakikaya (600 saniye) çıkarıldı."}
+{
+  "mediarecorder/record": "Kayıt",
+  "mediarecorder/stop": "Kaydı Durdur",
+  "mediarecorder/option-title": "Kayıt Seçenekleri",
+  "mediarecorder/record-duration": "Kayıt işlemini şu süreden sonra sonlandırın:",
+  "mediarecorder/start-delay": "Şu süreden sonra kaydetmeye başlayın:",
+  "mediarecorder/seconds": "saniye",
+  "mediarecorder/starting-in": "{secs} saniye içinde başlıyor...",
+  "mediarecorder/record-audio": "Proje sesini kaydet",
+  "mediarecorder/record-mic": "Mikrofon sesini kaydet",
+  "mediarecorder/record-audio-description": "Bu, Metinden Sese tekniğini desteklemez.",
+  "mediarecorder/record-after-flag": "Yeşil bayrak tıklanana kadar bekleyin",
+  "mediarecorder/record-until-stop": "Proje durdurulduğunda kaydı sonlandır",
+  "mediarecorder/record-description": "Sahnenin bir videosunu kaydedin ve kayıt bittikten sonra bunu {extension} dosyası olarak bilgisayarınıza kaydedin.",
+  "mediarecorder/record-note": "Not: Değişken, liste ve raporlayıcı monitörlerinin yanı sıra sorma istemleri kayıtta görünmez.",
+  "mediarecorder/start": "Başla",
+  "mediarecorder/cancel": "İptal",
+  "mediarecorder/added-by": "Scratch Eklentileri tarayıcı uzantısı tarafından eklendi",
+  "mediarecorder/click-flag": "Bekleniyor...",
+  "mediarecorder/click-flag-description": "Kaydı başlatmak için yeşil bayrağa tıklayın. Kaydı iptal etmek için burayı tıklayın.",
+  "mediarecorder/record-until-stop-disabled": "Bunu kullanmak için \"{afterFlagOption}\" seçeneğini etkinleştirmeniz gerekiyor."
+}

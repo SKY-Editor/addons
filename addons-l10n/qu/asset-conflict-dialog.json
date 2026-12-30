@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importación y Renombre",
+  "asset-conflict-dialog/replace": "Importación y Reemplaza",
+  "asset-conflict-dialog/skip": "Saltar y Ama Importar",
+  "asset-conflict-dialog/applyToAll": "Tukuy ch’aqwaykunapaq kayta ruway",
+  "asset-conflict-dialog/dialogText": "{fileName} sutiyuq kapuqmi kachkanña.",
+  "asset-conflict-dialog/title": "Assets sutiyuqta tikray, tikray utaq saltay"
+}

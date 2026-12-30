@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "تحميل الأصول ({loaded}/{loading})...",
+  "progress-bar/loading-project": "جارٍ تحميل بيانات المشروع..."
+}

@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "終了してプロジェクトページに戻る",
+  "disable-auto-save/alert-subtitle": "「自動保存を無効にする」アドオンからのメッセージ",
+  "disable-auto-save/unsaved-changes": "エディターを終了する前に変更を保存しますか?",
+  "disable-auto-save/save": "保存",
+  "disable-auto-save/discard": "保存しないでください",
+  "disable-auto-save/cancel": "戻る"
+}

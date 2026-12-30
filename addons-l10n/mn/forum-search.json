@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Ачааж байна...",
+  "forum-search/error": "ScratchDB-ээс ачаалахад алдаа гарлаа!",
+  "forum-search/none": "Таны хайлтаас илэрц олдсонгүй",
+  "forum-search/username": "Хэрэглэгчийн нэр:",
+  "forum-search/posts-here": "Хэрэглэгчийн нийтлэл энд байна",
+  "forum-search/posts-sitewide": "Хэрэглэгчийн нийтлэл сайт даяар",
+  "forum-search/last-edited-by": "Хамгийн сүүлд засварласан {username} ({datetime})",
+  "forum-search/placeholder": "Нийтлэл хайх",
+  "forum-search/relevance": "хамаарал",
+  "forum-search/newest": "хамгийн шинэ",
+  "forum-search/oldest": "хамгийн эртний",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

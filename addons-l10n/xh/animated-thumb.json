@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Seta iThumbnail",
+  "animated-thumb/dropdown-upload": "NONE",
+  "animated-thumb/added-by": "Iqhosha longezwe ngu Scratch Isandiso sesikhangeli seAddons",
+  "animated-thumb/close": "Vala",
+  "animated-thumb/successful": "I-Thumbnail ilayishiwe.",
+  "animated-thumb/server-error": "I-Thumbnail ayikwazanga kulayishwa ngenxa yempazamo yomncedisi Scratch. Nceda uzame kwakhona mva.",
+  "animated-thumb/error": "I-Thumbnail ayikwazanga kulayishwa.",
+  "animated-thumb/too-big": "Ifayile inkulu kakhulu.",
+  "animated-thumb/gif": "Iiprojekthi ezinoopopayi zisenokungaveli kwiphepha elingaphambili Scratch kunye neziphumo zokhangelo. Layisha kunjalo?",
+  "animated-thumb/if-unsuccessful": "Ukuba ayisiyiyo i-thumbnail oyilayishile ngoku, umncedisi we Scratch unokuba nengxaki. Nceda linda iiyure ezimbalwa kwaye uzame kwakhona."
+}

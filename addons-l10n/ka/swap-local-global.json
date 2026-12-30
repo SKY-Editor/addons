@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "კონვერტაცია \"მხოლოდ ამ სპირიტისთვის\"",
+  "swap-local-global/to-global": "გადაიყვანეთ \"ყველა სპრიტისთვის\"",
+  "swap-local-global/cant-convert-to-local": "კონვერტაცია შეუძლებელია, რადგან მას იყენებენ მრავალი სპრაიტი: {sprites}",
+  "swap-local-global/cant-convert-cloud": "ღრუბლოვანი ცვლადები არ შეიძლება გადაიზარდოს მხოლოდ ამ სპრაიტში.",
+  "swap-local-global/cant-convert-stage": "სცენას არ შეიძლება ჰქონდეს ცვლადები მხოლოდ ამ სპრაიტისთვის.",
+  "swap-local-global/cant-convert-conflict": "კონვერტაცია შეუძლებელია, რადგან ის კონფლიქტში იქნება სხვა სპრაიტის ცვლადებთან: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "კონვერტაცია შეუძლებელია, რადგან მას სხვა სპრაიტი იყენებს: {sprite}",
+  "swap-local-global/edit-variable-option": "ცვლადის გადარქმევა ან რედაქტირება",
+  "swap-local-global/edit-list-option": "სიის გადარქმევა ან რედაქტირება",
+  "swap-local-global/edit-variable-header": "ცვლადის რედაქტირება",
+  "swap-local-global/edit-list-header": "სიის რედაქტირება",
+  "swap-local-global/edit": "თვისებების რედაქტირება:"
+}

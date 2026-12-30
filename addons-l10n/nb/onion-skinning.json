@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Slå av løkskalling",
+  "onion-skinning/settings": "Innstillinger for løkskinn",
+  "onion-skinning/previous": "Tidligere kostymer",
+  "onion-skinning/next": "Neste kostymer",
+  "onion-skinning/opacity": "Opasitet (%)",
+  "onion-skinning/opacityStep": "Opasitetstrinn (%)",
+  "onion-skinning/mode": "Modus",
+  "onion-skinning/merge": "Slå sammen",
+  "onion-skinning/tint": "Farge",
+  "onion-skinning/layering": "Lagdeling",
+  "onion-skinning/front": "Foran",
+  "onion-skinning/behind": "Bak"
+}

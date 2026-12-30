@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - ហ្គេមពពក",
+  "cloud-games/no-users": "គ្មានអ្នកប្រើប្រាស់ដែលកំពុងលេងទេ។",
+  "cloud-games/loading": "កំពុង​ផ្ទុក...",
+  "cloud-games/general-error": "មិនអាចផ្ទុកគម្រោងបានទេ។",
+  "cloud-games/server-error": "វាហាក់ដូចជាម៉ាស៊ីនមេ Scratch កំពុងមានបញ្ហា។",
+  "cloud-games/no-projects": "មិនមានគម្រោងដែលត្រូវបង្ហាញទេ។",
+  "cloud-games/change-display": "អ្នកអាចជ្រើសរើសគម្រោង ឬស្ទូឌីយ៉ូណាមួយដែលត្រូវបង្ហាញនៅទីនេះក្នុង {settings}។",
+  "cloud-games/change-display-open": "អ្នកក៏អាចចុច \"{buttonName}\" ខាងក្រោមដើម្បីបន្ថែមពីផ្ទាំងបច្ចុប្បន្ន។",
+  "cloud-games/change-display-2": "អ្នកក៏អាចបើកគម្រោង ឬស្ទូឌីយ៉ូ ហើយចុច \"បន្ថែមគម្រោងនេះ\" ឬប៊ូតុង \"បន្ថែមស្ទូឌីយ៉ូនេះ\" នៅក្នុងផ្ទាំងលេចឡើងនេះ។",
+  "cloud-games/addon-settings": "ការកំណត់ addon",
+  "cloud-games/add-project": "បន្ថែមគម្រោងនេះ។",
+  "cloud-games/add-project-desc": "ចុចដើម្បីបន្ថែមគម្រោងពីផ្ទាំងបច្ចុប្បន្នទៅបញ្ជី។",
+  "cloud-games/add-studio": "បន្ថែមស្ទូឌីយោនេះ។",
+  "cloud-games/add-studio-desc": "ចុចដើម្បីបន្ថែមស្ទូឌីយ៉ូពីផ្ទាំងបច្ចុប្បន្នទៅបញ្ជី។",
+  "cloud-games/added": "បន្ថែម!",
+  "cloud-games/fetch-error": "មិនអាចផ្ទុកទិន្នន័យពពកសម្រាប់គម្រោងនេះទេ៖"
+}

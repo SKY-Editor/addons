@@ -1,1 +1,13 @@
-{"_locale":"hu","_locale_name":"magyar"}
+{
+  "_locale": "hu",
+  "_locale_name": "magyar",
+  "_general/blocks/green-flag": "zászlót",
+  "_general/blocks/clockwise": "az óramutató járásával megegyező irányba",
+  "_general/blocks/anticlockwise": "az óramutató járásával ellentétes irányba",
+  "_general/restore/sprites": "Sprite visszaállítása",
+  "_general/restore/costumes": "Jelmezek helyreállítása",
+  "_general/restore/sounds": "Hangok visszaállítása",
+  "_general/meta/managedBySa": "Kezelő: Scratch Addons",
+  "_general/meta/addonSettings": "Kiegészítő beállítások",
+  "_general/meta/message-from-sa": "Üzenet a Scratch Addonstól"
+}

@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Quảng bá người quản lý",
+  "studio-tools/remove-new": "Xóa người quản lý",
+  "studio-tools/leave": "Rời khỏi",
+  "studio-tools/leave-new": "Rời khỏi Studio",
+  "studio-tools/promote-btn": "Quảng bá",
+  "studio-tools/remove-btn": "Xóa",
+  "studio-tools/leave-confirm": "Bạn có chắc chắn muốn rời khỏi studio này không?",
+  "studio-tools/added-by": "Nút được thêm bởi Scratch Tiện ích mở rộng trình duyệt Addons",
+  "studio-tools/invalid-username": "Tên người dùng không hợp lệ.",
+  "studio-tools/not-curator": "Người dùng không phải là người quản lý.",
+  "studio-tools/401": "Hmm, có vẻ như bạn không được phép làm điều đó. Hãy chắc chắn rằng bạn đã đăng nhập.",
+  "studio-tools/server-down": "Có vẻ như máy chủ Scratch đã ngừng hoạt động.",
+  "studio-tools/unknown-error": "Đã xảy ra lỗi, hãy thử lại.",
+  "studio-tools/promoted": "Thăng chức {username} lên người quản lý.",
+  "studio-tools/removed": "Đã xóa {username} khỏi studio.",
+  "studio-tools/max-managers-reached": "Studio này đã đạt đến giới hạn {max} người quản lý.",
+  "studio-tools/too-many-managers": "Bạn phải loại bỏ một số người quản lý trước khi quảng bá."
+}

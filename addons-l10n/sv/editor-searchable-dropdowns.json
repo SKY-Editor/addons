@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Skapa variabel \"{name}\" för alla sprites",
+  "editor-searchable-dropdowns/createLocalVariable": "Skapa variabeln \"{name}\" endast för denna sprite",
+  "editor-searchable-dropdowns/createGlobalList": "Skapa listan \"{name}\" för alla sprites",
+  "editor-searchable-dropdowns/createLocalList": "Skapa listan \"{name}\" endast för denna sprite",
+  "editor-searchable-dropdowns/createBroadcast": "Skapa meddelande \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Inga resultat"
+}

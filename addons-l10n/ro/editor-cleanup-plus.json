@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: ștergeți 1 bloc de reporter orfan?} other {Instrumente pentru dezvoltatori: ștergeți # blocuri de reporter orfani?}}",
+  "editor-cleanup-plus/unused-var": "{număr, plural, unul {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} altul {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{număr, plural, unul {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} altul {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Curățați blocurile +"
+}

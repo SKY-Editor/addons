@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Convertir a \"Solo para este objeto\"",
+  "swap-local-global/to-global": "Convertir a \"Para todos los sprites\"",
+  "swap-local-global/cant-convert-to-local": "No se puede convertir porque lo usan varios sprites: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Las variables de la nube no se pueden convertir solo a este objeto.",
+  "swap-local-global/cant-convert-stage": "El escenario no puede tener variables solo para este sprite.",
+  "swap-local-global/cant-convert-conflict": "No se puede convertir porque entraría en conflicto con las variables de otro objeto: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "No se puede convertir porque lo usa otro sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Cambiar el nombre o editar la variable",
+  "swap-local-global/edit-list-option": "Cambiar nombre o editar lista",
+  "swap-local-global/edit-variable-header": "Editar variable",
+  "swap-local-global/edit-list-header": "Editar lista",
+  "swap-local-global/edit": "Editar propiedades:"
+}

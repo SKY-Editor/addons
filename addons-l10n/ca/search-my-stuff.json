@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Cerca projectes",
+  "search-my-stuff/studio-placeholder": "Cerca estudis",
+  "search-my-stuff/trash-placeholder": "Cerca a les escombraries",
+  "search-my-stuff/search-by": "Cerca per",
+  "search-my-stuff/progress-header": "S'està buscant...",
+  "search-my-stuff/progress-tip": "{number, plural, one {S'ha cercat 1 element fins ara.} other {# elements cercats fins ara.}}",
+  "search-my-stuff/load-more-header": "Això és tot el que hem trobat fins ara.",
+  "search-my-stuff/load-more-tip": "Si no heu trobat el que cerqueu, proveu de carregar-ne més o canviar el menú desplegable Cerca per per cercar diferents conjunts de projectes.\nSi obteniu molts resultats no desitjats, proveu de fer la cerca més específica.",
+  "search-my-stuff/end-header": "Això és tot el que hem trobat per a la vostra cerca.",
+  "search-my-stuff/end-tip": "Si no heu trobat el que cerqueu, comproveu si hi ha errors ortogràfics o canvieu el text de la cerca.",
+  "search-my-stuff/no-results-header": "No hem trobat cap coincidència per a la vostra cerca.",
+  "search-my-stuff/no-results-tip": "Comproveu si hi ha errors ortogràfics o prova de canviar els termes de cerca."
+}

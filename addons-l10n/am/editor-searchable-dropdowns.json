@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "ለሁሉም sprites ተለዋዋጭ \"{name}\" ይፍጠሩ",
+  "editor-searchable-dropdowns/createLocalVariable": "ለዚህ sprite ብቻ ተለዋዋጭ \"{name}\" ይፍጠሩ",
+  "editor-searchable-dropdowns/createGlobalList": "ለሁሉም sprites ዝርዝር \"{name}\" ይፍጠሩ",
+  "editor-searchable-dropdowns/createLocalList": "ለዚህ sprite ብቻ ዝርዝር \"{name}\" ይፍጠሩ",
+  "editor-searchable-dropdowns/createBroadcast": "መልእክት ይፍጠሩ \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "ምንም ውጤት የለም።"
+}

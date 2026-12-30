@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "slette andre",
+  "delete-others/confirmTitle": "Slet Andre",
+  "delete-others/infoCostume": "Er du sikker på, at du vil slette alle andre kostumer?\nDe slettede kostumer kan gendannes ved at gå til Rediger → Gendan kostumer.",
+  "delete-others/infoSound": "Er du sikker på, at du vil slette alle andre lyde?\nDe slettede lyde kan gendannes ved at gå til Rediger → Gendan lyde."
+}

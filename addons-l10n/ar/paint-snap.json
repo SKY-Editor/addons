@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "تبديل الالتقاط",
+  "paint-snap/settings": "إعدادات المفاجئة",
+  "paint-snap/snapTo": "انجذاب إلى:",
+  "paint-snap/pageEdges": "حواف الصفحة",
+  "paint-snap/pageCenter": "وسط الصفحة",
+  "paint-snap/pageAxes": "محورا الصفحة x وy",
+  "paint-snap/pageCorners": "زوايا الصفحة",
+  "paint-snap/objectEdges": "حواف الكائنات",
+  "paint-snap/objectCenters": "مراكز الكائنات",
+  "paint-snap/objectMidlines": "خطوط الوسط للكائنات",
+  "paint-snap/objectCorners": "زوايا الكائنات",
+  "paint-snap/snapFrom": "التقط من:",
+  "paint-snap/boxCenter": "مركز الاختيار",
+  "paint-snap/boxCorners": "زوايا الاختيار",
+  "paint-snap/boxEdgeMids": "تحديد نقاط المنتصف الحافة",
+  "paint-snap/threshold": "مسافة الالتقاط",
+  "paint-snap/on": "على",
+  "paint-snap/off": "إيقاف"
+}

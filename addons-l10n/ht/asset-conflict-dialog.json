@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Enpòte ak chanje non",
+  "asset-conflict-dialog/replace": "Enpòte ak Ranplase",
+  "asset-conflict-dialog/skip": "Sote epi pa enpòte",
+  "asset-conflict-dialog/applyToAll": "Fè sa pou tout konfli",
+  "asset-conflict-dialog/dialogText": "Yon avantaj ki rele {fileName} deja egziste.",
+  "asset-conflict-dialog/title": "Chanje non, Ranplase oswa Sote Byen yo"
+}

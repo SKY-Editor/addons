@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "បម្លែងទៅជា \"សម្រាប់តែ sprite នេះ\"",
+  "swap-local-global/to-global": "បម្លែងទៅជា \"សម្រាប់ sprites ទាំងអស់\"",
+  "swap-local-global/cant-convert-to-local": "មិនអាចបំប្លែងបានទេព្រោះវាត្រូវបានប្រើប្រាស់ដោយ sprites ច្រើន៖ {sprites}",
+  "swap-local-global/cant-convert-cloud": "អថេរ Cloud មិនអាចបំប្លែងទៅជា sprite នេះតែប៉ុណ្ណោះ។",
+  "swap-local-global/cant-convert-stage": "ដំណាក់កាលមិនអាចមានអថេរសម្រាប់ sprite នេះតែប៉ុណ្ណោះ។",
+  "swap-local-global/cant-convert-conflict": "មិនអាចបំប្លែងបានទេព្រោះវានឹងប៉ះទង្គិចជាមួយអថេរនៅក្នុង sprite ផ្សេងទៀត៖ {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "មិនអាចបំប្លែងបានទេព្រោះវាត្រូវបានប្រើប្រាស់ដោយ sprite ផ្សេងទៀត៖ {sprite}",
+  "swap-local-global/edit-variable-option": "ប្តូរឈ្មោះ ឬកែសម្រួលអថេរ",
+  "swap-local-global/edit-list-option": "ប្តូរឈ្មោះ ឬកែសម្រួលបញ្ជី",
+  "swap-local-global/edit-variable-header": "កែសម្រួលអថេរ",
+  "swap-local-global/edit-list-header": "កែសម្រួលបញ្ជី",
+  "swap-local-global/edit": "កែសម្រួលលក្ខណៈសម្បត្តិ៖"
+}

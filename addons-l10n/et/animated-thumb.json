@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Määra pisipilt",
+  "animated-thumb/dropdown-upload": "Laadige üles kohandatud pisipilt",
+  "animated-thumb/added-by": "Nupu lisas Scratch Addons brauserilaiendus",
+  "animated-thumb/close": "Sule",
+  "animated-thumb/successful": "Pisipilt laaditi üles.",
+  "animated-thumb/server-error": "Pisipilti ei saanud serveri Scratch vea tõttu üles laadida. Proovige hiljem uuesti.",
+  "animated-thumb/error": "Pisipilti ei saanud üles laadida.",
+  "animated-thumb/too-big": "Fail on liiga suur.",
+  "animated-thumb/gif": "Animeeritud pisipildiga projekte ei pruugita Scratch esilehel ja otsingutulemustes ilmuda. Kas ikkagi üles laadida?",
+  "animated-thumb/if-unsuccessful": "Kui see pole pisipilt, mille just praegu üles laadisite, võib Scratch serveris olla probleem. Oodake mõni tund ja proovige uuesti."
+}

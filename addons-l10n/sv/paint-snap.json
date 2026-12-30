@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Växla Snapping",
+  "paint-snap/settings": "Snap-inställningar",
+  "paint-snap/snapTo": "Snäpp till:",
+  "paint-snap/pageEdges": "Sidans kanter",
+  "paint-snap/pageCenter": "Mitt på sidan",
+  "paint-snap/pageAxes": "Sida x- och y-axlar",
+  "paint-snap/pageCorners": "Sidans hörn",
+  "paint-snap/objectEdges": "Kanter på föremål",
+  "paint-snap/objectCenters": "Center av objekt",
+  "paint-snap/objectMidlines": "Objekts mittlinjer",
+  "paint-snap/objectCorners": "Hörn av föremål",
+  "paint-snap/snapFrom": "Snap från:",
+  "paint-snap/boxCenter": "Urvalscentrum",
+  "paint-snap/boxCorners": "Hörn av urval",
+  "paint-snap/boxEdgeMids": "Markeringskants mittpunkter",
+  "paint-snap/threshold": "Knäppavstånd",
+  "paint-snap/on": "På",
+  "paint-snap/off": "Av"
+}

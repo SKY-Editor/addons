@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ya",
+  "confirm-actions/no": "Tidak",
+  "confirm-actions/share": "Apakah Anda siap untuk membagikan proyek Anda?",
+  "confirm-actions/unshare": "Apakah Anda yakin ingin membatalkan pembagian?",
+  "confirm-actions/follow": "Apakah Anda yakin ingin mengikuti pengguna ini?",
+  "confirm-actions/unfollow": "Apakah Anda yakin ingin berhenti mengikuti pengguna ini?",
+  "confirm-actions/accept-invite": "Terima Undangan",
+  "confirm-actions/joinstudio": "Apakah Anda yakin ingin bergabung dengan studio ini?",
+  "confirm-actions/closetopic-title": "Tutup Topik",
+  "confirm-actions/closetopic": "Apakah Anda yakin ingin menutup topik ini?",
+  "confirm-actions/cancelcomment-title": "Buang Komentar",
+  "confirm-actions/cancelcomment": "Apakah Anda yakin ingin membuang komentar Anda?",
+  "confirm-actions/removeproject-title": "Hapus Proyek",
+  "confirm-actions/removeproject": "Apakah Anda yakin ingin menghapus proyek ini?"
+}

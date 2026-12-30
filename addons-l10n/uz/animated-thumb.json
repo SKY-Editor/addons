@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Eskizni oʻrnatish",
+  "animated-thumb/dropdown-upload": "Shaxsiy eskizni yuklang",
+  "animated-thumb/added-by": "Scratch Qo'shimchalar brauzeri kengaytmasi tomonidan qo'shilgan tugma",
+  "animated-thumb/close": "Yopish",
+  "animated-thumb/successful": "Eskiz yuklandi.",
+  "animated-thumb/server-error": "Scratch server xatosi tufayli eskizni yuklab boʻlmadi. Keyinroq qayta urinib ko‘ring.",
+  "animated-thumb/error": "Eskizni yuklab bo‘lmadi.",
+  "animated-thumb/too-big": "Fayl juda katta.",
+  "animated-thumb/gif": "Animatsiyalangan eskizga ega loyihalar Scratch bosh sahifasida va qidiruv natijalarida koʻrinmasligi mumkin. Baribir yuklansinmi?",
+  "animated-thumb/if-unsuccessful": "Agar bu siz hozir yuklagan eskiz boʻlmasa, Scratch serverida muammo bor boʻlishi mumkin. Iltimos, bir necha soat kuting va qayta urinib ko'ring."
+}

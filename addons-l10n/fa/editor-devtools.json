@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "اون متغیر وجود نداره...",
+  "editor-devtools/replace": "ابزارهای توسعه دهنده: همه {name} را در این sprite برای متغیری به نام جابجا کنید:",
+  "editor-devtools/paste": "چسباندن",
+  "editor-devtools/copy-all": "کپی همه",
+  "editor-devtools/copy-block": "بلوک کپی",
+  "editor-devtools/cut-block": "برش بلوک",
+  "editor-devtools/make-space": "فضا بسازید",
+  "editor-devtools/swap": "{var} را در Sprite تعویض کنید",
+  "editor-devtools/lists": "لیست ها",
+  "editor-devtools/variables": "متغیرها"
+}

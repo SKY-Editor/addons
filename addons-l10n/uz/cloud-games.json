@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Qo'shimchalar - Bulutli o'yinlar",
+  "cloud-games/no-users": "Hozirda hech qanday foydalanuvchi oʻynamaydi",
+  "cloud-games/loading": "Yuklanmoqda...",
+  "cloud-games/general-error": "Loyihalarni yuklab boʻlmadi.",
+  "cloud-games/server-error": "Scratch serverida muammo borga o‘xshaydi.",
+  "cloud-games/no-projects": "Ko'rsatiladigan loyihalar yo'q.",
+  "cloud-games/change-display": "Bu yerda {settings} koʻrsatish uchun qaysi loyihalar yoki studiyalarni tanlashingiz mumkin.",
+  "cloud-games/change-display-open": "Joriy tabdan qo‘shish uchun quyidagi “{buttonName}” tugmasini bosishingiz ham mumkin.",
+  "cloud-games/change-display-2": "Shuningdek, siz loyiha yoki studiyani ochib, ushbu qalqib chiquvchi oynada \"Ushbu loyihani qo'shish\" yoki \"Ushbu studiyani qo'shish\" tugmasini bosishingiz mumkin.",
+  "cloud-games/addon-settings": "qo'shimcha sozlamalari",
+  "cloud-games/add-project": "Ushbu loyihani qo'shing",
+  "cloud-games/add-project-desc": "Loyihani joriy yorliqdan ro'yxatga qo'shish uchun bosing.",
+  "cloud-games/add-studio": "Ushbu studiyani qo'shing",
+  "cloud-games/add-studio-desc": "Studiyani joriy yorliqdan ro'yxatga qo'shish uchun bosing.",
+  "cloud-games/added": "Qo'shildi!",
+  "cloud-games/fetch-error": "Bu loyiha uchun bulut maʼlumotlarini yuklab boʻlmadi:"
+}

@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Air fhosgladh",
+  "folders/closed-folder": "Foillear",
+  "folders/create-folder": "cruthaich pasgan",
+  "folders/add-to-folder": "cuir dhan phasgan: {folder}",
+  "folders/rename-folder": "ath-ainmich pasgan",
+  "folders/remove-folder": "thoir air falbh pasgan",
+  "folders/remove-from-folder": "thoir air falbh bhon phasgan",
+  "folders/rename-folder-prompt-title": "Ath-ainmich am Folder",
+  "folders/rename-folder-prompt": "Ath-ainmich am pasgan gu:",
+  "folders/name-prompt-title": "Cruthaich Folder",
+  "folders/name-prompt": "Ainm a' phasgain:",
+  "folders/name-not-allowed": "Ainm pasgan mì-dhligheach",
+  "folders/confirm-backpack-folder": "A bheil thu airson am pasgan slàn a shàbhaladh dhan bhaga?",
+  "folders/delete-folder-contents": "sguab às na h-uile ann am pasgan",
+  "folders/delete-folder-contents-prompt-title": "Sguab às Uile ann am Folder",
+  "folders/delete-sprites-folder-contents-prompt": "A bheil thu cinnteach gu bheil thu airson a h-uile sprites sa phasgan a sguabadh às?\n\nGabhaidh tu na sprites a chaidh a dhubhadh às ath-nuadhachadh le bhith a’ dol gu Edit → Restore Sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "A bheil thu cinnteach gu bheil thu airson a h-uile culaidh sa phasgan a sguabadh às?\n\nGabhaidh tu na culaidhean a chaidh a dhubhadh às ath-nuadhachadh le bhith a’ dol gu Deasaich → Ath-shuidhich na h-aodach.",
+  "folders/delete-sounds-folder-contents-prompt": "A bheil thu cinnteach gu bheil thu airson a h-uile fuaim sa phasgan a sguabadh às?\n\nFaodar na fuaimean a chaidh a dhubhadh às ath-nuadhachadh le bhith a’ dol gu Deasaich → Ath-bheothaich Fuaimean."
+}

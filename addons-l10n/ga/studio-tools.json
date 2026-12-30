@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Coimeádaithe a chur chun cinn",
+  "studio-tools/remove-new": "Bain Coimeádaithe",
+  "studio-tools/leave": "Fág",
+  "studio-tools/leave-new": "Fág an Stiúideo",
+  "studio-tools/promote-btn": "chur chun cinn",
+  "studio-tools/remove-btn": "Bain",
+  "studio-tools/leave-confirm": "An bhfuil tú cinnte gur mhaith leat an stiúideo seo a fhágáil?",
+  "studio-tools/added-by": "Cnaipe curtha leis ag Scratch síneadh bhrabhsálaí Addons",
+  "studio-tools/invalid-username": "Níl an t-ainm úsáideora bailí.",
+  "studio-tools/not-curator": "Ní coimeádaí é an t-úsáideoir.",
+  "studio-tools/401": "Hmm, is cosúil nach bhfuil cead agat é sin a dhéanamh. Bí cinnte go bhfuil tú logáilte isteach.",
+  "studio-tools/server-down": "Is cosúil go bhfuil an freastalaí Scratch síos.",
+  "studio-tools/unknown-error": "Chuaigh rud éigin mícheart, bain triail eile as.",
+  "studio-tools/promoted": "Cuireadh {username} chun cinn don bhainisteoir.",
+  "studio-tools/removed": "Bainte {username} as an stiúideo.",
+  "studio-tools/max-managers-reached": "Tá an teorainn {max} bainisteoirí sroichte ag an stiúideo seo.",
+  "studio-tools/too-many-managers": "Caithfidh tú roinnt bainisteoirí a bhaint roimh chur chun cinn."
+}

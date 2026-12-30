@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Toglo Snapio",
+  "paint-snap/settings": "Gosodiadau Snap",
+  "paint-snap/snapTo": "Snap i:",
+  "paint-snap/pageEdges": "Ymylon y dudalen",
+  "paint-snap/pageCenter": "Canol y dudalen",
+  "paint-snap/pageAxes": "Tudalen x ac y bwyeill",
+  "paint-snap/pageCorners": "Corneli'r dudalen",
+  "paint-snap/objectEdges": "Ymylon gwrthrychau",
+  "paint-snap/objectCenters": "Canolfannau gwrthrychau",
+  "paint-snap/objectMidlines": "Llinellau canol gwrthrychau",
+  "paint-snap/objectCorners": "Corneli o wrthrychau",
+  "paint-snap/snapFrom": "Snap o:",
+  "paint-snap/boxCenter": "Canolfan ddethol",
+  "paint-snap/boxCorners": "Corneli dethol",
+  "paint-snap/boxEdgeMids": "Pwyntiau canol ymyl dethol",
+  "paint-snap/threshold": "Pellter snapio",
+  "paint-snap/on": "Ar",
+  "paint-snap/off": "I ffwrdd"
+}

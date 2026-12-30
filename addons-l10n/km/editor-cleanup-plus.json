@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {សម្អាតបូក៖ លុបប្លុកអ្នកយកព័ត៌មានកំព្រា 1 នាក់?} other {ឧបករណ៍អ្នកអភិវឌ្ឍន៍៖ លុប # ប្លុកអ្នកយកព័ត៌មានកំព្រា?}}",
+  "editor-cleanup-plus/unused-var": "{រាប់, ពហុវចនៈ, មួយ {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} ផ្សេងទៀត {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{រាប់, ពហុវចនៈ, មួយ {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} ផ្សេងទៀត {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "សម្អាតប្លុក +"
+}

@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Nustatyti miniatiūrą",
+  "animated-thumb/dropdown-upload": "Įkelkite tinkintą miniatiūrą",
+  "animated-thumb/added-by": "Mygtukas pridėtas Scratch Addons naršyklės plėtinio",
+  "animated-thumb/close": "Uždaryti",
+  "animated-thumb/successful": "Miniatiūra buvo įkelta.",
+  "animated-thumb/server-error": "Miniatiūros nepavyko įkelti dėl Scratch serverio klaidos. Bandykite dar kartą vėliau.",
+  "animated-thumb/error": "Nepavyko įkelti miniatiūros.",
+  "animated-thumb/too-big": "Failas per didelis.",
+  "animated-thumb/gif": "Projektai su animuota miniatiūra gali nebūti Scratch pirmajame puslapyje ir paieškos rezultatuose. Vis tiek įkelti?",
+  "animated-thumb/if-unsuccessful": "Jei tai nėra miniatiūra, kurią ką tik įkėlėte, Scratch serveris gali turėti problemų. Palaukite kelias valandas ir bandykite dar kartą."
+}

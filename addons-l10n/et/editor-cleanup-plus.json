@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: kas kustutada 1 orvuks jäänud reporteriplokk?} other {Arendaja tööriistad: kas kustutada # orvuks jäänud reporteriplokki?}}",
+  "editor-cleanup-plus/unused-var": "{loend, mitmus, üks {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} teine {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{loend, mitmus, üks {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} teine {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Puhastage plokid +"
+}

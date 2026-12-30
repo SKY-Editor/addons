@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: ลบ 1 บล็อกนักข่าวที่ถูกละเลยหรือไม่} other {เครื่องมือสำหรับนักพัฒนาซอฟต์แวร์: ลบ # บล็อกนักข่าวที่ถูกละเลยหรือไม่}}",
+  "editor-cleanup-plus/unused-var": "{ นับ พหูพจน์ หนึ่ง {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} อื่น ๆ {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{ นับ พหูพจน์ หนึ่ง {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} อื่น ๆ {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "ทำความสะอาดบล็อก +"
+}

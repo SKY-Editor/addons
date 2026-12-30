@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "excluir outros",
+  "delete-others/confirmTitle": "Excluir outros",
+  "delete-others/infoCostume": "Tem certeza de que deseja excluir todas as outras fantasias?\nAs fantasias excluídas podem ser restauradas em Editar → Restaurar fantasias.",
+  "delete-others/infoSound": "Tem certeza de que deseja excluir todos os outros sons?\nOs sons excluídos podem ser restaurados em Editar → Restaurar sons."
+}

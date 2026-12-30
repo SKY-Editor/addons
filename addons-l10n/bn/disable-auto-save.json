@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "প্রজেক্ট পেজে প্রস্থান করুন",
+  "disable-auto-save/alert-subtitle": "\"অটো-সেভ অক্ষম করুন\" অ্যাডঅন থেকে বার্তা",
+  "disable-auto-save/unsaved-changes": "সম্পাদক ছেড়ে যাওয়ার আগে আপনি কি আপনার পরিবর্তনগুলি সংরক্ষণ করতে চান?",
+  "disable-auto-save/save": "সংরক্ষণ করুন",
+  "disable-auto-save/discard": "সংরক্ষণ করবেন না",
+  "disable-auto-save/cancel": "ব্যাক"
+}

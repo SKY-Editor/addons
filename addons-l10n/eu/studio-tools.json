@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Komisarioak sustatu",
+  "studio-tools/remove-new": "Kendu komisarioak",
+  "studio-tools/leave": "Utzi",
+  "studio-tools/leave-new": "Utzi Studio",
+  "studio-tools/promote-btn": "Sustatu",
+  "studio-tools/remove-btn": "Kendu",
+  "studio-tools/leave-confirm": "Ziur estudio hau utzi nahi duzula?",
+  "studio-tools/added-by": "Scratch Gehigarrien arakatzailearen luzapenak gehitutako botoia",
+  "studio-tools/invalid-username": "Erabiltzaile izenak ez du balio.",
+  "studio-tools/not-curator": "Erabiltzailea ez da komisarioa.",
+  "studio-tools/401": "Hmm, badirudi ez duzula hori egiteko baimenik. Ziurtatu saioa hasita zaudela.",
+  "studio-tools/server-down": "Badirudi Scratch zerbitzaria behera dagoela.",
+  "studio-tools/unknown-error": "Arazoren bat izan da. Saiatu berriro.",
+  "studio-tools/promoted": "{username} kudeatzailera igo da.",
+  "studio-tools/removed": "{username} estudiotik kendu da.",
+  "studio-tools/max-managers-reached": "Estudio hau {max} kudeatzaileren mugara iritsi da.",
+  "studio-tools/too-many-managers": "Kudeatzaile batzuk kendu behar dituzu promozionatu aurretik."
+}

@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Aberto",
+  "folders/closed-folder": "Pasta",
+  "folders/create-folder": "criar pasta",
+  "folders/add-to-folder": "adicionar à pasta: {folder}",
+  "folders/rename-folder": "renomear pasta",
+  "folders/remove-folder": "remover pasta",
+  "folders/remove-from-folder": "remover da pasta",
+  "folders/rename-folder-prompt-title": "Renomear pasta",
+  "folders/rename-folder-prompt": "Renomeie a pasta para:",
+  "folders/name-prompt-title": "Criar pasta",
+  "folders/name-prompt": "Nome da pasta:",
+  "folders/name-not-allowed": "Nome de pasta inválido",
+  "folders/confirm-backpack-folder": "Salvar a pasta inteira na mochila?",
+  "folders/delete-folder-contents": "deletar tudo na pasta",
+  "folders/delete-folder-contents-prompt-title": "Excluir tudo na pasta",
+  "folders/delete-sprites-folder-contents-prompt": "Tem certeza de que deseja excluir todos os sprites da pasta?\n\nOs sprites excluídos podem ser restaurados acessando Editar → Restaurar Sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Tem certeza de que deseja excluir todas as fantasias da pasta?\n\nAs fantasias excluídas podem ser restauradas acessando Editar → Restaurar fantasias.",
+  "folders/delete-sounds-folder-contents-prompt": "Tem certeza de que deseja excluir todos os sons da pasta?\n\nOs sons excluídos podem ser restaurados em Editar → Restaurar sons."
+}

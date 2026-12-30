@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "გადით პროექტის გვერდზე",
+  "disable-auto-save/alert-subtitle": "შეტყობინება \"გამორთეთ ავტომატური შენახვა\" დანამატიდან",
+  "disable-auto-save/unsaved-changes": "გსურთ შეინახოთ ცვლილებები რედაქტორიდან გასვლამდე?",
+  "disable-auto-save/save": "შენახვა",
+  "disable-auto-save/discard": "არ შეინახოთ",
+  "disable-auto-save/cancel": "უკან"
+}

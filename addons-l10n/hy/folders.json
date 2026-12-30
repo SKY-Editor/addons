@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Բացվեց",
+  "folders/closed-folder": "Թղթապանակ",
+  "folders/create-folder": "ստեղծել թղթապանակ",
+  "folders/add-to-folder": "ավելացնել թղթապանակում՝ {folder}",
+  "folders/rename-folder": "վերանվանել թղթապանակը",
+  "folders/remove-folder": "հեռացնել թղթապանակը",
+  "folders/remove-from-folder": "հեռացնել թղթապանակից",
+  "folders/rename-folder-prompt-title": "Վերանվանել թղթապանակը",
+  "folders/rename-folder-prompt": "Վերանվանել թղթապանակը հետևյալի.",
+  "folders/name-prompt-title": "Ստեղծել Թղթապանակ",
+  "folders/name-prompt": "Թղթապանակի անվանումը.",
+  "folders/name-not-allowed": "Թղթապանակի անունն անվավեր է",
+  "folders/confirm-backpack-folder": "Պահե՞լ ամբողջ թղթապանակը մեջքի պայուսակում:",
+  "folders/delete-folder-contents": "ջնջել բոլորը թղթապանակում",
+  "folders/delete-folder-contents-prompt-title": "Ջնջել բոլորը թղթապանակում",
+  "folders/delete-sprites-folder-contents-prompt": "Վստա՞հ եք, որ ցանկանում եք ջնջել թղթապանակի բոլոր սփրայթները:\n\nՋնջված սփրայթները կարելի է վերականգնել՝ անցնելով Խմբագրել → Վերականգնել սպայթերը:",
+  "folders/delete-costumes-folder-contents-prompt": "Վստա՞հ եք, որ ցանկանում եք ջնջել թղթապանակի բոլոր զգեստները:\n\nՋնջված զգեստները կարելի է վերականգնել՝ անցնելով Խմբագրել → Վերականգնել զգեստները:",
+  "folders/delete-sounds-folder-contents-prompt": "Վստա՞հ եք, որ ցանկանում եք ջնջել թղթապանակի բոլոր հնչյունները:\n\nՋնջված ձայները կարելի է վերականգնել՝ անցնելով Խմբագրել → Վերականգնել ձայները:"
+}

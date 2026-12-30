@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Kreye varyab \"{name}\" pou tout sprites",
+  "editor-searchable-dropdowns/createLocalVariable": "Kreye varyab \"{name}\" pou sprite sa a sèlman",
+  "editor-searchable-dropdowns/createGlobalList": "Kreye lis \"{name}\" pou tout luten",
+  "editor-searchable-dropdowns/createLocalList": "Kreye lis \"{name}\" pou sprite sa a sèlman",
+  "editor-searchable-dropdowns/createBroadcast": "Kreye mesaj \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Pa gen rezilta"
+}

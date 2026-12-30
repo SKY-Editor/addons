@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Brosnaich Curators",
+  "studio-tools/remove-new": "Thoir air falbh Curators",
+  "studio-tools/leave": "Fàg",
+  "studio-tools/leave-new": "Fàg an Studio",
+  "studio-tools/promote-btn": "Brosnaich",
+  "studio-tools/remove-btn": "Thoir air falbh",
+  "studio-tools/leave-confirm": "A bheil thu cinnteach gu bheil thu airson an stiùidio seo fhàgail?",
+  "studio-tools/added-by": "Putan air a chur ris le Scratch leudachadh brabhsair Addons",
+  "studio-tools/invalid-username": "Chan eil an t-ainm-cleachdaiche dligheach.",
+  "studio-tools/not-curator": "Chan e neach-glèidhidh a tha san neach-cleachdaidh.",
+  "studio-tools/401": "Hmm, tha e coltach nach eil cead agad sin a dhèanamh. Dèan cinnteach gu bheil thu air logadh a-steach.",
+  "studio-tools/server-down": "Tha e coltach gu bheil am frithealaiche Scratch sìos.",
+  "studio-tools/unknown-error": "Chaidh rudeigin ceàrr, feuch ris a-rithist.",
+  "studio-tools/promoted": "Brosnachadh {username} don mhanaidsear.",
+  "studio-tools/removed": "Air a thoirt air falbh {username} bhon stiùidio.",
+  "studio-tools/max-managers-reached": "Tha an stiùidio seo air crìoch {max} manaidsearan a ruighinn.",
+  "studio-tools/too-many-managers": "Feumaidh tu cuid de mhanaidsearan a thoirt air falbh mus cuir thu air adhart."
+}

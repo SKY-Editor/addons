@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Växla Lökskinn",
+  "onion-skinning/settings": "Lökskinninställningar",
+  "onion-skinning/previous": "Tidigare kostymer",
+  "onion-skinning/next": "Nästa kostymer",
+  "onion-skinning/opacity": "Opacitet (%)",
+  "onion-skinning/opacityStep": "Opacitetssteg (%)",
+  "onion-skinning/mode": "Läge",
+  "onion-skinning/merge": "Slå samman",
+  "onion-skinning/tint": "Nyans",
+  "onion-skinning/layering": "Skiktning",
+  "onion-skinning/front": "Framsida",
+  "onion-skinning/behind": "Bakom"
+}

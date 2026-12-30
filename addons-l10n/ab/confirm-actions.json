@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ааи",
+  "confirm-actions/no": "Мап",
+  "confirm-actions/share": "Шәазхиоума шәпроект шәзеиҭашәҳәарц?",
+  "confirm-actions/unshare": "Агәра ганы уҟоума иузеиҭамхырц шуҭаху?",
+  "confirm-actions/follow": "Агәра ганы уҟоума ари ахархәаҩ уицныҟәарц уҭахума?",
+  "confirm-actions/unfollow": "Агәра ганы уҟоума ари ахархәаҩ ишьҭанеира мап ацәкра?",
+  "confirm-actions/accept-invite": "Ааԥхьара адкылара",
+  "confirm-actions/joinstudio": "Ари астудиа уалаларц уҭахума?",
+  "confirm-actions/closetopic-title": "Атема арктәуп",
+  "confirm-actions/closetopic": "Агәра ганы уҟоума ари атема аркра уҭахума?",
+  "confirm-actions/cancelcomment-title": "Акомментари мап ацәктәуп",
+  "confirm-actions/cancelcomment": "Уара агәра ганы уҟоума укомментари мап ацәкра шуҭаху?",
+  "confirm-actions/removeproject-title": "Апроект аԥыхра",
+  "confirm-actions/removeproject": "Ари апроект аныхра уҭахума?"
+}

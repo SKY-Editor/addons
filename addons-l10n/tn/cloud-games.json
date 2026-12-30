@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Ditlaleletso - Metshameko ya kwa marung",
+  "cloud-games/no-users": "Ga go na badirisi ba ba tshamekang ga jaana",
+  "cloud-games/loading": "Go laisa...",
+  "cloud-games/general-error": "Ga e kgone go laisa diporojeke.",
+  "cloud-games/server-error": "Go lebega e kete sefara ya Scratch e na le bothata.",
+  "cloud-games/no-projects": "Ga go na diporojeke tse di ka bontshiwang.",
+  "cloud-games/change-display": "O ka tlhopha gore ke diporojeke dife kgotsa distudio dife tse o tla di bontshang fano mo {settings}.",
+  "cloud-games/change-display-open": "Gape o ka tobetsa \"{buttonName}\" fa tlase go tsenya go tswa mo thebong ya ga jaana.",
+  "cloud-games/change-display-2": "Gape o ka bula porojeke kgotsa setudio mme wa tobetsa konopo ya \"Tsenya porojeke eno\" kgotsa \"Tsenya setudio seno\" mo popup eno.",
+  "cloud-games/addon-settings": "diseting tsa tlaleletso",
+  "cloud-games/add-project": "Tsenya porojeke eno",
+  "cloud-games/add-project-desc": "Tobetsa go tsenya porojeke go tswa mo thebong ya ga jaana mo lenaaneng.",
+  "cloud-games/add-studio": "Tsenya setudio seno",
+  "cloud-games/add-studio-desc": "Tobetsa go tsenya setudio go tswa mo thebong ya ga jaana mo lenaaneng.",
+  "cloud-games/added": "E tsentswe!",
+  "cloud-games/fetch-error": "Ga e kgone go laisa tshedimosetso ya kwa marung ya porojeke eno:"
+}

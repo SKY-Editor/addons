@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Ngenisa futhi Uqambe Kabusha",
+  "asset-conflict-dialog/replace": "Ngenisa bese Ufaka esikhundleni",
+  "asset-conflict-dialog/skip": "Yeqa futhi Ungangenisi",
+  "asset-conflict-dialog/applyToAll": "Yenza lokhu kuzo zonke izingxabano",
+  "asset-conflict-dialog/dialogText": "Impahla ebizwa ngokuthi {fileName} isivele ikhona.",
+  "asset-conflict-dialog/title": "Qamba kabusha, Faka esikhundleni noma Yeqa Izimpahla"
+}

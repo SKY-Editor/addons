@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Konvèti nan \"Pou sprite sa a sèlman\"",
+  "swap-local-global/to-global": "Konvèti nan \"Pou tout sprites\"",
+  "swap-local-global/cant-convert-to-local": "Pa ka konvèti paske plizyè sprites itilize li: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Varyab nwaj yo pa ka konvèti nan sprite sa a sèlman.",
+  "swap-local-global/cant-convert-stage": "Etap la pa ka gen varyab pou sprite sa a sèlman.",
+  "swap-local-global/cant-convert-conflict": "Pa ka konvèti paske li ta konfli ak varyab nan yon lòt sprite: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Pa ka konvèti paske se yon lòt sprite itilize li: {sprite}",
+  "swap-local-global/edit-variable-option": "Chanje non oswa modifye varyab",
+  "swap-local-global/edit-list-option": "Chanje non oswa modifye lis la",
+  "swap-local-global/edit-variable-header": "Edit Varyab",
+  "swap-local-global/edit-list-header": "Edit lis",
+  "swap-local-global/edit": "Edit pwopriyete:"
+}

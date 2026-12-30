@@ -1,0 +1,4 @@
+{
+  "project-info/sprite": "{num, plural, one {1 ξωτικό} other {# ξωτικά}}",
+  "project-info/script": "{num, plural, one {1 σενάριο} other {# σενάρια}}"
+}

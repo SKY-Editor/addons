@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Այո՛",
+  "confirm-actions/no": "Ոչ",
+  "confirm-actions/share": "Պատրա՞ստ եք կիսվել ձեր նախագծով:",
+  "confirm-actions/unshare": "Իսկապե՞ս ուզում եք չեղարկել համօգտագործումը:",
+  "confirm-actions/follow": "Իսկապե՞ս ուզում եք հետևել այս օգտատիրոջը:",
+  "confirm-actions/unfollow": "Վստա՞հ եք, որ ցանկանում եք չեղարկել այս օգտատիրոջ հետևորդները:",
+  "confirm-actions/accept-invite": "Ընդունել Հրավերը",
+  "confirm-actions/joinstudio": "Իսկապե՞ս ուզում եք միանալ այս ստուդիայի:",
+  "confirm-actions/closetopic-title": "Փակել թեման",
+  "confirm-actions/closetopic": "Իսկապե՞ս ուզում եք փակել այս թեման:",
+  "confirm-actions/cancelcomment-title": "Վերացնել մեկնաբանությունը",
+  "confirm-actions/cancelcomment": "Իսկապե՞ս ուզում եք հրաժարվել ձեր մեկնաբանությունից:",
+  "confirm-actions/removeproject-title": "Ջնջել նախագիծը",
+  "confirm-actions/removeproject": "Իսկապե՞ս ուզում եք ջնջել այս նախագիծը:"
+}

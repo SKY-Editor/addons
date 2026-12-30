@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Meitsje fariabele \"{name}\" foar alle sprites",
+  "editor-searchable-dropdowns/createLocalVariable": "Meitsje fariabele \"{name}\" allinich foar dizze sprite",
+  "editor-searchable-dropdowns/createGlobalList": "Meitsje list \"{name}\" foar alle sprites",
+  "editor-searchable-dropdowns/createLocalList": "Meitsje list \"{name}\" allinich foar dizze sprite",
+  "editor-searchable-dropdowns/createBroadcast": "Berjocht oanmeitsje \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Gjin resultaten"
+}

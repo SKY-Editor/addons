@@ -1,1 +1,8 @@
-{"disable-auto-save/@name":"Dezactivează salvarea automată","disable-auto-save/@description":"Dezactivează salvarea automată cât timp editați un proiect.","disable-auto-save/@info-manuallysave":"Asta va dezactiva toate tipurile de salvare automată a proiectelor. Nu uita să-ți salvezi modificările des pentru a preveni pierderea lor."}
+{
+  "disable-auto-save/alert-title": "Ieșiți pe pagina de proiect",
+  "disable-auto-save/alert-subtitle": "Mesaj de la suplimentul „Dezactivați salvarea automată”.",
+  "disable-auto-save/unsaved-changes": "Doriți să salvați modificările înainte de a părăsi editorul?",
+  "disable-auto-save/save": "Salvați",
+  "disable-auto-save/discard": "Nu salva",
+  "disable-auto-save/cancel": "Înapoi"
+}

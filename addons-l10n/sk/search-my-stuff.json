@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Hľadať projekty",
+  "search-my-stuff/studio-placeholder": "Hľadajte štúdiá",
+  "search-my-stuff/trash-placeholder": "Hľadať v koši",
+  "search-my-stuff/search-by": "Hľadať podľa",
+  "search-my-stuff/progress-header": "Hľadá sa...",
+  "search-my-stuff/progress-tip": "{number, plural, one {Zatiaľ sa hľadala 1 položka.} other {Doteraz sa hľadalo # položiek.}}",
+  "search-my-stuff/load-more-header": "To je všetko, čo sme zatiaľ našli.",
+  "search-my-stuff/load-more-tip": "Ak ste nenašli to, čo ste hľadali, skúste načítať viac alebo zmeňte rozbaľovaciu ponuku Hľadať podľa na vyhľadávanie v rôznych skupinách projektov.\nAk sa vám zobrazuje veľa nechcených výsledkov, skúste svoje vyhľadávanie spresniť.",
+  "search-my-stuff/end-header": "To je všetko, čo sme našli pre vaše hľadanie.",
+  "search-my-stuff/end-tip": "Ak ste nenašli, čo ste hľadali, skontrolujte preklepy alebo zmeňte formuláciu vyhľadávania.",
+  "search-my-stuff/no-results-header": "Nenašli sme žiadne zhody pre vaše vyhľadávanie.",
+  "search-my-stuff/no-results-tip": "Skontrolujte preklepy alebo skúste zmeniť hľadané výrazy."
+}

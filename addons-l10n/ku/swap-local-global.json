@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Biguherîne \"Tenê ji bo vê sprite\"",
+  "swap-local-global/to-global": "Biguherîne \"Ji bo hemî cinan\"",
+  "swap-local-global/cant-convert-to-local": "Nikare veguhere ji ber ku ew ji hêla gelek sprites ve tê bikar anîn: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Guherbarên Cloud tenê ji bo vê sprite nayê veguheztin.",
+  "swap-local-global/cant-convert-stage": "Qonax nikare tenê ji bo vê sprite guhêrbar hebe.",
+  "swap-local-global/cant-convert-conflict": "Nikare veguhezîne ji ber ku ew ê bi guhêrbarên di spritek din re nakokî bike: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Nikare veguhere ji ber ku ew ji hêla sprite din ve tê bikar anîn: {sprite}",
+  "swap-local-global/edit-variable-option": "Guherbar biguherîne an biguherîne",
+  "swap-local-global/edit-list-option": "Lîsteya biguherîne an biguherîne",
+  "swap-local-global/edit-variable-header": "Guherbar biguherîne",
+  "swap-local-global/edit-list-header": "Lîsteya biguherîne",
+  "swap-local-global/edit": "Taybetmendiyên biguherîne:"
+}

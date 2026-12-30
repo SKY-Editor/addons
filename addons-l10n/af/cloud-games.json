@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Byvoegings - Wolkspeletjies",
+  "cloud-games/no-users": "Geen gebruikers speel tans nie",
+  "cloud-games/loading": "Laai tans...",
+  "cloud-games/general-error": "Kon nie projekte laai nie.",
+  "cloud-games/server-error": "Dit lyk of die Scratch bediener 'n probleem het.",
+  "cloud-games/no-projects": "Daar is geen projekte om te vertoon nie.",
+  "cloud-games/change-display": "Jy kan kies watter projekte of ateljees om hier te vertoon in die {settings}.",
+  "cloud-games/change-display-open": "Jy kan ook \"{buttonName}\" hieronder klik om by te voeg vanaf die huidige oortjie.",
+  "cloud-games/change-display-2": "Jy kan ook 'n projek of 'n ateljee oopmaak en \"Voeg hierdie projek by\" of \"Voeg hierdie ateljee by\"-knoppie in hierdie opspringer klik.",
+  "cloud-games/addon-settings": "addon instellings",
+  "cloud-games/add-project": "Voeg hierdie projek by",
+  "cloud-games/add-project-desc": "Klik om die projek vanaf die huidige oortjie by die lys te voeg.",
+  "cloud-games/add-studio": "Voeg hierdie ateljee by",
+  "cloud-games/add-studio-desc": "Klik om die ateljee vanaf die huidige oortjie by die lys te voeg.",
+  "cloud-games/added": "Bygevoeg!",
+  "cloud-games/fetch-error": "Kon nie wolkdata vir hierdie projek laai nie:"
+}

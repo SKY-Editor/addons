@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "گەڕان بەدوای پڕۆژەکاندا",
+  "search-my-stuff/studio-placeholder": "گەڕان لە ستۆدیۆکان",
+  "search-my-stuff/trash-placeholder": "گەڕان بەدوای زبڵدا",
+  "search-my-stuff/search-by": "گەڕان بە...",
+  "search-my-stuff/progress-header": "گەڕان بەدوای...",
+  "search-my-stuff/progress-tip": "{number, plural, one {تا ئێستا 1 بابەتی گەڕاوە.} other {# بابەتەکان تا ئێستا گەڕاون.}}",
+  "search-my-stuff/load-more-header": "ئەوە تەنها شتێکە کە تا ئێستا دۆزیومانەتەوە.",
+  "search-my-stuff/load-more-tip": "ئەگەر ئەو شتەت نەدۆزیەوە کە بەدوایدا دەگەڕایت، هەوڵبدە زیاتر باربکەیت یان درۆپ داونەکەی گەڕان بە بگۆڕە بۆ گەڕان بەدوای کۆمەڵە جیاوازەکانی پڕۆژەکاندا.\nئەگەر ئەنجامە نەخوازراوێکی زۆرت دەستدەکەوێت، هەوڵبدە گەڕانەکەت تایبەتتر بکەیت.",
+  "search-my-stuff/end-header": "ئەوە تەنها شتێکە کە بۆ گەڕانەکەت دۆزیمانەوە.",
+  "search-my-stuff/end-tip": "ئەگەر ئەو شتەت نەدۆزیەوە کە بەدوایدا دەگەڕایت، پشکنین بۆ هەڵەی تایپکردن بکە یان وشەی گەڕانەکەت بگۆڕە.",
+  "search-my-stuff/no-results-header": "ئێمە نەمانتوانی هیچ هاوتایەک بۆ گەڕانەکەت بدۆزینەوە.",
+  "search-my-stuff/no-results-tip": "هەڵەی تایپکردن بزانە یان هەوڵبدە زاراوەی گەڕانەکەت بگۆڕیت."
+}

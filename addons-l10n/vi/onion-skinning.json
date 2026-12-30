@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Chuyển đổi vỏ hành tây",
+  "onion-skinning/settings": "Cài đặt lột vỏ hành tây",
+  "onion-skinning/previous": "Trang phục trước đó",
+  "onion-skinning/next": "Trang phục tiếp theo",
+  "onion-skinning/opacity": "Độ mờ (%)",
+  "onion-skinning/opacityStep": "Bước độ mờ (%)",
+  "onion-skinning/mode": "Chế độ",
+  "onion-skinning/merge": "Hợp nhất",
+  "onion-skinning/tint": "Pha màu",
+  "onion-skinning/layering": "Phân lớp",
+  "onion-skinning/front": "phía trước",
+  "onion-skinning/behind": "Phía sau"
+}

@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Inportatu eta izena aldatu",
+  "asset-conflict-dialog/replace": "Inportatu eta Ordezkatu",
+  "asset-conflict-dialog/skip": "Saltatu eta ez inportatu",
+  "asset-conflict-dialog/applyToAll": "Egin hau gatazka guztietarako",
+  "asset-conflict-dialog/dialogText": "Dagoeneko existitzen da {fileName} izeneko aktibo bat.",
+  "asset-conflict-dialog/title": "Aldatu izena, ordezkatu edo saltatu aktiboak"
+}

@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Арыцқьара Плиус: 1 иеиҭыму арепортер аблок ԥыхтәума?} other {Аԥҵаҩы имыругақәа: Иԥыхтәуп # иеиҭыму арепортер аблокқәа?}}",
+  "editor-cleanup-plus/unused-var": "{ԥхьаӡара, рацәара, акы {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} даҽа {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{ԥхьаӡара, рацәара, акы {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} даҽа {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Аблокқәа рыцқьара +"
+}

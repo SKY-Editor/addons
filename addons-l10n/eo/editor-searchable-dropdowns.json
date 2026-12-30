@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Kreu variablon \"{name}\" por ĉiuj spritaĵoj",
+  "editor-searchable-dropdowns/createLocalVariable": "Kreu variablon \"{name}\" nur por ĉi tiu sprite",
+  "editor-searchable-dropdowns/createGlobalList": "Kreu liston \"{name}\" por ĉiuj spritoj",
+  "editor-searchable-dropdowns/createLocalList": "Kreu liston \"{name}\" nur por ĉi tiu sprite",
+  "editor-searchable-dropdowns/createBroadcast": "Krei mesaĝon \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Neniuj rezultoj"
+}

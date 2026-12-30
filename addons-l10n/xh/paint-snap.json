@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Guqula i-Snapping",
+  "paint-snap/settings": "Snap Settings",
+  "paint-snap/snapTo": "Qhubela ku:",
+  "paint-snap/pageEdges": "Imiphetho yephepha",
+  "paint-snap/pageCenter": "Umbindi wephepha",
+  "paint-snap/pageAxes": "Iphepha x kunye neezembe zika-y",
+  "paint-snap/pageCorners": "Iikona zephepha",
+  "paint-snap/objectEdges": "Imiphetho yezinto",
+  "paint-snap/objectCenters": "Amaziko ezinto",
+  "paint-snap/objectMidlines": "Midlines yezinto",
+  "paint-snap/objectCorners": "Iikona zezinto",
+  "paint-snap/snapFrom": "Thatha usuka:",
+  "paint-snap/boxCenter": "Iziko lokukhetha",
+  "paint-snap/boxCorners": "Iikona zokukhetha",
+  "paint-snap/boxEdgeMids": "Ii-midpoints zokukhetha",
+  "paint-snap/threshold": "Umgama okhawulezayo",
+  "paint-snap/on": "Vula",
+  "paint-snap/off": "Cimile"
+}

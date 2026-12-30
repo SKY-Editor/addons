@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "En cargament...",
+  "forum-search/error": "Error de cargament dempuèi ScratchDB!",
+  "forum-search/none": "Vòstra recèrca a pas rendut de resultats",
+  "forum-search/username": "Nom d'utilizaire:",
+  "forum-search/posts-here": "Articles d'utilizaire aicí",
+  "forum-search/posts-sitewide": "Articles d'utilizaire sus tot lo sit",
+  "forum-search/last-edited-by": "Darrièra modificacion per {username} ({datetime})",
+  "forum-search/placeholder": "Cercar los messatges",
+  "forum-search/relevance": "pertinéncia",
+  "forum-search/newest": "lo pus novèl",
+  "forum-search/oldest": "lo pus vièlh",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Go laisa...",
+  "forum-search/error": "Phoso ya go laisa go tswa go ScratchDB!",
+  "forum-search/none": "Patlo ya gago ga e a busetsa dipholo dipe",
+  "forum-search/username": "Leinatiriso:",
+  "forum-search/posts-here": "Diphousete tsa Modirisi Fano",
+  "forum-search/posts-sitewide": "Diphousete tsa Modirisi mo Saeteng yotlhe",
+  "forum-search/last-edited-by": "E rulagantswe la bofelo ke {username} ({datetime})",
+  "forum-search/placeholder": "Batla diphousete",
+  "forum-search/relevance": "go nna maleba",
+  "forum-search/newest": "e ntšhwa go gaisa",
+  "forum-search/oldest": "bogologolo go gaisa",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

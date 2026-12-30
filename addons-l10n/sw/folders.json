@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Imefunguliwa",
+  "folders/closed-folder": "Folda",
+  "folders/create-folder": "tengeneza folda",
+  "folders/add-to-folder": "ongeza kwenye folda: {folder}",
+  "folders/rename-folder": "badilisha jina la folda",
+  "folders/remove-folder": "ondoa folda",
+  "folders/remove-from-folder": "ondoa kwenye folda",
+  "folders/rename-folder-prompt-title": "Badilisha jina la Folda",
+  "folders/rename-folder-prompt": "Badilisha jina la folda kuwa:",
+  "folders/name-prompt-title": "Unda Folda",
+  "folders/name-prompt": "Jina la folda:",
+  "folders/name-not-allowed": "Jina batili la folda",
+  "folders/confirm-backpack-folder": "Ungependa kuhifadhi folda nzima kwenye mkoba?",
+  "folders/delete-folder-contents": "futa yote kwenye folda",
+  "folders/delete-folder-contents-prompt-title": "Futa Zote kwenye Folda",
+  "folders/delete-sprites-folder-contents-prompt": "Je, una uhakika unataka kufuta sprites zote kwenye folda?\n\nMipangilio iliyofutwa inaweza kurejeshwa kwa kwenda kwa Hariri → Rejesha Sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Je, una uhakika unataka kufuta mavazi yote kwenye folda?\n\nMavazi yaliyofutwa yanaweza kurejeshwa kwa kwenda kwenye Hariri → Rejesha Mavazi.",
+  "folders/delete-sounds-folder-contents-prompt": "Je, una uhakika unataka kufuta sauti zote katika folda?\n\nSauti zilizofutwa zinaweza kurejeshwa kwa kwenda kwenye Hariri → Rejesha Sauti."
+}

@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "وێنەی بچووک دابنێ",
+  "animated-thumb/dropdown-upload": "وێنەی بچووکی تایبەت بەخۆت باربکە",
+  "animated-thumb/added-by": "دوگمەی زیادکراوە لەلایەن Scratch درێژکراوەی وێبگەڕی Addons",
+  "animated-thumb/close": "دابخە",
+  "animated-thumb/successful": "وێنەیەکی بچووک بارکرا.",
+  "animated-thumb/server-error": "وێنەی بچووک نەتوانرا باربکرێت بەهۆی هەڵەی Scratch سێرڤەر. تکایە دواتر هەوڵبدەرەوە.",
+  "animated-thumb/error": "وێنەی بچووک نەتوانرا بار بکرێت.",
+  "animated-thumb/too-big": "فایلەکە زۆر گەورەیە.",
+  "animated-thumb/gif": "لەوانەیە ئەو پڕۆژانەی کە وێنەیەکی بچووکی ئەنیمەیشنیان هەیە لە لاپەڕەی یەکەمی Scratch و ئەنجامی گەڕانەکاندا دەرنەکەون. بەهەر حاڵ بارکردن؟",
+  "animated-thumb/if-unsuccessful": "ئەگەر ئەمە ئەو وێنە بچووکە نەبێت کە ئێستا بارت کردووە، لەوانەیە سێرڤەری Scratch کێشەی هەبێت. تکایە چەند کاتژمێرێک چاوەڕێ بکە و دووبارە هەوڵبدەرەوە."
+}

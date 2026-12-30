@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "កំពុង​ផ្ទុក...",
+  "forum-search/error": "កំហុសក្នុងការផ្ទុកពី ScratchDB!",
+  "forum-search/none": "ការស្វែងរករបស់អ្នកមិនទទួលបានលទ្ធផលទេ។",
+  "forum-search/username": "ឈ្មោះអ្នកប្រើប្រាស់៖",
+  "forum-search/posts-here": "ប្រកាសអ្នកប្រើប្រាស់នៅទីនេះ",
+  "forum-search/posts-sitewide": "អ្នក​ប្រើ​ប្រកាស​ទូទាំង​គេហទំព័រ",
+  "forum-search/last-edited-by": "កែប្រែចុងក្រោយដោយ {username} ({datetime})",
+  "forum-search/placeholder": "ស្វែងរកប្រកាស",
+  "forum-search/relevance": "ភាពពាក់ព័ន្ធ",
+  "forum-search/newest": "ថ្មីបំផុត",
+  "forum-search/oldest": "ចាស់ជាងគេ",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

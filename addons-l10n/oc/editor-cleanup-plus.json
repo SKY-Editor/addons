@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Neteja Plus: Suprimir 1 blòt de reportaire orfanèl?} other {Aisinas de desvolopaire : Suprimir # blòts de reportaires orfanèls ?}}",
+  "editor-cleanup-plus/unused-var": "{comptar, plural, un {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} autre {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{comptar, plural, un {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} autre {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Netejar los blòts +"
+}

@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Dibuka",
+  "folders/closed-folder": "Map",
+  "folders/create-folder": "membuat folder",
+  "folders/add-to-folder": "tambahkan ke folder: {folder}",
+  "folders/rename-folder": "ganti nama folder",
+  "folders/remove-folder": "hapus folder",
+  "folders/remove-from-folder": "hapus dari folder",
+  "folders/rename-folder-prompt-title": "Ganti Nama Folder",
+  "folders/rename-folder-prompt": "Ganti nama folder menjadi:",
+  "folders/name-prompt-title": "Buat Folder",
+  "folders/name-prompt": "Nama folder:",
+  "folders/name-not-allowed": "Nama folder tidak valid",
+  "folders/confirm-backpack-folder": "Simpan seluruh folder ke ransel?",
+  "folders/delete-folder-contents": "hapus semua yang ada di folder",
+  "folders/delete-folder-contents-prompt-title": "Hapus Semua di Folder",
+  "folders/delete-sprites-folder-contents-prompt": "Apakah Anda yakin ingin menghapus semua sprite yang ada di folder?\n\nSprite yang terhapus dapat dipulihkan dengan masuk ke Edit → Pulihkan Sprite.",
+  "folders/delete-costumes-folder-contents-prompt": "Apakah Anda yakin ingin menghapus semua kostum dalam folder?\n\nKostum yang terhapus dapat dipulihkan dengan masuk ke Edit → Pulihkan Kostum.",
+  "folders/delete-sounds-folder-contents-prompt": "Apakah Anda yakin ingin menghapus semua suara dalam folder?\n\nSuara yang terhapus dapat dikembalikan dengan masuk ke Edit → Pulihkan Suara."
+}

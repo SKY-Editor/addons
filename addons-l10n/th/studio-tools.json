@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "ส่งเสริมภัณฑารักษ์",
+  "studio-tools/remove-new": "ลบผู้แนะนำ",
+  "studio-tools/leave": "ลาออก",
+  "studio-tools/leave-new": "ออกจากสตูดิโอ",
+  "studio-tools/promote-btn": "โปรโมท",
+  "studio-tools/remove-btn": "ลบ",
+  "studio-tools/leave-confirm": "คุณแน่ใจหรือไม่ว่าต้องการออกจากสตูดิโอนี้",
+  "studio-tools/added-by": "เพิ่มปุ่มโดย Scratch ส่วนขยายเบราว์เซอร์ Addons",
+  "studio-tools/invalid-username": "ชื่อผู้ใช้ไม่ถูกต้อง",
+  "studio-tools/not-curator": "ผู้ใช้ไม่ใช่ผู้ดูแล",
+  "studio-tools/401": "อืม ดูเหมือนว่าคุณไม่ได้รับอนุญาตให้ทำเช่นนั้น ตรวจสอบให้แน่ใจว่าคุณได้เข้าสู่ระบบแล้ว",
+  "studio-tools/server-down": "ดูเหมือนว่าเซิร์ฟเวอร์ Scratch ล่ม",
+  "studio-tools/unknown-error": "มีบางอย่างผิดพลาด โปรดลองอีกครั้ง",
+  "studio-tools/promoted": "ได้รับการเลื่อนตำแหน่ง {username} เป็นผู้จัดการ",
+  "studio-tools/removed": "ลบ {username} ออกจากสตูดิโอ",
+  "studio-tools/max-managers-reached": "สตูดิโอนี้มีผู้จัดการถึงขีดจำกัด {max} คนแล้ว",
+  "studio-tools/too-many-managers": "คุณต้องลบผู้จัดการบางรายออกก่อนที่จะเลื่อนระดับ"
+}

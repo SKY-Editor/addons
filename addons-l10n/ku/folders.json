@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Vekir",
+  "folders/closed-folder": "Peldanka",
+  "folders/create-folder": "peldankê çêbikin",
+  "folders/add-to-folder": "lê zêde bike peldankê: {folder}",
+  "folders/rename-folder": "navê peldankê biguherîne",
+  "folders/remove-folder": "peldankê jêbirin",
+  "folders/remove-from-folder": "ji peldankê derxistin",
+  "folders/rename-folder-prompt-title": "Navê Peldankê biguherîne",
+  "folders/rename-folder-prompt": "Navê peldankê biguherîne:",
+  "folders/name-prompt-title": "Peldanka çêbikin",
+  "folders/name-prompt": "Navê peldankê:",
+  "folders/name-not-allowed": "Navê peldankê nederbasdar e",
+  "folders/confirm-backpack-folder": "Tevahiya peldankê li çenteyê hilîne?",
+  "folders/delete-folder-contents": "hemî peldankê jêbirin",
+  "folders/delete-folder-contents-prompt-title": "Hemî di Peldankê de jêbirin",
+  "folders/delete-sprites-folder-contents-prompt": "Ma tu bawer î ku tu dixwazî hemû spritên di peldankê de jêbibî?\n\nSpîtên jêbirin dikarin bi çûna Guherandin → Vegerandina Sprites werin vegerandin.",
+  "folders/delete-costumes-folder-contents-prompt": "Ma hûn guman dikin ku hûn dixwazin hemî cil û bergên di peldankê de jêbikin?\n\nCil û bergên jêbirin dikarin bi çûna ser Guherandin → Vegerandina Cilûbergan werin vegerandin.",
+  "folders/delete-sounds-folder-contents-prompt": "Ma tu bawer î ku tu dixwazî ​​hemû dengên di peldankê de jêbibî?\n\nDengên jêbirin dikarin bi çûna ser Guherandin → Vegerandina Dengan werin vegerandin."
+}

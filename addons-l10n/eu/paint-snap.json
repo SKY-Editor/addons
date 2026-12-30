@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Aktibatu/Desaktibatu Atxikitzea",
+  "paint-snap/settings": "Snap ezarpenak",
+  "paint-snap/snapTo": "Lotu hona:",
+  "paint-snap/pageEdges": "Orriaren ertzak",
+  "paint-snap/pageCenter": "Orriaren erdigunea",
+  "paint-snap/pageAxes": "x eta y ardatzak",
+  "paint-snap/pageCorners": "Orriaren txokoak",
+  "paint-snap/objectEdges": "Objektuen ertzak",
+  "paint-snap/objectCenters": "Objektuen zentroak",
+  "paint-snap/objectMidlines": "Objektuen erdiko lerroak",
+  "paint-snap/objectCorners": "Objektuen txokoak",
+  "paint-snap/snapFrom": "Hartu hemendik:",
+  "paint-snap/boxCenter": "Hautaketa zentroa",
+  "paint-snap/boxCorners": "Hautaketaren txokoak",
+  "paint-snap/boxEdgeMids": "Hautaketa ertzaren erdiko puntuak",
+  "paint-snap/threshold": "Snapping distantzia",
+  "paint-snap/on": "On",
+  "paint-snap/off": "Desaktibatuta"
+}

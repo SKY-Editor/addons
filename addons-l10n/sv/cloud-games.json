@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Tillägg – Molnspel",
+  "cloud-games/no-users": "Inga användare som spelar för närvarande",
+  "cloud-games/loading": "Laddar...",
+  "cloud-games/general-error": "Det gick inte att läsa in projekt.",
+  "cloud-games/server-error": "Det verkar som om Scratch-servern har ett problem.",
+  "cloud-games/no-projects": "Det finns inga projekt att visa.",
+  "cloud-games/change-display": "Du kan välja vilka projekt eller studior som ska visas här i {settings}.",
+  "cloud-games/change-display-open": "Du kan också klicka på \"{buttonName}\" nedan för att lägga till från den aktuella fliken.",
+  "cloud-games/change-display-2": "Du kan också öppna ett projekt eller en studio och klicka på knappen \"Lägg till detta projekt\" eller \"Lägg till denna studio\" i denna popup.",
+  "cloud-games/addon-settings": "tilläggsinställningar",
+  "cloud-games/add-project": "Lägg till det här projektet",
+  "cloud-games/add-project-desc": "Klicka för att lägga till projektet från den aktuella fliken i listan.",
+  "cloud-games/add-studio": "Lägg till denna studio",
+  "cloud-games/add-studio-desc": "Klicka för att lägga till studion från den aktuella fliken till listan.",
+  "cloud-games/added": "Tillagd!",
+  "cloud-games/fetch-error": "Det gick inte att ladda molndata för detta projekt:"
+}

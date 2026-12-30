@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch I-Addons - Imidlalo yamafu",
+  "cloud-games/no-users": "Abekho abasebenzisi abadlalayo njengamanje",
+  "cloud-games/loading": "Iyalayisha...",
+  "cloud-games/general-error": "Ayikwazanga ukulayisha amaphrojekthi.",
+  "cloud-games/server-error": "Kubonakala sengathi iseva ye-Scratch inenkinga.",
+  "cloud-games/no-projects": "Awekho amaphrojekthi angaboniswa.",
+  "cloud-games/change-display": "Ungakhetha ukuthi imaphi amaphrojekthi noma izitudiyo ozoboniswa lapha ku-{settings}.",
+  "cloud-games/change-display-open": "Ungaphinda uchofoze okuthi \"{buttonName}\" ngezansi ukuze wengeze usuka kuthebhu yamanje.",
+  "cloud-games/change-display-2": "Ungakwazi futhi ukuvula iphrojekthi noma isitudiyo bese uchofoza inkinobho ethi \"Engeza le phrojekthi\" noma \"Engeza lesi situdiyo\" kule popup.",
+  "cloud-games/addon-settings": "izilungiselelo ze-addon",
+  "cloud-games/add-project": "Engeza le phrojekthi",
+  "cloud-games/add-project-desc": "Chofoza ukuze wengeze iphrojekthi kusuka kuthebhu yamanje ohlwini.",
+  "cloud-games/add-studio": "Engeza lesi situdiyo",
+  "cloud-games/add-studio-desc": "Chofoza ukuze wengeze isitudiyo kusuka kuthebhu yamanje ohlwini.",
+  "cloud-games/added": "Kwengeziwe!",
+  "cloud-games/fetch-error": "Ayikwazanga ukulayisha idatha yefu yale phrojekthi:"
+}

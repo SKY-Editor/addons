@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Креирајте променљиву „{name}“ за све спрајтове",
+  "editor-searchable-dropdowns/createLocalVariable": "Креирајте променљиву \"{name}\" само за овај сприте",
+  "editor-searchable-dropdowns/createGlobalList": "Креирајте листу \"{name}\" за све спрајтове",
+  "editor-searchable-dropdowns/createLocalList": "Направите листу \"{name}\" само за овај срајт",
+  "editor-searchable-dropdowns/createBroadcast": "Направите поруку \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Нема резултата"
+}

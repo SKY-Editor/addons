@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Промовишите кустосе",
+  "studio-tools/remove-new": "Уклоните кустосе",
+  "studio-tools/leave": "Остави",
+  "studio-tools/leave-new": "Напусти Студио",
+  "studio-tools/promote-btn": "Промовишите",
+  "studio-tools/remove-btn": "Уклони",
+  "studio-tools/leave-confirm": "Да ли сте сигурни да желите да напустите овај студио?",
+  "studio-tools/added-by": "Дугме које је додао Scratch Додатак за претраживач",
+  "studio-tools/invalid-username": "Корисничко име није важеће.",
+  "studio-tools/not-curator": "Корисник није кустос.",
+  "studio-tools/401": "Хм, изгледа да ти то није дозвољено. Уверите се да сте пријављени.",
+  "studio-tools/server-down": "Чини се да Scratch сервер не ради.",
+  "studio-tools/unknown-error": "Нешто није у реду, покушајте поново.",
+  "studio-tools/promoted": "Унапређен {username} у менаџера.",
+  "studio-tools/removed": "Уклоњен {username} из студија.",
+  "studio-tools/max-managers-reached": "Овај студио је достигао ограничење од {max} менаџера.",
+  "studio-tools/too-many-managers": "Морате уклонити неке менаџере пре промоције."
+}

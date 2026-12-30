@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "Sepedi",
+  "_general/blocks/green-flag": "folaga",
+  "_general/blocks/clockwise": "ka go lebana le tšhupamabaka",
+  "_general/blocks/anticlockwise": "kgahlanong le go lebana le tšhupamabaka",
+  "_general/restore/sprites": "Tsošološa di-Sprite",
+  "_general/restore/costumes": "Tsošološa Diaparo tša go Apara",
+  "_general/restore/sounds": "Tsošološa Medumo",
+  "_general/meta/managedBySa": "E laolwa ke Scratch Addons",
+  "_general/meta/addonSettings": "Dipeakanyo tša Addon",
+  "_general/meta/message-from-sa": "Molaetša go tšwa go Scratch Addons"
+}

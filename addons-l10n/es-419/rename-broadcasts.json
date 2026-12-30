@@ -1,0 +1,5 @@
+{
+  "rename-broadcasts/RENAME_BROADCAST": "Cambiar nombre del mensaje",
+  "rename-broadcasts/RENAME_BROADCAST_TITLE": "Cambie el nombre de todos los mensajes \"{name}\" a:",
+  "rename-broadcasts/RENAME_BROADCAST_MODAL_TITLE": "Cambiar nombre del mensaje"
+}

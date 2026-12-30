@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "Ingelsk",
+  "_general/blocks/green-flag": "flagge",
+  "_general/blocks/clockwise": "mei de klok mei",
+  "_general/blocks/anticlockwise": "tsjin de klok yn",
+  "_general/restore/sprites": "Herstel Sprites",
+  "_general/restore/costumes": "Weromsette Costumes",
+  "_general/restore/sounds": "Lûden weromsette",
+  "_general/meta/managedBySa": "Beheard troch Scratch Addons",
+  "_general/meta/addonSettings": "Addon ynstellings",
+  "_general/meta/message-from-sa": "Berjocht fan Scratch Addons"
+}

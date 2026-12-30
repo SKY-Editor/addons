@@ -1,0 +1,5 @@
+{
+  "rename-broadcasts/RENAME_BROADCAST": "Canvia el nom del missatge",
+  "rename-broadcasts/RENAME_BROADCAST_TITLE": "Canvia el nom de tots els missatges \"{name}\" a:",
+  "rename-broadcasts/RENAME_BROADCAST_MODAL_TITLE": "Canvia el nom del missatge"
+}

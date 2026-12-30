@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "hapus yang lain",
+  "delete-others/confirmTitle": "Hapus Lainnya",
+  "delete-others/infoCostume": "Apakah Anda yakin ingin menghapus semua kostum lainnya?\nKostum yang terhapus dapat dipulihkan dengan masuk ke Edit → Pulihkan Kostum.",
+  "delete-others/infoSound": "Apakah Anda yakin ingin menghapus semua suara lainnya?\nSuara yang terhapus dapat dipulihkan dengan masuk ke Edit → Pulihkan Suara."
+}

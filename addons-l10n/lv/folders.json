@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Atvērts",
+  "folders/closed-folder": "Mape",
+  "folders/create-folder": "izveidot mapi",
+  "folders/add-to-folder": "pievienot mapei: {folder}",
+  "folders/rename-folder": "pārdēvēt mapi",
+  "folders/remove-folder": "noņemt mapi",
+  "folders/remove-from-folder": "noņemt no mapes",
+  "folders/rename-folder-prompt-title": "Pārdēvēt mapi",
+  "folders/rename-folder-prompt": "Pārdēvēt mapi uz:",
+  "folders/name-prompt-title": "Izveidot mapi",
+  "folders/name-prompt": "Mapes nosaukums:",
+  "folders/name-not-allowed": "Nederīgs mapes nosaukums",
+  "folders/confirm-backpack-folder": "Vai saglabāt visu mapi mugursomā?",
+  "folders/delete-folder-contents": "dzēst visu mapē",
+  "folders/delete-folder-contents-prompt-title": "Dzēst visu mapē",
+  "folders/delete-sprites-folder-contents-prompt": "Vai tiešām vēlaties dzēst visus spraitus mapē?\n\nIzdzēstos spraitus var atjaunot, dodoties uz Rediģēt → Atjaunot spraitus.",
+  "folders/delete-costumes-folder-contents-prompt": "Vai tiešām vēlaties dzēst visus mapē esošos tērpus?\n\nIzdzēstos tērpus var atjaunot, dodoties uz Rediģēt → Atjaunot kostīmus.",
+  "folders/delete-sounds-folder-contents-prompt": "Vai tiešām vēlaties dzēst visas mapē esošās skaņas?\n\nIzdzēstās skaņas var atjaunot, dodoties uz Rediģēt → Atjaunot skaņas."
+}

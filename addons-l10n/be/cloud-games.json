@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Адоны - Воблачныя гульні",
+  "cloud-games/no-users": "Зараз няма карыстальнікаў, якія гуляюць",
+  "cloud-games/loading": "Загрузка...",
+  "cloud-games/general-error": "Не атрымалася загрузіць праекты.",
+  "cloud-games/server-error": "Падобна на тое, што сервер Scratch мае праблему.",
+  "cloud-games/no-projects": "Няма праектаў для адлюстравання.",
+  "cloud-games/change-display": "Вы можаце выбраць, якія праекты або студыі паказаць тут, у {settings}.",
+  "cloud-games/change-display-open": "Вы таксама можаце націснуць \"{buttonName}\" ніжэй, каб дадаць з бягучай укладкі.",
+  "cloud-games/change-display-2": "Вы таксама можаце адкрыць праект або студыю і націснуць кнопку «Дадаць гэты праект» або «Дадаць гэтую студыю» ў гэтым усплывальным акне.",
+  "cloud-games/addon-settings": "налады адона",
+  "cloud-games/add-project": "Дадайце гэты праект",
+  "cloud-games/add-project-desc": "Націсніце, каб дадаць праект з бягучай укладкі ў спіс.",
+  "cloud-games/add-studio": "Дадайце гэту студыю",
+  "cloud-games/add-studio-desc": "Націсніце, каб дадаць студыю з бягучай укладкі ў спіс.",
+  "cloud-games/added": "Дададзены!",
+  "cloud-games/fetch-error": "Не ўдалося загрузіць воблачныя даныя для гэтага праекта:"
+}

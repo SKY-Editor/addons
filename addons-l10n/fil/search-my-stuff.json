@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Maghanap ng mga proyekto",
+  "search-my-stuff/studio-placeholder": "Maghanap ng mga studio",
+  "search-my-stuff/trash-placeholder": "Maghanap ng basura",
+  "search-my-stuff/search-by": "Maghanap sa pamamagitan ng",
+  "search-my-stuff/progress-header": "Naghahanap...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 item ang hinanap sa ngayon.} other {# item ang hinanap sa ngayon.}}",
+  "search-my-stuff/load-more-header": "Iyon lang ang nahanap namin sa ngayon.",
+  "search-my-stuff/load-more-tip": "Kung hindi mo nakita ang iyong hinahanap, subukang mag-load ng higit pa o baguhin ang Search By dropdown upang maghanap ng iba't ibang hanay ng mga proyekto.\nKung nakakakuha ka ng maraming hindi gustong resulta, subukang gawing mas partikular ang iyong paghahanap.",
+  "search-my-stuff/end-header": "Iyon lang ang nakita namin para sa iyong paghahanap.",
+  "search-my-stuff/end-tip": "Kung hindi mo nakita ang iyong hinahanap, tingnan kung may mga typo o baguhin ang mga salita ng iyong paghahanap.",
+  "search-my-stuff/no-results-header": "Wala kaming mahanap na anumang tugma para sa iyong paghahanap.",
+  "search-my-stuff/no-results-tip": "Tingnan kung may mga typo o subukang baguhin ang iyong mga termino para sa paghahanap."
+}

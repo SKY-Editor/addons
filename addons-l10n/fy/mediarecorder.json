@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Record",
+  "mediarecorder/stop": "Stopje opname",
+  "mediarecorder/option-title": "Record Opsjes",
+  "mediarecorder/record-duration": "Einde opname nei:",
+  "mediarecorder/start-delay": "Begjin opnimmen nei:",
+  "mediarecorder/seconds": "sekonden",
+  "mediarecorder/starting-in": "Begjin yn {secs}...",
+  "mediarecorder/record-audio": "Record projekt audio",
+  "mediarecorder/record-mic": "Opnimme mikrofoan audio",
+  "mediarecorder/record-audio-description": "Dit omfettet gjin Tekst-nei-spraak.",
+  "mediarecorder/record-after-flag": "Wachtsje oant de griene flagge wurdt oanklikt",
+  "mediarecorder/record-until-stop": "Einigje opname as projekt wurdt stoppe",
+  "mediarecorder/record-description": "Nim in fideo fan it poadium op en bewarje it op jo kompjûter as in {extension}-bestân neidat de opname klear is.",
+  "mediarecorder/record-note": "Opmerking: Fariabele, list- en ferslachjouwermonitors, lykas fraachprompts sille net sichtber wêze yn 'e opname.",
+  "mediarecorder/start": "Start",
+  "mediarecorder/cancel": "Ofbrekke",
+  "mediarecorder/added-by": "Taheakke troch Scratch Addons browser tafoeging",
+  "mediarecorder/click-flag": "Wachtsje...",
+  "mediarecorder/click-flag-description": "Klikje op de griene flagge om de opname te begjinnen. Klik hjir om de opname ôf te brekken.",
+  "mediarecorder/record-until-stop-disabled": "Jo moatte \"{afterFlagOption}\" ynskeakelje om dizze opsje te brûken."
+}

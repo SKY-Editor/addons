@@ -1,0 +1,13 @@
+{
+  "_locale": "cy",
+  "_locale_name": "Saesneg",
+  "_general/blocks/green-flag": "baner",
+  "_general/blocks/clockwise": "clocwedd",
+  "_general/blocks/anticlockwise": "gwrthglocwedd",
+  "_general/restore/sprites": "Adfer Sprites",
+  "_general/restore/costumes": "Adfer Gwisgoedd",
+  "_general/restore/sounds": "Adfer Seiniau",
+  "_general/meta/managedBySa": "Rheolir gan Scratch Addons",
+  "_general/meta/addonSettings": "Gosodiadau Addon",
+  "_general/meta/message-from-sa": "Neges gan Scratch Addons"
+}

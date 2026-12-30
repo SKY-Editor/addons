@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Укључи љуштење лука",
+  "onion-skinning/settings": "Подешавања за љуштење лука",
+  "onion-skinning/previous": "Претходни костими",
+  "onion-skinning/next": "Следећи костими",
+  "onion-skinning/opacity": "Прозирност (%)",
+  "onion-skinning/opacityStep": "Корак непрозирности (%)",
+  "onion-skinning/mode": "Моде",
+  "onion-skinning/merge": "Споји",
+  "onion-skinning/tint": "Нијанса",
+  "onion-skinning/layering": "Раслојавање",
+  "onion-skinning/front": "Фронт",
+  "onion-skinning/behind": "Иза"
+}

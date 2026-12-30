@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Miniatür təyin edin",
+  "animated-thumb/dropdown-upload": "Fərdi Miniatür yükləyin",
+  "animated-thumb/added-by": "Düymə Scratch Əlavələr brauzer genişləndirilməsi tərəfindən əlavə edildi",
+  "animated-thumb/close": "Bağlayın",
+  "animated-thumb/successful": "Miniatür yükləndi.",
+  "animated-thumb/server-error": "Scratch server xətası səbəbindən miniatür yükləmək mümkün olmadı. Lütfən, sonra yenidən cəhd edin.",
+  "animated-thumb/error": "Miniatür yükləmək mümkün olmadı.",
+  "animated-thumb/too-big": "Fayl çox böyükdür.",
+  "animated-thumb/gif": "Animasiyalı miniatür olan layihələr Scratch ön səhifəsində və axtarış nəticələrində görünməyə bilər. Hər halda yüklənsin?",
+  "animated-thumb/if-unsuccessful": "Əgər bu indi yüklədiyiniz miniatür deyilsə, Scratch serverində problem ola bilər. Bir neçə saat gözləyin və yenidən cəhd edin."
+}

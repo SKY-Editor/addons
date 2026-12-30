@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Spela in",
+  "mediarecorder/stop": "Stoppa inspelning",
+  "mediarecorder/option-title": "Inspelningsalternativ",
+  "mediarecorder/record-duration": "Avsluta inspelningen efter:",
+  "mediarecorder/start-delay": "Börja spela in efter:",
+  "mediarecorder/seconds": "sekunder",
+  "mediarecorder/starting-in": "Börjar om {secs}...",
+  "mediarecorder/record-audio": "Spela in projektljud",
+  "mediarecorder/record-mic": "Spela in mikrofonljud",
+  "mediarecorder/record-audio-description": "Detta inkluderar inte text-till-tal.",
+  "mediarecorder/record-after-flag": "Vänta tills grön flagga klickas",
+  "mediarecorder/record-until-stop": "Avsluta inspelningen när projektet stoppas",
+  "mediarecorder/record-description": "Spela in en video av scenen och spara den på din dator som en {extension} fil efter att inspelningen är klar.",
+  "mediarecorder/record-note": "Obs: Variabel-, list- och reportermonitorer, samt frågemeddelanden kommer inte att vara synliga i inspelningen.",
+  "mediarecorder/start": "Start",
+  "mediarecorder/cancel": "Avbryt",
+  "mediarecorder/added-by": "Tillagt av Scratch Webbläsartillägg för tillägg",
+  "mediarecorder/click-flag": "Väntar...",
+  "mediarecorder/click-flag-description": "Klicka på den gröna flaggan för att börja spela in. Klicka här för att avbryta inspelningen.",
+  "mediarecorder/record-until-stop-disabled": "Du måste aktivera \"{afterFlagOption}\" för att använda det här alternativet."
+}

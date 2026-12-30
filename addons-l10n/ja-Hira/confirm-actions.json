@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "はい",
+  "confirm-actions/no": "いいえ",
+  "confirm-actions/share": "プロジェクトを共有する準備はできていますか?",
+  "confirm-actions/unshare": "共有を解除してもよろしいですか?",
+  "confirm-actions/follow": "このユーザーをフォローしてもよろしいですか?",
+  "confirm-actions/unfollow": "このユーザーのフォローを解除してもよろしいですか?",
+  "confirm-actions/accept-invite": "招待を承諾する",
+  "confirm-actions/joinstudio": "このスタジオに参加してもよろしいですか?",
+  "confirm-actions/closetopic-title": "トピックを閉じる",
+  "confirm-actions/closetopic": "このトピックを閉じてもよろしいですか?",
+  "confirm-actions/cancelcomment-title": "コメントを破棄",
+  "confirm-actions/cancelcomment": "コメントを破棄してもよろしいですか?",
+  "confirm-actions/removeproject-title": "プロジェクトの削除",
+  "confirm-actions/removeproject": "このプロジェクトを削除してもよろしいですか?"
+}

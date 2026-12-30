@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch افزونه ها - بازی های ابری",
+  "cloud-games/no-users": "هیچ کاربری در حال حاضر بازی نمی کند",
+  "cloud-games/loading": "در حال بارگیری...",
+  "cloud-games/general-error": "پروژه ها بارگیری نشد.",
+  "cloud-games/server-error": "به نظر می رسد سرور Scratch مشکل دارد.",
+  "cloud-games/no-projects": "هیچ پروژه ای برای نمایش وجود ندارد.",
+  "cloud-games/change-display": "می‌توانید پروژه‌ها یا استودیوهایی را برای نمایش در اینجا در {settings} انتخاب کنید.",
+  "cloud-games/change-display-open": "همچنین می‌توانید برای افزودن از برگه فعلی روی «{buttonName}» در زیر کلیک کنید.",
+  "cloud-games/change-display-2": "همچنین می‌توانید یک پروژه یا یک استودیو را باز کنید و روی دکمه «افزودن این پروژه» یا «افزودن این استودیو» در این پنجره کلیک کنید.",
+  "cloud-games/addon-settings": "تنظیمات افزونه",
+  "cloud-games/add-project": "این پروژه را اضافه کنید",
+  "cloud-games/add-project-desc": "برای افزودن پروژه از برگه فعلی به لیست کلیک کنید.",
+  "cloud-games/add-studio": "این استودیو را اضافه کنید",
+  "cloud-games/add-studio-desc": "برای افزودن استودیو از برگه فعلی به لیست کلیک کنید.",
+  "cloud-games/added": "اضافه شد!",
+  "cloud-games/fetch-error": "داده های ابری برای این پروژه بارگیری نشد:"
+}

@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "Φόρτωση στοιχείων ({loaded}/{loading})...",
+  "progress-bar/loading-project": "Φόρτωση δεδομένων έργου..."
+}

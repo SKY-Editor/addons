@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Upptaka",
+  "mediarecorder/stop": "Hætta upptöku",
+  "mediarecorder/option-title": "Upptökuvalkostir",
+  "mediarecorder/record-duration": "Ljúka upptöku eftir:",
+  "mediarecorder/start-delay": "Byrjaðu upptöku eftir:",
+  "mediarecorder/seconds": "sekúndur",
+  "mediarecorder/starting-in": "Byrjar eftir {secs}...",
+  "mediarecorder/record-audio": "Taktu upp hljóð verkefnisins",
+  "mediarecorder/record-mic": "Taktu upp hljóðnema",
+  "mediarecorder/record-audio-description": "Þetta felur ekki í sér texta í tal.",
+  "mediarecorder/record-after-flag": "Bíddu þar til græna fánanum er smellt",
+  "mediarecorder/record-until-stop": "Ljúka upptöku þegar verkefni er hætt",
+  "mediarecorder/record-description": "Taktu upp myndband af sviðinu og vistaðu það á tölvunni þinni sem {extension} skrá eftir að upptöku er lokið.",
+  "mediarecorder/record-note": "Athugið: Breyti-, lista- og fréttamannaskjáir, sem og fyrirspurnir, verða ekki sýnilegar í upptökunni.",
+  "mediarecorder/start": "Byrjaðu",
+  "mediarecorder/cancel": "Hætta við",
+  "mediarecorder/added-by": "Bætt við af Scratch viðbót vafraviðbót",
+  "mediarecorder/click-flag": "Bíður...",
+  "mediarecorder/click-flag-description": "Smelltu á græna fánann til að hefja upptöku. Smelltu hér til að hætta við upptökuna.",
+  "mediarecorder/record-until-stop-disabled": "Þú þarft að virkja „{afterFlagOption}“ til að nota þennan valkost."
+}

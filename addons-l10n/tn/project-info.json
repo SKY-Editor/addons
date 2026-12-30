@@ -1,0 +1,4 @@
+{
+  "project-info/sprite": "{num, plural, one {1 spraite} other {# di-sprite}}",
+  "project-info/script": "{num, plural, one {Sekeripiti se le 1} other {# dikwalwa}}"
+}

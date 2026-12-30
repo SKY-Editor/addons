@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Fetola go ntsha letlalo la eiye",
+  "onion-skinning/settings": "Dipeakanyo tsa go ntsha letlalo la eiye",
+  "onion-skinning/previous": "Diaparo tsa nako e e fetileng",
+  "onion-skinning/next": "Diaparo tse di latelang",
+  "onion-skinning/opacity": "Go sa bonale sentle (%)",
+  "onion-skinning/opacityStep": "Kgato ya go sa bonale sentle (%)",
+  "onion-skinning/mode": "Mokgwa",
+  "onion-skinning/merge": "Kopanya",
+  "onion-skinning/tint": "Mmala",
+  "onion-skinning/layering": "Go tlhatlaganya",
+  "onion-skinning/front": "Kwa Pele",
+  "onion-skinning/behind": "Kwa morago"
+}

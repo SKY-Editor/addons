@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Já",
+  "confirm-actions/no": "Nei",
+  "confirm-actions/share": "Ertu tilbúinn til að deila verkefninu þínu?",
+  "confirm-actions/unshare": "Ertu viss um að þú viljir hætta að deila?",
+  "confirm-actions/follow": "Ertu viss um að þú viljir fylgja þessum notanda?",
+  "confirm-actions/unfollow": "Ertu viss um að þú viljir hætta að fylgjast með þessum notanda?",
+  "confirm-actions/accept-invite": "Samþykkja boð",
+  "confirm-actions/joinstudio": "Ertu viss um að þú viljir taka þátt í þessu stúdíói?",
+  "confirm-actions/closetopic-title": "Loka efni",
+  "confirm-actions/closetopic": "Ertu viss um að þú viljir loka þessu efni?",
+  "confirm-actions/cancelcomment-title": "Henda athugasemd",
+  "confirm-actions/cancelcomment": "Ertu viss um að þú viljir henda athugasemdinni þinni?",
+  "confirm-actions/removeproject-title": "Eyða verkefni",
+  "confirm-actions/removeproject": "Ertu viss um að þú viljir eyða þessu verkefni?"
+}

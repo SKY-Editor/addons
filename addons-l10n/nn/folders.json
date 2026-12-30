@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Åpnet",
+  "folders/closed-folder": "Mappe",
+  "folders/create-folder": "opprette mappe",
+  "folders/add-to-folder": "legg til i mappen: {folder}",
+  "folders/rename-folder": "gi nytt navn til mappen",
+  "folders/remove-folder": "fjerne mappen",
+  "folders/remove-from-folder": "fjern fra mappen",
+  "folders/rename-folder-prompt-title": "Gi nytt navn til mappe",
+  "folders/rename-folder-prompt": "Gi nytt navn til mappen til:",
+  "folders/name-prompt-title": "Opprett mappe",
+  "folders/name-prompt": "Navn på mappe:",
+  "folders/name-not-allowed": "Ugyldig mappenavn",
+  "folders/confirm-backpack-folder": "Lagre hele mappen i ryggsekken?",
+  "folders/delete-folder-contents": "slett alt i mappen",
+  "folders/delete-folder-contents-prompt-title": "Slett alle i mappen",
+  "folders/delete-sprites-folder-contents-prompt": "Er du sikker på at du vil slette alle sprites i mappen?\n\nDe slettede sprites kan gjenopprettes ved å gå til Rediger → Gjenopprett sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Er du sikker på at du vil slette alle kostymer i mappen?\n\nDe slettede kostymene kan gjenopprettes ved å gå til Rediger → Gjenopprett kostymer.",
+  "folders/delete-sounds-folder-contents-prompt": "Er du sikker på at du vil slette alle lydene i mappen?\n\nDe slettede lydene kan gjenopprettes ved å gå til Rediger → Gjenopprett lyder."
+}

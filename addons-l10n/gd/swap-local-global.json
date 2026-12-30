@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Tionndaidh gu \"Airson an sprite seo a-mhàin\"",
+  "swap-local-global/to-global": "Tionndaidh gu \"Airson a h-uile sprites\"",
+  "swap-local-global/cant-convert-to-local": "Cha ghabh tionndadh a chionn 's gu bheil e air a chleachdadh le ioma sprites: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Chan urrainnear caochladairean sgòthan a thionndadh chun sprite seo a-mhàin.",
+  "swap-local-global/cant-convert-stage": "Chan fhaod caochladairean a bhith aig an àrd-ùrlar airson an sprite seo a-mhàin.",
+  "swap-local-global/cant-convert-conflict": "Cha ghabh tionndadh a chionn 's gum biodh e an aghaidh caochladairean ann an sprite eile: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Cha ghabh tionndadh a chionn 's gu bheil e air a chleachdadh le sprite eile: {sprite}",
+  "swap-local-global/edit-variable-option": "Ath-ainmich no deasaich caochladair",
+  "swap-local-global/edit-list-option": "Ath-ainmich no deasaich liosta",
+  "swap-local-global/edit-variable-header": "Deasaich caochlaideach",
+  "swap-local-global/edit-list-header": "Deasaich Liosta",
+  "swap-local-global/edit": "Deasaich feartan:"
+}

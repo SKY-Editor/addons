@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Perjungti svogūnų lupimą",
+  "onion-skinning/settings": "Svogūnų lupimo nustatymai",
+  "onion-skinning/previous": "Ankstesni kostiumai",
+  "onion-skinning/next": "Kiti kostiumai",
+  "onion-skinning/opacity": "Neskaidrumas (%)",
+  "onion-skinning/opacityStep": "Nepermatomumo žingsnis (%)",
+  "onion-skinning/mode": "Režimas",
+  "onion-skinning/merge": "Sujungti",
+  "onion-skinning/tint": "Atspalvis",
+  "onion-skinning/layering": "Sluoksniavimas",
+  "onion-skinning/front": "Priekyje",
+  "onion-skinning/behind": "Už nugaros"
+}

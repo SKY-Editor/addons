@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Iyalayisha...",
+  "forum-search/error": "Imposiso yokulayisha kwi ScratchDB!",
+  "forum-search/none": "Uphendlo lwakho alubuyisanga ziphumo",
+  "forum-search/username": "Igama lomsebenzisi:",
+  "forum-search/posts-here": "Izithuba zomsebenzisi Apha",
+  "forum-search/posts-sitewide": "Izithuba zomsebenzisi kwisiza ngokubanzi",
+  "forum-search/last-edited-by": "Igqityelwe ukuhlelwa ngu- {username} ({datetime})",
+  "forum-search/placeholder": "Khangela izithuba",
+  "forum-search/relevance": "ukubaluleka",
+  "forum-search/newest": "entsha",
+  "forum-search/oldest": "endala",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

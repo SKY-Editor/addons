@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Tafuta miradi",
+  "search-my-stuff/studio-placeholder": "Tafuta studio",
+  "search-my-stuff/trash-placeholder": "Tafuta tupio",
+  "search-my-stuff/search-by": "Tafuta kwa",
+  "search-my-stuff/progress-header": "Inatafuta...",
+  "search-my-stuff/progress-tip": "{number, plural, one {Kipengee 1 kimetafutwa kufikia sasa.} other {Vipengee # vimetafutwa kufikia sasa.}}",
+  "search-my-stuff/load-more-header": "Hayo tu ndiyo tumepata hadi sasa.",
+  "search-my-stuff/load-more-tip": "Ikiwa hukupata ulichokuwa unatafuta, jaribu kupakia zaidi au kubadilisha Utafutaji Kwa kunjuzi ili kutafuta seti tofauti za miradi.\nIkiwa unapata matokeo mengi yasiyotakikana, jaribu kufanya utafutaji wako uwe mahususi zaidi.",
+  "search-my-stuff/end-header": "Hayo tu ndiyo tuliyopata kwa utafutaji wako.",
+  "search-my-stuff/end-tip": "Iwapo hukupata ulichokuwa unatafuta, angalia makosa ya kuandika au ubadilishe maneno ya utafutaji wako.",
+  "search-my-stuff/no-results-header": "Hatukuweza kupata zinazolingana na utafutaji wako.",
+  "search-my-stuff/no-results-tip": "Angalia makosa ya kuchapa au jaribu kubadilisha maneno yako ya utafutaji."
+}

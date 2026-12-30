@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "متصدیان را ارتقا دهید",
+  "studio-tools/remove-new": "Curators را حذف کنید",
+  "studio-tools/leave": "ترک کنید",
+  "studio-tools/leave-new": "استودیو را ترک کنید",
+  "studio-tools/promote-btn": "ترویج کنید",
+  "studio-tools/remove-btn": "حذف کنید",
+  "studio-tools/leave-confirm": "آیا مطمئنید که می خواهید این استودیو را ترک کنید؟",
+  "studio-tools/added-by": "دکمه اضافه شده توسط Scratch افزونه مرورگر Addons",
+  "studio-tools/invalid-username": "نام کاربری معتبر نیست",
+  "studio-tools/not-curator": "کاربر متصدی نیست.",
+  "studio-tools/401": "هوم، به نظر می رسد شما مجاز به انجام این کار نیستید. مطمئن شوید که وارد سیستم شده اید.",
+  "studio-tools/server-down": "به نظر می رسد سرور Scratch از کار افتاده است.",
+  "studio-tools/unknown-error": "مشکلی پیش آمد، دوباره امتحان کنید.",
+  "studio-tools/promoted": "{username} به مدیر ارتقاء یافت.",
+  "studio-tools/removed": "{username} از استودیو حذف شد.",
+  "studio-tools/max-managers-reached": "این استودیو به تعداد {max} مدیران رسیده است.",
+  "studio-tools/too-many-managers": "قبل از ارتقاء باید تعدادی از مدیران را حذف کنید."
+}

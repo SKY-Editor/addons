@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "xóa người khác",
+  "delete-others/confirmTitle": "Xóa người khác",
+  "delete-others/infoCostume": "Bạn có chắc chắn muốn xóa tất cả các trang phục khác không?\nCác trang phục đã xóa có thể được khôi phục bằng cách vào Chỉnh sửa → Khôi phục Trang phục.",
+  "delete-others/infoSound": "Bạn có chắc chắn muốn xóa tất cả các âm thanh khác không?\nCác âm thanh đã xóa có thể được khôi phục bằng cách vào Chỉnh sửa → Khôi phục Âm thanh."
+}

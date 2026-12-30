@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "در حال بارگیری...",
+  "forum-search/error": "خطا در بارگیری از ScratchDB!",
+  "forum-search/none": "جستجوی شما نتیجه ای نداشت",
+  "forum-search/username": "نام کاربری:",
+  "forum-search/posts-here": "پست های کاربر در اینجا",
+  "forum-search/posts-sitewide": "پست های کاربر در سراسر سایت",
+  "forum-search/last-edited-by": "آخرین ویرایش توسط {username} ({datetime})",
+  "forum-search/placeholder": "جستجوی پست ها",
+  "forum-search/relevance": "ارتباط",
+  "forum-search/newest": "جدیدترین",
+  "forum-search/oldest": "قدیمی ترین",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

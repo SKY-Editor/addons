@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "دیگران را حذف کنید",
+  "delete-others/confirmTitle": "سایرین را حذف کنید",
+  "delete-others/infoCostume": "آیا مطمئن هستید که می‌خواهید همه لباس‌های دیگر را حذف کنید؟\nلباس‌های حذف‌شده را می‌توانید با رفتن به Edit → Restore Costumes بازیابی کنید.",
+  "delete-others/infoSound": "آیا مطمئن هستید که می‌خواهید همه صداهای دیگر را حذف کنید؟\nصداهای حذف شده را می‌توانید با رفتن به Edit → Restore Sounds بازیابی کنید."
+}

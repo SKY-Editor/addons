@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Guqula u-Anyanisi Skinning",
+  "onion-skinning/settings": "Izilungiselelo ze-Anyanisi Skinning",
+  "onion-skinning/previous": "Izingubo zangaphambili",
+  "onion-skinning/next": "Izingubo ezilandelayo",
+  "onion-skinning/opacity": "Ukufiphala (%)",
+  "onion-skinning/opacityStep": "Isinyathelo sokungabonakali (%)",
+  "onion-skinning/mode": "Imodi",
+  "onion-skinning/merge": "Hlanganisa",
+  "onion-skinning/tint": "I-Tint",
+  "onion-skinning/layering": "Ukwendlalela",
+  "onion-skinning/front": "Ngaphambili",
+  "onion-skinning/behind": "Ngemuva"
+}

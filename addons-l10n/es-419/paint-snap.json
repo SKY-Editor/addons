@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Alternar ajuste",
+  "paint-snap/settings": "Configuración de ajuste",
+  "paint-snap/snapTo": "Ajustar a:",
+  "paint-snap/pageEdges": "Bordes de la página",
+  "paint-snap/pageCenter": "Centro de la pagina",
+  "paint-snap/pageAxes": "Página con ejes x e y",
+  "paint-snap/pageCorners": "Esquinas de la página",
+  "paint-snap/objectEdges": "Bordes de objetos",
+  "paint-snap/objectCenters": "Centros de objetos",
+  "paint-snap/objectMidlines": "líneas medias de objetos",
+  "paint-snap/objectCorners": "Esquinas de objetos",
+  "paint-snap/snapFrom": "Tomar de:",
+  "paint-snap/boxCenter": "centro de selección",
+  "paint-snap/boxCorners": "Rincones de selección",
+  "paint-snap/boxEdgeMids": "Puntos medios del borde de selección",
+  "paint-snap/threshold": "distancia de ajuste",
+  "paint-snap/on": "encendido",
+  "paint-snap/off": "Apagado"
+}

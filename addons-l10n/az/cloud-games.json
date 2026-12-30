@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Əlavələr - Bulud oyunları",
+  "cloud-games/no-users": "Hazırda oynayan istifadəçi yoxdur",
+  "cloud-games/loading": "Yüklənir...",
+  "cloud-games/general-error": "Layihələri yükləmək mümkün olmadı.",
+  "cloud-games/server-error": "Deyəsən Scratch serverində problem var.",
+  "cloud-games/no-projects": "Göstəriləcək layihə yoxdur.",
+  "cloud-games/change-display": "Burada {settings}-də nümayiş etdiriləcək layihələri və ya studiyaları seçə bilərsiniz.",
+  "cloud-games/change-display-open": "Siz həmçinin cari tabdan əlavə etmək üçün aşağıdakı \"{buttonName}\" üzərinə klikləyə bilərsiniz.",
+  "cloud-games/change-display-2": "Siz həmçinin layihə və ya studiya aça və bu pop-upda \"Bu layihəni əlavə et\" və ya \"Bu studiyanı əlavə et\" düyməsini klikləyə bilərsiniz.",
+  "cloud-games/addon-settings": "addon parametrləri",
+  "cloud-games/add-project": "Bu layihəni əlavə edin",
+  "cloud-games/add-project-desc": "Layihəni cari tabdan siyahıya əlavə etmək üçün klikləyin.",
+  "cloud-games/add-studio": "Bu studiyanı əlavə edin",
+  "cloud-games/add-studio-desc": "Studiyanı cari tabdan siyahıya əlavə etmək üçün klikləyin.",
+  "cloud-games/added": "Əlavə edildi!",
+  "cloud-games/fetch-error": "Bu layihə üçün bulud datasını yükləmək mümkün olmadı:"
+}

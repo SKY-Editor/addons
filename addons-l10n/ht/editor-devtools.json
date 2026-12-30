@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Variable sa pa egziste...",
+  "editor-devtools/replace": "Zouti devlopè: Chanje tout {name} nan sprite sa a pou varyab ki rele:",
+  "editor-devtools/paste": "Kole",
+  "editor-devtools/copy-all": "Kopi Tout",
+  "editor-devtools/copy-block": "Kopi blòk",
+  "editor-devtools/cut-block": "Koupe blòk",
+  "editor-devtools/make-space": "Fè espas",
+  "editor-devtools/swap": "Boukante {var} nan Sprite",
+  "editor-devtools/lists": "lis",
+  "editor-devtools/variables": "varyab yo"
+}

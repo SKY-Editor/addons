@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "بەرزکردنەوەی ئاستی کۆڕاتۆرەکان",
+  "studio-tools/remove-new": "لابردنی Curators",
+  "studio-tools/leave": "جێبهێڵە",
+  "studio-tools/leave-new": "ستۆدیۆ جێبهێڵە",
+  "studio-tools/promote-btn": "بەرەوپێشبردنی",
+  "studio-tools/remove-btn": "لابەرە",
+  "studio-tools/leave-confirm": "دڵنیای کە دەتەوێت ئەم ستۆدیۆیە بەجێبهێڵیت؟",
+  "studio-tools/added-by": "دوگمەی زیادکراوە لەلایەن Scratch درێژکراوەی وێبگەڕی Addons",
+  "studio-tools/invalid-username": "ناوی بەکارهێنەرەکە ڕەوا نییە.",
+  "studio-tools/not-curator": "بەکارهێنەر کۆڕاتۆر نییە.",
+  "studio-tools/401": "هەممم، وا دیارە ڕێگەت پێنادرێت ئەوە بکەیت. دڵنیابە کە چوویتە ژوورەوە.",
+  "studio-tools/server-down": "وا دیارە سێرڤەری Scratch لەکارکەوتووە.",
+  "studio-tools/unknown-error": "شتێک بە هەڵەدا چووە، دووبارە هەوڵبدەرەوە.",
+  "studio-tools/promoted": "بەرزکرایەوە {username} بۆ بەڕێوەبەر.",
+  "studio-tools/removed": "{username} لە ستۆدیۆ لابرا.",
+  "studio-tools/max-managers-reached": "ئەم ستۆدیۆیە گەیشتووەتە سنووری {max} بەڕێوەبەران.",
+  "studio-tools/too-many-managers": "دەبێت پێش بەرزکردنەوەی پلە هەندێک بەڕێوەبەر لاببەیت."
+}

@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Aquela variabla existís pas...",
+  "editor-devtools/replace": "Aisinas de desvolopaire : Cambiar tot {name} dins aqueste sprite per la variabla nomenada :",
+  "editor-devtools/paste": "Pegar",
+  "editor-devtools/copy-all": "Copiar tot",
+  "editor-devtools/copy-block": "Blòt de còpia",
+  "editor-devtools/cut-block": "Blòt de talh",
+  "editor-devtools/make-space": "Fasètz d'espaci",
+  "editor-devtools/swap": "Escambiar {var} dins Sprite",
+  "editor-devtools/lists": "listas",
+  "editor-devtools/variables": "variablas"
+}

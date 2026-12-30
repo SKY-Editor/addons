@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Taifead",
+  "mediarecorder/stop": "Stop Taifeadadh",
+  "mediarecorder/option-title": "Roghanna Taifead",
+  "mediarecorder/record-duration": "Cuir deireadh leis an taifeadadh tar éis:",
+  "mediarecorder/start-delay": "Tosaigh an taifeadadh tar éis:",
+  "mediarecorder/seconds": "soicind",
+  "mediarecorder/starting-in": "Ag tosú i {secs}...",
+  "mediarecorder/record-audio": "Taifeadadh fuaime tionscadal",
+  "mediarecorder/record-mic": "Taifead fuaime micreafón",
+  "mediarecorder/record-audio-description": "Ní fholaíonn sé seo Téacs-go-Caint.",
+  "mediarecorder/record-after-flag": "Fan go dtí go bhfuil an bhratach glas cliceáil",
+  "mediarecorder/record-until-stop": "Cuir deireadh leis an taifeadadh nuair a stopfar an tionscadal",
+  "mediarecorder/record-description": "Taifead físeán den stáitse agus sábháil ar do ríomhaire mar chomhad {extension} é tar éis don taifeadadh a bheith críochnaithe.",
+  "mediarecorder/record-note": "Nóta: Ní bheidh monatóirí athróg, liostaí agus tuairisceora, chomh maith le leideanna fiafraí, le feiceáil sa taifeadadh.",
+  "mediarecorder/start": "Tosaigh",
+  "mediarecorder/cancel": "Cealaigh",
+  "mediarecorder/added-by": "Arna chur leis ag Scratch síneadh bhrabhsálaí Addons",
+  "mediarecorder/click-flag": "Ag fanacht...",
+  "mediarecorder/click-flag-description": "Cliceáil ar an mbrat glas chun tús a chur leis an taifeadadh. Cliceáil anseo chun deireadh a chur leis an taifeadadh.",
+  "mediarecorder/record-until-stop-disabled": "Ní mór duit \"{afterFlagOption}\" a chumasú chun an rogha seo a úsáid."
+}

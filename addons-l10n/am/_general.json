@@ -1,0 +1,13 @@
+{
+  "_locale": "እ.ኤ.አ",
+  "_locale_name": "እንግሊዝኛ",
+  "_general/blocks/green-flag": "ባንዲራ",
+  "_general/blocks/clockwise": "በሰዓት አቅጣጫ",
+  "_general/blocks/anticlockwise": "በተቃራኒ ሰዓት አቅጣጫ",
+  "_general/restore/sprites": "Sprites እነበረበት መልስ",
+  "_general/restore/costumes": "ልብሶችን ወደነበሩበት ይመልሱ",
+  "_general/restore/sounds": "ድምፆችን ወደነበሩበት መልስ",
+  "_general/meta/managedBySa": "የሚተዳደረው በ Scratch Addons ነው።",
+  "_general/meta/addonSettings": "የአዶን ቅንብሮች",
+  "_general/meta/message-from-sa": "መልእክት ከ Scratch Addons"
+}

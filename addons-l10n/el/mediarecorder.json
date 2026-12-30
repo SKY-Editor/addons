@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Εγγραφή",
+  "mediarecorder/stop": "Διακοπή εγγραφής",
+  "mediarecorder/option-title": "Επιλογές εγγραφής",
+  "mediarecorder/record-duration": "Τερματισμός εγγραφής μετά:",
+  "mediarecorder/start-delay": "Ξεκινήστε την εγγραφή μετά από:",
+  "mediarecorder/seconds": "δευτερόλεπτα",
+  "mediarecorder/starting-in": "Ξεκινώντας από {secs}...",
+  "mediarecorder/record-audio": "Εγγραφή ήχου έργου",
+  "mediarecorder/record-mic": "Εγγραφή ήχου μικροφώνου",
+  "mediarecorder/record-audio-description": "Αυτό δεν περιλαμβάνει τη μετατροπή κειμένου σε ομιλία.",
+  "mediarecorder/record-after-flag": "Περιμένετε μέχρι να κάνετε κλικ στην πράσινη σημαία",
+  "mediarecorder/record-until-stop": "Τερματίστε την εγγραφή όταν σταματήσει το έργο",
+  "mediarecorder/record-description": "Εγγράψτε ένα βίντεο της σκηνής και αποθηκεύστε το στον υπολογιστή σας ως αρχείο {extension} μετά την ολοκλήρωση της εγγραφής.",
+  "mediarecorder/record-note": "Σημείωση: Οι οθόνες μεταβλητής, λίστας και αναφοράς, καθώς και οι προτροπές ερωτήσεων δεν θα είναι ορατές στην εγγραφή.",
+  "mediarecorder/start": "Έναρξη",
+  "mediarecorder/cancel": "Ακύρωση",
+  "mediarecorder/added-by": "Προστέθηκε από Scratch Επέκταση προγράμματος περιήγησης Addons",
+  "mediarecorder/click-flag": "Αναμονή...",
+  "mediarecorder/click-flag-description": "Κάντε κλικ στην πράσινη σημαία για να ξεκινήσει η εγγραφή. Κάντε κλικ εδώ για να ακυρώσετε την ηχογράφηση.",
+  "mediarecorder/record-until-stop-disabled": "Πρέπει να ενεργοποιήσετε το \"{afterFlagOption}\" για να χρησιμοποιήσετε αυτήν την επιλογή."
+}

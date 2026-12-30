@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "ወደ ፕሮጀክት ገጽ ውጣ",
+  "disable-auto-save/alert-subtitle": "መልእክት ከ \"ራስ-አስቀምጥን አሰናክል\" addon",
+  "disable-auto-save/unsaved-changes": "ከአርታዒው ከመውጣትዎ በፊት የእርስዎን ለውጦች ማስቀመጥ ይፈልጋሉ?",
+  "disable-auto-save/save": "አስቀምጥ",
+  "disable-auto-save/discard": "አታስቀምጥ",
+  "disable-auto-save/cancel": "ተመለስ"
+}

@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ee",
+  "confirm-actions/no": "Nnyaa",
+  "confirm-actions/share": "A o siametse go abelana porojeke ya gago?",
+  "confirm-actions/unshare": "A o tlhomamisa gore o batla go unshare?",
+  "confirm-actions/follow": "A o tlhomamisa gore o batla go sala modirisi yono morago?",
+  "confirm-actions/unfollow": "A o tlhomamisa gore o batla go tlogela go latela modirisi yono?",
+  "confirm-actions/accept-invite": "Amogela Taletso",
+  "confirm-actions/joinstudio": "A o tlhomamisa gore o batla go tsenela setudio seno?",
+  "confirm-actions/closetopic-title": "Tswala Setlhogo",
+  "confirm-actions/closetopic": "A o tlhomamisa gore o batla go tswala kgang eno?",
+  "confirm-actions/cancelcomment-title": "Latlha Tshwaelo",
+  "confirm-actions/cancelcomment": "A o tlhomamisegile gore o batla go latlha kakgelo ya gago?",
+  "confirm-actions/removeproject-title": "Phimola Porojeke",
+  "confirm-actions/removeproject": "A o tlhomamisegile gore o batla go phimola porojeke eno?"
+}

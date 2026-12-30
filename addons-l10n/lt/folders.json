@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Atidaryta",
+  "folders/closed-folder": "Aplankas",
+  "folders/create-folder": "sukurti aplanką",
+  "folders/add-to-folder": "pridėti prie aplanko: {folder}",
+  "folders/rename-folder": "pervardyti aplanką",
+  "folders/remove-folder": "pašalinti aplanką",
+  "folders/remove-from-folder": "pašalinti iš aplanko",
+  "folders/rename-folder-prompt-title": "Pervardyti aplanką",
+  "folders/rename-folder-prompt": "Pervardyti aplanką į:",
+  "folders/name-prompt-title": "Sukurti aplanką",
+  "folders/name-prompt": "Aplanko pavadinimas:",
+  "folders/name-not-allowed": "Neteisingas aplanko pavadinimas",
+  "folders/confirm-backpack-folder": "Išsaugoti visą aplanką kuprinėje?",
+  "folders/delete-folder-contents": "ištrinti viską aplanke",
+  "folders/delete-folder-contents-prompt-title": "Ištrinti viską aplanke",
+  "folders/delete-sprites-folder-contents-prompt": "Ar tikrai norite ištrinti visus aplanke esančius sprites?\n\nIštrintus sprites galite atkurti nuėję į Redaguoti → Atkurti sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Ar tikrai norite ištrinti visus aplanke esančius kostiumus?\n\nIštrintus kostiumus galite atkurti nuėję į Redaguoti → Atkurti kostiumus.",
+  "folders/delete-sounds-folder-contents-prompt": "Ar tikrai norite ištrinti visus aplanke esančius garsus?\n\nIštrintus garsus galite atkurti nuėję į Redaguoti → Atkurti garsus."
+}

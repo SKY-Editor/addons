@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Perjungti užfiksavimą",
+  "paint-snap/settings": "Snap Settings",
+  "paint-snap/snapTo": "Pritvirtinkite prie:",
+  "paint-snap/pageEdges": "Puslapio kraštai",
+  "paint-snap/pageCenter": "Puslapio centras",
+  "paint-snap/pageAxes": "Puslapio x ir y ašys",
+  "paint-snap/pageCorners": "Puslapio kampai",
+  "paint-snap/objectEdges": "Objektų kraštai",
+  "paint-snap/objectCenters": "Objektų centrai",
+  "paint-snap/objectMidlines": "Objektų vidurio linijos",
+  "paint-snap/objectCorners": "Objektų kampai",
+  "paint-snap/snapFrom": "Ištrauka iš:",
+  "paint-snap/boxCenter": "Pasirinkimo centras",
+  "paint-snap/boxCorners": "Pasirinkimo kampai",
+  "paint-snap/boxEdgeMids": "Pasirinkimo briaunos vidurio taškai",
+  "paint-snap/threshold": "Užfiksavimo atstumas",
+  "paint-snap/on": "Įjungta",
+  "paint-snap/off": "Išjungta"
+}

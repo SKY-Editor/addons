@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Jā",
+  "confirm-actions/no": "Nē",
+  "confirm-actions/share": "Vai esat gatavs dalīties ar savu projektu?",
+  "confirm-actions/unshare": "Vai tiešām vēlaties atcelt kopīgošanu?",
+  "confirm-actions/follow": "Vai tiešām vēlaties sekot šim lietotājam?",
+  "confirm-actions/unfollow": "Vai tiešām vēlaties pārtraukt sekot šim lietotājam?",
+  "confirm-actions/accept-invite": "Pieņemt uzaicinājumu",
+  "confirm-actions/joinstudio": "Vai tiešām vēlaties pievienoties šai studijai?",
+  "confirm-actions/closetopic-title": "Aizvērt tēmu",
+  "confirm-actions/closetopic": "Vai tiešām vēlaties aizvērt šo tēmu?",
+  "confirm-actions/cancelcomment-title": "Atmest komentāru",
+  "confirm-actions/cancelcomment": "Vai tiešām vēlaties atmest savu komentāru?",
+  "confirm-actions/removeproject-title": "Dzēst projektu",
+  "confirm-actions/removeproject": "Vai tiešām vēlaties dzēst šo projektu?"
+}

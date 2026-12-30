@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "החלף את ה-Snapping",
+  "paint-snap/settings": "הגדרות Snap",
+  "paint-snap/snapTo": "הצמד ל:",
+  "paint-snap/pageEdges": "קצוות העמוד",
+  "paint-snap/pageCenter": "מרכז העמוד",
+  "paint-snap/pageAxes": "צירי עמוד x ו-y",
+  "paint-snap/pageCorners": "פינות העמוד",
+  "paint-snap/objectEdges": "קצוות של חפצים",
+  "paint-snap/objectCenters": "מרכזים של חפצים",
+  "paint-snap/objectMidlines": "קווי אמצע של אובייקטים",
+  "paint-snap/objectCorners": "פינות של חפצים",
+  "paint-snap/snapFrom": "הצמד מ:",
+  "paint-snap/boxCenter": "מרכז הבחירה",
+  "paint-snap/boxCorners": "פינות מבחר",
+  "paint-snap/boxEdgeMids": "נקודות אמצע קצה בחירה",
+  "paint-snap/threshold": "מרחק צילום",
+  "paint-snap/on": "פועל",
+  "paint-snap/off": "כבוי"
+}

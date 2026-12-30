@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch الإضافات - الألعاب السحابية",
+  "cloud-games/no-users": "لا يوجد مستخدمين يلعبون حاليا",
+  "cloud-games/loading": "جار التحميل...",
+  "cloud-games/general-error": "لا يمكن تحميل المشاريع.",
+  "cloud-games/server-error": "يبدو أن الخادم Scratch يواجه مشكلة.",
+  "cloud-games/no-projects": "لا توجد مشاريع لعرضها.",
+  "cloud-games/change-display": "يمكنك تحديد المشاريع أو الاستوديوهات التي سيتم عرضها هنا في {settings}.",
+  "cloud-games/change-display-open": "يمكنك أيضًا النقر فوق \"{buttonName}\" أدناه للإضافة من علامة التبويب الحالية.",
+  "cloud-games/change-display-2": "يمكنك أيضًا فتح مشروع أو استوديو والنقر فوق الزر \"إضافة هذا المشروع\" أو \"إضافة هذا الاستوديو\" في هذه النافذة المنبثقة.",
+  "cloud-games/addon-settings": "إعدادات الملحق",
+  "cloud-games/add-project": "أضف هذا المشروع",
+  "cloud-games/add-project-desc": "انقر لإضافة المشروع من علامة التبويب الحالية إلى القائمة.",
+  "cloud-games/add-studio": "أضف هذا الاستوديو",
+  "cloud-games/add-studio-desc": "انقر لإضافة الاستوديو من علامة التبويب الحالية إلى القائمة.",
+  "cloud-games/added": "تمت الإضافة!",
+  "cloud-games/fetch-error": "تعذر تحميل البيانات السحابية لهذا المشروع:"
+}

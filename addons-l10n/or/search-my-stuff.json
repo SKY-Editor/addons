@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "ପ୍ରୋଜେକ୍ଟଗୁଡିକ ସନ୍ଧାନ କରନ୍ତୁ |",
+  "search-my-stuff/studio-placeholder": "ଷ୍ଟୁଡିଓ ଖୋଜ |",
+  "search-my-stuff/trash-placeholder": "ଆବର୍ଜନା ଖୋଜ |",
+  "search-my-stuff/search-by": "ଦ୍ Search ାରା ସନ୍ଧାନ କରନ୍ତୁ |",
+  "search-my-stuff/progress-header": "ଖୋଜୁଛି ...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 ଟି ଆଇଟମ୍ ଏପର୍ଯ୍ୟନ୍ତ ଖୋଜା ଯାଇଛି |} other {# ଆଇଟମ୍ ଗୁଡିକ ଏପର୍ଯ୍ୟନ୍ତ ସନ୍ଧାନ କରାଯାଇଛି |}}",
+  "search-my-stuff/load-more-header": "ଆମେ ଏପର୍ଯ୍ୟନ୍ତ ପାଇଲୁ |",
+  "search-my-stuff/load-more-tip": "ଯଦି ତୁମେ ଯାହା ଖୋଜୁଛ ତାହା ଖୋଜି ପାଇ ନାହଁ, ଅଧିକ ଲୋଡ୍ କରିବାକୁ ଚେଷ୍ଟା କର କିମ୍ବା ବିଭିନ୍ନ ପ୍ରୋଜେକ୍ଟର ସନ୍ଧାନ କରିବାକୁ ଡ୍ରପଡାଉନ୍ ଦ୍ୱାରା ସନ୍ଧାନ ପରିବର୍ତ୍ତନ କର | \n ଯଦି ତୁମେ ଅନେକ ଅବାଞ୍ଛିତ ଫଳାଫଳ ପାଇଛ, ତେବେ ତୁମର ସନ୍ଧାନକୁ ଅଧିକ ନିର୍ଦ୍ଦିଷ୍ଟ କରିବାକୁ ଚେଷ୍ଟା କର |",
+  "search-my-stuff/end-header": "ତୁମର ସନ୍ଧାନ ପାଇଁ ତାହା ହିଁ ଆମେ ପାଇଲୁ |",
+  "search-my-stuff/end-tip": "ଯଦି ତୁମେ ଯାହା ଖୋଜୁଛ ତାହା ପାଇଲ ନାହିଁ, ଟାଇପ୍ସ ଯାଞ୍ଚ କର କିମ୍ବା ତୁମର ସନ୍ଧାନର ଶବ୍ଦ ପରିବର୍ତ୍ତନ କର |",
+  "search-my-stuff/no-results-header": "ଆମେ ତୁମର ସନ୍ଧାନ ପାଇଁ କ matches ଣସି ମେଳକ ପାଇଲୁ ନାହିଁ |",
+  "search-my-stuff/no-results-tip": "ଟାଇପ୍ସ ପାଇଁ ଯାଞ୍ଚ କରନ୍ତୁ କିମ୍ବା ଆପଣଙ୍କର ସନ୍ଧାନ ସର୍ତ୍ତାବଳୀ ପରିବର୍ତ୍ତନ କରିବାକୁ ଚେଷ୍ଟା କରନ୍ତୁ |"
+}

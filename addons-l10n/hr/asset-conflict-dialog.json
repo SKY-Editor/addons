@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Uvezi i preimenuj",
+  "asset-conflict-dialog/replace": "Uvezi i zamijeni",
+  "asset-conflict-dialog/skip": "Preskoči i ne uvozi",
+  "asset-conflict-dialog/applyToAll": "Učinite to za sve sukobe",
+  "asset-conflict-dialog/dialogText": "Sredstvo pod nazivom {fileName} već postoji.",
+  "asset-conflict-dialog/title": "Preimenuj, zamijeni ili preskoči sredstva"
+}

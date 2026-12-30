@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Перемкнути прив’язку",
+  "paint-snap/settings": "Налаштування Snap",
+  "paint-snap/snapTo": "Прив'язати до:",
+  "paint-snap/pageEdges": "Краї сторінки",
+  "paint-snap/pageCenter": "Центр сторінки",
+  "paint-snap/pageAxes": "Осі х і у сторінки",
+  "paint-snap/pageCorners": "Кути сторінки",
+  "paint-snap/objectEdges": "Краї предметів",
+  "paint-snap/objectCenters": "Центри об'єктів",
+  "paint-snap/objectMidlines": "Середні лінії предметів",
+  "paint-snap/objectCorners": "Кути предметів",
+  "paint-snap/snapFrom": "Знімок із:",
+  "paint-snap/boxCenter": "Центр відбору",
+  "paint-snap/boxCorners": "Кути виділення",
+  "paint-snap/boxEdgeMids": "Середні точки краю виділення",
+  "paint-snap/threshold": "Відстань фіксації",
+  "paint-snap/on": "Увімкнено",
+  "paint-snap/off": "Вимкнено"
+}

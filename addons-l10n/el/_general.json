@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "Αγγλικά",
+  "_general/blocks/green-flag": "σημαία",
+  "_general/blocks/clockwise": "δεξιόστροφα",
+  "_general/blocks/anticlockwise": "αριστερόστροφα",
+  "_general/restore/sprites": "Επαναφορά Sprites",
+  "_general/restore/costumes": "Επαναφορά Κοστούμια",
+  "_general/restore/sounds": "Επαναφορά ήχων",
+  "_general/meta/managedBySa": "Διαχειρίζεται από Scratch Addons",
+  "_general/meta/addonSettings": "Ρυθμίσεις πρόσθετου",
+  "_general/meta/message-from-sa": "Μήνυμα από Scratch Πρόσθετα"
+}

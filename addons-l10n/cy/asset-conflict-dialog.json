@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Mewnforio ac Ail-enwi",
+  "asset-conflict-dialog/replace": "Mewnforio ac Amnewid",
+  "asset-conflict-dialog/skip": "Hepgor a Peidiwch â Mewnforio",
+  "asset-conflict-dialog/applyToAll": "Gwnewch hyn ar gyfer pob gwrthdaro",
+  "asset-conflict-dialog/dialogText": "Mae ased o'r enw {fileName} eisoes yn bodoli.",
+  "asset-conflict-dialog/title": "Ail-enwi, Amnewid neu Hepgor Asedau"
+}

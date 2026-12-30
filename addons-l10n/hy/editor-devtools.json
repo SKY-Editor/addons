@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Այդ փոփոխականը գոյություն չունի...",
+  "editor-devtools/replace": "Մշակողի գործիքներ. Փոխեք բոլոր {name}-ը այս sprite-ում անունով փոփոխականի համար՝",
+  "editor-devtools/paste": "Կպցնել",
+  "editor-devtools/copy-all": "Պատճենել բոլորը",
+  "editor-devtools/copy-block": "Պատճենել արգելափակում",
+  "editor-devtools/cut-block": "Կտրել բլոկը",
+  "editor-devtools/make-space": "Տիեզերք ստեղծել",
+  "editor-devtools/swap": "Փոխանակեք {var} Sprite-ում",
+  "editor-devtools/lists": "ցուցակները",
+  "editor-devtools/variables": "փոփոխականներ"
+}

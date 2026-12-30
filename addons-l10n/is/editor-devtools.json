@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Þessi breyta er ekki til...",
+  "editor-devtools/replace": "Verkfæri þróunaraðila: Skiptu um öll {name} í þessum sprite fyrir breytuna sem heitir:",
+  "editor-devtools/paste": "Líma",
+  "editor-devtools/copy-all": "Afritaðu allt",
+  "editor-devtools/copy-block": "Afritaðu blokk",
+  "editor-devtools/cut-block": "Klipptu blokk",
+  "editor-devtools/make-space": "Búðu til pláss",
+  "editor-devtools/swap": "Skiptu um {var} í Sprite",
+  "editor-devtools/lists": "listum",
+  "editor-devtools/variables": "breytum"
+}

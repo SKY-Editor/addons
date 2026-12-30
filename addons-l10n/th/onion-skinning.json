@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "สลับการปอกเปลือกหัวหอม",
+  "onion-skinning/settings": "การตั้งค่าการปอกเปลือกหัวหอม",
+  "onion-skinning/previous": "เครื่องแต่งกายก่อนหน้านี้",
+  "onion-skinning/next": "เครื่องแต่งกายต่อไป",
+  "onion-skinning/opacity": "ความทึบ (%)",
+  "onion-skinning/opacityStep": "ระดับความทึบ (%)",
+  "onion-skinning/mode": "โหมด",
+  "onion-skinning/merge": "ผสาน",
+  "onion-skinning/tint": "โทนสี",
+  "onion-skinning/layering": "การแบ่งชั้น",
+  "onion-skinning/front": "ด้านหน้า",
+  "onion-skinning/behind": "ด้านหลัง"
+}

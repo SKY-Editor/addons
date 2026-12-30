@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "נפתח",
+  "folders/closed-folder": "תיקיה",
+  "folders/create-folder": "ליצור תיקיה",
+  "folders/add-to-folder": "הוסף לתיקיה: {folder}",
+  "folders/rename-folder": "שנה את שם התיקיה",
+  "folders/remove-folder": "להסיר תיקיה",
+  "folders/remove-from-folder": "להסיר מהתיקייה",
+  "folders/rename-folder-prompt-title": "שנה את שם התיקיה",
+  "folders/rename-folder-prompt": "שנה את שם התיקיה ל:",
+  "folders/name-prompt-title": "צור תיקיה",
+  "folders/name-prompt": "שם התיקיה:",
+  "folders/name-not-allowed": "שם תיקייה לא חוקי",
+  "folders/confirm-backpack-folder": "לשמור את כל התיקייה לתרמיל?",
+  "folders/delete-folder-contents": "למחוק הכל בתיקייה",
+  "folders/delete-folder-contents-prompt-title": "מחק הכל בתיקייה",
+  "folders/delete-sprites-folder-contents-prompt": "האם אתה בטוח שברצונך למחוק את כל הספרייטים בתיקייה?\n\nניתן לשחזר את הספרייטים שנמחקו על ידי מעבר אל ערוך ← שחזור ספרייטים.",
+  "folders/delete-costumes-folder-contents-prompt": "האם אתה בטוח שברצונך למחוק את כל התחפושות בתיקייה?\n\nניתן לשחזר את התחפושות שנמחקו על ידי מעבר אל ערוך ← שחזור תלבושות.",
+  "folders/delete-sounds-folder-contents-prompt": "האם אתה בטוח שברצונך למחוק את כל הצלילים בתיקייה?\n\nניתן לשחזר את הצלילים שנמחקו על ידי מעבר אל עריכה ← שחזור צלילים."
+}

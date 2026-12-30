@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Voer in en hernoem",
+  "asset-conflict-dialog/replace": "Voer in en vervang",
+  "asset-conflict-dialog/skip": "Slaan oor en moenie invoer nie",
+  "asset-conflict-dialog/applyToAll": "Doen dit vir alle konflikte",
+  "asset-conflict-dialog/dialogText": "'n Bate genaamd {fileName} bestaan reeds.",
+  "asset-conflict-dialog/title": "Hernoem, vervang of slaan bates oor"
+}

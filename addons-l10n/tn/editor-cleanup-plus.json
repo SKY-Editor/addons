@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Phepafatso Plus: Phimola boloko e le 1 ya mmegadikgang e e khutsana?} other {Didiriswa tsa motlhabolodi: Phimola # diboloko tsa mmegadikgang tse di khutsana?}}",
+  "editor-cleanup-plus/unused-var": "{bala, bontsi, e le nngwe {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} e nngwe {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{bala, bontsi, e le nngwe {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} e nngwe {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Phepafatsa Diboloko +"
+}

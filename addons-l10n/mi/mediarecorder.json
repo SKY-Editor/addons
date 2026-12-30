@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Tuhia",
+  "mediarecorder/stop": "Kati te tuhi",
+  "mediarecorder/option-title": "Kōwhiringa Rekoata",
+  "mediarecorder/record-duration": "Whakamutua te rekoata i muri i:",
+  "mediarecorder/start-delay": "Tīmata te tuhi i muri i:",
+  "mediarecorder/seconds": "hēkona",
+  "mediarecorder/starting-in": "Ka timata i te {secs}...",
+  "mediarecorder/record-audio": "Tuhia te ororongo kaupapa",
+  "mediarecorder/record-mic": "Tuhia te ororongo hopuoro",
+  "mediarecorder/record-audio-description": "Karekau he Kupu-ki-Krero.",
+  "mediarecorder/record-after-flag": "Tatari kia paohia te haki matomato",
+  "mediarecorder/record-until-stop": "Whakamutua te rekoata ina mutu te kaupapa",
+  "mediarecorder/record-description": "Tuhia he ataata o te atamira ka tiakina ki to rorohiko hei konae {extension} i muri i te mutunga o te hopu.",
+  "mediarecorder/record-note": "Tuhipoka: Karekau e kitea te taurangi, te raarangi, me nga kairipoata, tae atu ki nga patai patai ki te rekoata.",
+  "mediarecorder/start": "Tīmata",
+  "mediarecorder/cancel": "Whakakore",
+  "mediarecorder/added-by": "Kua apitihia e Scratch toronga pūtirotiro taapiri",
+  "mediarecorder/click-flag": "E tatari ana...",
+  "mediarecorder/click-flag-description": "Patohia te haki matomato kia timata te tuhi. Paatohia a konei ki te whakakore i te rekoata.",
+  "mediarecorder/record-until-stop-disabled": "Me whakaahei koe \"{afterFlagOption}\" ki te whakamahi i tenei whiringa."
+}

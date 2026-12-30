@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - jwèt nwaj",
+  "cloud-games/no-users": "Pa gen itilizatè k ap jwe kounye a",
+  "cloud-games/loading": "Chaje...",
+  "cloud-games/general-error": "Pa t 'kapab chaje pwojè yo.",
+  "cloud-games/server-error": "Sanble sèvè Scratch a gen yon pwoblèm.",
+  "cloud-games/no-projects": "Pa gen okenn pwojè pou montre.",
+  "cloud-games/change-display": "Ou ka chwazi ki pwojè oswa estidyo pou montre isit la nan {settings}.",
+  "cloud-games/change-display-open": "Ou kapab tou klike sou \"{buttonName}\" anba a pou ajoute nan onglet aktyèl la.",
+  "cloud-games/change-display-2": "Ou kapab tou louvri yon pwojè oswa yon estidyo epi klike sou bouton \"Ajoute pwojè sa a\" oswa \"Ajoute estidyo sa a\" nan popup sa a.",
+  "cloud-games/addon-settings": "anviwònman addon",
+  "cloud-games/add-project": "Ajoute pwojè sa a",
+  "cloud-games/add-project-desc": "Klike pou ajoute pwojè a soti nan tab aktyèl la nan lis la.",
+  "cloud-games/add-studio": "Ajoute estidyo sa a",
+  "cloud-games/add-studio-desc": "Klike pou ajoute estidyo ki soti nan tab aktyèl la nan lis la.",
+  "cloud-games/added": "Te ajoute!",
+  "cloud-games/fetch-error": "Pa t 'kapab chaje done nwaj pou pwojè sa a:"
+}

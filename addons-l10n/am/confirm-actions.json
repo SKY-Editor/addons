@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "አዎ",
+  "confirm-actions/no": "አይ",
+  "confirm-actions/share": "ፕሮጀክትዎን ለማጋራት ዝግጁ ነዎት?",
+  "confirm-actions/unshare": "እርግጠኛ ነህ ማጋራት ትፈልጋለህ?",
+  "confirm-actions/follow": "እርግጠኛ ነዎት ይህን ተጠቃሚ መከተል ይፈልጋሉ?",
+  "confirm-actions/unfollow": "እርግጠኛ ነዎት ይህን ተጠቃሚ መከተል ማቋረጥ ይፈልጋሉ?",
+  "confirm-actions/accept-invite": "ግብዣ ተቀበል",
+  "confirm-actions/joinstudio": "እርግጠኛ ነዎት ይህን ስቱዲዮ መቀላቀል ይፈልጋሉ?",
+  "confirm-actions/closetopic-title": "ርዕስ ዝጋ",
+  "confirm-actions/closetopic": "እርግጠኛ ነዎት ይህን ርዕስ መዝጋት ይፈልጋሉ?",
+  "confirm-actions/cancelcomment-title": "አስተያየት አስወግድ",
+  "confirm-actions/cancelcomment": "እርግጠኛ ነህ አስተያየትህን መጣል ትፈልጋለህ?",
+  "confirm-actions/removeproject-title": "ፕሮጀክት ሰርዝ",
+  "confirm-actions/removeproject": "እርግጠኛ ነዎት ይህን ፕሮጀክት መሰረዝ ይፈልጋሉ?"
+}

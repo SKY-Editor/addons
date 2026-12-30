@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Avsluta till projektsidan",
+  "disable-auto-save/alert-subtitle": "Meddelande från tillägget \"Inaktivera autospara\".",
+  "disable-auto-save/unsaved-changes": "Vill du spara dina ändringar innan du lämnar redigeraren?",
+  "disable-auto-save/save": "Spara",
+  "disable-auto-save/discard": "Spara inte",
+  "disable-auto-save/cancel": "Tillbaka"
+}

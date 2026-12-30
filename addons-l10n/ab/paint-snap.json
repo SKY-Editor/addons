@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Аиҭагара Аҿакра",
+  "paint-snap/settings": "Аиқәыршәарақәа реиқәыршәара",
+  "paint-snap/snapTo": "Иаҿактәуп:",
+  "paint-snap/pageEdges": "Адаҟьа аҵкарқәа",
+  "paint-snap/pageCenter": "Адаҟьа агәҭа",
+  "paint-snap/pageAxes": "Адаҟьа х и у агәҵәқәа",
+  "paint-snap/pageCorners": "Адаҟьа акәакьқәа",
+  "paint-snap/objectEdges": "Аобиеқтқәа рҵкарқәа",
+  "paint-snap/objectCenters": "Аобиектқәа рыгәҭақәа",
+  "paint-snap/objectMidlines": "Аобиеқтқәа рыбжьаратәи ацәаҳәақәа",
+  "paint-snap/objectCorners": "Аобиеқтқәа ркәакьқәа",
+  "paint-snap/snapFrom": "Аҭыхра аҟынтә:",
+  "paint-snap/boxCenter": "Алхратә центр",
+  "paint-snap/boxCorners": "Алкаара акәакьқәа",
+  "paint-snap/boxEdgeMids": "Алхра аҵкар абжьаратәи акәаԥқәа",
+  "paint-snap/threshold": "Аиҟәҟьара абжьаӡара",
+  "paint-snap/on": "Аҿуп",
+  "paint-snap/off": "Иҿыхуп"
+}

@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Tahuri ki \"Mo tenei sprite anake\"",
+  "swap-local-global/to-global": "Tahuri ki \"Mo nga sprites katoa\"",
+  "swap-local-global/cant-convert-to-local": "Kaore e taea te huri na te mea e whakamahia ana e nga sprite maha: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Ko nga taurangi kapua e kore e taea te huri ki tenei sprite anake.",
+  "swap-local-global/cant-convert-stage": "Kaore e taea e te atamira he taurangi mo tenei sprite anake.",
+  "swap-local-global/cant-convert-conflict": "Kaore e taea te huri na te mea ka taupatupatu ki nga taurangi i tetahi atu sprite: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Kaore e taea te huri na te mea na tetahi atu sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Whakaingoatia, whakatikahia te taurangi",
+  "swap-local-global/edit-list-option": "Whakaingoa whakaingoa, whakatika rarangi ranei",
+  "swap-local-global/edit-variable-header": "Whakatika Taurangi",
+  "swap-local-global/edit-list-header": "Whakatika Rarangi",
+  "swap-local-global/edit": "Whakatika āhuatanga:"
+}

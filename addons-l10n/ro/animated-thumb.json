@@ -1,1 +1,12 @@
-{"animated-thumb/set-thumbnail":"Setează poza proiectului","animated-thumb/added-by":"Buton adăugat de extensia pentru browser Adaosuri Scratch"}
+{
+  "animated-thumb/set-thumbnail": "Setează poza proiectului",
+  "animated-thumb/dropdown-upload": "Încărcați o miniatură personalizată",
+  "animated-thumb/added-by": "Buton adăugat de extensia pentru browser Adaosuri Scratch",
+  "animated-thumb/close": "Închide",
+  "animated-thumb/successful": "Miniatura a fost încărcată.",
+  "animated-thumb/server-error": "Miniatura nu a putut fi încărcată din cauza unei erori de server Scratch. Vă rugăm să încercați din nou mai târziu.",
+  "animated-thumb/error": "Miniatura nu a putut fi încărcată.",
+  "animated-thumb/too-big": "Dosarul este prea mare.",
+  "animated-thumb/gif": "Este posibil ca proiectele cu o miniatură animată să nu apară pe prima pagină Scratch și în rezultatele căutării. Încărcați oricum?",
+  "animated-thumb/if-unsuccessful": "Dacă aceasta nu este miniatura pe care ați încărcat-o tocmai acum, serverul Scratch ar putea avea o problemă. Vă rugăm să așteptați câteva ore și să încercați din nou."
+}

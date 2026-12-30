@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Įrašas",
+  "mediarecorder/stop": "Sustabdykite įrašymą",
+  "mediarecorder/option-title": "Įrašymo parinktys",
+  "mediarecorder/record-duration": "Baigti įrašymą po:",
+  "mediarecorder/start-delay": "Pradėkite įrašymą po:",
+  "mediarecorder/seconds": "sekundžių",
+  "mediarecorder/starting-in": "Nuo {secs}...",
+  "mediarecorder/record-audio": "Įrašyti projekto garsą",
+  "mediarecorder/record-mic": "Įrašyti mikrofono garsą",
+  "mediarecorder/record-audio-description": "Tai neapima teksto į kalbą.",
+  "mediarecorder/record-after-flag": "Palaukite, kol spustelėsite žalią vėliavėlę",
+  "mediarecorder/record-until-stop": "Baigti įrašymą, kai projektas sustabdomas",
+  "mediarecorder/record-description": "Įrašykite scenos vaizdo įrašą ir baigę įrašymą išsaugokite jį savo kompiuteryje kaip {extension} failą.",
+  "mediarecorder/record-note": "Pastaba: kintamųjų, sąrašų ir reporterių monitoriai, taip pat klausimo raginimai įraše nebus matomi.",
+  "mediarecorder/start": "Pradėti",
+  "mediarecorder/cancel": "Atšaukti",
+  "mediarecorder/added-by": "Pridėjo Scratch Addons naršyklės plėtinys",
+  "mediarecorder/click-flag": "Laukiama...",
+  "mediarecorder/click-flag-description": "Norėdami pradėti įrašymą, spustelėkite žalią vėliavėlę. Spustelėkite čia, kad nutrauktumėte įrašymą.",
+  "mediarecorder/record-until-stop-disabled": "Norėdami naudoti šią parinktį, turite įjungti „{afterFlagOption}“."
+}

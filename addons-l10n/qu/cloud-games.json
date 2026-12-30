@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - Puyu pukllaykuna",
+  "cloud-games/no-users": "Mana llamk'achiqkuna kunan pukllachkankuchu",
+  "cloud-games/loading": "Cargachkanki...",
+  "cloud-games/general-error": "Mana proyectokunata cargayta atirqanchu.",
+  "cloud-games/server-error": "Scratch sirwiq sasachakuyniyuq hinam.",
+  "cloud-games/no-projects": "Manam kanchu proyectokuna qawachinapaq.",
+  "cloud-games/change-display": "Kaypi {settings} nisqapi mayqin proyectokunata utaq estudiokunata qawachinaykipaq akllayta atinki.",
+  "cloud-games/change-display-open": "Uraypi \"{buttonName}\" nisqapipas ñit'iyta atinkim kunan kaq tablamanta yapanaykipaq.",
+  "cloud-games/change-display-2": "Huk llamk'ayta icha huk estudiotapas kichayta atinkim, kay popup nisqapi \"Kay llamk'ayta yapay\" icha \"Kay estudiota yapay\" ñit'iy.",
+  "cloud-games/addon-settings": "addon nisqa churanakuna",
+  "cloud-games/add-project": "Kay proyectota yapay",
+  "cloud-games/add-project-desc": "Kunan kaq tablamanta proyectota listaman yapanaykipaq ñitiy.",
+  "cloud-games/add-studio": "Kay estudiota yapay",
+  "cloud-games/add-studio-desc": "Kunan kaq tablamanta estudiota listaman yapanaykipaq ñitiy.",
+  "cloud-games/added": "¡Yapasqa!",
+  "cloud-games/fetch-error": "Kay llamk'anapaq phuyu willayta mana kargayta atirqanchu:"
+}

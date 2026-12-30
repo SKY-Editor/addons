@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "የሽንኩርት ቆዳን ቀያይር",
+  "onion-skinning/settings": "የሽንኩርት ቆዳ ቅንጅቶች",
+  "onion-skinning/previous": "የቀድሞ አልባሳት",
+  "onion-skinning/next": "ቀጣይ አልባሳት",
+  "onion-skinning/opacity": "ግልጽነት (%)",
+  "onion-skinning/opacityStep": "ግልጽነት ደረጃ (%)",
+  "onion-skinning/mode": "ሁነታ",
+  "onion-skinning/merge": "አዋህድ",
+  "onion-skinning/tint": "ቅልም",
+  "onion-skinning/layering": "መደራረብ",
+  "onion-skinning/front": "ፊት ለፊት",
+  "onion-skinning/behind": "ከኋላ"
+}

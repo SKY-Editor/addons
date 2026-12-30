@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Laai tans...",
+  "forum-search/error": "Kon nie laai vanaf ScratchDB!",
+  "forum-search/none": "Jou soektog het geen resultate opgelewer nie",
+  "forum-search/username": "Gebruikersnaam:",
+  "forum-search/posts-here": "Gebruikersplasings hier",
+  "forum-search/posts-sitewide": "Gebruikerplasings werfwyd",
+  "forum-search/last-edited-by": "Laas geredigeer deur {username} ({datetime})",
+  "forum-search/placeholder": "Soek plasings",
+  "forum-search/relevance": "relevansie",
+  "forum-search/newest": "nuutste",
+  "forum-search/oldest": "oudste",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Creu newidyn \"{name}\" ar gyfer pob sprites",
+  "editor-searchable-dropdowns/createLocalVariable": "Creu newidyn \"{name}\" ar gyfer y corlun hwn yn unig",
+  "editor-searchable-dropdowns/createGlobalList": "Creu rhestr \"{name}\" ar gyfer pob sprites",
+  "editor-searchable-dropdowns/createLocalList": "Creu rhestr \"{name}\" ar gyfer y corlun hwn yn unig",
+  "editor-searchable-dropdowns/createBroadcast": "Creu neges \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Dim canlyniadau"
+}

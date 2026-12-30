@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Ngenisa ngaphandle kwaye uthiye ngokutsha",
+  "asset-conflict-dialog/replace": "Ngenisa ngaphandle kunye nokubuyisela",
+  "asset-conflict-dialog/skip": "Tsiba kwaye Ungathumeli ngaphandle",
+  "asset-conflict-dialog/applyToAll": "Yenza oku kuzo zonke iingxabano",
+  "asset-conflict-dialog/dialogText": "I-asethi enikwe igama {fileName} sele ikhona.",
+  "asset-conflict-dialog/title": "Thiya ngokutsha, Faka okunye okanye Utsibe ii-asethi"
+}

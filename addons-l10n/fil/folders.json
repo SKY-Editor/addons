@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Binuksan",
+  "folders/closed-folder": "Folder",
+  "folders/create-folder": "lumikha ng folder",
+  "folders/add-to-folder": "idagdag sa folder: {folder}",
+  "folders/rename-folder": "palitan ang pangalan ng folder",
+  "folders/remove-folder": "tanggalin ang folder",
+  "folders/remove-from-folder": "tanggalin sa folder",
+  "folders/rename-folder-prompt-title": "Palitan ang pangalan ng Folder",
+  "folders/rename-folder-prompt": "Palitan ang pangalan ng folder sa:",
+  "folders/name-prompt-title": "Lumikha ng Folder",
+  "folders/name-prompt": "Pangalan ng folder:",
+  "folders/name-not-allowed": "Di-wastong pangalan ng folder",
+  "folders/confirm-backpack-folder": "I-save ang buong folder sa backpack?",
+  "folders/delete-folder-contents": "tanggalin lahat sa folder",
+  "folders/delete-folder-contents-prompt-title": "Tanggalin ang Lahat sa Folder",
+  "folders/delete-sprites-folder-contents-prompt": "Sigurado ka bang gusto mong tanggalin ang lahat ng sprite sa folder?\n\nAng mga tinanggal na sprite ay maaaring ibalik sa pamamagitan ng pagpunta sa Edit → Restore Sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Sigurado ka bang gusto mong tanggalin ang lahat ng costume sa folder?\n\nMaaaring ibalik ang mga tinanggal na costume sa pamamagitan ng pagpunta sa Edit → Restore Costumes.",
+  "folders/delete-sounds-folder-contents-prompt": "Sigurado ka bang gusto mong tanggalin ang lahat ng tunog sa folder?\n\nMaaaring ibalik ang mga tinanggal na tunog sa pamamagitan ng pagpunta sa Edit → Restore Sounds."
+}

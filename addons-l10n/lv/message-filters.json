@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Rādīt ziņojumus no:",
+  "message-filters/studio": "Studijas darbība",
+  "message-filters/comment": "komentāri",
+  "message-filters/favorite": "Izlase",
+  "message-filters/love": "Mīlas",
+  "message-filters/remix": "Remiksi",
+  "message-filters/follow": "Seko",
+  "message-filters/invite": "Studija aicina",
+  "message-filters/forum": "Foruma darbība",
+  "message-filters/promotion": "Studijas akcijas"
+}

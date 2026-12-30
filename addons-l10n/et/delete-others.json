@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "teisi kustutada",
+  "delete-others/confirmTitle": "Kustuta teised",
+  "delete-others/infoCostume": "Kas olete kindel, et soovite kustutada kõik teised kostüümid?\nKustutatud kostüümid saab taastada, kui valite Redigeerimine → Taasta kostüümid.",
+  "delete-others/infoSound": "Kas olete kindel, et soovite kustutada kõik muud helid?\nKustutatud helid saab taastada, valides Redigeerimine → Taasta helid."
+}

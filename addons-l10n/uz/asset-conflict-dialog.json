@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Import va nomini o'zgartirish",
+  "asset-conflict-dialog/replace": "Import va almashtirish",
+  "asset-conflict-dialog/skip": "O'tkazib yuboring va import qilmang",
+  "asset-conflict-dialog/applyToAll": "Buni barcha nizolar uchun qiling",
+  "asset-conflict-dialog/dialogText": "{fileName} nomli obyekt allaqachon mavjud.",
+  "asset-conflict-dialog/title": "Aktivlarni nomini o'zgartirish, almashtirish yoki o'tkazib yuborish"
+}

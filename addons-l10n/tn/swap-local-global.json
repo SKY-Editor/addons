@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Fetolela go \"Ya sprite eno fela\"",
+  "swap-local-global/to-global": "Fetolela go \"Ya di-sprite tsotlhe\"",
+  "swap-local-global/cant-convert-to-local": "Ga e kgone go fetola ka gonne e dirisiwa ke di-sprite tse dintsi: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Diphetogo tsa maru ga di ka ke tsa fetolelwa go sprite eno fela.",
+  "swap-local-global/cant-convert-stage": "Sethala se ka se nne le diphetogo tsa sprite eno fela.",
+  "swap-local-global/cant-convert-conflict": "Ga e kgone go fetola ka gonne e tla thulana le diphetogo mo sprite e nngwe: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Ga e kgone go fetola ka gonne e dirisiwa ke sprite e nngwe: {sprite}",
+  "swap-local-global/edit-variable-option": "Leina gape kgotsa tseleganya mofuta o o farologaneng",
+  "swap-local-global/edit-list-option": "Leina gape kgotsa tseleganya lenaane",
+  "swap-local-global/edit-variable-header": "Tseleganya Phetogo",
+  "swap-local-global/edit-list-header": "Tseleganya Lenaane",
+  "swap-local-global/edit": "Tseleganya dipopego:"
+}

@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Аимпорти ахьӡԥсахреи",
+  "asset-conflict-dialog/replace": "Аимпорти аԥсахреи",
+  "asset-conflict-dialog/skip": "Иаҩсны импорт ҟашәымҵан",
+  "asset-conflict-dialog/applyToAll": "Аконфликтқәа зегьы рзы ус ҟашәҵа",
+  "asset-conflict-dialog/dialogText": "{fileName} ҳәа хьӡыс измоу ахатәы мазара ыҟоуп.",
+  "asset-conflict-dialog/title": "Амал ахьӡ ԥсахтәуп, иԥсахтәуп ма иаҩстәуп"
+}

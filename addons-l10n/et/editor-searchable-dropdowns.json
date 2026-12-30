@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Loo muutuja \"{name}\" kõigi spraitide jaoks",
+  "editor-searchable-dropdowns/createLocalVariable": "Loo muutuja \"{name}\" ainult selle spraidi jaoks",
+  "editor-searchable-dropdowns/createGlobalList": "Loo nimekiri \"{name}\" kõigi spraitide jaoks",
+  "editor-searchable-dropdowns/createLocalList": "Loo nimekiri \"{name}\" ainult selle spraidi jaoks",
+  "editor-searchable-dropdowns/createBroadcast": "Loo sõnum \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Tulemusi pole"
+}

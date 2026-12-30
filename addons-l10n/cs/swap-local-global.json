@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Převést na \"Pouze pro tohoto sprite\"",
+  "swap-local-global/to-global": "Převést na \"Pro všechny sprity\"",
+  "swap-local-global/cant-convert-to-local": "Nelze převést, protože jej používá více sprite: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Cloudové proměnné nelze převést pouze na tento sprite.",
+  "swap-local-global/cant-convert-stage": "Jeviště nemůže mít proměnné pouze pro tohoto sprite.",
+  "swap-local-global/cant-convert-conflict": "Nelze převést, protože by to bylo v konfliktu s proměnnými v jiném spritu: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Nelze převést, protože jej používá jiný sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Přejmenujte nebo upravte proměnnou",
+  "swap-local-global/edit-list-option": "Přejmenujte nebo upravte seznam",
+  "swap-local-global/edit-variable-header": "Upravit proměnnou",
+  "swap-local-global/edit-list-header": "Upravit seznam",
+  "swap-local-global/edit": "Upravit vlastnosti:"
+}

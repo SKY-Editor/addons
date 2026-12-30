@@ -1,0 +1,13 @@
+{
+  "_locale": "hr",
+  "_locale_name": "engleski",
+  "_general/blocks/green-flag": "zastava",
+  "_general/blocks/clockwise": "u smjeru kazaljke na satu",
+  "_general/blocks/anticlockwise": "suprotno od kazaljke na satu",
+  "_general/restore/sprites": "Vrati Spriteove",
+  "_general/restore/costumes": "Vratite kostime",
+  "_general/restore/sounds": "Vrati zvukove",
+  "_general/meta/managedBySa": "Upravlja Scratch Addons",
+  "_general/meta/addonSettings": "Postavke dodataka",
+  "_general/meta/message-from-sa": "Poruka od Scratch Addons"
+}

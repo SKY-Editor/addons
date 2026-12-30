@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Cofnod",
+  "mediarecorder/stop": "Stopio Recordio",
+  "mediarecorder/option-title": "Opsiynau Cofnod",
+  "mediarecorder/record-duration": "Diwedd y recordiad ar ôl:",
+  "mediarecorder/start-delay": "Dechreuwch recordio ar ôl:",
+  "mediarecorder/seconds": "eiliadau",
+  "mediarecorder/starting-in": "Gan ddechrau yn {secs}...",
+  "mediarecorder/record-audio": "Recordio sain y prosiect",
+  "mediarecorder/record-mic": "Recordio sain meicroffon",
+  "mediarecorder/record-audio-description": "Nid yw hyn yn cynnwys Testun-i-Leferydd.",
+  "mediarecorder/record-after-flag": "Arhoswch nes bod y faner werdd wedi'i chlicio",
+  "mediarecorder/record-until-stop": "Gorffen recordio pan ddaw'r prosiect i ben",
+  "mediarecorder/record-description": "Recordiwch fideo o'r llwyfan a'i gadw ar eich cyfrifiadur fel ffeil {extension} ar ôl i'r recordiad ddod i ben.",
+  "mediarecorder/record-note": "Nodyn: Ni fydd monitorau amrywiol, rhestr, a gohebydd, yn ogystal â chymhellion gofyn, yn weladwy yn y recordiad.",
+  "mediarecorder/start": "Cychwyn",
+  "mediarecorder/cancel": "Canslo",
+  "mediarecorder/added-by": "Ychwanegwyd gan Scratch estyniad porwr Addons",
+  "mediarecorder/click-flag": "Aros...",
+  "mediarecorder/click-flag-description": "Cliciwch y faner werdd i ddechrau recordio. Cliciwch yma i erthylu'r recordiad.",
+  "mediarecorder/record-until-stop-disabled": "Mae angen i chi alluogi \"{afterFlagOption}\" i ddefnyddio'r opsiwn hwn."
+}

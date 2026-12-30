@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Louvri",
+  "folders/closed-folder": "Dosye",
+  "folders/create-folder": "kreye katab",
+  "folders/add-to-folder": "ajoute nan katab: {folder}",
+  "folders/rename-folder": "chanje non katab",
+  "folders/remove-folder": "retire katab",
+  "folders/remove-from-folder": "retire nan katab",
+  "folders/rename-folder-prompt-title": "Chanje non Dosye",
+  "folders/rename-folder-prompt": "Chanje non dosye a:",
+  "folders/name-prompt-title": "Kreye Dosye",
+  "folders/name-prompt": "Non dosye:",
+  "folders/name-not-allowed": "Non katab ki pa valab",
+  "folders/confirm-backpack-folder": "Sove tout folder nan sak lekòl?",
+  "folders/delete-folder-contents": "efase tout nan katab",
+  "folders/delete-folder-contents-prompt-title": "Efase tout nan Dosye",
+  "folders/delete-sprites-folder-contents-prompt": "Èske w sèten ou vle efase tout sprites ki nan katab la?\n\nSprit efase yo ka retabli lè w ale nan Edit → Restore Sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Èske w sèten ou vle efase tout kostim ki nan katab la?\n\nKostim efase yo ka retabli lè w ale nan Edit → Restore kostim.",
+  "folders/delete-sounds-folder-contents-prompt": "Èske w sèten ou vle efase tout son ki nan katab la?\n\nSou efase yo ka retabli lè w ale nan Edit → Restore son."
+}

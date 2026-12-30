@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Пияздың қабығын тазалауды ауыстырып-қосқыш",
+  "onion-skinning/settings": "Пияз қабығын тазалау параметрлері",
+  "onion-skinning/previous": "Бұрынғы костюмдер",
+  "onion-skinning/next": "Келесі костюмдер",
+  "onion-skinning/opacity": "Мөлдірлік (%)",
+  "onion-skinning/opacityStep": "Мөлдірлік қадамы (%)",
+  "onion-skinning/mode": "Режим",
+  "onion-skinning/merge": "Біріктіру",
+  "onion-skinning/tint": "Реңк",
+  "onion-skinning/layering": "Қабаттау",
+  "onion-skinning/front": "Алдыңғы",
+  "onion-skinning/behind": "Артында"
+}

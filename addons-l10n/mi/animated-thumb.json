@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Tautuhi Karakōnui",
+  "animated-thumb/dropdown-upload": "Tukuake te Karakōnui Ritenga",
+  "animated-thumb/added-by": "Pātene tāpirihia e Scratch toronga pūtirotiro taapiri",
+  "animated-thumb/close": "Katia",
+  "animated-thumb/successful": "I tukuake te karakōnui.",
+  "animated-thumb/server-error": "Ko te karakōnui kāore i taea te tukuake nā te Scratch hapa tūmau. Me ngana ano i muri mai.",
+  "animated-thumb/error": "Kāore te karakōnui i taea te tukuake.",
+  "animated-thumb/too-big": "He nui rawa te kōnae.",
+  "animated-thumb/gif": "Ko nga kaupapa whai karakōnui pakiwaituhi kare pea e puta ki te Scratch wharangi o mua me nga hua rapu. Tukuatu tonu?",
+  "animated-thumb/if-unsuccessful": "Mēnā ehara tēnei i te karakōnui nāu i tukuake ināianei, kei te raru pea te tūmau Scratch. Tatari koa mo etahi haora ka ngana ano."
+}

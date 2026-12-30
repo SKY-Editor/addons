@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "იმპორტი და სახელის შეცვლა",
+  "asset-conflict-dialog/replace": "იმპორტი და ჩანაცვლება",
+  "asset-conflict-dialog/skip": "გამოტოვეთ და არ იმპორტი",
+  "asset-conflict-dialog/applyToAll": "გააკეთეთ ეს ყველა კონფლიქტისთვის",
+  "asset-conflict-dialog/dialogText": "აქტივი სახელად {fileName} უკვე არსებობს.",
+  "asset-conflict-dialog/title": "აქტივების გადარქმევა, ჩანაცვლება ან გამოტოვება"
+}

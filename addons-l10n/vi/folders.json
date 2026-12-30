@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Đã mở",
+  "folders/closed-folder": "Thư mục",
+  "folders/create-folder": "tạo thư mục",
+  "folders/add-to-folder": "thêm vào thư mục: {folder}",
+  "folders/rename-folder": "đổi tên thư mục",
+  "folders/remove-folder": "xóa thư mục",
+  "folders/remove-from-folder": "xóa khỏi thư mục",
+  "folders/rename-folder-prompt-title": "Đổi tên thư mục",
+  "folders/rename-folder-prompt": "Đổi tên thư mục thành:",
+  "folders/name-prompt-title": "Tạo thư mục",
+  "folders/name-prompt": "Tên thư mục:",
+  "folders/name-not-allowed": "Tên thư mục không hợp lệ",
+  "folders/confirm-backpack-folder": "Lưu toàn bộ thư mục vào ba lô?",
+  "folders/delete-folder-contents": "xóa tất cả trong thư mục",
+  "folders/delete-folder-contents-prompt-title": "Xóa tất cả trong thư mục",
+  "folders/delete-sprites-folder-contents-prompt": "Bạn có chắc chắn muốn xóa tất cả các họa tiết trong thư mục không?\n\nCác họa tiết đã xóa có thể được khôi phục bằng cách đi tới Chỉnh sửa → Khôi phục các họa tiết.",
+  "folders/delete-costumes-folder-contents-prompt": "Bạn có chắc chắn muốn xóa tất cả trang phục trong thư mục không?\n\nCó thể khôi phục trang phục đã xóa bằng cách đi tới Chỉnh sửa → Khôi phục trang phục.",
+  "folders/delete-sounds-folder-contents-prompt": "Bạn có chắc chắn muốn xóa tất cả âm thanh trong thư mục không?\n\nCó thể khôi phục các âm thanh đã xóa bằng cách vào Chỉnh sửa → Khôi phục Âm thanh."
+}

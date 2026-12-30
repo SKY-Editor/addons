@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Ang variable na iyon ay hindi umiiral...",
+  "editor-devtools/replace": "Mga tool ng developer: Ilipat ang lahat ng {name} sa sprite na ito para sa variable na pinangalanang:",
+  "editor-devtools/paste": "Idikit",
+  "editor-devtools/copy-all": "Kopyahin Lahat",
+  "editor-devtools/copy-block": "Copy Block",
+  "editor-devtools/cut-block": "Gupitin ang Block",
+  "editor-devtools/make-space": "Gumawa ng Space",
+  "editor-devtools/swap": "Magpalit {var} sa Sprite",
+  "editor-devtools/lists": "mga listahan",
+  "editor-devtools/variables": "mga variable"
+}

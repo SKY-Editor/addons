@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Lisad – pilvemängud",
+  "cloud-games/no-users": "Hetkel ei mängi ühtegi kasutajat",
+  "cloud-games/loading": "Laadimine...",
+  "cloud-games/general-error": "Projekte ei saanud laadida.",
+  "cloud-games/server-error": "Näib, et serveril Scratch on probleem.",
+  "cloud-games/no-projects": "Kuvatavaid projekte pole.",
+  "cloud-games/change-display": "Siin saate valida, milliseid projekte või stuudioid kuvada {settings}.",
+  "cloud-games/change-display-open": "Aktiivselt vahekaardilt lisamiseks võite klõpsata alloleval nupul {buttonName}.",
+  "cloud-games/change-display-2": "Samuti saate avada projekti või stuudio ja klõpsata selles hüpikaknas nuppu \"Lisa see projekt\" või \"Lisa see stuudio\".",
+  "cloud-games/addon-settings": "lisaseaded",
+  "cloud-games/add-project": "Lisa see projekt",
+  "cloud-games/add-project-desc": "Klõpsake projekti lisamiseks praeguselt vahekaardilt loendisse.",
+  "cloud-games/add-studio": "Lisa see stuudio",
+  "cloud-games/add-studio-desc": "Klõpsake stuudio lisamiseks praeguselt vahekaardilt loendisse.",
+  "cloud-games/added": "Lisatud!",
+  "cloud-games/fetch-error": "Selle projekti jaoks ei saanud pilvandmeid laadida:"
+}

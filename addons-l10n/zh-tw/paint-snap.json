@@ -1,1 +1,24 @@
-{"paint-snap/on":"開","paint-snap/off":"關","paint-snap/@settings-name-pageCenter":"去中心","paint-snap/@settings-name-pageAxes":"對齊頁面 x 位置和 y 位置軸","paint-snap/@settings-name-pageCorners":"轉到屏幕角落","paint-snap/@settings-name-threshold":"改變的距離"}
+{
+  "paint-snap/on": "開",
+  "paint-snap/off": "關",
+  "paint-snap/@settings-name-pageCenter": "去中心",
+  "paint-snap/@settings-name-pageAxes": "對齊頁面 x 位置和 y 位置軸",
+  "paint-snap/@settings-name-pageCorners": "轉到屏幕角落",
+  "paint-snap/@settings-name-threshold": "改變的距離",
+  "paint-snap/toggle": "開啟/關閉貼齊",
+  "paint-snap/settings": "貼齊設定",
+  "paint-snap/snapTo": "貼齊至",
+  "paint-snap/pageEdges": "頁面邊緣",
+  "paint-snap/pageCenter": "頁面中心",
+  "paint-snap/pageAxes": "頁面的 x 與 y 軸",
+  "paint-snap/pageCorners": "頁面角落",
+  "paint-snap/objectEdges": "物件邊緣",
+  "paint-snap/objectCenters": "物件中心",
+  "paint-snap/objectMidlines": "物件中線",
+  "paint-snap/objectCorners": "物件角落",
+  "paint-snap/snapFrom": "貼齊來源：",
+  "paint-snap/boxCenter": "選取內容的中心",
+  "paint-snap/boxCorners": "選取內容的角落",
+  "paint-snap/boxEdgeMids": "選取內容的邊緣中點",
+  "paint-snap/threshold": "貼齊距離"
+}

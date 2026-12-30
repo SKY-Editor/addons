@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "Aktivlər yüklənir ({loaded}/{loading})...",
+  "progress-bar/loading-project": "Loading project data..."
+}

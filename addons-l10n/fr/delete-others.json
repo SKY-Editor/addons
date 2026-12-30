@@ -1,1 +1,6 @@
-{"delete-others/deleteOthers":"supprimer les autres","delete-others/confirmTitle":"Supprimer les Autres"}
+{
+  "delete-others/deleteOthers": "supprimer les autres",
+  "delete-others/confirmTitle": "Supprimer les Autres",
+  "delete-others/infoCostume": "Êtes-vous sûr de vouloir supprimer tous les autres costumes ?\nLes costumes supprimés peuvent être restaurés en allant dans Édition → Restaurer les costumes.",
+  "delete-others/infoSound": "Êtes-vous sûr de vouloir supprimer tous les autres sons ?\nLes sons supprimés peuvent être restaurés en allant dans Édition → Restaurer les sons."
+}

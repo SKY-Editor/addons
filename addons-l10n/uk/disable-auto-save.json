@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Вихід на сторінку проекту",
+  "disable-auto-save/alert-subtitle": "Повідомлення від аддона «Вимкнути автозбереження».",
+  "disable-auto-save/unsaved-changes": "Бажаєте зберегти зміни, перш ніж вийти з редактора?",
+  "disable-auto-save/save": "зберегти",
+  "disable-auto-save/discard": "Не економте",
+  "disable-auto-save/cancel": "Назад"
+}

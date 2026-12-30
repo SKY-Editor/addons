@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "טוען...",
+  "forum-search/error": "שגיאה בטעינה מ-ScratchDB!",
+  "forum-search/none": "החיפוש שלך לא הביא תוצאות",
+  "forum-search/username": "שם משתמש:",
+  "forum-search/posts-here": "פוסטים של משתמשים כאן",
+  "forum-search/posts-sitewide": "פוסטים של משתמשים בכל האתר",
+  "forum-search/last-edited-by": "נערך לאחרונה על ידי {username} ({datetime})",
+  "forum-search/placeholder": "חפש פוסטים",
+  "forum-search/relevance": "רלוונטיות",
+  "forum-search/newest": "הכי חדש",
+  "forum-search/oldest": "המבוגר ביותר",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

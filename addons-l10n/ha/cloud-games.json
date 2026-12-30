@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - Wasannin Cloud",
+  "cloud-games/no-users": "Babu masu amfani da ke wasa a halin yanzu",
+  "cloud-games/loading": "Ana lodawa...",
+  "cloud-games/general-error": "An kasa loda ayyuka.",
+  "cloud-games/server-error": "Da alama uwar garken Scratch yana samun matsala.",
+  "cloud-games/no-projects": "Babu ayyukan da za a nuna.",
+  "cloud-games/change-display": "Kuna iya zaɓar waɗanne ayyuka ko ɗakunan karatu don nunawa anan cikin {settings}.",
+  "cloud-games/change-display-open": "Hakanan zaka iya danna \"{buttonName}\" a ƙasa don ƙarawa daga shafin na yanzu.",
+  "cloud-games/change-display-2": "Hakanan zaka iya buɗe wani aiki ko studio ka danna \"Ƙara wannan aikin\" ko \"Ƙara wannan studio\" a cikin wannan popup.",
+  "cloud-games/addon-settings": "addon settings",
+  "cloud-games/add-project": "Ƙara wannan aikin",
+  "cloud-games/add-project-desc": "Danna don ƙara aikin daga shafin na yanzu zuwa lissafin.",
+  "cloud-games/add-studio": "Ƙara wannan studio",
+  "cloud-games/add-studio-desc": "Danna don ƙara ɗakin studio daga shafin na yanzu zuwa lissafin.",
+  "cloud-games/added": "Ƙara!",
+  "cloud-games/fetch-error": "An kasa loda bayanan gajimare don wannan aikin:"
+}

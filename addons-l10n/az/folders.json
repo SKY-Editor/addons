@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Açıldı",
+  "folders/closed-folder": "Qovluq",
+  "folders/create-folder": "qovluq yaradın",
+  "folders/add-to-folder": "qovluğa əlavə edin: {folder}",
+  "folders/rename-folder": "qovluğun adını dəyişdirin",
+  "folders/remove-folder": "qovluğu silin",
+  "folders/remove-from-folder": "qovluqdan silin",
+  "folders/rename-folder-prompt-title": "Qovluğun adını dəyişdirin",
+  "folders/rename-folder-prompt": "Qovluğun adını dəyişdirin:",
+  "folders/name-prompt-title": "Qovluq yaradın",
+  "folders/name-prompt": "Qovluğun adı:",
+  "folders/name-not-allowed": "Yanlış qovluq adı",
+  "folders/confirm-backpack-folder": "Bütün qovluq bel çantasında saxlanılsın?",
+  "folders/delete-folder-contents": "qovluqdakı hamısını silin",
+  "folders/delete-folder-contents-prompt-title": "Qovluqdakı hamısını silin",
+  "folders/delete-sprites-folder-contents-prompt": "Qovluqdakı bütün spritləri silmək istədiyinizə əminsiniz?\n\nSilinmiş spritləri Redaktə et → Spritləri bərpa et bölməsinə keçməklə bərpa etmək olar.",
+  "folders/delete-costumes-folder-contents-prompt": "Qovluqdakı bütün kostyumları silmək istədiyinizə əminsiniz?\n\nSilinmiş kostyumları Redaktə et → Kostyumları bərpa et bölməsinə keçməklə bərpa etmək olar.",
+  "folders/delete-sounds-folder-contents-prompt": "Qovluqdakı bütün səsləri silmək istədiyinizə əminsiniz?\n\nSilinmiş səsləri Redaktə et → Səsləri bərpa et bölməsinə keçməklə bərpa etmək olar."
+}

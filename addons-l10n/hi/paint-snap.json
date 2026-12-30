@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "स्नैपिंग टॉगल करें",
+  "paint-snap/settings": "स्नैप सेटिंग्स",
+  "paint-snap/snapTo": "इस पर स्नैप करें:",
+  "paint-snap/pageEdges": "पृष्ठ के किनारे",
+  "paint-snap/pageCenter": "पृष्ठ का केंद्र",
+  "paint-snap/pageAxes": "पृष्ठ x और y अक्ष",
+  "paint-snap/pageCorners": "पेज के कोने",
+  "paint-snap/objectEdges": "वस्तुओं के किनारे",
+  "paint-snap/objectCenters": "वस्तुओं के केंद्र",
+  "paint-snap/objectMidlines": "वस्तुओं की मध्य रेखाएँ",
+  "paint-snap/objectCorners": "वस्तुओं के कोने",
+  "paint-snap/snapFrom": "यहां से स्नैप करें:",
+  "paint-snap/boxCenter": "चयन का केंद्र",
+  "paint-snap/boxCorners": "चयन के कोने",
+  "paint-snap/boxEdgeMids": "चयन किनारे मध्यबिंदु",
+  "paint-snap/threshold": "तड़क-भड़क वाली दूरी",
+  "paint-snap/on": "पर",
+  "paint-snap/off": "बंद"
+}

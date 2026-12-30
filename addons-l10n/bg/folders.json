@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Отворено",
+  "folders/closed-folder": "Папка",
+  "folders/create-folder": "създайте папка",
+  "folders/add-to-folder": "добави в папка: {folder}",
+  "folders/rename-folder": "преименуване на папка",
+  "folders/remove-folder": "премахване на папка",
+  "folders/remove-from-folder": "премахнете от папка",
+  "folders/rename-folder-prompt-title": "Преименуване на папка",
+  "folders/rename-folder-prompt": "Преименувайте папката на:",
+  "folders/name-prompt-title": "Създаване на папка",
+  "folders/name-prompt": "Име на папката:",
+  "folders/name-not-allowed": "Невалидно име на папка",
+  "folders/confirm-backpack-folder": "Запазване на цялата папка в раницата?",
+  "folders/delete-folder-contents": "изтрийте всички в папката",
+  "folders/delete-folder-contents-prompt-title": "Изтриване на всичко в папката",
+  "folders/delete-sprites-folder-contents-prompt": "Сигурни ли сте, че искате да изтриете всички спрайтове в папката?\n\nИзтритите спрайтове могат да бъдат възстановени, като отидете на Редактиране → Възстановяване на спрайтове.",
+  "folders/delete-costumes-folder-contents-prompt": "Сигурни ли сте, че искате да изтриете всички костюми в папката?\n\nИзтритите костюми могат да бъдат възстановени, като отидете на Редактиране → Възстановяване на костюми.",
+  "folders/delete-sounds-folder-contents-prompt": "Сигурни ли сте, че искате да изтриете всички звуци в папката?\n\nИзтритите звуци могат да бъдат възстановени, като отидете на Редактиране → Възстановяване на звуци."
+}

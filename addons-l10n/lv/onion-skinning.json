@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Pārslēgt Sīpolu mizošanu",
+  "onion-skinning/settings": "Sīpolu mizošanas iestatījumi",
+  "onion-skinning/previous": "Iepriekšējie tērpi",
+  "onion-skinning/next": "Nākamie kostīmi",
+  "onion-skinning/opacity": "necaurredzamība (%)",
+  "onion-skinning/opacityStep": "Necaurredzamības solis (%)",
+  "onion-skinning/mode": "Režīms",
+  "onion-skinning/merge": "Apvienot",
+  "onion-skinning/tint": "Tonējums",
+  "onion-skinning/layering": "Slāņošana",
+  "onion-skinning/front": "Priekšpuse",
+  "onion-skinning/behind": "Aiz muguras"
+}

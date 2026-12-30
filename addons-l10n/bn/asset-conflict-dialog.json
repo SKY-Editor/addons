@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "আমদানি করুন এবং নাম পরিবর্তন করুন",
+  "asset-conflict-dialog/replace": "আমদানি এবং প্রতিস্থাপন",
+  "asset-conflict-dialog/skip": "এড়িয়ে যান এবং আমদানি করবেন না",
+  "asset-conflict-dialog/applyToAll": "সমস্ত দ্বন্দ্বের জন্য এটি করুন",
+  "asset-conflict-dialog/dialogText": "{fileName} নামে একটি সম্পদ ইতিমধ্যেই বিদ্যমান।",
+  "asset-conflict-dialog/title": "সম্পদের নাম পরিবর্তন করুন, প্রতিস্থাপন করুন বা এড়িয়ে যান"
+}

@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Wannan canjin ba ya wanzu...",
+  "editor-devtools/replace": "Kayan aikin haɓakawa: Canja duk {name} a cikin wannan sprite don m mai suna:",
+  "editor-devtools/paste": "Manna",
+  "editor-devtools/copy-all": "Kwafi Duk",
+  "editor-devtools/copy-block": "Kwafi Block",
+  "editor-devtools/cut-block": "Yanke Block",
+  "editor-devtools/make-space": "Yi Space",
+  "editor-devtools/swap": "Musanya {var} a cikin Sprite",
+  "editor-devtools/lists": "lists",
+  "editor-devtools/variables": "masu canji"
+}

@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - Permainan awan",
+  "cloud-games/no-users": "Tidak ada pengguna yang sedang bermain",
+  "cloud-games/loading": "Memuat...",
+  "cloud-games/general-error": "Tidak dapat memuat proyek.",
+  "cloud-games/server-error": "Sepertinya server Scratch sedang mengalami masalah.",
+  "cloud-games/no-projects": "Tidak ada proyek untuk ditampilkan.",
+  "cloud-games/change-display": "Anda dapat memilih proyek atau studio mana yang akan ditampilkan di sini di {settings}.",
+  "cloud-games/change-display-open": "Anda juga dapat mengklik \"{buttonName}\" di bawah untuk menambahkan dari tab saat ini.",
+  "cloud-games/change-display-2": "Anda juga dapat membuka proyek atau studio dan mengklik tombol \"Tambahkan proyek ini\" atau \"Tambahkan studio ini\" di munculan ini.",
+  "cloud-games/addon-settings": "pengaturan tambahan",
+  "cloud-games/add-project": "Tambahkan proyek ini",
+  "cloud-games/add-project-desc": "Klik untuk menambahkan proyek dari tab saat ini ke daftar.",
+  "cloud-games/add-studio": "Tambahkan studio ini",
+  "cloud-games/add-studio-desc": "Klik untuk menambahkan studio dari tab saat ini ke daftar.",
+  "cloud-games/added": "Ditambahkan!",
+  "cloud-games/fetch-error": "Tidak dapat memuat data cloud untuk proyek ini:"
+}

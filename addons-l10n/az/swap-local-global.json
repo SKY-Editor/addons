@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "\"Yalnız bu sprite üçün\"ə çevirin",
+  "swap-local-global/to-global": "\"Bütün spritlər üçün\"ə çevirin",
+  "swap-local-global/cant-convert-to-local": "Çevrilə bilməz, çünki o, çoxsaylı spritlər tərəfindən istifadə olunur: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Bulud dəyişənləri yalnız bu sprite çevrilə bilməz.",
+  "swap-local-global/cant-convert-stage": "Səhnədə yalnız bu sprite üçün dəyişənlər ola bilməz.",
+  "swap-local-global/cant-convert-conflict": "Konvertasiya etmək mümkün deyil, çünki o, başqa spritedəki dəyişənlərlə ziddiyyət təşkil edəcək: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Başqa sprite tərəfindən istifadə edildiyi üçün çevrilə bilməz: {sprite}",
+  "swap-local-global/edit-variable-option": "Dəyişənin adını dəyişdirin və ya redaktə edin",
+  "swap-local-global/edit-list-option": "Siyahının adını dəyişdirin və ya redaktə edin",
+  "swap-local-global/edit-variable-header": "Dəyişənləri redaktə edin",
+  "swap-local-global/edit-list-header": "Siyahıya düzəliş edin",
+  "swap-local-global/edit": "Xüsusiyyətləri redaktə edin:"
+}

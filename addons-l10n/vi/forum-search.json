@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Đang tải...",
+  "forum-search/error": "Lỗi tải từ ScratchDB!",
+  "forum-search/none": "Tìm kiếm của bạn không trả lại kết quả nào",
+  "forum-search/username": "Tên người dùng:",
+  "forum-search/posts-here": "Bài viết của người dùng ở đây",
+  "forum-search/posts-sitewide": "Bài viết của người dùng trên toàn trang web",
+  "forum-search/last-edited-by": "Chỉnh sửa lần cuối bởi {username} ({datetime})",
+  "forum-search/placeholder": "Tìm kiếm bài viết",
+  "forum-search/relevance": "sự liên quan",
+  "forum-search/newest": "mới nhất",
+  "forum-search/oldest": "lâu đời nhất",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

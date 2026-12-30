@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Propagujte kurátory",
+  "studio-tools/remove-new": "Odebrat kurátory",
+  "studio-tools/leave": "Odejděte",
+  "studio-tools/leave-new": "Opustit Studio",
+  "studio-tools/promote-btn": "propagovat",
+  "studio-tools/remove-btn": "Odebrat",
+  "studio-tools/leave-confirm": "Opravdu chcete opustit toto studio?",
+  "studio-tools/added-by": "Tlačítko přidalo rozšíření prohlížeče Scratch Addons",
+  "studio-tools/invalid-username": "Uživatelské jméno není platné.",
+  "studio-tools/not-curator": "Uživatel není kurátor.",
+  "studio-tools/401": "Hmm, zdá se, že to nemáte dovoleno. Ujistěte se, že jste přihlášeni.",
+  "studio-tools/server-down": "Zdá se, že server Scratch nefunguje.",
+  "studio-tools/unknown-error": "Něco se pokazilo, zkuste to znovu.",
+  "studio-tools/promoted": "Povýšen {username} na manažera.",
+  "studio-tools/removed": "Odebrán {username} ze studia.",
+  "studio-tools/max-managers-reached": "Toto studio dosáhlo limitu {max} manažerů.",
+  "studio-tools/too-many-managers": "Před povýšením musíte některé správce odebrat."
+}

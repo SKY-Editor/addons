@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Konverter til \"Kun for denne spriten\"",
+  "swap-local-global/to-global": "Konverter til \"For alle sprites\"",
+  "swap-local-global/cant-convert-to-local": "Kan ikke konvertere fordi den brukes av flere sprites: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Skyvariabler kan ikke bare konverteres til denne spriten.",
+  "swap-local-global/cant-convert-stage": "Scenen kan ikke ha variabler kun for denne spriten.",
+  "swap-local-global/cant-convert-conflict": "Kan ikke konvertere fordi det ville komme i konflikt med variabler i en annen sprite: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Kan ikke konvertere fordi den brukes av en annen sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Gi nytt navn eller rediger variabel",
+  "swap-local-global/edit-list-option": "Gi nytt navn eller rediger liste",
+  "swap-local-global/edit-variable-header": "Rediger variabel",
+  "swap-local-global/edit-list-header": "Rediger liste",
+  "swap-local-global/edit": "Rediger egenskaper:"
+}

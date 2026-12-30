@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Sesha amaphrojekthi",
+  "search-my-stuff/studio-placeholder": "Sesha izitudiyo",
+  "search-my-stuff/trash-placeholder": "Sesha udoti",
+  "search-my-stuff/search-by": "Sesha nge",
+  "search-my-stuff/progress-header": "Iyasesha...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 into eseshiwe kuze kube manje.} other {# izinto eziseshiwe kuze kube manje.}}",
+  "search-my-stuff/load-more-header": "Yilokho kuphela esikutholile kuze kube manje.",
+  "search-my-stuff/load-more-tip": "Uma ungakutholanga obukufuna, zama ukulayisha okwengeziwe noma ukushintsha okuthi Sesha Ngokudonsela phansi ukuze useshe amasethi ahlukene wamaphrojekthi.\nUma uthola imiphumela eminingi engadingeki, zama ukwenza usesho lwakho lucace kakhulu.",
+  "search-my-stuff/end-header": "Yilokho kuphela esikuthole oseshweni lwakho.",
+  "search-my-stuff/end-tip": "Uma ungakutholanga obukufuna, hlola ama-typos noma ushintshe amagama osesho lwakho.",
+  "search-my-stuff/no-results-header": "Asikwazanga ukuthola okufanayo kosesho lwakho.",
+  "search-my-stuff/no-results-tip": "Hlola ama-typos noma uzame ukushintsha amagama okusesha."
+}

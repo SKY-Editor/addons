@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Импорт болон нэрийг өөрчлөх",
+  "asset-conflict-dialog/replace": "Импорт, солих",
+  "asset-conflict-dialog/skip": "Алгасах ба импортлохгүй байх",
+  "asset-conflict-dialog/applyToAll": "Бүх зөрчилдөөнд үүнийг хий",
+  "asset-conflict-dialog/dialogText": "{fileName} нэртэй хөрөнгө аль хэдийн байна.",
+  "asset-conflict-dialog/title": "Хөрөнгийн нэрийг өөрчлөх, солих эсвэл алгасах"
+}

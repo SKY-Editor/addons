@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "קדם אוצרים",
+  "studio-tools/remove-new": "הסר אוצרים",
+  "studio-tools/leave": "עזוב",
+  "studio-tools/leave-new": "עזוב את הסטודיו",
+  "studio-tools/promote-btn": "קדם",
+  "studio-tools/remove-btn": "הסר",
+  "studio-tools/leave-confirm": "האם אתה בטוח שאתה רוצה לעזוב את הסטודיו הזה?",
+  "studio-tools/added-by": "כפתור נוסף על ידי Scratch תוסף דפדפן",
+  "studio-tools/invalid-username": "שם המשתמש אינו חוקי.",
+  "studio-tools/not-curator": "המשתמש אינו אוצר.",
+  "studio-tools/401": "הממ, נראה שאסור לך לעשות את זה. ודא שאתה מחובר.",
+  "studio-tools/server-down": "נראה שהשרת Scratch מושבת.",
+  "studio-tools/unknown-error": "משהו השתבש, נסה שוב.",
+  "studio-tools/promoted": "הועלה {username} למנהל.",
+  "studio-tools/removed": "הוסר {username} מהאולפן.",
+  "studio-tools/max-managers-reached": "הסטודיו הזה הגיע למגבלה של {max} מנהלים.",
+  "studio-tools/too-many-managers": "אתה צריך להסיר כמה מנהלים לפני קידום."
+}

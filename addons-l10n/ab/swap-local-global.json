@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "\"Ари аспрайт азы мацара\" ахь аиагара",
+  "swap-local-global/to-global": "\"Аспрайтқәа зегьы рзы\" ахь аиагара",
+  "swap-local-global/cant-convert-to-local": "Аиҭакра ауам, избан акәзар уи еиуеиԥшым аспрайтқәа рхы иадырхәоит: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Аԥсҭҳәа аԥсахгақәа ари аспрайт мацарахь рыиагара ауам.",
+  "swap-local-global/cant-convert-stage": "Аетап абри аспрайт азы мацара аԥсахгақәа амазар ҟалом.",
+  "swap-local-global/cant-convert-conflict": "Аиҭакра ауам, избан акәзар даҽа спрайтк аҟны аԥсахгақәа ирҿагылоит: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Аиҭакра ауам, избан акәзар даҽа спрайтк ахархәара амоуп: {sprite}",
+  "swap-local-global/edit-variable-option": "Аҽеиҭак ахьӡ ԥсахтәуп ма аредакциа азутәуп",
+  "swap-local-global/edit-list-option": "Ахьӡ ԥсахтәуп ма ахьӡынҵа аредакциа азутәуп",
+  "swap-local-global/edit-variable-header": "Аҽеиҭак аредакциа азутәуп",
+  "swap-local-global/edit-list-header": "Ахьӡынҵа аредакциа азутәуп",
+  "swap-local-global/edit": "Аҟазшьақәа рредакторра:"
+}

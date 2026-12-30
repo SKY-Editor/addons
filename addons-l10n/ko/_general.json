@@ -1,1 +1,13 @@
-{"_locale":"ko","_locale_name":"한국어"}
+{
+  "_locale": "ko",
+  "_locale_name": "한국어",
+  "_general/blocks/green-flag": "깃발",
+  "_general/blocks/clockwise": "시계 방향",
+  "_general/blocks/anticlockwise": "반시계 방향",
+  "_general/restore/sprites": "스프라이트 복구",
+  "_general/restore/costumes": "모양 복구",
+  "_general/restore/sounds": "소리 복구",
+  "_general/meta/managedBySa": "Scratch Addons가 관리함",
+  "_general/meta/addonSettings": "애드온 설정",
+  "_general/meta/message-from-sa": "Scratch Addons에서 보낸 메시지"
+}

@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Indstil miniaturebillede",
+  "animated-thumb/dropdown-upload": "Upload tilpasset miniaturebillede",
+  "animated-thumb/added-by": "Knap tilføjet af Scratch Browserudvidelse til tilføjelser",
+  "animated-thumb/close": "Luk",
+  "animated-thumb/successful": "Miniaturebillede blev uploadet.",
+  "animated-thumb/server-error": "Miniaturebilledet kunne ikke uploades på grund af Scratch serverfejl. Prøv venligst igen senere.",
+  "animated-thumb/error": "Miniaturebilledet kunne ikke uploades.",
+  "animated-thumb/too-big": "Filen er for stor.",
+  "animated-thumb/gif": "Projekter med et animeret miniaturebillede vises muligvis ikke på Scratch forsiden og søgeresultaterne. Vil du alligevel uploade?",
+  "animated-thumb/if-unsuccessful": "Hvis dette ikke er det miniaturebillede, du lige har uploadet, har Scratch-serveren muligvis et problem. Vent et par timer, og prøv igen."
+}

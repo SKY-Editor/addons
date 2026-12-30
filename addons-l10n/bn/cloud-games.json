@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch অ্যাডঅনস - ক্লাউড গেমস",
+  "cloud-games/no-users": "বর্তমানে কোনো ব্যবহারকারী খেলছেন না",
+  "cloud-games/loading": "লোড হচ্ছে...",
+  "cloud-games/general-error": "প্রকল্পগুলি লোড করা যায়নি৷",
+  "cloud-games/server-error": "মনে হচ্ছে Scratch সার্ভারে সমস্যা হচ্ছে।",
+  "cloud-games/no-projects": "প্রদর্শন করার জন্য কোন প্রকল্প নেই.",
+  "cloud-games/change-display": "আপনি এখানে {settings}-এ কোন প্রকল্প বা স্টুডিওগুলি প্রদর্শন করবেন তা নির্বাচন করতে পারেন।",
+  "cloud-games/change-display-open": "আপনি বর্তমান ট্যাব থেকে যোগ করতে নীচে \"{buttonName}\" ক্লিক করতে পারেন।",
+  "cloud-games/change-display-2": "আপনি একটি প্রকল্প বা একটি স্টুডিও খুলতে পারেন এবং এই পপআপে \"এই প্রকল্প যোগ করুন\" বা \"এই স্টুডিও যোগ করুন\" বোতামে ক্লিক করতে পারেন।",
+  "cloud-games/addon-settings": "অ্যাডন সেটিংস",
+  "cloud-games/add-project": "এই প্রকল্প যোগ করুন",
+  "cloud-games/add-project-desc": "বর্তমান ট্যাব থেকে তালিকায় প্রকল্প যোগ করতে ক্লিক করুন।",
+  "cloud-games/add-studio": "এই স্টুডিও যোগ করুন",
+  "cloud-games/add-studio-desc": "তালিকায় বর্তমান ট্যাব থেকে স্টুডিও যোগ করতে ক্লিক করুন।",
+  "cloud-games/added": "যোগ করা হয়েছে!",
+  "cloud-games/fetch-error": "এই প্রকল্পের জন্য ক্লাউড ডেটা লোড করা যায়নি:"
+}

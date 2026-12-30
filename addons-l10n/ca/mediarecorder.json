@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Registre",
+  "mediarecorder/stop": "Atura la gravació",
+  "mediarecorder/option-title": "Opcions de registre",
+  "mediarecorder/record-duration": "Finalitza la gravació després de:",
+  "mediarecorder/start-delay": "Comenceu a gravar després de:",
+  "mediarecorder/seconds": "segons",
+  "mediarecorder/starting-in": "A partir del {secs}...",
+  "mediarecorder/record-audio": "Grava l'àudio del projecte",
+  "mediarecorder/record-mic": "Grava l'àudio del micròfon",
+  "mediarecorder/record-audio-description": "Això no inclou el text a veu.",
+  "mediarecorder/record-after-flag": "Espereu fins que es faci clic a la bandera verda",
+  "mediarecorder/record-until-stop": "Finalitza la gravació quan el projecte s'atura",
+  "mediarecorder/record-description": "Graveu un vídeo de l'escenari i deseu-lo a l'ordinador com a fitxer {extension} un cop finalitzada la gravació.",
+  "mediarecorder/record-note": "Nota: els monitors de variable, llista i reporter, així com les sol·licituds de pregunta no seran visibles a la gravació.",
+  "mediarecorder/start": "Comença",
+  "mediarecorder/cancel": "Cancel·la",
+  "mediarecorder/added-by": "Afegit per l'extensió del navegador Scratch Addons",
+  "mediarecorder/click-flag": "Esperant...",
+  "mediarecorder/click-flag-description": "Feu clic a la bandera verda per començar a gravar. Feu clic aquí per avortar la gravació.",
+  "mediarecorder/record-until-stop-disabled": "Heu d'habilitar \"{afterFlagOption}\" per utilitzar aquesta opció."
+}

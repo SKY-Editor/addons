@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Jes",
+  "confirm-actions/no": "Ne",
+  "confirm-actions/share": "Ĉu vi pretas dividi vian projekton?",
+  "confirm-actions/unshare": "Ĉu vi certas, ke vi volas maldividi?",
+  "confirm-actions/follow": "Ĉu vi certas, ke vi volas sekvi ĉi tiun uzanton?",
+  "confirm-actions/unfollow": "Ĉu vi certas, ke vi volas malsekvi ĉi tiun uzanton?",
+  "confirm-actions/accept-invite": "Akceptu Inviton",
+  "confirm-actions/joinstudio": "Ĉu vi certas, ke vi volas aliĝi al ĉi tiu studio?",
+  "confirm-actions/closetopic-title": "Fermu Temon",
+  "confirm-actions/closetopic": "Ĉu vi certas, ke vi volas fermi ĉi tiun temon?",
+  "confirm-actions/cancelcomment-title": "Forĵeti Komenton",
+  "confirm-actions/cancelcomment": "Ĉu vi certas, ke vi volas forĵeti vian komenton?",
+  "confirm-actions/removeproject-title": "Forigi Projekton",
+  "confirm-actions/removeproject": "Ĉu vi certas, ke vi volas forigi ĉi tiun projekton?"
+}

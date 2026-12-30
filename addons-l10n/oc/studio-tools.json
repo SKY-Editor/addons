@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Promòure los comissaris",
+  "studio-tools/remove-new": "Suprimir los comissaris",
+  "studio-tools/leave": "Partir",
+  "studio-tools/leave-new": "Quitar l'Estudi",
+  "studio-tools/promote-btn": "Promòure",
+  "studio-tools/remove-btn": "Suprimir",
+  "studio-tools/leave-confirm": "Sètz segur que volètz daissar aquel estudi?",
+  "studio-tools/added-by": "Boton apondut per Scratch Extension del navigador Addons",
+  "studio-tools/invalid-username": "Lo nom d'utilizaire es pas valid.",
+  "studio-tools/not-curator": "L'utilizaire es pas un conservator.",
+  "studio-tools/401": "Hmm, sembla que siás pas autorizat a far aquò. Asseguratz-vos que sètz connectat.",
+  "studio-tools/server-down": "Sembla que lo servidor Scratch es en marcha.",
+  "studio-tools/unknown-error": "Quicòm s'es pas passat, ensajatz tornarmai.",
+  "studio-tools/promoted": "Promogut {username} al gestionari.",
+  "studio-tools/removed": "Suprimit {username} de l'estudi.",
+  "studio-tools/max-managers-reached": "Aqueste estudi a atench lo limit dels {max} gestionaris.",
+  "studio-tools/too-many-managers": "Vos cal suprimir qualques gestionaris abans de far la promocion."
+}

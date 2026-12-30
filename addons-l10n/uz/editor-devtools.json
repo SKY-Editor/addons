@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Bu o'zgaruvchi mavjud emas ...",
+  "editor-devtools/replace": "Ishlab chiquvchi asboblari: Ushbu spritedagi barcha {name} ni nomlangan oʻzgaruvchi uchun almashtiring:",
+  "editor-devtools/paste": "joylashtirish",
+  "editor-devtools/copy-all": "Hammasini nusxalash",
+  "editor-devtools/copy-block": "Blokni nusxalash",
+  "editor-devtools/cut-block": "Blokni kesish",
+  "editor-devtools/make-space": "Bo'sh joy yaratish",
+  "editor-devtools/swap": "Sprite-da {var} almashtiring",
+  "editor-devtools/lists": "ro'yxatlar",
+  "editor-devtools/variables": "o'zgaruvchilar"
+}

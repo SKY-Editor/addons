@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "تۆمارکردن",
+  "mediarecorder/stop": "تۆمارکردن بوەستێنە",
+  "mediarecorder/option-title": "هەڵبژاردەکانی تۆمارکردن",
+  "mediarecorder/record-duration": "کۆتایی هێنان بە تۆمارکردن دوای:",
+  "mediarecorder/start-delay": "دەست بە تۆمارکردن بکە دوای:",
+  "mediarecorder/seconds": "چرکە",
+  "mediarecorder/starting-in": "لە {secs} دەست پێدەکات...",
+  "mediarecorder/record-audio": "دەنگی پڕۆژە تۆمار بکە",
+  "mediarecorder/record-mic": "دەنگی مایکرۆفۆن تۆمار بکە",
+  "mediarecorder/record-audio-description": "ئەمەش Text-to-Speech ناگرێتەوە.",
+  "mediarecorder/record-after-flag": "چاوەڕێ بکە تا ئاڵای سەوز کلیک دەکرێت",
+  "mediarecorder/record-until-stop": "کۆتایی بە تۆمارکردن بهێنە کاتێک پڕۆژەکە وەستا",
+  "mediarecorder/record-description": "ڤیدیۆیەکی قۆناغەکە تۆمار بکە و دوای تەواوبوونی تۆمارکردنەکە وەک فایلێکی {extension} لە کۆمپیوتەرەکەتدا هەڵیبگرە.",
+  "mediarecorder/record-note": "تێبینی: چاودێرانی گۆڕاو، لیست و پەیامنێر، هەروەها ئاماژەکانی پرسیار لە تۆمارکردنەکەدا نابینرێن.",
+  "mediarecorder/start": "دەست پێ بکە",
+  "mediarecorder/cancel": "هەڵوەشاندنەوە",
+  "mediarecorder/added-by": "زیادکراوە لەلایەن Scratch درێژکراوەی وێبگەڕی Addons",
+  "mediarecorder/click-flag": "چاوەڕوانی...",
+  "mediarecorder/click-flag-description": "بۆ دەستپێکردنی تۆمارکردن کلیک لە ئاڵای سەوز بکە. بۆ هەڵوەشاندنەوەی تۆمارەکە کلیک لێرە بکە.",
+  "mediarecorder/record-until-stop-disabled": "پێویستە \"{afterFlagOption}\" چالاک بکەیت بۆ بەکارهێنانی ئەم هەڵبژاردنە."
+}

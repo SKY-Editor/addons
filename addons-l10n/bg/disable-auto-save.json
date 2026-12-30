@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Изход към страницата на проекта",
+  "disable-auto-save/alert-subtitle": "Съобщение от добавката „Деактивиране на автоматичното запазване“.",
+  "disable-auto-save/unsaved-changes": "Искате ли да запазите промените си, преди да напуснете редактора?",
+  "disable-auto-save/save": "Запазване",
+  "disable-auto-save/discard": "Не спестявайте",
+  "disable-auto-save/cancel": "Назад"
+}

@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Complements - Jocs al núvol",
+  "cloud-games/no-users": "No hi ha usuari jugant actualment",
+  "cloud-games/loading": "Carregant...",
+  "cloud-games/general-error": "No s'han pogut carregar els projectes.",
+  "cloud-games/server-error": "Sembla que el servidor Scratch té un problema.",
+  "cloud-games/no-projects": "No hi ha projectes per mostrar.",
+  "cloud-games/change-display": "Podeu seleccionar quins projectes o estudis voleu mostrar aquí al {settings}.",
+  "cloud-games/change-display-open": "També podeu fer clic a \"{buttonName}\" a continuació per afegir des de la pestanya actual.",
+  "cloud-games/change-display-2": "També podeu obrir un projecte o un estudi i fer clic al botó \"Afegeix aquest projecte\" o \"Afegeix aquest estudi\" en aquesta finestra emergent.",
+  "cloud-games/addon-settings": "configuració de complements",
+  "cloud-games/add-project": "Afegeix aquest projecte",
+  "cloud-games/add-project-desc": "Feu clic per afegir el projecte de la pestanya actual a la llista.",
+  "cloud-games/add-studio": "Afegeix aquest estudi",
+  "cloud-games/add-studio-desc": "Feu clic per afegir l'estudi de la pestanya actual a la llista.",
+  "cloud-games/added": "Afegit!",
+  "cloud-games/fetch-error": "No s'han pogut carregar les dades del núvol per a aquest projecte:"
+}

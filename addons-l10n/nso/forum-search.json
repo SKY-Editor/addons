@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Loading...",
+  "forum-search/error": "Phošo ya go laetša go tšwa go ScratchDB!",
+  "forum-search/none": "Patlo ya gago ga se ya hwetša dipoelo",
+  "forum-search/username": "Lebitso la mosebedisi:",
+  "forum-search/posts-here": "Dipolelo tša Modiriši Mo",
+  "forum-search/posts-sitewide": "Dipolelo tša Modiriši Sebaka ka bophara",
+  "forum-search/last-edited-by": "E rulagantšwe la mafelelo ke {username} ({datetime})",
+  "forum-search/placeholder": "Batla diposo",
+  "forum-search/relevance": "kamano ya go swanela",
+  "forum-search/newest": "e mpsha kudu",
+  "forum-search/oldest": "ya kgale kudu",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

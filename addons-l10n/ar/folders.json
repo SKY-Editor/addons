@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "مفتوح",
+  "folders/closed-folder": "مجلد",
+  "folders/create-folder": "إنشاء مجلد",
+  "folders/add-to-folder": "إضافة إلى المجلد: {folder}",
+  "folders/rename-folder": "إعادة تسمية المجلد",
+  "folders/remove-folder": "إزالة المجلد",
+  "folders/remove-from-folder": "إزالة من المجلد",
+  "folders/rename-folder-prompt-title": "إعادة تسمية المجلد",
+  "folders/rename-folder-prompt": "إعادة تسمية المجلد إلى:",
+  "folders/name-prompt-title": "إنشاء مجلد",
+  "folders/name-prompt": "اسم المجلد:",
+  "folders/name-not-allowed": "اسم المجلد غير صالح",
+  "folders/confirm-backpack-folder": "حفظ المجلد بأكمله إلى حقيبة الظهر؟",
+  "folders/delete-folder-contents": "احذف الكل في المجلد",
+  "folders/delete-folder-contents-prompt-title": "حذف الكل في المجلد",
+  "folders/delete-sprites-folder-contents-prompt": "هل أنت متأكد من أنك تريد حذف كافة الكائنات الموجودة في المجلد؟\n\nيمكن استعادة الكائنات المحذوفة بالانتقال إلى تحرير → استعادة الكائنات.",
+  "folders/delete-costumes-folder-contents-prompt": "هل أنت متأكد أنك تريد حذف جميع الأزياء الموجودة في المجلد؟\n\nيمكن استعادة الأزياء المحذوفة بالانتقال إلى تحرير → استعادة الأزياء.",
+  "folders/delete-sounds-folder-contents-prompt": "هل أنت متأكد من أنك تريد حذف جميع الأصوات الموجودة في المجلد؟\n\nيمكن استعادة الأصوات المحذوفة بالانتقال إلى تحرير → استعادة الأصوات."
+}

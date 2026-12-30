@@ -1,0 +1,9 @@
+{
+  "blocks2image/saveAll": "Запазване на всички като изображение",
+  "blocks2image/save": "Запазване като изображение",
+  "blocks2image/modalTitle": "Запазване като изображение",
+  "blocks2image/clipboard": "копие",
+  "blocks2image/svg": "Изтеглете като SVG",
+  "blocks2image/png": "Изтеглете като PNG",
+  "blocks2image/loading": "Визуализацията се зарежда..."
+}

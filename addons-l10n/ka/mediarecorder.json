@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "ჩანაწერი",
+  "mediarecorder/stop": "ჩაწერის შეწყვეტა",
+  "mediarecorder/option-title": "ჩანაწერის პარამეტრები",
+  "mediarecorder/record-duration": "ჩაწერის დასრულება შემდეგ:",
+  "mediarecorder/start-delay": "ჩაწერის დაწყება შემდეგ:",
+  "mediarecorder/seconds": "წამი",
+  "mediarecorder/starting-in": "იწყება {secs}...",
+  "mediarecorder/record-audio": "პროექტის აუდიოს ჩაწერა",
+  "mediarecorder/record-mic": "მიკროფონის აუდიოს ჩაწერა",
+  "mediarecorder/record-audio-description": "ეს არ მოიცავს ტექსტის გამოსვლას.",
+  "mediarecorder/record-after-flag": "დაელოდეთ სანამ მწვანე დროშას დააწკაპუნებთ",
+  "mediarecorder/record-until-stop": "დაასრულეთ ჩაწერა, როდესაც პროექტი შეჩერებულია",
+  "mediarecorder/record-description": "ჩაწერეთ სცენის ვიდეო და შეინახეთ თქვენს კომპიუტერში {extension} ფაილის სახით ჩაწერის დასრულების შემდეგ.",
+  "mediarecorder/record-note": "შენიშვნა: ჩანაწერში არ იქნება ხილული ცვლადი, სია და რეპორტიორის მონიტორები, ისევე როგორც მოთხოვნის მოთხოვნა.",
+  "mediarecorder/start": "დაწყება",
+  "mediarecorder/cancel": "გაუქმება",
+  "mediarecorder/added-by": "დამატებულია Scratch Addons ბრაუზერის გაფართოების მიერ",
+  "mediarecorder/click-flag": "ელოდება...",
+  "mediarecorder/click-flag-description": "დააწკაპუნეთ მწვანე დროშაზე ჩაწერის დასაწყებად. დააწკაპუნეთ აქ ჩანაწერის გასაუქმებლად.",
+  "mediarecorder/record-until-stop-disabled": "ამ პარამეტრის გამოსაყენებლად უნდა ჩართოთ „{afterFlagOption}“."
+}

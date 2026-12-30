@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Izveidojiet mainīgo \"{name}\" visiem spraitiem",
+  "editor-searchable-dropdowns/createLocalVariable": "Izveidojiet mainīgo \"{name}\" tikai šim spraitam",
+  "editor-searchable-dropdowns/createGlobalList": "Izveidojiet sarakstu \"{name}\" visiem spraitiem",
+  "editor-searchable-dropdowns/createLocalList": "Izveidojiet sarakstu \"{name}\" tikai šim spraitam",
+  "editor-searchable-dropdowns/createBroadcast": "Izveidot ziņojumu \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Nav rezultātu"
+}

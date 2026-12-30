@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Пераключыць лукавую ачыстку",
+  "onion-skinning/settings": "Налады лушчэння лука",
+  "onion-skinning/previous": "Папярэднія касцюмы",
+  "onion-skinning/next": "Наступныя касцюмы",
+  "onion-skinning/opacity": "Непразрыстасць (%)",
+  "onion-skinning/opacityStep": "Крок непразрыстасці (%)",
+  "onion-skinning/mode": "Рэжым",
+  "onion-skinning/merge": "Аб'яднаць",
+  "onion-skinning/tint": "Таніроўка",
+  "onion-skinning/layering": "Напластаванне",
+  "onion-skinning/front": "Фронт",
+  "onion-skinning/behind": "Ззаду"
+}

@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Prepnúť sťahovanie cibule",
+  "onion-skinning/settings": "Nastavenia odlupovania cibule",
+  "onion-skinning/previous": "Predchádzajúce kostýmy",
+  "onion-skinning/next": "Ďalšie kostýmy",
+  "onion-skinning/opacity": "Nepriehľadnosť (%)",
+  "onion-skinning/opacityStep": "Krok nepriehľadnosti (%)",
+  "onion-skinning/mode": "Režim",
+  "onion-skinning/merge": "Zlúčiť",
+  "onion-skinning/tint": "Odtieň",
+  "onion-skinning/layering": "Vrstvenie",
+  "onion-skinning/front": "Predné",
+  "onion-skinning/behind": "vzadu"
+}

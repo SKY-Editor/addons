@@ -1,0 +1,13 @@
+{
+  "_locale": "jp",
+  "_locale_name": "英語",
+  "_general/blocks/green-flag": "旗",
+  "_general/blocks/clockwise": "時計回りに",
+  "_general/blocks/anticlockwise": "反時計回り",
+  "_general/restore/sprites": "スプライトを復元する",
+  "_general/restore/costumes": "コスチュームを復元する",
+  "_general/restore/sounds": "サウンドを復元する",
+  "_general/meta/managedBySa": "Scratch アドオンによって管理されています",
+  "_general/meta/addonSettings": "アドオン設定",
+  "_general/meta/message-from-sa": "Scratch アドオンからのメッセージ"
+}

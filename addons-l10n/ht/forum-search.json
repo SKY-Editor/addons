@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Chaje...",
+  "forum-search/error": "Erè chaje soti nan ScratchDB!",
+  "forum-search/none": "Rechèch ou a pa bay okenn rezilta",
+  "forum-search/username": "Non itilizatè:",
+  "forum-search/posts-here": "Itilizatè Posts isit la",
+  "forum-search/posts-sitewide": "Post itilizatè yo nan tout sit la",
+  "forum-search/last-edited-by": "Dènye modifye pa {username} ({datetime})",
+  "forum-search/placeholder": "Rechèch pòs yo",
+  "forum-search/relevance": "enpòtans",
+  "forum-search/newest": "dernye",
+  "forum-search/oldest": "pi ansyen",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

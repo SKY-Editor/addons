@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "ეგ ცვლადი არ არსებობს...",
+  "editor-devtools/replace": "დეველოპერის ხელსაწყოები: გადართეთ ყველა {name} ამ sprite-ში დასახელებული ცვლადისთვის:",
+  "editor-devtools/paste": "პასტა",
+  "editor-devtools/copy-all": "დააკოპირეთ ყველა",
+  "editor-devtools/copy-block": "კოპირების ბლოკი",
+  "editor-devtools/cut-block": "გაჭრა ბლოკი",
+  "editor-devtools/make-space": "გააკეთე სივრცე",
+  "editor-devtools/swap": "გაცვალეთ {var} Sprite-ში",
+  "editor-devtools/lists": "სიები",
+  "editor-devtools/variables": "ცვლადები"
+}

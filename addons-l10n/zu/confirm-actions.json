@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Yebo",
+  "confirm-actions/no": "Cha",
+  "confirm-actions/share": "Ingabe usukulungele ukwabelana ngephrojekthi yakho?",
+  "confirm-actions/unshare": "Uqinisekile ukuthi ufuna ukuyeka ukwabelana?",
+  "confirm-actions/follow": "Uqinisekile ukuthi ufuna ukulandela lo msebenzisi?",
+  "confirm-actions/unfollow": "Uqinisekile ukuthi ufuna ukuyeka ukulandela lo msebenzisi?",
+  "confirm-actions/accept-invite": "Yamukela Isimemo",
+  "confirm-actions/joinstudio": "Uqinisekile ukuthi ufuna ukujoyina lesi situdiyo?",
+  "confirm-actions/closetopic-title": "Vala Isihloko",
+  "confirm-actions/closetopic": "Uqinisekile ukuthi ufuna ukuvala lesi sihloko?",
+  "confirm-actions/cancelcomment-title": "Lahla Amazwana",
+  "confirm-actions/cancelcomment": "Uqinisekile ukuthi ufuna ukulahla amazwana akho?",
+  "confirm-actions/removeproject-title": "Susa Iphrojekthi",
+  "confirm-actions/removeproject": "Uqinisekile ukuthi ufuna ukususa le phrojekthi?"
+}

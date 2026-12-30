@@ -1,0 +1,13 @@
+{
+  "_locale": "kk",
+  "_locale_name": "Ағылшын",
+  "_general/blocks/green-flag": "жалау",
+  "_general/blocks/clockwise": "сағат тілімен",
+  "_general/blocks/anticlockwise": "сағат тіліне қарсы",
+  "_general/restore/sprites": "Спрайттарды қалпына келтіру",
+  "_general/restore/costumes": "Костюмдерді қалпына келтіру",
+  "_general/restore/sounds": "Дыбыстарды қалпына келтіру",
+  "_general/meta/managedBySa": "Scratch қосымшалары басқарады",
+  "_general/meta/addonSettings": "Қосымша параметрлері",
+  "_general/meta/message-from-sa": "Scratch Қосымшалардан хабар"
+}

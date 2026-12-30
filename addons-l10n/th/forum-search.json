@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "กำลังโหลด...",
+  "forum-search/error": "เกิดข้อผิดพลาดในการโหลดจาก ScratchDB!",
+  "forum-search/none": "การค้นหาของคุณไม่มีผลลัพธ์",
+  "forum-search/username": "ชื่อผู้ใช้:",
+  "forum-search/posts-here": "ผู้ใช้โพสต์ที่นี่",
+  "forum-search/posts-sitewide": "ผู้ใช้โพสต์ทั่วทั้งไซต์",
+  "forum-search/last-edited-by": "แก้ไขล่าสุดโดย {username} ({datetime})",
+  "forum-search/placeholder": "ค้นหาโพสต์",
+  "forum-search/relevance": "ความเกี่ยวข้อง",
+  "forum-search/newest": "ใหม่ล่าสุด",
+  "forum-search/oldest": "เก่าแก่ที่สุด",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

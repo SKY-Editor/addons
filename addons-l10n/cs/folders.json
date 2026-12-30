@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Otevřeno",
+  "folders/closed-folder": "Složka",
+  "folders/create-folder": "vytvořit složku",
+  "folders/add-to-folder": "přidat do složky: {folder}",
+  "folders/rename-folder": "přejmenovat složku",
+  "folders/remove-folder": "odstranit složku",
+  "folders/remove-from-folder": "odebrat ze složky",
+  "folders/rename-folder-prompt-title": "Přejmenovat složku",
+  "folders/rename-folder-prompt": "Přejmenovat složku na:",
+  "folders/name-prompt-title": "Vytvořit složku",
+  "folders/name-prompt": "Název složky:",
+  "folders/name-not-allowed": "Neplatný název složky",
+  "folders/confirm-backpack-folder": "Uložit celou složku do batohu?",
+  "folders/delete-folder-contents": "smazat vše ve složce",
+  "folders/delete-folder-contents-prompt-title": "Smazat vše ve složce",
+  "folders/delete-sprites-folder-contents-prompt": "Opravdu chcete smazat všechny sprity ve složce?\n\nSmazané sprity lze obnovit přechodem na Úpravy → Obnovit sprity.",
+  "folders/delete-costumes-folder-contents-prompt": "Opravdu chcete smazat všechny kostýmy ve složce?\n\nSmazané kostýmy lze obnovit v nabídce Upravit → Obnovit kostýmy.",
+  "folders/delete-sounds-folder-contents-prompt": "Opravdu chcete smazat všechny zvuky ve složce?\n\nSmazané zvuky lze obnovit v nabídce Úpravy → Obnovit zvuky."
+}

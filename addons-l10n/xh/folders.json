@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Ivuliwe",
+  "folders/closed-folder": "Isiqulathi seefayili",
+  "folders/create-folder": "yenza isiqulathi seefayili",
+  "folders/add-to-folder": "Yongeza kwisiqulathi seefayili: {folder}",
+  "folders/rename-folder": "ithiya ngokutsha incwadi eneenkcukacha",
+  "folders/remove-folder": "susa incwadi eneenkcukacha",
+  "folders/remove-from-folder": "susa kwisiqulathi seefayili",
+  "folders/rename-folder-prompt-title": "Phinda unike igama kwisiqulathi seefayili",
+  "folders/rename-folder-prompt": "Thiya ngokutsha isiqulathi seefayili ukuya kuthi:",
+  "folders/name-prompt-title": "Yenza isiqulathi seefayili",
+  "folders/name-prompt": "Igama lesiqulathi seefayili:",
+  "folders/name-not-allowed": "Igama lefolda elingasebenziyo",
+  "folders/confirm-backpack-folder": "Gcina isiqulathi seefayili kubhaka?",
+  "folders/delete-folder-contents": "cima zonke kwifolda",
+  "folders/delete-folder-contents-prompt-title": "Cima Konke Kwifolda",
+  "folders/delete-sprites-folder-contents-prompt": "Uqinisekile ukuba ufuna ukucima zonke iisprites kwisiqulathi seefayili?\n\nIisprites ezicinyiweyo zinokubuyiswa ngokuya kuHlela → Buyisela iSprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Uqinisekile ukuba ufuna ukucima zonke iimpahla ezikwifolda?\n\nImpahla ecinyiweyo inokubuyiselwa ngokuya kuHlela → Buyisela Iimpahla.",
+  "folders/delete-sounds-folder-contents-prompt": "Uqinisekile ukuba ufuna ukucima zonke izandi kwifolda?\n\nIzandi ezicinyiweyo zinokubuyiswa ngokuya kuHlela → Buyisela Izandi."
+}

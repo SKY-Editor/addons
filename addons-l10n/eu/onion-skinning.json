@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Aktibatu Tipula azala",
+  "onion-skinning/settings": "Tipula azalatzeko ezarpenak",
+  "onion-skinning/previous": "Aurreko jantziak",
+  "onion-skinning/next": "Hurrengo mozorroak",
+  "onion-skinning/opacity": "Opakotasuna (%)",
+  "onion-skinning/opacityStep": "Opakotasun urratsa (%)",
+  "onion-skinning/mode": "Modua",
+  "onion-skinning/merge": "Batu",
+  "onion-skinning/tint": "Tinta",
+  "onion-skinning/layering": "Geruzak egitea",
+  "onion-skinning/front": "Aurrealdea",
+  "onion-skinning/behind": "Atzean"
+}

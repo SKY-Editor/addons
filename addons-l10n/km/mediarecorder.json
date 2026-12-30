@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "កត់ត្រា",
+  "mediarecorder/stop": "បញ្ឈប់ការថត",
+  "mediarecorder/option-title": "ជម្រើសថត",
+  "mediarecorder/record-duration": "បញ្ចប់ការថតបន្ទាប់ពី៖",
+  "mediarecorder/start-delay": "ចាប់ផ្តើមថតបន្ទាប់ពី៖",
+  "mediarecorder/seconds": "វិនាទី",
+  "mediarecorder/starting-in": "ចាប់ផ្តើមនៅ {secs}...",
+  "mediarecorder/record-audio": "ថតសំឡេងគម្រោង",
+  "mediarecorder/record-mic": "ថតសំឡេងមីក្រូហ្វូន",
+  "mediarecorder/record-audio-description": "វា​មិន​រួម​បញ្ចូល​អត្ថបទ​ទៅ​ការ​និយាយ​ទេ។",
+  "mediarecorder/record-after-flag": "រង់ចាំរហូតដល់ទង់ពណ៌បៃតងត្រូវបានចុច",
+  "mediarecorder/record-until-stop": "បញ្ចប់ការថតនៅពេលដែលគម្រោងត្រូវបានបញ្ឈប់",
+  "mediarecorder/record-description": "ថតវីដេអូនៃដំណាក់កាល ហើយរក្សាទុកវាទៅក្នុងកុំព្យូទ័ររបស់អ្នកជាឯកសារ {extension} បន្ទាប់ពីថតចប់។",
+  "mediarecorder/record-note": "ចំណាំ៖ អថេរ បញ្ជី និងអ្នកតាមដាន ក៏ដូចជាការសួរសំណួរនឹងមិនអាចមើលឃើញនៅក្នុងការថតនោះទេ។",
+  "mediarecorder/start": "ចាប់ផ្តើម",
+  "mediarecorder/cancel": "បោះបង់",
+  "mediarecorder/added-by": "បន្ថែមដោយ Scratch ផ្នែកបន្ថែមកម្មវិធីរុករកតាមអ៊ីនធឺណិត Addons",
+  "mediarecorder/click-flag": "កំពុងរង់ចាំ...",
+  "mediarecorder/click-flag-description": "ចុចទង់ពណ៌បៃតងដើម្បីចាប់ផ្តើមថត។ ចុចទីនេះដើម្បីបោះបង់ការថត។",
+  "mediarecorder/record-until-stop-disabled": "អ្នកត្រូវបើក ​​\"{afterFlagOption}\" ដើម្បីប្រើជម្រើសនេះ។"
+}

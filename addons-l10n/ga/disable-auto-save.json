@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Scoir go Leathanach an Tionscadail",
+  "disable-auto-save/alert-subtitle": "Teachtaireacht ón addon \"Díchumasaigh uathshábháil\".",
+  "disable-auto-save/unsaved-changes": "Ar mhaith leat do chuid athruithe a shábháil sula bhfágann tú an t-eagarthóir?",
+  "disable-auto-save/save": "Sábháil",
+  "disable-auto-save/discard": "Ná sábháil",
+  "disable-auto-save/cancel": "Ar ais"
+}

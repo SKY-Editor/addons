@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "მოძებნეთ პროექტები",
+  "search-my-stuff/studio-placeholder": "მოძებნეთ სტუდიები",
+  "search-my-stuff/trash-placeholder": "ნაგვის ძებნა",
+  "search-my-stuff/search-by": "ძიება",
+  "search-my-stuff/progress-header": "ძიება...",
+  "search-my-stuff/progress-tip": "{number, plural, one {აქამდე მოძებნილია 1 ელემენტი.} other {აქამდე მოძებნილია # ელემენტი.}}",
+  "search-my-stuff/load-more-header": "ეს არის ყველაფერი, რაც აქამდე ვიპოვეთ.",
+  "search-my-stuff/load-more-tip": "თუ ვერ იპოვეთ რასაც ეძებდით, სცადეთ მეტი ჩატვირთვა ან შეცვალოთ ჩამოსაშლელი სია Search By პროექტების სხვადასხვა ნაკრების მოსაძიებლად.\nთუ ბევრ არასასურველ შედეგს იღებთ, სცადეთ თქვენი ძიება უფრო კონკრეტული გახადოთ.",
+  "search-my-stuff/end-header": "ეს არის ყველაფერი, რაც ჩვენ ვიპოვეთ თქვენი ძიებისთვის.",
+  "search-my-stuff/end-tip": "თუ ვერ იპოვეთ ის, რასაც ეძებდით, შეამოწმეთ ბეჭდვითი შეცდომები ან შეცვალეთ თქვენი ძიების ფორმულირება.",
+  "search-my-stuff/no-results-header": "ჩვენ ვერ ვიპოვეთ რაიმე შესატყვისი თქვენი ძიებისთვის.",
+  "search-my-stuff/no-results-tip": "შეამოწმეთ შეცდომები ან სცადეთ თქვენი საძიებო ტერმინების შეცვლა."
+}

@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - Wolkspultsjes",
+  "cloud-games/no-users": "Gjin brûkers dy't op it stuit spylje",
+  "cloud-games/loading": "Loading...",
+  "cloud-games/general-error": "Koe projekten net lade.",
+  "cloud-games/server-error": "It liket derop dat de Scratch tsjinner in probleem hat.",
+  "cloud-games/no-projects": "D'r binne gjin projekten om te werjaan.",
+  "cloud-games/change-display": "Jo kinne selektearje hokker projekten of studio's hjir te werjaan yn 'e {settings}.",
+  "cloud-games/change-display-open": "Jo kinne ek op \"{buttonName}\" hjirûnder klikke om ta te foegjen fanút de aktuele ljepper.",
+  "cloud-games/change-display-2": "Jo kinne ek in projekt of in studio iepenje en klikje op \"Dit projekt taheakje\" of \"Dizze studio taheakje\" knop yn dizze popup.",
+  "cloud-games/addon-settings": "addon ynstellings",
+  "cloud-games/add-project": "Foegje dit projekt ta",
+  "cloud-games/add-project-desc": "Klikje om it projekt fan it aktive ljepblêd ta te foegjen oan de list.",
+  "cloud-games/add-studio": "Foegje dizze studio ta",
+  "cloud-games/add-studio-desc": "Klikje om de studio fan it aktive ljepblêd ta te foegjen oan de list.",
+  "cloud-games/added": "Added!",
+  "cloud-games/fetch-error": "Koe wolkgegevens net laden foar dit projekt:"
+}

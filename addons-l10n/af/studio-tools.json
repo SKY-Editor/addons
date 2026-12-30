@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Bevorder Kurators",
+  "studio-tools/remove-new": "Verwyder Kurators",
+  "studio-tools/leave": "Los",
+  "studio-tools/leave-new": "Verlaat Studio",
+  "studio-tools/promote-btn": "Bevorder",
+  "studio-tools/remove-btn": "Verwyder",
+  "studio-tools/leave-confirm": "Is jy seker jy wil hierdie ateljee verlaat?",
+  "studio-tools/added-by": "Knoppie bygevoeg deur Scratch Addons-blaaieruitbreiding",
+  "studio-tools/invalid-username": "Die gebruikernaam is nie geldig nie.",
+  "studio-tools/not-curator": "Die gebruiker is nie 'n kurator nie.",
+  "studio-tools/401": "Hmm, dit lyk of jy dit nie mag doen nie. Maak seker jy is aangemeld.",
+  "studio-tools/server-down": "Dit lyk of die Scratch bediener af is.",
+  "studio-tools/unknown-error": "Iets het verkeerd geloop, probeer weer.",
+  "studio-tools/promoted": "Bevorder {username} tot die bestuurder.",
+  "studio-tools/removed": "{username} uit die ateljee verwyder.",
+  "studio-tools/max-managers-reached": "Hierdie ateljee het die limiet van {max} bestuurders bereik.",
+  "studio-tools/too-many-managers": "Jy moet sommige bestuurders verwyder voordat jy bevorder."
+}

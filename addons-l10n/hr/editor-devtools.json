@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Ta varijabla ne postoji...",
+  "editor-devtools/replace": "Alati za razvojne programere: Zamijenite sve {name} u ovom spriteu za varijablu pod nazivom:",
+  "editor-devtools/paste": "Zalijepite",
+  "editor-devtools/copy-all": "Kopiraj sve",
+  "editor-devtools/copy-block": "Kopiraj blok",
+  "editor-devtools/cut-block": "Cut Block",
+  "editor-devtools/make-space": "Napravi prostor",
+  "editor-devtools/swap": "Zamijenite {var} u Spriteu",
+  "editor-devtools/lists": "popisi",
+  "editor-devtools/variables": "varijable"
+}

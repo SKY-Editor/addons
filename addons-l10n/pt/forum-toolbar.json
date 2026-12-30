@@ -1,0 +1,16 @@
+{
+  "forum-toolbar/link": "Link para:",
+  "forum-toolbar/wp": "Wikipédia",
+  "forum-toolbar/prompt-wp": "Título na Wikipédia:",
+  "forum-toolbar/wiki": "Scratch Wiki",
+  "forum-toolbar/prompt-wiki": "Título no Scratch Wiki:",
+  "forum-toolbar/google": "Pesquisa Google",
+  "forum-toolbar/prompt-google": "Palavra-chave de pesquisa:",
+  "forum-toolbar/dictionary": "Dicionário.com",
+  "forum-toolbar/prompt-dictionary": "Palavra:",
+  "forum-toolbar/center": "Centro",
+  "forum-toolbar/code": "Código",
+  "forum-toolbar/prompt-code": "Idioma (para destaque):",
+  "forum-toolbar/color": "Cor",
+  "forum-toolbar/prompt-color": "Cor:"
+}

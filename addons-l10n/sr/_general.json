@@ -1,0 +1,13 @@
+{
+  "_locale": "ен",
+  "_locale_name": "енглески",
+  "_general/blocks/green-flag": "застава",
+  "_general/blocks/clockwise": "у смеру казаљке на сату",
+  "_general/blocks/anticlockwise": "супротно смеру казаљке на сату",
+  "_general/restore/sprites": "Ресторе Спритес",
+  "_general/restore/costumes": "Ресторе Цостумес",
+  "_general/restore/sounds": "Ресторе Соундс",
+  "_general/meta/managedBySa": "Управља Scratch Аддонс",
+  "_general/meta/addonSettings": "Аддон Сеттингс",
+  "_general/meta/message-from-sa": "Порука од Scratch Аддонс"
+}

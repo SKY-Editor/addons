@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "ค้นหาโครงการ",
+  "search-my-stuff/studio-placeholder": "ค้นหาสตูดิโอ",
+  "search-my-stuff/trash-placeholder": "ค้นหาถังขยะ",
+  "search-my-stuff/search-by": "ค้นหาโดย",
+  "search-my-stuff/progress-header": "กำลังค้นหา...",
+  "search-my-stuff/progress-tip": "{number, plural, one {ค้นหาแล้ว 1 รายการ} other {มีการค้นหา # รายการจนถึงตอนนี้}}",
+  "search-my-stuff/load-more-header": "นั่นคือทั้งหมดที่เราพบจนถึงตอนนี้",
+  "search-my-stuff/load-more-tip": "หากคุณไม่พบสิ่งที่คุณกำลังมองหา ให้ลองโหลดเพิ่มหรือเปลี่ยนเมนูแบบเลื่อนลงค้นหาตามเพื่อค้นหาชุดโปรเจ็กต์ต่างๆ\nหากคุณได้รับผลลัพธ์ที่ไม่ต้องการจำนวนมาก ให้ลองทำให้การค้นหาของคุณเจาะจงมากขึ้น",
+  "search-my-stuff/end-header": "นั่นคือทั้งหมดที่เราพบสำหรับการค้นหาของคุณ",
+  "search-my-stuff/end-tip": "หากคุณไม่พบสิ่งที่คุณกำลังมองหา ให้ตรวจสอบการพิมพ์ผิดหรือเปลี่ยนคำในการค้นหาของคุณ",
+  "search-my-stuff/no-results-header": "เราไม่พบรายการที่ตรงกับการค้นหาของคุณ",
+  "search-my-stuff/no-results-tip": "ตรวจสอบการพิมพ์ผิดหรือลองเปลี่ยนคำค้นหาของคุณ"
+}

@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Záznam",
+  "mediarecorder/stop": "Zastaviť nahrávanie",
+  "mediarecorder/option-title": "Možnosti nahrávania",
+  "mediarecorder/record-duration": "Ukončiť nahrávanie po:",
+  "mediarecorder/start-delay": "Spustite nahrávanie po:",
+  "mediarecorder/seconds": "sekúnd",
+  "mediarecorder/starting-in": "Začína sa o {secs}...",
+  "mediarecorder/record-audio": "Nahrajte zvuk projektu",
+  "mediarecorder/record-mic": "Nahrajte zvuk mikrofónu",
+  "mediarecorder/record-audio-description": "To nezahŕňa prevod textu na reč.",
+  "mediarecorder/record-after-flag": "Počkajte, kým neklikne zelená vlajka",
+  "mediarecorder/record-until-stop": "Ukončite nahrávanie, keď je projekt zastavený",
+  "mediarecorder/record-description": "Nahrajte video zo scény a po dokončení nahrávania ho uložte do počítača ako súbor {extension}.",
+  "mediarecorder/record-note": "Poznámka: Monitory premenných, zoznamov a reportérov, ako aj výzvy na opýtanie nebudú v zázname viditeľné.",
+  "mediarecorder/start": "Štart",
+  "mediarecorder/cancel": "Zrušiť",
+  "mediarecorder/added-by": "Pridané Scratch rozšírenie prehliadača Addons",
+  "mediarecorder/click-flag": "Čakanie...",
+  "mediarecorder/click-flag-description": "Kliknutím na zelenú vlajku spustíte nahrávanie. Kliknutím sem prerušíte nahrávanie.",
+  "mediarecorder/record-until-stop-disabled": "Ak chcete použiť túto možnosť, musíte povoliť „{afterFlagOption}“."
+}

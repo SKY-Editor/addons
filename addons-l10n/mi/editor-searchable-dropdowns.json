@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Waihangahia te taurangi \"{name}\" mo nga sprites katoa",
+  "editor-searchable-dropdowns/createLocalVariable": "Waihangahia te taurangi \"{name}\" mo tenei sprite anake",
+  "editor-searchable-dropdowns/createGlobalList": "Waihangahia he rarangi \"{name}\" mo nga sprites katoa",
+  "editor-searchable-dropdowns/createLocalList": "Waihangahia he rarangi \"{name}\" mo tenei sprite anake",
+  "editor-searchable-dropdowns/createBroadcast": "Waihanga karere \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Karekau he hua"
+}

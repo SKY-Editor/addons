@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "Načítání podkladů ({loaded}/{loading})...",
+  "progress-bar/loading-project": "Načítání dat projektu..."
+}

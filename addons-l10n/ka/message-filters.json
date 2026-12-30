@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "შეტყობინებების ჩვენება:",
+  "message-filters/studio": "სტუდიური საქმიანობა",
+  "message-filters/comment": "კომენტარები",
+  "message-filters/favorite": "რჩეულები",
+  "message-filters/love": "უყვარს",
+  "message-filters/remix": "რემიქსები",
+  "message-filters/follow": "მიჰყვება",
+  "message-filters/invite": "სტუდია იწვევს",
+  "message-filters/forum": "ფორუმის აქტივობა",
+  "message-filters/promotion": "სტუდიის აქციები"
+}

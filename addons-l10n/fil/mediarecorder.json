@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Itala",
+  "mediarecorder/stop": "Ihinto ang Pagre-record",
+  "mediarecorder/option-title": "Mga Opsyon sa Pag-record",
+  "mediarecorder/record-duration": "Tapusin ang pagre-record pagkatapos ng:",
+  "mediarecorder/start-delay": "Magsimulang mag-record pagkatapos ng:",
+  "mediarecorder/seconds": "segundo",
+  "mediarecorder/starting-in": "Simula sa {secs}...",
+  "mediarecorder/record-audio": "I-record ang audio ng proyekto",
+  "mediarecorder/record-mic": "Mag-record ng audio ng mikropono",
+  "mediarecorder/record-audio-description": "Hindi kasama dito ang Text-to-Speech.",
+  "mediarecorder/record-after-flag": "Maghintay hanggang ma-click ang berdeng bandila",
+  "mediarecorder/record-until-stop": "Tapusin ang pagre-record kapag itinigil ang proyekto",
+  "mediarecorder/record-description": "Mag-record ng video ng entablado at i-save ito sa iyong computer bilang {extension} file pagkatapos ng pag-record.",
+  "mediarecorder/record-note": "Tandaan: Ang variable, list, at reporter na monitor, pati na rin ang ask prompts ay hindi makikita sa recording.",
+  "mediarecorder/start": "Magsimula",
+  "mediarecorder/cancel": "Kanselahin",
+  "mediarecorder/added-by": "Idinagdag ng Scratch Addons browser extension",
+  "mediarecorder/click-flag": "Naghihintay...",
+  "mediarecorder/click-flag-description": "I-click ang berdeng bandila upang simulan ang pagre-record. Mag-click dito upang i-abort ang pag-record.",
+  "mediarecorder/record-until-stop-disabled": "Kailangan mong paganahin ang \"{afterFlagOption}\" upang magamit ang opsyong ito."
+}

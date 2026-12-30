@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Tionscadail cuardaigh",
+  "search-my-stuff/studio-placeholder": "Stiúideonna cuardaigh",
+  "search-my-stuff/trash-placeholder": "Cuardaigh bruscar",
+  "search-my-stuff/search-by": "Cuardaigh de réir",
+  "search-my-stuff/progress-header": "Ag cuardach...",
+  "search-my-stuff/progress-tip": "{number, plural, one {Cuardaíodh 1 mhír go dtí seo.} other {Cuardaíodh # mhír go dtí seo.}}",
+  "search-my-stuff/load-more-header": "Sin go léir atá aimsithe againn go dtí seo.",
+  "search-my-stuff/load-more-tip": "Mura bhfuair tú a raibh uait, bain triail as a thuilleadh a lódáil nó a athrú ar an gcnuasach anuas Cuardaigh chun tacair éagsúla tionscadal a chuardach.\nMá tá go leor torthaí gan iarraidh á fháil agat, déan iarracht do chuardach a dhéanamh níos sainiúla.",
+  "search-my-stuff/end-header": "Sin go léir a fuaireamar le haghaidh do chuardach.",
+  "search-my-stuff/end-tip": "Mura bhfuair tú an rud a bhí uait, seiceáil le haghaidh clóscríobh nó athraigh foclaíocht do chuardaigh.",
+  "search-my-stuff/no-results-header": "Níorbh fhéidir linn teacht ar aon meaitseáil le do chuardach.",
+  "search-my-stuff/no-results-tip": "Seiceáil le haghaidh typos nó bain triail as do théarmaí cuardaigh a athrú."
+}

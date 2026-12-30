@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Bude",
+  "folders/closed-folder": "Jaka",
+  "folders/create-folder": "ƙirƙirar babban fayil",
+  "folders/add-to-folder": "ƙara zuwa babban fayil: {folder}",
+  "folders/rename-folder": "sake suna babban fayil",
+  "folders/remove-folder": "cire babban fayil",
+  "folders/remove-from-folder": "cire daga babban fayil",
+  "folders/rename-folder-prompt-title": "Sake suna Jaka",
+  "folders/rename-folder-prompt": "Sake suna babban fayil zuwa:",
+  "folders/name-prompt-title": "Ƙirƙiri Jaka",
+  "folders/name-prompt": "Sunan babban fayil:",
+  "folders/name-not-allowed": "Sunan babban fayil mara inganci",
+  "folders/confirm-backpack-folder": "Ajiye gaba ɗaya babban fayil zuwa jakar baya?",
+  "folders/delete-folder-contents": "share duk a cikin babban fayil",
+  "folders/delete-folder-contents-prompt-title": "Goge Duk a Jaka",
+  "folders/delete-sprites-folder-contents-prompt": "Shin kun tabbata kuna son goge duk sprites a cikin babban fayil ɗin?\n\nZa a iya dawo da gogewar sprite ta hanyar zuwa Edit → Restore Sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Shin kun tabbata kuna son goge duk kayan da ke cikin jakar?\n\nZa a iya dawo da kayan da aka goge ta hanyar zuwa Edita → Mayar da Kayayyaki.",
+  "folders/delete-sounds-folder-contents-prompt": "Shin kun tabbata kuna son share duk sautunan da ke cikin babban fayil ɗin?\n\n Ana iya dawo da gogewar sautunan ta hanyar zuwa Shirya → Mayar da Sauti."
+}

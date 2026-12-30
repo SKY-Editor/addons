@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Просування кураторів",
+  "studio-tools/remove-new": "Видалити кураторів",
+  "studio-tools/leave": "Залиште",
+  "studio-tools/leave-new": "Вийти зі студії",
+  "studio-tools/promote-btn": "Просувати",
+  "studio-tools/remove-btn": "видалити",
+  "studio-tools/leave-confirm": "Ви впевнені, що бажаєте залишити цю студію?",
+  "studio-tools/added-by": "Кнопка додана розширенням для браузера Scratch Addons",
+  "studio-tools/invalid-username": "Ім'я користувача недійсне.",
+  "studio-tools/not-curator": "Користувач не є куратором.",
+  "studio-tools/401": "Хм, здається, вам це заборонено. Переконайтеся, що ви ввійшли в систему.",
+  "studio-tools/server-down": "Здається, сервер Scratch не працює.",
+  "studio-tools/unknown-error": "Щось пішло не так, повторіть спробу.",
+  "studio-tools/promoted": "Підвищений {username} до менеджера.",
+  "studio-tools/removed": "Видалено {username} зі студії.",
+  "studio-tools/max-managers-reached": "Ця студія досягла ліміту {max} менеджерів.",
+  "studio-tools/too-many-managers": "Ви повинні видалити деяких менеджерів перед підвищенням."
+}

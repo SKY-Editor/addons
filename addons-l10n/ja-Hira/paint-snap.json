@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "スナップの切り替え",
+  "paint-snap/settings": "スナップ設定",
+  "paint-snap/snapTo": "スナップ先:",
+  "paint-snap/pageEdges": "ページの端",
+  "paint-snap/pageCenter": "ページの中央",
+  "paint-snap/pageAxes": "ページの x 軸と y 軸",
+  "paint-snap/pageCorners": "ページの隅",
+  "paint-snap/objectEdges": "オブジェクトのエッジ",
+  "paint-snap/objectCenters": "オブジェクトの中心",
+  "paint-snap/objectMidlines": "オブジェクトの正中線",
+  "paint-snap/objectCorners": "オブジェクトの角",
+  "paint-snap/snapFrom": "スナップ元:",
+  "paint-snap/boxCenter": "選択範囲の中心",
+  "paint-snap/boxCorners": "選択範囲の隅",
+  "paint-snap/boxEdgeMids": "選択エッジの中点",
+  "paint-snap/threshold": "スナップ距離",
+  "paint-snap/on": "オン",
+  "paint-snap/off": "オフ"
+}

@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Grabatu",
+  "mediarecorder/stop": "Gelditu grabaketa",
+  "mediarecorder/option-title": "Grabatzeko aukerak",
+  "mediarecorder/record-duration": "Amaitu grabaketa ondoren:",
+  "mediarecorder/start-delay": "Hasi grabatzen ondoren:",
+  "mediarecorder/seconds": "segundoak",
+  "mediarecorder/starting-in": "{secs}n hasita...",
+  "mediarecorder/record-audio": "Grabatu proiektuaren audioa",
+  "mediarecorder/record-mic": "Grabatu mikrofonoaren audioa",
+  "mediarecorder/record-audio-description": "Honek ez du Testutik Ahozkotasuna barne hartzen.",
+  "mediarecorder/record-after-flag": "Itxaron bandera berdea klik egin arte",
+  "mediarecorder/record-until-stop": "Amaitu grabaketa proiektua gelditzen denean",
+  "mediarecorder/record-description": "Grabatu eszenatokiaren bideo bat eta gorde ordenagailuan {extension} fitxategi gisa grabaketa amaitu ondoren.",
+  "mediarecorder/record-note": "Oharra: Aldagaiak, zerrendak eta berriemaileen monitoreak, baita galdetzeko abisuak ez dira ikusgai egongo grabazioan.",
+  "mediarecorder/start": "Hasi",
+  "mediarecorder/cancel": "Utzi",
+  "mediarecorder/added-by": "Scratch Gehigarriak arakatzailearen luzapenak gehitu du",
+  "mediarecorder/click-flag": "Zain...",
+  "mediarecorder/click-flag-description": "Egin klik bandera berdea grabatzen hasteko. Egin klik hemen grabazioa bertan behera uzteko.",
+  "mediarecorder/record-until-stop-disabled": "Aukera hau erabiltzeko \"{afterFlagOption}\" gaitu behar duzu."
+}

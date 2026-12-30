@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Жобаларды іздеу",
+  "search-my-stuff/studio-placeholder": "Студияларды іздеу",
+  "search-my-stuff/trash-placeholder": "Қоқысты іздеу",
+  "search-my-stuff/search-by": "бойынша іздеу",
+  "search-my-stuff/progress-header": "Іздеуде...",
+  "search-my-stuff/progress-tip": "{number, plural, one {Осы уақытқа дейін 1 элемент ізделді.} other {Осы уақытқа дейін # элемент ізделді.}}",
+  "search-my-stuff/load-more-header": "Осы уақытқа дейін тапқанымыз осы.",
+  "search-my-stuff/load-more-tip": "Іздегеніңізді таппасаңыз, көбірек жүктеп көріңіз немесе әртүрлі жобалар жинағын іздеу үшін «Іздеу» ашылмалы тізімін өзгертіп көріңіз.\nЕгер қажетсіз нәтижелер көп болса, іздеуді нақтырақ етіп көріңіз.",
+  "search-my-stuff/end-header": "Сіздің іздеуіңіз үшін тапқанымыз осы ғана.",
+  "search-my-stuff/end-tip": "Егер сіз іздеген нәрсені таппасаңыз, қателерді тексеріңіз немесе іздеу мәтінін өзгертіңіз.",
+  "search-my-stuff/no-results-header": "Іздеуіңізге сәйкестік табылмады.",
+  "search-my-stuff/no-results-tip": "Теру қателерін тексеріңіз немесе іздеу шарттарын өзгертіп көріңіз."
+}

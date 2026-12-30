@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Εναλλαγή Snapping",
+  "paint-snap/settings": "Snap Settings",
+  "paint-snap/snapTo": "Μεταβείτε σε:",
+  "paint-snap/pageEdges": "Τα άκρα της σελίδας",
+  "paint-snap/pageCenter": "Κέντρο της σελίδας",
+  "paint-snap/pageAxes": "Σελίδα x και y άξονες",
+  "paint-snap/pageCorners": "Γωνίες της σελίδας",
+  "paint-snap/objectEdges": "Άκρες αντικειμένων",
+  "paint-snap/objectCenters": "Κέντρα αντικειμένων",
+  "paint-snap/objectMidlines": "Μέσες γραμμές αντικειμένων",
+  "paint-snap/objectCorners": "Γωνίες αντικειμένων",
+  "paint-snap/snapFrom": "Στιγμιότυπο από:",
+  "paint-snap/boxCenter": "Κέντρο επιλογής",
+  "paint-snap/boxCorners": "Γωνίες επιλογής",
+  "paint-snap/boxEdgeMids": "Επιλογή μεσαίων άκρων",
+  "paint-snap/threshold": "Απόσταση σπασίματος",
+  "paint-snap/on": "Ενεργό",
+  "paint-snap/off": "Απενεργοποίηση"
+}

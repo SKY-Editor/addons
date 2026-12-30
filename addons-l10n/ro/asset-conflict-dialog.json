@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importă și redenumește",
+  "asset-conflict-dialog/replace": "Importați și înlocuiți",
+  "asset-conflict-dialog/skip": "Omite și nu importa",
+  "asset-conflict-dialog/applyToAll": "Faceți asta pentru toate conflictele",
+  "asset-conflict-dialog/dialogText": "Un material numit {fileName} există deja.",
+  "asset-conflict-dialog/title": "Redenumiți, înlocuiți sau ignorați elementele"
+}

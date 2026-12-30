@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - Dipapadi tša leru",
+  "cloud-games/no-users": "Ga go na badiriši bao ba bapalago ga bjale",
+  "cloud-games/loading": "Loading...",
+  "cloud-games/general-error": "Ga se ya kgona go laetša diprotšeke.",
+  "cloud-games/server-error": "Go bonagala eka seva ya Scratch e na le bothata.",
+  "cloud-games/no-projects": "Ga go na diprotšeke tšeo di swanetšego go bontšhwa.",
+  "cloud-games/change-display": "O ka kgetha gore ke diprotšeke goba distudio dife tšeo o tlago go di bontšha mo go {settings}.",
+  "cloud-games/change-display-open": "O ka klika gape \"{buttonName}\" ka fase go oketša go tšwa go thepo ya bjale.",
+  "cloud-games/change-display-2": "O ka bula gape le porojeke goba setudio gomme wa klika konope ya \"Eketša porojeke ye\" goba \"Eketša setudio se\" mo go popup ye.",
+  "cloud-games/addon-settings": "dipeakanyo tša addon",
+  "cloud-games/add-project": "Oketša porojeke ye",
+  "cloud-games/add-project-desc": "Klika go oketša porojeke go tšwa go thepo ya bjale go ya lenaneong.",
+  "cloud-games/add-studio": "Oketša setudio se",
+  "cloud-games/add-studio-desc": "Klika go oketša setudio go tšwa go thepo ya bjale go lenaneo.",
+  "cloud-games/added": "Go okeditšwe!",
+  "cloud-games/fetch-error": "Ga se ya kgona go laetša datha ya leru bakeng sa projeke ye:"
+}

@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Гэтая зменная не існуе ...",
+  "editor-devtools/replace": "Інструменты распрацоўніка: пераключыце ўсе {name} у гэтым спрайце на зменную з назвай:",
+  "editor-devtools/paste": "Уставіць",
+  "editor-devtools/copy-all": "Скапіраваць усё",
+  "editor-devtools/copy-block": "Капіяваць блок",
+  "editor-devtools/cut-block": "Cut Block",
+  "editor-devtools/make-space": "Зрабіць месца",
+  "editor-devtools/swap": "Памяняйце месцамі {var} у Sprite",
+  "editor-devtools/lists": "спісы",
+  "editor-devtools/variables": "зменныя"
+}

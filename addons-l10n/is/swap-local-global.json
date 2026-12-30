@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Umbreyta í \"Aðeins fyrir þennan sprite\"",
+  "swap-local-global/to-global": "Umbreyta í \"Fyrir alla sprites\"",
+  "swap-local-global/cant-convert-to-local": "Ekki er hægt að umbreyta vegna þess að það er notað af mörgum sprites: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Ekki er hægt að breyta skýjabreytum eingöngu í þennan sprite.",
+  "swap-local-global/cant-convert-stage": "Stigið getur ekki haft breytur eingöngu fyrir þennan sprite.",
+  "swap-local-global/cant-convert-conflict": "Ekki er hægt að umbreyta vegna þess að það myndi stangast á við breytur í öðrum sprite: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Ekki er hægt að breyta því það er notað af öðrum sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Endurnefna eða breyta breytu",
+  "swap-local-global/edit-list-option": "Endurnefna eða breyta lista",
+  "swap-local-global/edit-variable-header": "Breyta breytu",
+  "swap-local-global/edit-list-header": "Breyta lista",
+  "swap-local-global/edit": "Breyta eiginleikum:"
+}

@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Afslut til projektside",
+  "disable-auto-save/alert-subtitle": "Besked fra tilføjelsen \"Deaktiver automatisk lagring\".",
+  "disable-auto-save/unsaved-changes": "Vil du gemme dine ændringer, før du forlader editoren?",
+  "disable-auto-save/save": "Gem",
+  "disable-auto-save/discard": "Gem ikke",
+  "disable-auto-save/cancel": "Tilbage"
+}

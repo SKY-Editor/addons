@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Erakutsi mezuak:",
+  "message-filters/studio": "Estudioko jarduera",
+  "message-filters/comment": "Iruzkinak",
+  "message-filters/favorite": "Gogokoak",
+  "message-filters/love": "Maitasunak",
+  "message-filters/remix": "Remixak",
+  "message-filters/follow": "Jarraitzen du",
+  "message-filters/invite": "Estudioak gonbidatzen ditu",
+  "message-filters/forum": "Foroko jarduera",
+  "message-filters/promotion": "Estudioen promozioak"
+}

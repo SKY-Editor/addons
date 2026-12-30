@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Та варијабла не постоји...",
+  "editor-devtools/replace": "Алати за програмере: Замените све {name} у овом сприте-у за променљиву под називом:",
+  "editor-devtools/paste": "Залепите",
+  "editor-devtools/copy-all": "Копирај све",
+  "editor-devtools/copy-block": "Блок копирања",
+  "editor-devtools/cut-block": "Цут Блоцк",
+  "editor-devtools/make-space": "Маке Спаце",
+  "editor-devtools/swap": "Замените {var} у Сприте",
+  "editor-devtools/lists": "листе",
+  "editor-devtools/variables": "променљиве"
+}

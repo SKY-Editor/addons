@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "アセットをロード中 ({loaded}/{loading})...",
+  "progress-bar/loading-project": "プロジェクトデータをロード中..."
+}

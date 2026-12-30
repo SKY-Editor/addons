@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "მინიატურების დაყენება",
+  "animated-thumb/dropdown-upload": "ატვირთეთ მორგებული მინიატურა",
+  "animated-thumb/added-by": "ღილაკი დამატებულია Scratch Addons ბრაუზერის გაფართოების მიერ",
+  "animated-thumb/close": "დახურვა",
+  "animated-thumb/successful": "ესკიზი აიტვირთა.",
+  "animated-thumb/server-error": "მინიატურა ვერ აიტვირთა Scratch სერვერის შეცდომის გამო. გთხოვთ, სცადოთ მოგვიანებით.",
+  "animated-thumb/error": "ესკიზი ვერ აიტვირთა.",
+  "animated-thumb/too-big": "ფაილი ძალიან დიდია.",
+  "animated-thumb/gif": "ანიმაციური ესკიზის მქონე პროექტები შესაძლოა არ გამოჩნდეს Scratch პირველ გვერდზე და ძიების შედეგებზე. მაინც ატვირთე?",
+  "animated-thumb/if-unsuccessful": "თუ ეს არ არის ეს მინიატურა, რომელიც ახლა ატვირთეთ, Scratch სერვერს შეიძლება ჰქონდეს პრობლემა. გთხოვთ, მოითმინოთ რამდენიმე საათი და სცადოთ ხელახლა."
+}

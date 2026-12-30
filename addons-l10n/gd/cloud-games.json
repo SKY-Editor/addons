@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - Geamannan sgòthan",
+  "cloud-games/no-users": "Chan eil luchd-cleachdaidh a’ cluich an-dràsta",
+  "cloud-games/loading": "A' luchdachadh...",
+  "cloud-games/general-error": "Cha b' urrainn dhuinn pròiseactan a luchdachadh.",
+  "cloud-games/server-error": "Tha e coltach gu bheil duilgheadas aig an fhrithealaiche Scratch.",
+  "cloud-games/no-projects": "Chan eil pròiseactan sam bith ri thaisbeanadh.",
+  "cloud-games/change-display": "Faodaidh tu taghadh dè na pròiseactan no na stiùideothan a sheallas tu an seo san {settings}.",
+  "cloud-games/change-display-open": "Faodaidh tu cuideachd briogadh air \"{buttonName}\" gu h-ìosal gus cuir ris bhon taba làithreach.",
+  "cloud-games/change-display-2": "Faodaidh tu cuideachd pròiseact no stiùidio fhosgladh agus briogadh air a’ phutan “Cuir am pròiseact seo ris” no “Cuir an stiùidio seo ris” anns a’ phriob-uinneag seo.",
+  "cloud-games/addon-settings": "roghainnean addon",
+  "cloud-games/add-project": "Cuir ris a’ phròiseact seo",
+  "cloud-games/add-project-desc": "Cliog gus am pròiseact bhon taba làithreach a chur ris an liosta.",
+  "cloud-games/add-studio": "Cuir ris an stiùidio seo",
+  "cloud-games/add-studio-desc": "Cliog gus an stiùidio bhon taba gnàthach a chur ris an liosta.",
+  "cloud-games/added": "Air a chur ris!",
+  "cloud-games/fetch-error": "Cha b' urrainn dhuinn dàta neòil a luchdachadh airson a' phròiseict seo:"
+}

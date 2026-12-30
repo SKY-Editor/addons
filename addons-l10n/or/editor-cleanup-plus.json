@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {କ୍ଲିନଅପ୍ ପ୍ଲସ୍: 1 ଅନାଥ ଶିଶୁ ସାମ୍ବାଦିକ ବ୍ଲକ ବିଲୋପ କରନ୍ତୁ?} other {ବିକାଶକାରୀ ସାଧନ: # ଅନାଥ ଶିଶୁ ସାମ୍ବାଦିକ ବ୍ଲକଗୁଡିକ ବିଲୋପ କରନ୍ତୁ?}}",
+  "editor-cleanup-plus/unused-var": "{ଗଣନା, ବହୁବଚନ, ଗୋଟିଏ {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} ଅନ୍ୟ {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}}}",
+  "editor-cleanup-plus/unused-list": "{ଗଣନା, ବହୁବଚନ, ଗୋଟିଏ {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} ଅନ୍ୟ {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}}}",
+  "editor-cleanup-plus/clean-plus": "ବ୍ଲକ୍ ସଫା କରନ୍ତୁ +"
+}

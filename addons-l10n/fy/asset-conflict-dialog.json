@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Ymportearje en omneame",
+  "asset-conflict-dialog/replace": "Ymportearje en ferfange",
+  "asset-conflict-dialog/skip": "Oerslaan en net ymportearje",
+  "asset-conflict-dialog/applyToAll": "Doch dit foar alle konflikten",
+  "asset-conflict-dialog/dialogText": "In asset mei de namme {fileName} bestiet al.",
+  "asset-conflict-dialog/title": "Omneame, ferfange of oerslaan aktiva"
+}

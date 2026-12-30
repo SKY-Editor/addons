@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Аддони – хмарні ігри",
+  "cloud-games/no-users": "Зараз немає користувачів, які грають",
+  "cloud-games/loading": "Завантаження...",
+  "cloud-games/general-error": "Не вдалося завантажити проекти.",
+  "cloud-games/server-error": "Здається, на сервері Scratch виникла проблема.",
+  "cloud-games/no-projects": "Немає проектів для відображення.",
+  "cloud-games/change-display": "Ви можете вибрати, які проекти чи студії відображати тут у {settings}.",
+  "cloud-games/change-display-open": "Ви також можете натиснути \"{buttonName}\" нижче, щоб додати з поточної вкладки.",
+  "cloud-games/change-display-2": "Ви також можете відкрити проект або студію та натиснути кнопку «Додати цей проект» або «Додати цю студію» в цьому спливаючому вікні.",
+  "cloud-games/addon-settings": "налаштування аддона",
+  "cloud-games/add-project": "Додайте цей проект",
+  "cloud-games/add-project-desc": "Натисніть, щоб додати проект із поточної вкладки до списку.",
+  "cloud-games/add-studio": "Додайте цю студію",
+  "cloud-games/add-studio-desc": "Натисніть, щоб додати студію з поточної вкладки до списку.",
+  "cloud-games/added": "Додано!",
+  "cloud-games/fetch-error": "Не вдалося завантажити хмарні дані для цього проекту:"
+}

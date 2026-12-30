@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Loyiha sahifasiga chiqing",
+  "disable-auto-save/alert-subtitle": "\"Avtomatik saqlashni o'chirish\" qo'shimchasidan xabar",
+  "disable-auto-save/unsaved-changes": "Tahririyatdan chiqishdan oldin o'zgarishlarni saqlamoqchimisiz?",
+  "disable-auto-save/save": "Saqlash",
+  "disable-auto-save/discard": "Saqlamang",
+  "disable-auto-save/cancel": "Orqaga"
+}

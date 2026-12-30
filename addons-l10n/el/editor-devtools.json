@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Αυτή η μεταβλητή δεν υπάρχει...",
+  "editor-devtools/replace": "Εργαλεία προγραμματιστή: Εναλλαγή όλων των {name} σε αυτό το sprite για τη μεταβλητή με το όνομα:",
+  "editor-devtools/paste": "Επικόλληση",
+  "editor-devtools/copy-all": "Αντιγραφή όλων",
+  "editor-devtools/copy-block": "Αποκλεισμός αντιγραφής",
+  "editor-devtools/cut-block": "Αποκοπή μπλοκ",
+  "editor-devtools/make-space": "Δημιουργήστε χώρο",
+  "editor-devtools/swap": "Ανταλλαγή {var} στο Sprite",
+  "editor-devtools/lists": "καταλόγους",
+  "editor-devtools/variables": "μεταβλητές"
+}

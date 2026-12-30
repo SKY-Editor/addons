@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Memuat...",
+  "forum-search/error": "Terjadi kesalahan saat memuat dari ScratchDB!",
+  "forum-search/none": "Pencarian Anda tidak membuahkan hasil",
+  "forum-search/username": "Nama pengguna:",
+  "forum-search/posts-here": "Postingan Pengguna Di Sini",
+  "forum-search/posts-sitewide": "Postingan Pengguna di Seluruh Situs",
+  "forum-search/last-edited-by": "Terakhir diedit oleh {username} ({datetime})",
+  "forum-search/placeholder": "Cari postingan",
+  "forum-search/relevance": "relevansi",
+  "forum-search/newest": "terbaru",
+  "forum-search/oldest": "tertua",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

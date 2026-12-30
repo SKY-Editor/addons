@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "იტვირთება...",
+  "forum-search/error": "შეცდომა ScratchDB-დან ჩატვირთვისას!",
+  "forum-search/none": "თქვენმა ძიებამ შედეგი არ გამოიღო",
+  "forum-search/username": "მომხმარებლის სახელი:",
+  "forum-search/posts-here": "მომხმარებლის პოსტები აქ",
+  "forum-search/posts-sitewide": "მომხმარებლის პოსტები საიტის მასშტაბით",
+  "forum-search/last-edited-by": "ბოლოს რედაქტირებულია {username} ({datetime})",
+  "forum-search/placeholder": "მოძებნეთ პოსტები",
+  "forum-search/relevance": "შესაბამისობა",
+  "forum-search/newest": "უახლესი",
+  "forum-search/oldest": "ყველაზე ძველი",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

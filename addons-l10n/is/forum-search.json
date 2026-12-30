@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Hleður...",
+  "forum-search/error": "Villa við að hlaða úr ScratchDB!",
+  "forum-search/none": "Leitin þín skilaði engum niðurstöðum",
+  "forum-search/username": "Notandanafn:",
+  "forum-search/posts-here": "Notendafærslur hér",
+  "forum-search/posts-sitewide": "Notendafærslur á síðuna",
+  "forum-search/last-edited-by": "Síðast breytt af {username} ({datetime})",
+  "forum-search/placeholder": "Leitaðu að færslum",
+  "forum-search/relevance": "mikilvægi",
+  "forum-search/newest": "nýjasta",
+  "forum-search/oldest": "elsta",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

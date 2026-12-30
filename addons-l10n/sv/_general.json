@@ -1,0 +1,13 @@
+{
+  "_locale": "sv",
+  "_locale_name": "engelska",
+  "_general/blocks/green-flag": "flagga",
+  "_general/blocks/clockwise": "medurs",
+  "_general/blocks/anticlockwise": "moturs",
+  "_general/restore/sprites": "Återställ Sprites",
+  "_general/restore/costumes": "Återställ kostymer",
+  "_general/restore/sounds": "Återställ ljud",
+  "_general/meta/managedBySa": "Hanteras av Scratch Addons",
+  "_general/meta/addonSettings": "Tilläggsinställningar",
+  "_general/meta/message-from-sa": "Meddelande från Scratch Tillägg"
+}

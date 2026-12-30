@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Тази променлива не съществува...",
+  "editor-devtools/replace": "Инструменти за разработчици: Превключете всички {name} в този спрайт за променливата с име:",
+  "editor-devtools/paste": "Залепете",
+  "editor-devtools/copy-all": "Копиране на всички",
+  "editor-devtools/copy-block": "Копиране на блок",
+  "editor-devtools/cut-block": "Изрежете блок",
+  "editor-devtools/make-space": "Направете място",
+  "editor-devtools/swap": "Разменете {var} в Sprite",
+  "editor-devtools/lists": "списъци",
+  "editor-devtools/variables": "променливи"
+}

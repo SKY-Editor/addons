@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "ការប្រែប្រួលនេះមិនមានទេ...",
+  "editor-devtools/replace": "ឧបករណ៍អ្នកអភិវឌ្ឍន៍៖ ប្តូរ {name} ទាំងអស់នៅក្នុង sprite នេះសម្រាប់អថេរដែលមានឈ្មោះ៖",
+  "editor-devtools/paste": "បិទភ្ជាប់",
+  "editor-devtools/copy-all": "ចម្លងទាំងអស់។",
+  "editor-devtools/copy-block": "ចម្លងប្លុក",
+  "editor-devtools/cut-block": "កាត់ប្លុក",
+  "editor-devtools/make-space": "បង្កើតលំហ",
+  "editor-devtools/swap": "ប្តូរ {var} នៅក្នុង Sprite",
+  "editor-devtools/lists": "បញ្ជី",
+  "editor-devtools/variables": "អថេរ"
+}

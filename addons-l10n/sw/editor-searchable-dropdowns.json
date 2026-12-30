@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Unda kigezo \"{name}\" kwa sprites zote",
+  "editor-searchable-dropdowns/createLocalVariable": "Unda kigezo \"{name}\" kwa sprite hii pekee",
+  "editor-searchable-dropdowns/createGlobalList": "Unda orodha \"{name}\" kwa sprites zote",
+  "editor-searchable-dropdowns/createLocalList": "Unda orodha \"{name}\" kwa sprite hii pekee",
+  "editor-searchable-dropdowns/createBroadcast": "Unda ujumbe \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Hakuna matokeo"
+}

@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Impor dan Ganti Nama",
+  "asset-conflict-dialog/replace": "Impor dan Ganti",
+  "asset-conflict-dialog/skip": "Lewati dan Jangan Impor",
+  "asset-conflict-dialog/applyToAll": "Lakukan ini untuk semua konflik",
+  "asset-conflict-dialog/dialogText": "Aset bernama {fileName} sudah ada.",
+  "asset-conflict-dialog/title": "Ganti Nama, Ganti, atau Lewati Aset"
+}

@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Phapano yeo ga e gona...",
+  "editor-devtools/replace": "Didirišwa tša motšweletši: Fetoša ka moka {name} ka go sprite ye bakeng sa phetogo yeo e bitšwago:",
+  "editor-devtools/paste": "Kgomaretša",
+  "editor-devtools/copy-all": "Kopiša Ka Moka",
+  "editor-devtools/copy-block": "Khopi Block",
+  "editor-devtools/cut-block": "Sega Block",
+  "editor-devtools/make-space": "Dira Sebaka",
+  "editor-devtools/swap": "Swap {var} ka go Sprite",
+  "editor-devtools/lists": "mananeo",
+  "editor-devtools/variables": "diphetogo"
+}

@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "S'estan carregant els recursos ({loaded}/{loading})...",
+  "progress-bar/loading-project": "S'estan carregant les dades del projecte..."
+}

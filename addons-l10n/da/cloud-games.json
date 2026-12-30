@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Tilføjelser - Cloud-spil",
+  "cloud-games/no-users": "Ingen brugere spiller i øjeblikket",
+  "cloud-games/loading": "Indlæser...",
+  "cloud-games/general-error": "Projekter kunne ikke indlæses.",
+  "cloud-games/server-error": "Det ser ud til, at Scratch-serveren har et problem.",
+  "cloud-games/no-projects": "Der er ingen projekter at vise.",
+  "cloud-games/change-display": "Du kan vælge, hvilke projekter eller studier der skal vises her i {settings}.",
+  "cloud-games/change-display-open": "Du kan også klikke på \"{buttonName}\" nedenfor for at tilføje fra den aktuelle fane.",
+  "cloud-games/change-display-2": "Du kan også åbne et projekt eller et studie og klikke på knappen \"Tilføj dette projekt\" eller \"Tilføj dette studie\" i denne popup.",
+  "cloud-games/addon-settings": "tilføjelsesindstillinger",
+  "cloud-games/add-project": "Tilføj dette projekt",
+  "cloud-games/add-project-desc": "Klik for at tilføje projektet fra den aktuelle fane til listen.",
+  "cloud-games/add-studio": "Tilføj dette studie",
+  "cloud-games/add-studio-desc": "Klik for at tilføje studiet fra den aktuelle fane til listen.",
+  "cloud-games/added": "Tilføjet!",
+  "cloud-games/fetch-error": "Kunne ikke indlæse skydata for dette projekt:"
+}

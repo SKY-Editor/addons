@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Ieraksts",
+  "mediarecorder/stop": "Pārtraukt ierakstīšanu",
+  "mediarecorder/option-title": "Ieraksta opcijas",
+  "mediarecorder/record-duration": "Beigt ierakstīšanu pēc:",
+  "mediarecorder/start-delay": "Sāciet ierakstīšanu pēc:",
+  "mediarecorder/seconds": "sekundes",
+  "mediarecorder/starting-in": "Sākot ar {secs}...",
+  "mediarecorder/record-audio": "Ierakstīt projekta audio",
+  "mediarecorder/record-mic": "Ierakstīt mikrofona audio",
+  "mediarecorder/record-audio-description": "Tas neietver teksta pārvēršanu runā.",
+  "mediarecorder/record-after-flag": "Pagaidiet, līdz tiek noklikšķināts zaļais karogs",
+  "mediarecorder/record-until-stop": "Beigt ierakstīšanu, kad projekts ir apturēts",
+  "mediarecorder/record-description": "Ierakstiet skatuves video un saglabājiet to savā datorā kā {extension} failu pēc ierakstīšanas pabeigšanas.",
+  "mediarecorder/record-note": "Piezīme. Ierakstā nebūs redzami mainīgo, sarakstu un reportieru monitori, kā arī uzvednes.",
+  "mediarecorder/start": "Sākt",
+  "mediarecorder/cancel": "Atcelt",
+  "mediarecorder/added-by": "Pievienoja Scratch Addons pārlūkprogrammas paplašinājums",
+  "mediarecorder/click-flag": "Gaida...",
+  "mediarecorder/click-flag-description": "Noklikšķiniet uz zaļā karoga, lai sāktu ierakstīšanu. Noklikšķiniet šeit, lai pārtrauktu ierakstīšanu.",
+  "mediarecorder/record-until-stop-disabled": "Lai izmantotu šo opciju, ir jāiespējo \"{afterFlagOption}\"."
+}

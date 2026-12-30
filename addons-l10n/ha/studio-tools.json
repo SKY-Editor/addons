@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Inganta Masu Kulawa",
+  "studio-tools/remove-new": "Cire Masu Kulawa",
+  "studio-tools/leave": "Bar",
+  "studio-tools/leave-new": "Bar Studio",
+  "studio-tools/promote-btn": "Inganta",
+  "studio-tools/remove-btn": "Cire",
+  "studio-tools/leave-confirm": "Kun tabbata kuna son barin wannan studio?",
+  "studio-tools/added-by": "Maɓallin ƙarawa ta Scratch Ƙarar mashigar Addons",
+  "studio-tools/invalid-username": "Sunan mai amfani ba shi da inganci.",
+  "studio-tools/not-curator": "Mai amfani ba mai kula ba ne.",
+  "studio-tools/401": "Hmm kamar ba a ba ku damar yin hakan ba. Tabbatar kun shiga.",
+  "studio-tools/server-down": "Da alama uwar garken Scratch ta ƙare.",
+  "studio-tools/unknown-error": "Wani abu ya faru, sake gwadawa.",
+  "studio-tools/promoted": "Girma {username} zuwa ga manajan.",
+  "studio-tools/removed": "An cire {username} daga ɗakin studio.",
+  "studio-tools/max-managers-reached": "Wannan ɗakin studio ya kai iyakar {max} manajoji.",
+  "studio-tools/too-many-managers": "Dole ne ku cire wasu manajoji kafin haɓakawa."
+}

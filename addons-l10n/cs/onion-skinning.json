@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Přepnout stahování cibule",
+  "onion-skinning/settings": "Nastavení slupky cibule",
+  "onion-skinning/previous": "Předchozí kostýmy",
+  "onion-skinning/next": "Další kostýmy",
+  "onion-skinning/opacity": "Neprůhlednost (%)",
+  "onion-skinning/opacityStep": "Krok krytí (%)",
+  "onion-skinning/mode": "Režim",
+  "onion-skinning/merge": "Sloučit",
+  "onion-skinning/tint": "Odstín",
+  "onion-skinning/layering": "Vrstvení",
+  "onion-skinning/front": "Přední",
+  "onion-skinning/behind": "vzadu"
+}

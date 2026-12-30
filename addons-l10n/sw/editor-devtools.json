@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Tofauti hiyo haipo...",
+  "editor-devtools/replace": "Zana za Msanidi: Badili zote {name} katika nyanja hii kwa utofauti unaoitwa:",
+  "editor-devtools/paste": "Bandika",
+  "editor-devtools/copy-all": "Nakili Zote",
+  "editor-devtools/copy-block": "Nakili Block",
+  "editor-devtools/cut-block": "Kata Block",
+  "editor-devtools/make-space": "Tengeneza Nafasi",
+  "editor-devtools/swap": "Badili {var} katika Sprite",
+  "editor-devtools/lists": "orodha",
+  "editor-devtools/variables": "vigezo"
+}

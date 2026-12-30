@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Показати повідомлення від:",
+  "message-filters/studio": "Студійна діяльність",
+  "message-filters/comment": "Коментарі",
+  "message-filters/favorite": "Вибране",
+  "message-filters/love": "Любить",
+  "message-filters/remix": "Ремікси",
+  "message-filters/follow": "Слідує",
+  "message-filters/invite": "Студія запрошує",
+  "message-filters/forum": "Активність форуму",
+  "message-filters/promotion": "Студійні акції"
+}

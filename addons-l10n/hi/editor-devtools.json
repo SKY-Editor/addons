@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "वह चर मौजूद नहीं है...",
+  "editor-devtools/replace": "डेवलपर टूल: नामित वेरिएबल के लिए इस स्प्राइट में सभी {name} को स्विच करें:",
+  "editor-devtools/paste": "चिपकाएँ",
+  "editor-devtools/copy-all": "सभी को कॉपी करें",
+  "editor-devtools/copy-block": "कॉपी ब्लॉक",
+  "editor-devtools/cut-block": "ब्लॉक काटें",
+  "editor-devtools/make-space": "जगह बनाओ",
+  "editor-devtools/swap": "स्प्राइट में स्वैप {var} करें",
+  "editor-devtools/lists": "सूचियाँ",
+  "editor-devtools/variables": "चर"
+}

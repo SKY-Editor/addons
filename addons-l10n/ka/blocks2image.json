@@ -1,0 +1,9 @@
+{
+  "blocks2image/saveAll": "შეინახეთ ყველა როგორც სურათი",
+  "blocks2image/save": "სურათის სახით შენახვა",
+  "blocks2image/modalTitle": "სურათის სახით შენახვა",
+  "blocks2image/clipboard": "კოპირება",
+  "blocks2image/svg": "ჩამოტვირთვა როგორც SVG",
+  "blocks2image/png": "ჩამოტვირთვა როგორც PNG",
+  "blocks2image/loading": "გადახედვის ჩატვირთვა..."
+}

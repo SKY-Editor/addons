@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Yes",
+  "confirm-actions/no": "No",
+  "confirm-actions/share": "Ma hûn amade ne ku projeya xwe parve bikin?",
+  "confirm-actions/unshare": "Ma tu bi rastî dixwazî ​​parvekirinê nekî?",
+  "confirm-actions/follow": "Ma tu bi rastî dixwazî ​​vî bikarhêner bişopînî?",
+  "confirm-actions/unfollow": "Ma hûn pê bawer in ku hûn dixwazin şopandina vê bikarhênerê neşopînin?",
+  "confirm-actions/accept-invite": "Vexwendin qebûl bikin",
+  "confirm-actions/joinstudio": "Ma hûn guman dikin ku hûn dixwazin beşdarî vê studyoyê bibin?",
+  "confirm-actions/closetopic-title": "Mijarê bigire",
+  "confirm-actions/closetopic": "Ma hûn guman dikin ku hûn dixwazin vê mijarê bigirin?",
+  "confirm-actions/cancelcomment-title": "Şîrove ji holê rakin",
+  "confirm-actions/cancelcomment": "Ma tu bi rastî dixwazî şîroveya xwe berde?",
+  "confirm-actions/removeproject-title": "Projeyê jêbirin",
+  "confirm-actions/removeproject": "Ma tu bi rastî dixwazî vê projeyê jê bibî?"
+}

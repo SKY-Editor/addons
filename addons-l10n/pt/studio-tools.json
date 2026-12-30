@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Promova Curadores",
+  "studio-tools/remove-new": "Remover curadores",
+  "studio-tools/leave": "Sair",
+  "studio-tools/leave-new": "Sair do estúdio",
+  "studio-tools/promote-btn": "Promover",
+  "studio-tools/remove-btn": "Remover",
+  "studio-tools/leave-confirm": "Tem certeza de que deseja sair deste estúdio?",
+  "studio-tools/added-by": "Botão adicionado pela extensão do navegador Scratch Addons",
+  "studio-tools/invalid-username": "O nome de usuário não é válido.",
+  "studio-tools/not-curator": "O usuário não é um curador.",
+  "studio-tools/401": "Hmm, parece que você não tem permissão para fazer isso. Certifique-se de estar logado.",
+  "studio-tools/server-down": "Parece que o servidor Scratch está inoperante.",
+  "studio-tools/unknown-error": "Algo deu errado, tente novamente.",
+  "studio-tools/promoted": "Promovido {username} a gerente.",
+  "studio-tools/removed": "Removido {username} do estúdio.",
+  "studio-tools/max-managers-reached": "Este estúdio atingiu o limite de {max} dirigentes.",
+  "studio-tools/too-many-managers": "Você tem que remover alguns gerentes antes de promover."
+}

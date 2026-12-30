@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Bihurtu \"Sprite honetarako soilik\"",
+  "swap-local-global/to-global": "Bihurtu \"Sprite guztientzako\"",
+  "swap-local-global/cant-convert-to-local": "Ezin da bihurtu hainbat spritek erabiltzen dutelako: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Hodeiko aldagaiak ezin dira sprite honetara soilik bihurtu.",
+  "swap-local-global/cant-convert-stage": "Etapak ezin du aldagairik izan sprite honetarako soilik.",
+  "swap-local-global/cant-convert-conflict": "Ezin da bihurtu beste sprite bateko aldagaiekin gatazkan egongo delako: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Ezin da bihurtu beste sprite batek erabiltzen duelako: {sprite}",
+  "swap-local-global/edit-variable-option": "Aldatu edo aldatu aldagaia",
+  "swap-local-global/edit-list-option": "Aldatu zerrenda edo izena aldatu",
+  "swap-local-global/edit-variable-header": "Editatu aldagaia",
+  "swap-local-global/edit-list-header": "Editatu zerrenda",
+  "swap-local-global/edit": "Editatu propietateak:"
+}

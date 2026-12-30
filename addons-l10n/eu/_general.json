@@ -1,0 +1,13 @@
+{
+  "_locale": "eu",
+  "_locale_name": "ingelesa",
+  "_general/blocks/green-flag": "bandera",
+  "_general/blocks/clockwise": "erlojuaren orratzen noranzkoan",
+  "_general/blocks/anticlockwise": "erlojuaren kontrakoa",
+  "_general/restore/sprites": "Berreskuratu Sprites",
+  "_general/restore/costumes": "Jantziak berreskuratu",
+  "_general/restore/sounds": "Soinuak berreskuratu",
+  "_general/meta/managedBySa": "Scratch gehigarriak kudeatzen du",
+  "_general/meta/addonSettings": "Gehigarrien ezarpenak",
+  "_general/meta/message-from-sa": "Scratch gehigarrien mezua"
+}

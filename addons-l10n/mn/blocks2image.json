@@ -1,0 +1,9 @@
+{
+  "blocks2image/saveAll": "Бүгдийг зураг болгон хадгалах",
+  "blocks2image/save": "Зураг болгон хадгалах",
+  "blocks2image/modalTitle": "Зураг болгон хадгалах",
+  "blocks2image/clipboard": "Хуулбарлах",
+  "blocks2image/svg": "SVG нэрээр татаж авах",
+  "blocks2image/png": "PNG нэрээр татаж авах",
+  "blocks2image/loading": "Урьдчилан үзэхийг ачаалж байна..."
+}

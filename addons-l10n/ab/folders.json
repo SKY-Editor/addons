@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Иаартуп",
+  "folders/closed-folder": "Апапка",
+  "folders/create-folder": "Аҭаӡ аԥҵара",
+  "folders/add-to-folder": "ацҵара апапка: {folder}",
+  "folders/rename-folder": "Аҭаӡ ахьӡ ԥсахтәуп",
+  "folders/remove-folder": "Аҭаӡ аԥыхра",
+  "folders/remove-from-folder": "Аҭаӡ аҟынтәи аныхра",
+  "folders/rename-folder-prompt-title": "Аҭаӡ ахьӡ ԥсахтәуп",
+  "folders/rename-folder-prompt": "Апапка ахьӡ ԥсахтәуп:",
+  "folders/name-prompt-title": "Аҭаӡ аԥҵара",
+  "folders/name-prompt": "Апапка ахьӡ:",
+  "folders/name-not-allowed": "Ииашам аҭаӡ ахьӡ",
+  "folders/confirm-backpack-folder": "Апапка зегьы рюкзак аҿы еиқәырхатәума?",
+  "folders/delete-folder-contents": "Аҭаӡ аҟны иҟоу зегьы аныхтәуп",
+  "folders/delete-folder-contents-prompt-title": "Аҭаӡ аҟны зегьы аныхтәуп",
+  "folders/delete-sprites-folder-contents-prompt": "Агәра ганы уҟоума апапкаҿы иҟоу аспрайтқәа зегьы раԥыхра?\n\nИԥыхыз аспрайтқәа еиҭашьақәыргылатәуп Аредакторра → Аспрайтқәа реиҭашьақәыргылара ахь уцаны.",
+  "folders/delete-costumes-folder-contents-prompt": "Аҭаӡҩыраҿы иҟоу акостиумқәа зегьы ԥыхтәуп ҳәа агәра ганы уҟоума?\n\nИԥыхыз акостиумқәа еиҭашьақәыргылатәуп Аредакторра → Акостиумқәа реиҭашьақәыргылара ахь уцаны.",
+  "folders/delete-sounds-folder-contents-prompt": "Аҭаӡҩыраҿы иҟоу абжьқәа зегьы ԥыхтәуп ҳәа агәра ганы уҟоума?\n\nИԥыхыз абжьқәа еиҭашьақәыргылатәуп Аредакциа → Абжьқәа реиҭашьақәыргылара ахь уцаны."
+}

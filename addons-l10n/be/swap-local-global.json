@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Пераўтварыць у \"Толькі для гэтага спрайта\"",
+  "swap-local-global/to-global": "Пераўтварыць у \"Для ўсіх спрайтаў\"",
+  "swap-local-global/cant-convert-to-local": "Немагчыма пераўтварыць, таму што ён выкарыстоўваецца некалькімі спрайтамі: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Воблачныя зменныя нельга пераўтварыць толькі ў гэты спрайт.",
+  "swap-local-global/cant-convert-stage": "Сцэна не можа мець зменныя толькі для гэтага спрайта.",
+  "swap-local-global/cant-convert-conflict": "Немагчыма пераўтварыць, таму што гэта будзе канфліктаваць са зменнымі ў іншым спрайце: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Немагчыма пераўтварыць, таму што ён выкарыстоўваецца іншым спрайтам: {sprite}",
+  "swap-local-global/edit-variable-option": "Перайменаваць або адрэдагаваць зменную",
+  "swap-local-global/edit-list-option": "Перайменаваць або адрэдагаваць спіс",
+  "swap-local-global/edit-variable-header": "Рэдагаваць зменную",
+  "swap-local-global/edit-list-header": "Рэдагаваць спіс",
+  "swap-local-global/edit": "Рэдагаваць уласцівасці:"
+}

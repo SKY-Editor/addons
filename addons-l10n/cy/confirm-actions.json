@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Oes",
+  "confirm-actions/no": "Nac ydw",
+  "confirm-actions/share": "Ydych chi'n barod i rannu eich prosiect?",
+  "confirm-actions/unshare": "Ydych chi'n siŵr eich bod am ddad-rannu?",
+  "confirm-actions/follow": "Ydych chi'n siŵr eich bod am ddilyn y defnyddiwr hwn?",
+  "confirm-actions/unfollow": "Ydych chi'n siŵr eich bod am ddad-ddilyn y defnyddiwr hwn?",
+  "confirm-actions/accept-invite": "Derbyn Gwahoddiad",
+  "confirm-actions/joinstudio": "Ydych chi'n siŵr eich bod am ymuno â'r stiwdio hon?",
+  "confirm-actions/closetopic-title": "Cau Pwnc",
+  "confirm-actions/closetopic": "Ydych chi'n siŵr eich bod am gau'r pwnc hwn?",
+  "confirm-actions/cancelcomment-title": "Gwaredu Sylw",
+  "confirm-actions/cancelcomment": "Ydych chi'n siŵr eich bod am ddileu eich sylw?",
+  "confirm-actions/removeproject-title": "Dileu Prosiect",
+  "confirm-actions/removeproject": "Ydych chi'n siŵr eich bod am ddileu'r prosiect hwn?"
+}

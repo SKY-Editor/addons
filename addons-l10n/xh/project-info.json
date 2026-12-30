@@ -1,0 +1,4 @@
+{
+  "project-info/sprite": "{num, plural, one {1 umoya} other {# iisprites}}",
+  "project-info/script": "{num, plural, one {Isikripthi esi-1} other {# izikripthi}}"
+}

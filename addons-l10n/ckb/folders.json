@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "کرایەوە",
+  "folders/closed-folder": "فۆڵدەر",
+  "folders/create-folder": "دروستکردنی فۆڵدەر",
+  "folders/add-to-folder": "زیادکردن بۆ فۆڵدەر: {folder}",
+  "folders/rename-folder": "ناوی فۆڵدەرەکە بگۆڕە",
+  "folders/remove-folder": "فۆڵدەری لابردنی",
+  "folders/remove-from-folder": "لە فۆڵدەر دەربهێنە",
+  "folders/rename-folder-prompt-title": "ناوی فۆڵدەر بگۆڕە",
+  "folders/rename-folder-prompt": "ناوی فۆڵدەرەکە بگۆڕە بۆ:",
+  "folders/name-prompt-title": "دروستکردنی فۆڵدەر",
+  "folders/name-prompt": "ناوی فۆڵدەر:",
+  "folders/name-not-allowed": "ناوی فۆڵدەرێکی نادروست",
+  "folders/confirm-backpack-folder": "تەواوی فۆڵدەرەکە لە جانتای پشتەوەدا هەڵبگریت؟",
+  "folders/delete-folder-contents": "هەمووی لە فۆڵدەردا بسڕەوە",
+  "folders/delete-folder-contents-prompt-title": "هەموو لە فۆڵدەردا بسڕەوە",
+  "folders/delete-sprites-folder-contents-prompt": "ئایا دڵنیای کە دەتەوێت هەموو سپرایتەکانی ناو فۆڵدەرەکە بسڕیتەوە؟\n\nدەتوانرێت سپرایتە سڕاوەکان بگەڕێنرێتەوە بە چوونە سەر دەستکاریکردن → گەڕاندنەوەی سپرایتەکان.",
+  "folders/delete-costumes-folder-contents-prompt": "ئایا دڵنیای کە دەتەوێت هەموو جلوبەرگەکانی ناو فۆڵدەرەکە بسڕیتەوە؟\n\nدەتوانرێت جلوبەرگە سڕاوەکان بگەڕێنرێتەوە بە چوونە سەر دەستکاریکردن → گەڕاندنەوەی جلوبەرگەکان.",
+  "folders/delete-sounds-folder-contents-prompt": "ئایا دڵنیای کە دەتەوێت هەموو دەنگەکانی ناو فۆڵدەرەکە بسڕیتەوە؟\n\nدەتوانرێت دەنگە سڕاوەکان بگەڕێنرێتەوە بە چوونە سەر دەستکاری → گەڕاندنەوەی دەنگەکان."
+}

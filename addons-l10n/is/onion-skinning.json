@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Skiptu um laukhúð",
+  "onion-skinning/settings": "Laukhúðunarstillingar",
+  "onion-skinning/previous": "Fyrri búningar",
+  "onion-skinning/next": "Næstu búningar",
+  "onion-skinning/opacity": "Ógegnsæi (%)",
+  "onion-skinning/opacityStep": "Ógegnsæisskref (%)",
+  "onion-skinning/mode": "Mode",
+  "onion-skinning/merge": "Sameina",
+  "onion-skinning/tint": "Litur",
+  "onion-skinning/layering": "Lagskipting",
+  "onion-skinning/front": "Framan",
+  "onion-skinning/behind": "Fyrir aftan"
+}

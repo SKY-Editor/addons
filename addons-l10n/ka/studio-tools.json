@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "კურატორების დაწინაურება",
+  "studio-tools/remove-new": "კურატორების წაშლა",
+  "studio-tools/leave": "დატოვე",
+  "studio-tools/leave-new": "დატოვე სტუდია",
+  "studio-tools/promote-btn": "დაწინაურება",
+  "studio-tools/remove-btn": "ამოღება",
+  "studio-tools/leave-confirm": "დარწმუნებული ხართ, რომ გსურთ ამ სტუდიის დატოვება?",
+  "studio-tools/added-by": "ღილაკი დამატებულია Scratch Addons ბრაუზერის გაფართოების მიერ",
+  "studio-tools/invalid-username": "მომხმარებლის სახელი არასწორია.",
+  "studio-tools/not-curator": "მომხმარებელი არ არის კურატორი.",
+  "studio-tools/401": "ჰმ, როგორც ჩანს, ამის უფლება არ გაქვს. დარწმუნდით, რომ შესული ხართ.",
+  "studio-tools/server-down": "როგორც ჩანს, Scratch სერვერი გათიშულია.",
+  "studio-tools/unknown-error": "მოხდა რაღაც შეცდომა, სცადეთ ხელახლა.",
+  "studio-tools/promoted": "დაწინაურდა {username} მენეჯერში.",
+  "studio-tools/removed": "ამოღებულია {username} სტუდიიდან.",
+  "studio-tools/max-managers-reached": "ამ სტუდიამ მიაღწია {max} მენეჯერის ლიმიტს.",
+  "studio-tools/too-many-managers": "დაწინაურებამდე რამდენიმე მენეჯერი უნდა წაშალოთ."
+}

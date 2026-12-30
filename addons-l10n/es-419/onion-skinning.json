@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Alternar pelado de cebolla",
+  "onion-skinning/settings": "Configuración de pelado de cebolla",
+  "onion-skinning/previous": "Disfraces anteriores",
+  "onion-skinning/next": "Próximos disfraces",
+  "onion-skinning/opacity": "Opacidad (%)",
+  "onion-skinning/opacityStep": "Paso de opacidad (%)",
+  "onion-skinning/mode": "Modo",
+  "onion-skinning/merge": "fusionar",
+  "onion-skinning/tint": "tinte",
+  "onion-skinning/layering": "capas",
+  "onion-skinning/front": "Frente",
+  "onion-skinning/behind": "detrás"
+}

@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Reklamuoti kuratorius",
+  "studio-tools/remove-new": "Pašalinti kuratorius",
+  "studio-tools/leave": "Palikti",
+  "studio-tools/leave-new": "Palikite studiją",
+  "studio-tools/promote-btn": "Reklamuoti",
+  "studio-tools/remove-btn": "Pašalinti",
+  "studio-tools/leave-confirm": "Ar tikrai norite išeiti iš šios studijos?",
+  "studio-tools/added-by": "Mygtukas pridėtas Scratch Addons naršyklės plėtinio",
+  "studio-tools/invalid-username": "Vartotojo vardas neteisingas.",
+  "studio-tools/not-curator": "Vartotojas nėra kuratorius.",
+  "studio-tools/401": "Hmm, atrodo, kad tau neleidžiama to daryti. Įsitikinkite, kad esate prisijungę.",
+  "studio-tools/server-down": "Atrodo, kad Scratch serveris neveikia.",
+  "studio-tools/unknown-error": "Kažkas ne taip, bandykite dar kartą.",
+  "studio-tools/promoted": "Paaukštintas {username} į vadybininką.",
+  "studio-tools/removed": "Pašalintas {username} iš studijos.",
+  "studio-tools/max-managers-reached": "Ši studija pasiekė {max} vadovų limitą.",
+  "studio-tools/too-many-managers": "Prieš reklamuodami turite pašalinti kai kuriuos valdytojus."
+}

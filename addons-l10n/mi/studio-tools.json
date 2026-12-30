@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Whakanuia nga Kaitiaki",
+  "studio-tools/remove-new": "Tango Kaitiaki",
+  "studio-tools/leave": "Waiho",
+  "studio-tools/leave-new": "Waiho Studio",
+  "studio-tools/promote-btn": "Whakatairanga",
+  "studio-tools/remove-btn": "Tango",
+  "studio-tools/leave-confirm": "Kei te tino hiahia koe ki te wehe i tenei taiwhanga?",
+  "studio-tools/added-by": "Pātene tāpirihia e Scratch toronga pūtirotiro taapiri",
+  "studio-tools/invalid-username": "Ko te ingoa kaiwhakamahi kaore i te tika.",
+  "studio-tools/not-curator": "Ko te kaiwhakamahi ehara i te kaitiaki.",
+  "studio-tools/401": "Hmm, te ahua nei kaore koe e whakaaehia kia pera. Me mohio kua takiuru koe.",
+  "studio-tools/server-down": "Te ahua nei kua heke te tūmau Scratch.",
+  "studio-tools/unknown-error": "Kua he, ngana ano.",
+  "studio-tools/promoted": "I whakatairangatia {username} ki te kaiwhakahaere.",
+  "studio-tools/removed": "I tangohia {username} mai i te taiwhanga.",
+  "studio-tools/max-managers-reached": "Kua tae tenei taiwhanga ki te rohe o {max} kaiwhakahaere.",
+  "studio-tools/too-many-managers": "Me tango e koe etahi kaiwhakahaere i mua i te whakatairanga."
+}

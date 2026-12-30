@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Жүктелуде...",
+  "forum-search/error": "ScratchДБ-дан жүктеу қатесі!",
+  "forum-search/none": "Іздеуіңіз нәтиже бермеді",
+  "forum-search/username": "Пайдаланушы аты:",
+  "forum-search/posts-here": "Мұнда пайдаланушы жазбалары",
+  "forum-search/posts-sitewide": "Сайт бойынша пайдаланушы жазбалары",
+  "forum-search/last-edited-by": "Соңғы өңдеген {username} ({datetime})",
+  "forum-search/placeholder": "Посттарды іздеу",
+  "forum-search/relevance": "өзектілігі",
+  "forum-search/newest": "ең жаңа",
+  "forum-search/oldest": "ең ескі",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

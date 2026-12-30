@@ -1,1 +1,23 @@
-{"mediarecorder/stop":"停止錄影","mediarecorder/option-title":"錄製設定","mediarecorder/starting-in":"錄影倒數 {secs}...","mediarecorder/record-audio-description":"這不包括文字轉語音的聲音。","mediarecorder/start":"開始","mediarecorder/cancel":"取消","mediarecorder/added-by":"來自 Scratch Addons 的擴充功能","mediarecorder/click-flag":"正在等待…","mediarecorder/record-until-stop-disabled":"你必須啟用「{afterFlagOption}」才可以設定這個項目。","mediarecorder/@name":"專案視頻錄製"}
+{
+  "mediarecorder/stop": "停止錄影",
+  "mediarecorder/option-title": "錄製設定",
+  "mediarecorder/starting-in": "錄影倒數 {secs}...",
+  "mediarecorder/record-audio-description": "這不包括文字轉語音的聲音。",
+  "mediarecorder/start": "開始",
+  "mediarecorder/cancel": "取消",
+  "mediarecorder/added-by": "來自 Scratch Addons 的擴充功能",
+  "mediarecorder/click-flag": "正在等待…",
+  "mediarecorder/record-until-stop-disabled": "你必須啟用「{afterFlagOption}」才可以設定這個項目。",
+  "mediarecorder/@name": "專案視頻錄製",
+  "mediarecorder/record": "錄製",
+  "mediarecorder/record-duration": "結束錄製於：",
+  "mediarecorder/start-delay": "開始錄製於：",
+  "mediarecorder/seconds": "秒",
+  "mediarecorder/record-audio": "錄製專案音效",
+  "mediarecorder/record-mic": "錄製麥克風音效",
+  "mediarecorder/record-after-flag": "等到按下綠旗後開始",
+  "mediarecorder/record-until-stop": "專案停止時結束錄製",
+  "mediarecorder/record-description": "錄製舞台的影片，並在錄製完成後以 {extension} 檔儲存到你的電腦。",
+  "mediarecorder/record-note": "注意：變數、清單與回報積木的監測器，以及詢問提示，都不會出現在錄影中。",
+  "mediarecorder/click-flag-description": "按下綠旗開始錄製。按這裡可中止錄製。"
+}

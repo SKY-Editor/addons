@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "I-toggle ang Pagbalat ng Sibuyas",
+  "onion-skinning/settings": "Mga Setting ng Pagbalat ng Sibuyas",
+  "onion-skinning/previous": "Mga nakaraang costume",
+  "onion-skinning/next": "Susunod na mga costume",
+  "onion-skinning/opacity": "Opacity (%)",
+  "onion-skinning/opacityStep": "Opacity na hakbang (%)",
+  "onion-skinning/mode": "Mode",
+  "onion-skinning/merge": "Pagsamahin",
+  "onion-skinning/tint": "Tint",
+  "onion-skinning/layering": "Pagpapatong",
+  "onion-skinning/front": "harap",
+  "onion-skinning/behind": "Sa likod"
+}

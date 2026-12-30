@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - Облачни игри",
+  "cloud-games/no-users": "В момента няма потребители, които играят",
+  "cloud-games/loading": "Зареждане...",
+  "cloud-games/general-error": "Проектите не можаха да се заредят.",
+  "cloud-games/server-error": "Изглежда, че Scratch сървърът има проблем.",
+  "cloud-games/no-projects": "Няма проекти за показване.",
+  "cloud-games/change-display": "Можете да изберете кои проекти или студиа да показвате тук в {settings}.",
+  "cloud-games/change-display-open": "Можете също да щракнете върху „{buttonName}“ по-долу, за да добавите от текущия раздел.",
+  "cloud-games/change-display-2": "Можете също да отворите проект или студио и да щракнете върху бутона „Добавяне на този проект“ или „Добавяне на това студио“ в този изскачащ прозорец.",
+  "cloud-games/addon-settings": "настройки на добавките",
+  "cloud-games/add-project": "Добавете този проект",
+  "cloud-games/add-project-desc": "Щракнете, за да добавите проекта от текущия раздел към списъка.",
+  "cloud-games/add-studio": "Добавете това студио",
+  "cloud-games/add-studio-desc": "Кликнете, за да добавите студиото от текущия раздел към списъка.",
+  "cloud-games/added": "Добавено!",
+  "cloud-games/fetch-error": "Неуспешно зареждане на облачни данни за този проект:"
+}

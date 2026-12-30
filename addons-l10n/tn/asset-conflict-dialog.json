@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Romelantle le go leina sešwa",
+  "asset-conflict-dialog/replace": "Romelantle le go emisetsa",
+  "asset-conflict-dialog/skip": "Tlola mme o se ka wa romelateng",
+  "asset-conflict-dialog/applyToAll": "Dira se mo dikgotlhang tsotlhe",
+  "asset-conflict-dialog/dialogText": "Thoto e e bidiwang {fileName} e setse e le teng.",
+  "asset-conflict-dialog/title": "Rea Leina Sešwa, Emisetsa kgotsa Tlola Dithoto"
+}

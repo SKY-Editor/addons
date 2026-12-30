@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Kuza Wahifadhi",
+  "studio-tools/remove-new": "Ondoa Wahifadhi",
+  "studio-tools/leave": "Ondoka",
+  "studio-tools/leave-new": "Ondoka kwenye Studio",
+  "studio-tools/promote-btn": "Kuza",
+  "studio-tools/remove-btn": "Ondoa",
+  "studio-tools/leave-confirm": "Je, una uhakika ungependa kuondoka kwenye studio hii?",
+  "studio-tools/added-by": "Kitufe kimeongezwa na Scratch kiendelezi cha kivinjari cha Addons",
+  "studio-tools/invalid-username": "Jina la mtumiaji si sahihi.",
+  "studio-tools/not-curator": "Mtumiaji si mtunzaji.",
+  "studio-tools/401": "Hmm, inaonekana kama huruhusiwi kufanya hivyo. Hakikisha umeingia.",
+  "studio-tools/server-down": "Inaonekana kama seva ya Scratch iko chini.",
+  "studio-tools/unknown-error": "Hitilafu fulani imetokea, jaribu tena.",
+  "studio-tools/promoted": "Imepandishwa cheo {username} hadi meneja.",
+  "studio-tools/removed": "Imeondolewa {username} kutoka studio.",
+  "studio-tools/max-managers-reached": "Studio hii imefikia kikomo cha wasimamizi {max}.",
+  "studio-tools/too-many-managers": "Lazima uwaondoe baadhi ya wasimamizi kabla ya kuwapandisha cheo."
+}

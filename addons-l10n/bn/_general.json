@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "ইংরেজি",
+  "_general/blocks/green-flag": "পতাকা",
+  "_general/blocks/clockwise": "ঘড়ির কাঁটার দিকে",
+  "_general/blocks/anticlockwise": "ঘড়ির কাঁটার বিপরীতে",
+  "_general/restore/sprites": "Sprites পুনরুদ্ধার করুন",
+  "_general/restore/costumes": "পরিচ্ছদ পুনরুদ্ধার করুন",
+  "_general/restore/sounds": "সাউন্ড রিস্টোর করুন",
+  "_general/meta/managedBySa": "দ্বারা পরিচালিত Scratch Addons",
+  "_general/meta/addonSettings": "অ্যাডন সেটিংস",
+  "_general/meta/message-from-sa": "Scratch অ্যাডঅন থেকে বার্তা"
+}

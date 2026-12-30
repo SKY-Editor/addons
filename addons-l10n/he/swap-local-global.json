@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "המר ל\"לספרייט הזה בלבד\"",
+  "swap-local-global/to-global": "המר ל\"לכל הספרייטים\"",
+  "swap-local-global/cant-convert-to-local": "לא ניתן להמיר כי הוא בשימוש על ידי ספרייטים מרובים: {sprites}",
+  "swap-local-global/cant-convert-cloud": "לא ניתן להמיר משתני ענן לספרייט זה בלבד.",
+  "swap-local-global/cant-convert-stage": "השלב לא יכול לכלול משתנים עבור ספרייט זה בלבד.",
+  "swap-local-global/cant-convert-conflict": "לא ניתן להמיר כי זה יתנגש עם משתנים בספרייט אחר: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "לא ניתן להמיר כי הוא נמצא בשימוש על ידי ספרייט אחר: {sprite}",
+  "swap-local-global/edit-variable-option": "שנה שם או ערוך משתנה",
+  "swap-local-global/edit-list-option": "שנה שם או ערוך רשימה",
+  "swap-local-global/edit-variable-header": "ערוך משתנה",
+  "swap-local-global/edit-list-header": "ערוך רשימה",
+  "swap-local-global/edit": "ערוך מאפיינים:"
+}

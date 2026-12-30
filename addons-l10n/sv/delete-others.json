@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "radera andra",
+  "delete-others/confirmTitle": "Ta bort andra",
+  "delete-others/infoCostume": "Är du säker på att du vill ta bort alla andra kostymer?\nDe borttagna kostymerna kan återställas genom att gå till Redigera → Återställ kostymer.",
+  "delete-others/infoSound": "Är du säker på att du vill ta bort alla andra ljud?\nDe raderade ljuden kan återställas genom att gå till Redigera → Återställ ljud."
+}

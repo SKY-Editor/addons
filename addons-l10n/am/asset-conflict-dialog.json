@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "አስመጣ እና እንደገና ሰይም።",
+  "asset-conflict-dialog/replace": "አስመጣ እና ተካ",
+  "asset-conflict-dialog/skip": "ዝለልና አታስመጣ",
+  "asset-conflict-dialog/applyToAll": "ለሁሉም ግጭቶች ይህን ያድርጉ",
+  "asset-conflict-dialog/dialogText": "{fileName} የሚባል ንብረት አስቀድሞ አለ።",
+  "asset-conflict-dialog/title": "ንብረቶችን እንደገና ይሰይሙ፣ ይተኩ ወይም ይዝለሉ"
+}

@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "تنظیم تصویر کوچک",
+  "animated-thumb/dropdown-upload": "تصویر کوچک سفارشی را آپلود کنید",
+  "animated-thumb/added-by": "دکمه اضافه شده توسط Scratch افزونه مرورگر Addons",
+  "animated-thumb/close": "بستن",
+  "animated-thumb/successful": "تصویر کوچک آپلود شد.",
+  "animated-thumb/server-error": "تصویر کوچک به دلیل خطای سرور Scratch آپلود نشد. لطفاً بعداً دوباره امتحان کنید.",
+  "animated-thumb/error": "تصویر کوچک آپلود نشد.",
+  "animated-thumb/too-big": "فایل خیلی بزرگ است.",
+  "animated-thumb/gif": "ممکن است پروژه هایی با تصویر کوچک متحرک در صفحه اول Scratch و نتایج جستجو ظاهر نشوند. به هر حال آپلود شود؟",
+  "animated-thumb/if-unsuccessful": "اگر این تصویر کوچکی نیست که همین الان آپلود کردید، ممکن است سرور Scratch مشکل داشته باشد. لطفا چند ساعت صبر کنید و دوباره امتحان کنید."
+}

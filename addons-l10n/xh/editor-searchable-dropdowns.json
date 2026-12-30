@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Yenza okuguquguqukayo \"{name}\" kuzo zonke ii-sprites",
+  "editor-searchable-dropdowns/createLocalVariable": "Yenza umahluko \"{name}\" kule sprite kuphela",
+  "editor-searchable-dropdowns/createGlobalList": "Yenza uluhlu \"{name}\" kuzo zonke ii-sprites",
+  "editor-searchable-dropdowns/createLocalList": "Yenza uluhlu \"{name}\" lwale sprite kuphela",
+  "editor-searchable-dropdowns/createBroadcast": "Yenza umyalezo \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Akukho ziphumo"
+}

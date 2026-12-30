@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Serĉu projektojn",
+  "search-my-stuff/studio-placeholder": "Serĉu studiojn",
+  "search-my-stuff/trash-placeholder": "Serĉu rubujon",
+  "search-my-stuff/search-by": "Serĉu per",
+  "search-my-stuff/progress-header": "Serĉante...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 elemento serĉita ĝis nun.} other {# eroj serĉitaj ĝis nun.}}",
+  "search-my-stuff/load-more-header": "Tio estas ĉio, kion ni trovis ĝis nun.",
+  "search-my-stuff/load-more-tip": "Se vi ne trovis tion, kion vi serĉis, provu ŝargi pli aŭ ŝanĝi la falmenuon Serĉu Per por serĉi malsamajn arojn da projektoj.\nSe vi ricevas multajn nedeziratajn rezultojn, provu fari vian serĉon pli specifa.",
+  "search-my-stuff/end-header": "Jen ĉio, kion ni trovis por via serĉo.",
+  "search-my-stuff/end-tip": "Se vi ne trovis tion, kion vi serĉis, kontrolu por eraroj aŭ ŝanĝu la vortumon de via serĉo.",
+  "search-my-stuff/no-results-header": "Ni ne povis trovi kongruojn por via serĉo.",
+  "search-my-stuff/no-results-tip": "Kontrolu por tajperaroj aŭ provu ŝanĝi viajn serĉajn terminojn."
+}

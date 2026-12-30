@@ -1,0 +1,13 @@
+{
+  "_locale": "az",
+  "_locale_name": "İngilis dili",
+  "_general/blocks/green-flag": "bayraq",
+  "_general/blocks/clockwise": "saat yönünde",
+  "_general/blocks/anticlockwise": "saat yönünün əksinə",
+  "_general/restore/sprites": "Spritləri bərpa edin",
+  "_general/restore/costumes": "Kostyumları bərpa edin",
+  "_general/restore/sounds": "Səsləri bərpa edin",
+  "_general/meta/managedBySa": "Scratch Əlavələr tərəfindən idarə olunur",
+  "_general/meta/addonSettings": "Addon Parametrləri",
+  "_general/meta/message-from-sa": "Scratch Əlavələrdən mesaj"
+}

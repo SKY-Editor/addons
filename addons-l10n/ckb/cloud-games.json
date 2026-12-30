@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - یارییە هەورەکان",
+  "cloud-games/no-users": "هیچ بەکارهێنەرێک لە ئێستادا یاری ناکات",
+  "cloud-games/loading": "بارکردن...",
+  "cloud-games/general-error": "نەیتوانی پڕۆژەکان باربکات.",
+  "cloud-games/server-error": "وا دیارە سێرڤەری Scratch کێشەی هەیە.",
+  "cloud-games/no-projects": "هیچ پڕۆژەیەک نییە بۆ نمایشکردن.",
+  "cloud-games/change-display": "دەتوانیت لێرە لە {settings}دا هەڵبژێریت کە کام پڕۆژە یان ستۆدیۆ پیشان بدەیت.",
+  "cloud-games/change-display-open": "هەروەها دەتوانیت لە خوارەوە کلیک لە \"{buttonName}\" بکەیت بۆ زیادکردن لە تابی ئێستا.",
+  "cloud-games/change-display-2": "هەروەها دەتوانیت پڕۆژەیەک یان ستۆدیۆیەک بکەیتەوە و لەم پەلەوەرەدا کرتە لە دوگمەی \"ئەم پڕۆژەیە زیاد بکە\" یان \"ئەم ستۆدیۆ زیاد بکە\" بکەیت.",
+  "cloud-games/addon-settings": "ڕێکخستنەکانی زیادکردن",
+  "cloud-games/add-project": "ئەم پڕۆژەیە زیاد بکە",
+  "cloud-games/add-project-desc": "کلیک بکە بۆ زیادکردنی پڕۆژەکە لە تابی ئێستاوە بۆ لیستەکە.",
+  "cloud-games/add-studio": "ئەم ستۆدیۆیە زیاد بکە",
+  "cloud-games/add-studio-desc": "کلیک بکە بۆ زیادکردنی ستۆدیۆکە لە تابی ئێستاوە بۆ لیستەکە.",
+  "cloud-games/added": "زیاد کرا!",
+  "cloud-games/fetch-error": "نەتوانرا داتای هەور بۆ ئەم پڕۆژەیە باربکرێت:"
+}

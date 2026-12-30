@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "បង្កើតអថេរ \"{name}\" សម្រាប់ sprites ទាំងអស់។",
+  "editor-searchable-dropdowns/createLocalVariable": "បង្កើតអថេរ \"{name}\" សម្រាប់តែ sprite នេះប៉ុណ្ណោះ។",
+  "editor-searchable-dropdowns/createGlobalList": "បង្កើតបញ្ជី \"{name}\" សម្រាប់ sprites ទាំងអស់។",
+  "editor-searchable-dropdowns/createLocalList": "បង្កើតបញ្ជី \"{name}\" សម្រាប់តែ sprite នេះប៉ុណ្ណោះ។",
+  "editor-searchable-dropdowns/createBroadcast": "បង្កើតសារ \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "គ្មានលទ្ធផល"
+}

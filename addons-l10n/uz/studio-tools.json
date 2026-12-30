@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Kuratorlarni rag'batlantirish",
+  "studio-tools/remove-new": "Kuratorlarni olib tashlang",
+  "studio-tools/leave": "Ketish",
+  "studio-tools/leave-new": "Studioni tark eting",
+  "studio-tools/promote-btn": "Rag'batlantirish",
+  "studio-tools/remove-btn": "O'chirish",
+  "studio-tools/leave-confirm": "Haqiqatan ham bu studiyani tark etmoqchimisiz?",
+  "studio-tools/added-by": "Scratch Qo'shimchalar brauzeri kengaytmasi tomonidan qo'shilgan tugma",
+  "studio-tools/invalid-username": "Foydalanuvchi nomi haqiqiy emas.",
+  "studio-tools/not-curator": "Foydalanuvchi kurator emas.",
+  "studio-tools/401": "Hmm, buni qilishga ruxsat berilmaganga o'xshaydi. Tizimga kirganingizga ishonch hosil qiling.",
+  "studio-tools/server-down": "Scratch server ishlamay qolganga o‘xshaydi.",
+  "studio-tools/unknown-error": "Nimadir xato ketdi, qayta urinib ko‘ring.",
+  "studio-tools/promoted": "{username} boshqaruvchi lavozimiga koʻtarildi.",
+  "studio-tools/removed": "{username} studiyadan olib tashlandi.",
+  "studio-tools/max-managers-reached": "Bu studiya {max} menejerlar chegarasiga yetdi.",
+  "studio-tools/too-many-managers": "Rag'batlantirishdan oldin ba'zi menejerlarni olib tashlashingiz kerak."
+}

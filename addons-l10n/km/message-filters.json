@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "បង្ហាញសារពី៖",
+  "message-filters/studio": "សកម្មភាពស្ទូឌីយោ",
+  "message-filters/comment": "មតិយោបល់",
+  "message-filters/favorite": "ចំណូលចិត្ត",
+  "message-filters/love": "ស្រឡាញ់",
+  "message-filters/remix": "រីមិច",
+  "message-filters/follow": "តាម",
+  "message-filters/invite": "ការអញ្ជើញស្ទូឌីយោ",
+  "message-filters/forum": "សកម្មភាពវេទិកា",
+  "message-filters/promotion": "ការផ្សព្វផ្សាយស្ទូឌីយោ"
+}

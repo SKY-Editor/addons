@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "ไม่มีตัวแปรนั้นอยู่...",
+  "editor-devtools/replace": "เครื่องมือสำหรับนักพัฒนา: สลับ {name} ทั้งหมดในสไปรท์นี้สำหรับตัวแปรชื่อ:",
+  "editor-devtools/paste": "วาง",
+  "editor-devtools/copy-all": "คัดลอกทั้งหมด",
+  "editor-devtools/copy-block": "คัดลอกบล็อก",
+  "editor-devtools/cut-block": "ตัดบล็อค",
+  "editor-devtools/make-space": "สร้างพื้นที่",
+  "editor-devtools/swap": "สลับ {var} ในสไปรท์",
+  "editor-devtools/lists": "รายการ",
+  "editor-devtools/variables": "ตัวแปร"
+}

@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Definir la miniatura",
+  "animated-thumb/dropdown-upload": "Enviar una miniatura personalizada",
+  "animated-thumb/added-by": "Boton apondut per Scratch Extension del navigador Addons",
+  "animated-thumb/close": "Barrar",
+  "animated-thumb/successful": "La miniatura es estada mandada.",
+  "animated-thumb/server-error": "La vinheta a pas pogut èsser mandada a causa d'una error del servidor Scratch. Ensajatz tornar mai tard.",
+  "animated-thumb/error": "La vinheta a pas pogut èsser mandada.",
+  "animated-thumb/too-big": "Lo fichièr es tròp gròs.",
+  "animated-thumb/gif": "Los projèctes amb una miniatura animada pòdon pas aparéisser sus la primièra pagina Scratch e los resultats de recèrca. Mandar de tot biais?",
+  "animated-thumb/if-unsuccessful": "S'aquò's pas la vinheta qu'avètz enviada ara, lo servidor Scratch pòt aver un problèma. Esperatz qualques oras e ensajatz tornarmai."
+}

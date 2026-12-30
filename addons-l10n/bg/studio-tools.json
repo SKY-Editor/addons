@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Насърчаване на куратори",
+  "studio-tools/remove-new": "Премахнете кураторите",
+  "studio-tools/leave": "тръгвай",
+  "studio-tools/leave-new": "Напускане на Studio",
+  "studio-tools/promote-btn": "Насърчаване",
+  "studio-tools/remove-btn": "Премахнете",
+  "studio-tools/leave-confirm": "Сигурни ли сте, че искате да напуснете това студио?",
+  "studio-tools/added-by": "Бутон, добавен от Scratch Addons разширение за браузър",
+  "studio-tools/invalid-username": "Потребителското име не е валидно.",
+  "studio-tools/not-curator": "Потребителят не е куратор.",
+  "studio-tools/401": "Хм, изглежда, че нямате право да правите това. Уверете се, че сте влезли.",
+  "studio-tools/server-down": "Изглежда, че Scratch сървърът не работи.",
+  "studio-tools/unknown-error": "Нещо се обърка, опитайте отново.",
+  "studio-tools/promoted": "Повишен {username} до мениджър.",
+  "studio-tools/removed": "Премахнат {username} от студиото.",
+  "studio-tools/max-managers-reached": "Това студио достигна лимита от {max} мениджъри.",
+  "studio-tools/too-many-managers": "Трябва да премахнете някои мениджъри, преди да повишите."
+}

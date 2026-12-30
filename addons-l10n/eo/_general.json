@@ -1,0 +1,13 @@
+{
+  "_locale": "eo",
+  "_locale_name": "la angla",
+  "_general/blocks/green-flag": "flago",
+  "_general/blocks/clockwise": "dekstrume",
+  "_general/blocks/anticlockwise": "maldekstrume",
+  "_general/restore/sprites": "Restarigi Sprites",
+  "_general/restore/costumes": "Restarigi Kostumojn",
+  "_general/restore/sounds": "Restarigi Sonojn",
+  "_general/meta/managedBySa": "Administrite de Scratch Aldonaĵoj",
+  "_general/meta/addonSettings": "Aldonaj Agordoj",
+  "_general/meta/message-from-sa": "Mesaĝo de Scratch Aldonaĵoj"
+}

@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Loyihalarni qidirish",
+  "search-my-stuff/studio-placeholder": "Studiyalarni qidirish",
+  "search-my-stuff/trash-placeholder": "Chiqindilarni qidirish",
+  "search-my-stuff/search-by": "bo'yicha qidirish",
+  "search-my-stuff/progress-header": "Qidirilmoqda...",
+  "search-my-stuff/progress-tip": "{number, plural, one {Hozirgacha 1 ta narsa qidirildi.} other {Hozirgacha # ta element qidirildi.}}",
+  "search-my-stuff/load-more-header": "Hozirgacha topganimiz shu.",
+  "search-my-stuff/load-more-tip": "Agar qidirayotgan narsangizni topa olmagan boʻlsangiz, koʻproq yuklang yoki turli loyihalar toʻplamini qidirish uchun “Qidiruv boʻyicha” ochiladigan roʻyxatini oʻzgartiring.\nAgar siz koʻp kiruvchi natijalarga erishayotgan boʻlsangiz, qidiruvingizni aniqroq qilib koʻring.",
+  "search-my-stuff/end-header": "Sizning qidiruvingiz uchun topilgan narsa shu.",
+  "search-my-stuff/end-tip": "Agar siz qidirayotgan narsani topa olmasangiz, matn terish xatolarini tekshiring yoki qidiruv so'zini o'zgartiring.",
+  "search-my-stuff/no-results-header": "Sizning qidiruvingiz uchun hech qanday moslik topilmadi.",
+  "search-my-stuff/no-results-tip": "Yozuv xatolarini tekshiring yoki qidiruv soʻzlarini oʻzgartirib koʻring."
+}

@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "স্ন্যাপিং টগল করুন",
+  "paint-snap/settings": "স্ন্যাপ সেটিংস",
+  "paint-snap/snapTo": "এতে স্ন্যাপ করুন:",
+  "paint-snap/pageEdges": "পাতার প্রান্ত",
+  "paint-snap/pageCenter": "পৃষ্ঠার কেন্দ্রে",
+  "paint-snap/pageAxes": "পৃষ্ঠা x এবং y অক্ষ",
+  "paint-snap/pageCorners": "পাতার কোণে",
+  "paint-snap/objectEdges": "বস্তুর প্রান্ত",
+  "paint-snap/objectCenters": "বস্তুর কেন্দ্র",
+  "paint-snap/objectMidlines": "বস্তুর মধ্যরেখা",
+  "paint-snap/objectCorners": "বস্তুর কোণ",
+  "paint-snap/snapFrom": "থেকে স্ন্যাপ করুন:",
+  "paint-snap/boxCenter": "নির্বাচন কেন্দ্র",
+  "paint-snap/boxCorners": "নির্বাচনের কোণ",
+  "paint-snap/boxEdgeMids": "নির্বাচন প্রান্ত মধ্যবিন্দু",
+  "paint-snap/threshold": "স্ন্যাপিং দূরত্ব",
+  "paint-snap/on": "চালু",
+  "paint-snap/off": "বন্ধ"
+}

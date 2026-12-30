@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Skakel oor na \"Slegs vir hierdie sprite\"",
+  "swap-local-global/to-global": "Skakel oor na \"Vir alle sprites\"",
+  "swap-local-global/cant-convert-to-local": "Kan nie omskakel nie, want dit word deur veelvuldige sprites gebruik: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Wolkveranderlikes kan nie net na hierdie sprite omgeskakel word nie.",
+  "swap-local-global/cant-convert-stage": "Die verhoog kan nie veranderlikes net vir hierdie sprite hê nie.",
+  "swap-local-global/cant-convert-conflict": "Kan nie omskakel nie, want dit sal bots met veranderlikes in 'n ander sprite: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Kan nie omskakel nie, want dit word deur 'n ander sprite gebruik: {sprite}",
+  "swap-local-global/edit-variable-option": "Hernoem of wysig veranderlike",
+  "swap-local-global/edit-list-option": "Hernoem of wysig lys",
+  "swap-local-global/edit-variable-header": "Wysig veranderlike",
+  "swap-local-global/edit-list-header": "Wysig lys",
+  "swap-local-global/edit": "Wysig eienskappe:"
+}

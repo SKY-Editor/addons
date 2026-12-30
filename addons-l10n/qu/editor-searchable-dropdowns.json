@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Llapan spritekunapaq \"{name}\" nisqa chikanyachiqta ruway",
+  "editor-searchable-dropdowns/createLocalVariable": "Kay spritellapaq \"{name}\" tikraqta ruway",
+  "editor-searchable-dropdowns/createGlobalList": "Llapan spritekunapaq \"{name}\" listata ruway",
+  "editor-searchable-dropdowns/createLocalList": "Kay spritellapaq \"{name}\" listata ruray",
+  "editor-searchable-dropdowns/createBroadcast": "\"{name}\" nisqa willayta paqarichiy.",
+  "editor-searchable-dropdowns/noResults": "Mana imapas ruwasqachu"
+}

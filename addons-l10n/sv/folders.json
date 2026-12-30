@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Öppnade",
+  "folders/closed-folder": "Mapp",
+  "folders/create-folder": "skapa mapp",
+  "folders/add-to-folder": "lägg till i mapp: {folder}",
+  "folders/rename-folder": "byt namn på mapp",
+  "folders/remove-folder": "ta bort mapp",
+  "folders/remove-from-folder": "ta bort från mappen",
+  "folders/rename-folder-prompt-title": "Byt namn på mapp",
+  "folders/rename-folder-prompt": "Byt namn på mappen till:",
+  "folders/name-prompt-title": "Skapa mapp",
+  "folders/name-prompt": "Namn på mappen:",
+  "folders/name-not-allowed": "Ogiltigt mappnamn",
+  "folders/confirm-backpack-folder": "Spara hela mappen i ryggsäcken?",
+  "folders/delete-folder-contents": "radera allt i mappen",
+  "folders/delete-folder-contents-prompt-title": "Ta bort alla i mappen",
+  "folders/delete-sprites-folder-contents-prompt": "Är du säker på att du vill ta bort alla sprites i mappen?\n\nDe borttagna sprites kan återställas genom att gå till Redigera → Återställ sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Är du säker på att du vill ta bort alla kostymer i mappen?\n\nDe borttagna kostymerna kan återställas genom att gå till Redigera → Återställ kostymer.",
+  "folders/delete-sounds-folder-contents-prompt": "Är du säker på att du vill ta bort alla ljud i mappen?\n\nDe raderade ljuden kan återställas genom att gå till Redigera → Återställ ljud."
+}

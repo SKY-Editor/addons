@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "כן",
+  "confirm-actions/no": "לא",
+  "confirm-actions/share": "האם אתה מוכן לשתף את הפרויקט שלך?",
+  "confirm-actions/unshare": "האם אתה בטוח שברצונך לבטל את השיתוף?",
+  "confirm-actions/follow": "האם אתה בטוח שאתה רוצה לעקוב אחר משתמש זה?",
+  "confirm-actions/unfollow": "האם אתה בטוח שברצונך לבטל את המעקב אחר משתמש זה?",
+  "confirm-actions/accept-invite": "קבל הזמנה",
+  "confirm-actions/joinstudio": "האם אתה בטוח שאתה רוצה להצטרף לסטודיו הזה?",
+  "confirm-actions/closetopic-title": "סגור נושא",
+  "confirm-actions/closetopic": "האם אתה בטוח שברצונך לסגור את הנושא הזה?",
+  "confirm-actions/cancelcomment-title": "בטל תגובה",
+  "confirm-actions/cancelcomment": "האם אתה בטוח שברצונך למחוק את התגובה שלך?",
+  "confirm-actions/removeproject-title": "מחק את הפרויקט",
+  "confirm-actions/removeproject": "האם אתה בטוח שברצונך למחוק את הפרויקט הזה?"
+}

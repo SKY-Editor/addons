@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "\"Kay spritepaqlla\" nisqaman tikray.",
+  "swap-local-global/to-global": "\"Tukuy spritekunapaq\" nisqaman tikray.",
+  "swap-local-global/cant-convert-to-local": "Mana tikrayta atinchu achka spritekuna llamk'achisqanrayku: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Puyu tikraqkuna mana kay sprite kaqllaman tikrayta atikunkuchu.",
+  "swap-local-global/cant-convert-stage": "Etapa mana kay spritellapaq variablekunayuq kayta atinchu.",
+  "swap-local-global/cant-convert-conflict": "Mana tikrayta atinchu imaraykuchus huk sprite kaqpi tikraqkunawan ch'aqwayta atinman: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Mana tikrayta atinchu huk sprite llamk'achisqanrayku: {sprite}",
+  "swap-local-global/edit-variable-option": "Huk suti tikray icha llamk'apuy tikraq",
+  "swap-local-global/edit-list-option": "Lista sutita tikray icha llamk'apuy",
+  "swap-local-global/edit-variable-header": "Variable nisqa llamk'apuy",
+  "swap-local-global/edit-list-header": "Lista Llamk'apuy",
+  "swap-local-global/edit": "Llamk'apuy propiedades:"
+}

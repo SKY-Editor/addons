@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Kichasqa",
+  "folders/closed-folder": "Carpeta nisqa",
+  "folders/create-folder": "qillqana mayt’uta paqarichiy",
+  "folders/add-to-folder": "qillqana mayt'uman yapay: {folder}",
+  "folders/rename-folder": "qillqana mayt’u sutita tikray",
+  "folders/remove-folder": "carpeta hurquy",
+  "folders/remove-from-folder": "qillqana mayt’umanta hurquy",
+  "folders/rename-folder-prompt-title": "Carpeta sutiyuqta musuqmanta sutichay",
+  "folders/rename-folder-prompt": "Qillqana mayt'uta kayman tikray:",
+  "folders/name-prompt-title": "Carpeta nisqa ruway",
+  "folders/name-prompt": "Kartapa sutin:",
+  "folders/name-not-allowed": "Mana allin qillqana mayt'u suti",
+  "folders/confirm-backpack-folder": "¿Tukuy carpetata mochilaman waqaychay?",
+  "folders/delete-folder-contents": "llapanta carpetapi chinkachiy",
+  "folders/delete-folder-contents-prompt-title": "Llapan Carpetapi chinkachiy",
+  "folders/delete-sprites-folder-contents-prompt": "¿Segurochu kanki llapa spritekunata qillqana mayt'upi qulluyta munanki?\n\nQullusqa spritekunata kutichiyta atikunman Llamk'apuy → Spritekunata kutichiy nisqaman rispa.",
+  "folders/delete-costumes-folder-contents-prompt": "¿Segurochu kanki llapa pachakunata qillqana mayt'upi qulluyta?\n\nQullusqa pachakunataqa kutichiyta atikunman Llamk'apuy → Pachakunata kutichiy nisqaman rispa.",
+  "folders/delete-sounds-folder-contents-prompt": "¿Segurochu kanki llapa t'uqyaykunata qillqana mayt'upi qulluyta munanki?\n\nQullusqa t'uqyaykunata kutichiyta atikunman Llamk'apuy → T'uqyaykunata kutichiy nisqaman rispa."
+}

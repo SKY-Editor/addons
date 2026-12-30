@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Імпорт і перейменування",
+  "asset-conflict-dialog/replace": "Імпорт і заміна",
+  "asset-conflict-dialog/skip": "Пропустити й не імпортувати",
+  "asset-conflict-dialog/applyToAll": "Робіть це для всіх конфліктів",
+  "asset-conflict-dialog/dialogText": "Об’єкт із назвою {fileName} уже існує.",
+  "asset-conflict-dialog/title": "Перейменувати, замінити або пропустити ресурси"
+}

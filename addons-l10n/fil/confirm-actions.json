@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Oo",
+  "confirm-actions/no": "Hindi",
+  "confirm-actions/share": "Handa ka na bang ibahagi ang iyong proyekto?",
+  "confirm-actions/unshare": "Sigurado ka bang gusto mong i-unshare?",
+  "confirm-actions/follow": "Sigurado ka bang gusto mong sundan ang user na ito?",
+  "confirm-actions/unfollow": "Sigurado ka bang gusto mong i-unfollow ang user na ito?",
+  "confirm-actions/accept-invite": "Tanggapin ang Imbitasyon",
+  "confirm-actions/joinstudio": "Sigurado ka bang gusto mong sumali sa studio na ito?",
+  "confirm-actions/closetopic-title": "Isara ang Paksa",
+  "confirm-actions/closetopic": "Sigurado ka bang gusto mong isara ang paksang ito?",
+  "confirm-actions/cancelcomment-title": "Itapon ang Komento",
+  "confirm-actions/cancelcomment": "Sigurado ka bang gusto mong itapon ang iyong komento?",
+  "confirm-actions/removeproject-title": "Tanggalin ang Proyekto",
+  "confirm-actions/removeproject": "Sigurado ka bang gusto mong tanggalin ang proyektong ito?"
+}

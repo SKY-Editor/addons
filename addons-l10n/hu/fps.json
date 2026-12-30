@@ -1,1 +1,3 @@
-{"fps/@name":"FPS-mutató","fps/@description":"Hozzáad egy FPS (képkocka per másodperc) számlálót a színpad fölé"}
+{
+  "fps/fpsCounter": "FPS: {fps}"
+}

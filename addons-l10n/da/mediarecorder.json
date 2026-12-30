@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Optag",
+  "mediarecorder/stop": "Stop optagelse",
+  "mediarecorder/option-title": "Optagelsesmuligheder",
+  "mediarecorder/record-duration": "Afslut optagelse efter:",
+  "mediarecorder/start-delay": "Start optagelse efter:",
+  "mediarecorder/seconds": "sekunder",
+  "mediarecorder/starting-in": "Starter om {secs}...",
+  "mediarecorder/record-audio": "Optag projektlyd",
+  "mediarecorder/record-mic": "Optag mikrofonlyd",
+  "mediarecorder/record-audio-description": "Dette inkluderer ikke tekst-til-tale.",
+  "mediarecorder/record-after-flag": "Vent, indtil der trykkes på det grønne flag",
+  "mediarecorder/record-until-stop": "Afslut optagelsen, når projektet er stoppet",
+  "mediarecorder/record-description": "Optag en video af scenen og gem den på din computer som en {extension} fil, efter at optagelsen er færdig.",
+  "mediarecorder/record-note": "Bemærk: Variable-, liste- og reportermonitorer samt spørgeprompter vil ikke være synlige i optagelsen.",
+  "mediarecorder/start": "Start",
+  "mediarecorder/cancel": "Annuller",
+  "mediarecorder/added-by": "Tilføjet af Scratch Addons browserudvidelse",
+  "mediarecorder/click-flag": "Venter...",
+  "mediarecorder/click-flag-description": "Klik på det grønne flag for at starte optagelsen. Klik her for at afbryde optagelsen.",
+  "mediarecorder/record-until-stop-disabled": "Du skal aktivere \"{afterFlagOption}\" for at bruge denne mulighed."
+}

@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus. Ջնջե՞լ 1 որբ լրագրողի բլոկը:} other {Մշակողի գործիքներ. ջնջե՞լ # որբ լրագրողի բլոկը:}}",
+  "editor-cleanup-plus/unused-var": "{հաշվում, հոգնակի, մեկ {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} մյուս {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{հաշվում, հոգնակի, մեկ {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} մյուս {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Մաքրել Blocks +"
+}

@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Antaŭenigi Kuratorojn",
+  "studio-tools/remove-new": "Forigi Kuratorojn",
+  "studio-tools/leave": "Foriru",
+  "studio-tools/leave-new": "Forlasu Studion",
+  "studio-tools/promote-btn": "Antaŭenigi",
+  "studio-tools/remove-btn": "Forigi",
+  "studio-tools/leave-confirm": "Ĉu vi certas, ke vi volas forlasi ĉi tiun studion?",
+  "studio-tools/added-by": "Butono aldonita de Scratch Aldonaĵoj-retumila etendo",
+  "studio-tools/invalid-username": "La uzantnomo ne validas.",
+  "studio-tools/not-curator": "La uzanto ne estas kuratoro.",
+  "studio-tools/401": "Hmm, ŝajnas, ke vi ne rajtas fari tion. Certigu, ke vi estas ensalutinta.",
+  "studio-tools/server-down": "Ŝajnas, ke la Scratch servilo malfunkcias.",
+  "studio-tools/unknown-error": "Io misfunkciis, provu denove.",
+  "studio-tools/promoted": "Promociita {username} al la administranto.",
+  "studio-tools/removed": "Forigita {username} el la studio.",
+  "studio-tools/max-managers-reached": "Ĉi tiu studio atingis la limon de {max} administrantoj.",
+  "studio-tools/too-many-managers": "Vi devas forigi iujn administrantojn antaŭ ol promocii."
+}

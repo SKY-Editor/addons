@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "匯入並重新命名",
+  "asset-conflict-dialog/replace": "匯入並取代",
+  "asset-conflict-dialog/skip": "略過不匯入",
+  "asset-conflict-dialog/applyToAll": "對所有衝突執行相同操作",
+  "asset-conflict-dialog/dialogText": "名為 {fileName} 的檔案已存在",
+  "asset-conflict-dialog/title": "重新命名、取代或略過此素材"
+}

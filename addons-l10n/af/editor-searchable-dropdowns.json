@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Skep veranderlike \"{name}\" vir alle sprites",
+  "editor-searchable-dropdowns/createLocalVariable": "Skep veranderlike \"{name}\" slegs vir hierdie sprite",
+  "editor-searchable-dropdowns/createGlobalList": "Skep lys \"{name}\" vir alle sprites",
+  "editor-searchable-dropdowns/createLocalList": "Skep lys \"{name}\" slegs vir hierdie sprite",
+  "editor-searchable-dropdowns/createBroadcast": "Skep boodskap \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Geen resultate nie"
+}

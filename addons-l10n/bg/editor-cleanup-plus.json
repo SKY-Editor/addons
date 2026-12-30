@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: Изтриване на 1 осиротяло репортерско блокче?} other {Инструменти за разработчици: Да се ​​изтрият ли # осиротели репортерски блока?}}",
+  "editor-cleanup-plus/unused-var": "{count, plural, one {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} other {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{count, plural, one {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} other {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Почистване на блокове +"
+}

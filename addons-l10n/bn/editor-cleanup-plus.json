@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {ক্লিনআপ প্লাস: 1 অনাথ রিপোর্টার ব্লক মুছে ফেলবেন?} other {বিকাশকারী সরঞ্জাম: #টি অনাথ রিপোর্টার ব্লক মুছবেন?}}",
+  "editor-cleanup-plus/unused-var": "{গণনা, বহুবচন, এক {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} অন্য {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{গণনা, বহুবচন, এক {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} অন্য {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "ব্লক পরিষ্কার করুন +"
+}

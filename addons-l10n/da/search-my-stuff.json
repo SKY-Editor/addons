@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Søg efter projekter",
+  "search-my-stuff/studio-placeholder": "Søg efter studier",
+  "search-my-stuff/trash-placeholder": "Søg i papirkurven",
+  "search-my-stuff/search-by": "Søg efter",
+  "search-my-stuff/progress-header": "Søger...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 emne søgt indtil videre.} other {# elementer er søgt indtil videre.}}",
+  "search-my-stuff/load-more-header": "Det er alt, vi har fundet indtil videre.",
+  "search-my-stuff/load-more-tip": "Hvis du ikke fandt det, du ledte efter, kan du prøve at indlæse mere eller ændre rullemenuen Søg efter for at søge i forskellige sæt projekter.\nHvis du får mange uønskede resultater, så prøv at gøre din søgning mere specifik.",
+  "search-my-stuff/end-header": "Det er alt, vi fandt til din søgning.",
+  "search-my-stuff/end-tip": "Hvis du ikke fandt det, du ledte efter, så tjek for stavefejl eller skift din søgnings ordlyd.",
+  "search-my-stuff/no-results-header": "Vi kunne ikke finde nogen matcher til din søgning.",
+  "search-my-stuff/no-results-tip": "Tjek for stavefejl, eller prøv at ændre dine søgetermer."
+}

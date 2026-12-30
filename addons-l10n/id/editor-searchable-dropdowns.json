@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Buat variabel \"{name}\" untuk semua sprite",
+  "editor-searchable-dropdowns/createLocalVariable": "Buat variabel \"{name}\" hanya untuk sprite ini",
+  "editor-searchable-dropdowns/createGlobalList": "Buat daftar \"{name}\" untuk semua sprite",
+  "editor-searchable-dropdowns/createLocalList": "Buat daftar \"{name}\" hanya untuk sprite ini",
+  "editor-searchable-dropdowns/createBroadcast": "Buat pesan \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Tidak ada hasil"
+}

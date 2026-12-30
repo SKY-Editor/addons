@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Wi",
+  "confirm-actions/no": "Non",
+  "confirm-actions/share": "Èske w pare pou pataje pwojè ou a?",
+  "confirm-actions/unshare": "Èske w sèten ou vle pa pataje?",
+  "confirm-actions/follow": "Èske ou sèten ou vle swiv itilizatè sa a?",
+  "confirm-actions/unfollow": "Èske w sèten ou vle kite itilizatè sa a?",
+  "confirm-actions/accept-invite": "Aksepte Envitasyon",
+  "confirm-actions/joinstudio": "Èske w sèten ou vle rantre nan estidyo sa a?",
+  "confirm-actions/closetopic-title": "Fèmen Sijè",
+  "confirm-actions/closetopic": "Èske w sèten ou vle fèmen sijè sa a?",
+  "confirm-actions/cancelcomment-title": "Jete Kòmantè",
+  "confirm-actions/cancelcomment": "Èske ou sèten ou vle jete kòmantè ou a?",
+  "confirm-actions/removeproject-title": "Efase pwojè",
+  "confirm-actions/removeproject": "Èske w sèten ou vle efase pwojè sa a?"
+}

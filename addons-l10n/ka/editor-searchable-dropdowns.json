@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "შექმენით ცვლადი \"{name}\" ყველა სპრიტისთვის",
+  "editor-searchable-dropdowns/createLocalVariable": "შექმენით ცვლადი \"{name}\" მხოლოდ ამ sprite-ისთვის",
+  "editor-searchable-dropdowns/createGlobalList": "შექმენით სია \"{name}\" ყველა სპრიტისთვის",
+  "editor-searchable-dropdowns/createLocalList": "შექმენით სია \"{name}\" მხოლოდ ამ სპრაიტისთვის",
+  "editor-searchable-dropdowns/createBroadcast": "შექმენით შეტყობინება \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "არანაირი შედეგი"
+}

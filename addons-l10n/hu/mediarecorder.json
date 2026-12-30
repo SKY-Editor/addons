@@ -1,1 +1,22 @@
-{"mediarecorder/record":"Felvétel","mediarecorder/stop":"Felvétel Leállítása","mediarecorder/option-title":"Felvétel Opciók","mediarecorder/seconds":"mp","mediarecorder/starting-in":"Kezdés {secs} másodperc múlva...","mediarecorder/record-audio-description":"Ez nem tartalmaz Text-to-Speech-t.","mediarecorder/start":"Kezdés","mediarecorder/cancel":"Mégsem","mediarecorder/added-by":"A Scratch Addons által hozzáadva","mediarecorder/click-flag":"Várakozás...","mediarecorder/record-until-stop-disabled":"Engedélyezned kell a(z) \"{afterFlagOption}\" ennek az opciónak a használatához.","mediarecorder/@name":"Projekt videó felvevő"}
+{
+  "mediarecorder/record": "Felvétel",
+  "mediarecorder/stop": "Felvétel Leállítása",
+  "mediarecorder/option-title": "Felvétel Opciók",
+  "mediarecorder/record-duration": "A felvétel befejezése után:",
+  "mediarecorder/start-delay": "Indítsa el a felvételt ezután:",
+  "mediarecorder/seconds": "mp",
+  "mediarecorder/starting-in": "Kezdés {secs} másodperc múlva...",
+  "mediarecorder/record-audio": "Rögzítse a projekt hangját",
+  "mediarecorder/record-mic": "Rögzítse a mikrofon hangját",
+  "mediarecorder/record-audio-description": "Ez nem tartalmaz Text-to-Speech-t.",
+  "mediarecorder/record-after-flag": "Várja meg, amíg a zöld zászló kattan",
+  "mediarecorder/record-until-stop": "Fejezze be a felvételt, ha a projekt leáll",
+  "mediarecorder/record-description": "Rögzítsen videót a színpadról, és a felvétel befejezése után mentse el a számítógépére {extension} fájlként.",
+  "mediarecorder/record-note": "Megjegyzés: A változó-, lista- és riporterfigyelők, valamint a kérdőívek nem jelennek meg a felvételen.",
+  "mediarecorder/start": "Kezdés",
+  "mediarecorder/cancel": "Mégsem",
+  "mediarecorder/added-by": "A Scratch Addons által hozzáadva",
+  "mediarecorder/click-flag": "Várakozás...",
+  "mediarecorder/click-flag-description": "A felvétel elindításához kattintson a zöld zászlóra. Kattintson ide a felvétel megszakításához.",
+  "mediarecorder/record-until-stop-disabled": "Engedélyezned kell a(z) \"{afterFlagOption}\" ennek az opciónak a használatához."
+}

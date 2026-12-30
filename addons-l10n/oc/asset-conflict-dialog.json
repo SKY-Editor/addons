@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importar e renomenar",
+  "asset-conflict-dialog/replace": "Importar e remplaçar",
+  "asset-conflict-dialog/skip": "Sautar e importar pas",
+  "asset-conflict-dialog/applyToAll": "Fasètz aquò per totes los conflictes",
+  "asset-conflict-dialog/dialogText": "Un actiu nomenat {fileName} existís ja.",
+  "asset-conflict-dialog/title": "Renomenar, remplaçar o sautar los actius"
+}

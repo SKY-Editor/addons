@@ -1,1 +1,5 @@
-{"last-edit-tooltip/modified":"Módosított: {date}","last-edit-tooltip/shared":"Megosztott: {date}"}
+{
+  "last-edit-tooltip/modified": "Módosított: {date}",
+  "last-edit-tooltip/shared": "Megosztott: {date}",
+  "last-edit-tooltip/created": "Létrehozva: {date}"
+}

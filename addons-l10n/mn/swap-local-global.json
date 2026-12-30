@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "\"Зөвхөн энэ спрайт\" болгон хөрвүүлэх",
+  "swap-local-global/to-global": "\"Бүх спрайт\" болгон хөрвүүлэх",
+  "swap-local-global/cant-convert-to-local": "Үүнийг олон спрайт ашигладаг тул хөрвүүлэх боломжгүй: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Клоуд хувьсагчийг зөвхөн энэ спрайт руу хөрвүүлэх боломжгүй.",
+  "swap-local-global/cant-convert-stage": "Тайз нь зөвхөн энэ спрайт хувьсагчтай байж болохгүй.",
+  "swap-local-global/cant-convert-conflict": "Энэ нь өөр спрайт дахь хувьсагчтай зөрчилдөх тул хөрвүүлэх боломжгүй: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Өөр спрайт ашиглаж байгаа тул хөрвүүлэх боломжгүй: {sprite}",
+  "swap-local-global/edit-variable-option": "Хувьсагчийн нэрийг өөрчлөх эсвэл өөрчлөх",
+  "swap-local-global/edit-list-option": "Жагсаалтын нэрийг өөрчлөх эсвэл засах",
+  "swap-local-global/edit-variable-header": "Хувьсагчийг засах",
+  "swap-local-global/edit-list-header": "Жагсаалтыг засах",
+  "swap-local-global/edit": "Эд хөрөнгийг засварлах:"
+}

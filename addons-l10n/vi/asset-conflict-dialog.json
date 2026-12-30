@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Nhập và đổi tên",
+  "asset-conflict-dialog/replace": "Nhập khẩu và thay thế",
+  "asset-conflict-dialog/skip": "Bỏ qua và không nhập",
+  "asset-conflict-dialog/applyToAll": "Làm điều này cho tất cả các xung đột",
+  "asset-conflict-dialog/dialogText": "Nội dung có tên {fileName} đã tồn tại.",
+  "asset-conflict-dialog/title": "Đổi tên, thay thế hoặc bỏ qua nội dung"
+}

@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: dzēst 1 bāreņu ziņotāju bloku?} other {Izstrādātāja rīki: dzēst # bāreņu ziņotāju blokus?}}",
+  "editor-cleanup-plus/unused-var": "{skaits, daudzskaitlis, viens {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} cits {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{skaits, daudzskaitlis, viens {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} cits {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Notīriet blokus +"
+}

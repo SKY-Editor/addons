@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Estableix miniatura",
+  "animated-thumb/dropdown-upload": "Carregueu una miniatura personalitzada",
+  "animated-thumb/added-by": "Botó afegit per l'extensió del navegador Scratch Addons",
+  "animated-thumb/close": "Tancar",
+  "animated-thumb/successful": "S'ha penjat la miniatura.",
+  "animated-thumb/server-error": "No s'ha pogut carregar la miniatura a causa d'un error del servidor Scratch. Si us plau, torna-ho a provar més tard.",
+  "animated-thumb/error": "No s'ha pogut carregar la miniatura.",
+  "animated-thumb/too-big": "El fitxer és massa gran.",
+  "animated-thumb/gif": "És possible que els projectes amb una miniatura animada no apareguin a la Scratch pàgina principal i als resultats de la cerca. Pujar de totes maneres?",
+  "animated-thumb/if-unsuccessful": "Si aquesta no és la miniatura que heu penjat ara, és possible que el servidor Scratch tingui un problema. Espereu unes hores i torneu-ho a provar."
+}

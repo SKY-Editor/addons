@@ -1,0 +1,4 @@
+{
+  "project-info/sprite": "{num, plural, one {1 спрайт} other {# спрайт}}",
+  "project-info/script": "{num, plural, one {1 сценарий} other {# сценарий}}"
+}

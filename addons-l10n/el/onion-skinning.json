@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Εναλλαγή Κρεμμυδιού",
+  "onion-skinning/settings": "Ρυθμίσεις καθαρισμού κρεμμυδιού",
+  "onion-skinning/previous": "Προηγούμενα κοστούμια",
+  "onion-skinning/next": "Επόμενα κοστούμια",
+  "onion-skinning/opacity": "Αδιαφάνεια (%)",
+  "onion-skinning/opacityStep": "Βήμα αδιαφάνειας (%)",
+  "onion-skinning/mode": "Λειτουργία",
+  "onion-skinning/merge": "Συγχώνευση",
+  "onion-skinning/tint": "Απόχρωση",
+  "onion-skinning/layering": "Στρώσιμο",
+  "onion-skinning/front": "Εμπρός",
+  "onion-skinning/behind": "Πίσω"
+}

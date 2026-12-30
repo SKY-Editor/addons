@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Viðbætur - Skýjaleikir",
+  "cloud-games/no-users": "Engir notendur spila núna",
+  "cloud-games/loading": "Hleður...",
+  "cloud-games/general-error": "Ekki tókst að hlaða verkefnum.",
+  "cloud-games/server-error": "Það virðist sem Scratch þjónninn sé í vandræðum.",
+  "cloud-games/no-projects": "Það eru engin verkefni til að sýna.",
+  "cloud-games/change-display": "Þú getur valið hvaða verkefni eða vinnustofur á að sýna hér í {settings}.",
+  "cloud-games/change-display-open": "Þú getur líka smellt á \"{buttonName}\" hér að neðan til að bæta við af núverandi flipa.",
+  "cloud-games/change-display-2": "Þú getur líka opnað verkefni eða vinnustofu og smellt á \"Bæta við þessu verkefni\" eða \"Bæta við þessu stúdíói\" hnappinn í þessum sprettiglugga.",
+  "cloud-games/addon-settings": "viðbótarstillingar",
+  "cloud-games/add-project": "Bættu þessu verkefni við",
+  "cloud-games/add-project-desc": "Smelltu til að bæta verkefninu af núverandi flipa við listann.",
+  "cloud-games/add-studio": "Bættu þessu stúdíó við",
+  "cloud-games/add-studio-desc": "Smelltu til að bæta vinnustofunni af núverandi flipa við listann.",
+  "cloud-games/added": "Bætt við!",
+  "cloud-games/fetch-error": "Ekki tókst að hlaða skýjagögnum fyrir þetta verkefni:"
+}

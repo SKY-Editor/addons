@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Gehigarriak - Hodeiko jokoak",
+  "cloud-games/no-users": "Une honetan ez dago erabiltzailerik jokatzen",
+  "cloud-games/loading": "Kargatzen...",
+  "cloud-games/general-error": "Ezin izan dira proiektuak kargatu.",
+  "cloud-games/server-error": "Badirudi Scratch zerbitzariak arazo bat duela.",
+  "cloud-games/no-projects": "Ez dago proiekturik erakusteko.",
+  "cloud-games/change-display": "Hemen hauta dezakezu zein proiektu edo estudio erakutsi {settings}.",
+  "cloud-games/change-display-open": "\"{buttonName}\" behean ere klik egin dezakezu uneko fitxatik gehitzeko.",
+  "cloud-games/change-display-2": "Proiektu edo estudio bat ere ireki dezakezu eta laster-leiho honetan \"Gehitu proiektu hau\" edo \"Gehitu estudioa\" botoian sakatu.",
+  "cloud-games/addon-settings": "gehigarrien ezarpenak",
+  "cloud-games/add-project": "Gehitu proiektu hau",
+  "cloud-games/add-project-desc": "Egin klik uneko fitxatik proiektua zerrendara gehitzeko.",
+  "cloud-games/add-studio": "Gehitu estudio hau",
+  "cloud-games/add-studio-desc": "Egin klik estudioa uneko fitxatik zerrendara gehitzeko.",
+  "cloud-games/added": "Gehituta!",
+  "cloud-games/fetch-error": "Ezin izan dira hodeiko datuak kargatu proiektu honetarako:"
+}

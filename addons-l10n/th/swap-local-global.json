@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "แปลงเป็น \"สำหรับสไปรท์นี้เท่านั้น\"",
+  "swap-local-global/to-global": "แปลงเป็น \"สำหรับสไปรท์ทั้งหมด\"",
+  "swap-local-global/cant-convert-to-local": "ไม่สามารถแปลงได้เนื่องจากมีการใช้งานโดยสไปรท์หลายตัว: {sprites}",
+  "swap-local-global/cant-convert-cloud": "ไม่สามารถแปลงตัวแปรคลาวด์เป็นสไปรท์นี้ได้เพียงอย่างเดียว",
+  "swap-local-global/cant-convert-stage": "พื้นที่งานต้องไม่มีตัวแปรสำหรับสไปรท์นี้เพียงอย่างเดียว",
+  "swap-local-global/cant-convert-conflict": "ไม่สามารถแปลงได้เนื่องจากจะขัดแย้งกับตัวแปรในสไปรท์อื่น: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "ไม่สามารถแปลงได้เนื่องจากมีสไปรท์อื่นใช้อยู่: {sprite}",
+  "swap-local-global/edit-variable-option": "เปลี่ยนชื่อหรือแก้ไขตัวแปร",
+  "swap-local-global/edit-list-option": "เปลี่ยนชื่อหรือแก้ไขรายการ",
+  "swap-local-global/edit-variable-header": "แก้ไขตัวแปร",
+  "swap-local-global/edit-list-header": "แก้ไขรายการ",
+  "swap-local-global/edit": "แก้ไขคุณสมบัติ:"
+}

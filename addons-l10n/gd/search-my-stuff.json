@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Lorg pròiseactan",
+  "search-my-stuff/studio-placeholder": "Lorg stiùidio",
+  "search-my-stuff/trash-placeholder": "Lorg sgudal",
+  "search-my-stuff/search-by": "Lorg le",
+  "search-my-stuff/progress-header": "A' lorg...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 nì a chaidh a sgrùdadh gu ruige seo.} other {Chaidh # rud a sgrùdadh gu ruige seo.}}",
+  "search-my-stuff/load-more-header": "Sin a h-uile rud a lorg sinn gu ruige seo.",
+  "search-my-stuff/load-more-tip": "Mura lorg thu na bha thu a’ sireadh, feuch ri luchdachadh barrachd no atharraich an clàr-taice Search By gus diofar sheata de phròiseactan a sgrùdadh.\nMa tha thu a’ faighinn tòrr thoraidhean gun iarraidh, feuch an dèan thu an rannsachadh agad nas mionaidiche.",
+  "search-my-stuff/end-header": "Sin a h-uile rud a lorg sinn airson do rannsachadh.",
+  "search-my-stuff/end-tip": "Mura lorg thu na bha thu a’ sireadh, thoir sùil airson typos no atharraich briathrachas an rannsachaidh agad.",
+  "search-my-stuff/no-results-header": "Cha b' urrainn dhuinn maidsean sam bith a lorg dhan rannsachadh agad.",
+  "search-my-stuff/no-results-tip": "Thoir sùil airson typos no feuch ri na teirmean rannsachaidh agad atharrachadh."
+}

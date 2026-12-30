@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "प्याज की खाल उतारना टॉगल करें",
+  "onion-skinning/settings": "प्याज की खाल उतारने की सेटिंग",
+  "onion-skinning/previous": "पिछली वेशभूषा",
+  "onion-skinning/next": "अगली वेशभूषा",
+  "onion-skinning/opacity": "अपारदर्शिता (%)",
+  "onion-skinning/opacityStep": "अपारदर्शिता चरण (%)",
+  "onion-skinning/mode": "मोड",
+  "onion-skinning/merge": "विलय",
+  "onion-skinning/tint": "टिंट",
+  "onion-skinning/layering": "लेयरिंग",
+  "onion-skinning/front": "सामने",
+  "onion-skinning/behind": "पीछे"
+}

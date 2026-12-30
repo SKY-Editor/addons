@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Rekodi",
+  "mediarecorder/stop": "Acha Kurekodi",
+  "mediarecorder/option-title": "Rekodi Chaguzi",
+  "mediarecorder/record-duration": "Maliza kurekodi baada ya:",
+  "mediarecorder/start-delay": "Anza kurekodi baada ya:",
+  "mediarecorder/seconds": "sekunde",
+  "mediarecorder/starting-in": "Kuanzia {secs}...",
+  "mediarecorder/record-audio": "Rekodi sauti ya mradi",
+  "mediarecorder/record-mic": "Rekodi sauti ya maikrofoni",
+  "mediarecorder/record-audio-description": "Hii haijumuishi Maandishi-hadi-Hotuba.",
+  "mediarecorder/record-after-flag": "Subiri hadi bendera ya kijani ibonyezwe",
+  "mediarecorder/record-until-stop": "Maliza kurekodi mradi umesimamishwa",
+  "mediarecorder/record-description": "Rekodi video ya jukwaa na uihifadhi kwenye kompyuta yako kama faili ya {extension} baada ya kurekodi kukamilika.",
+  "mediarecorder/record-note": "Kumbuka: Kigeuzi, orodha, na vifuatiliaji vya ripota, pamoja na vidokezo vya kuuliza havitaonekana kwenye rekodi.",
+  "mediarecorder/start": "Anza",
+  "mediarecorder/cancel": "Ghairi",
+  "mediarecorder/added-by": "Imeongezwa na Scratch kiendelezi cha kivinjari cha Addons",
+  "mediarecorder/click-flag": "Inasubiri...",
+  "mediarecorder/click-flag-description": "Bofya bendera ya kijani ili kuanza kurekodi. Bofya hapa ili kusitisha kurekodi.",
+  "mediarecorder/record-until-stop-disabled": "Unahitaji kuwezesha \"{afterFlagOption}\" ili kutumia chaguo hili."
+}

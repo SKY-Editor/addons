@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Efla sýningarstjóra",
+  "studio-tools/remove-new": "Fjarlægðu sýningarstjóra",
+  "studio-tools/leave": "Farðu",
+  "studio-tools/leave-new": "Farið frá stúdíóinu",
+  "studio-tools/promote-btn": "Kynna",
+  "studio-tools/remove-btn": "Fjarlægja",
+  "studio-tools/leave-confirm": "Ertu viss um að þú viljir yfirgefa þetta stúdíó?",
+  "studio-tools/added-by": "Hnappi bætt við af Scratch Viðbót vafraviðbót",
+  "studio-tools/invalid-username": "Notandanafnið er ekki gilt.",
+  "studio-tools/not-curator": "Notandinn er ekki sýningarstjóri.",
+  "studio-tools/401": "Hmm, það virðist sem þú hafir ekki leyfi til þess. Gakktu úr skugga um að þú sért skráður inn.",
+  "studio-tools/server-down": "Það virðist sem Scratch þjónninn sé niðri.",
+  "studio-tools/unknown-error": "Eitthvað fór úrskeiðis, reyndu aftur.",
+  "studio-tools/promoted": "Gerður {username} til framkvæmdastjóra.",
+  "studio-tools/removed": "Fjarlægt {username} úr stúdíóinu.",
+  "studio-tools/max-managers-reached": "Þetta stúdíó hefur náð hámarki {max} stjórnenda.",
+  "studio-tools/too-many-managers": "Þú verður að fjarlægja nokkra stjórnendur áður en þú kynnir."
+}

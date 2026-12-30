@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Mostrar mensajes de:",
+  "message-filters/studio": "Actividad de estudio",
+  "message-filters/comment": "Comentarios",
+  "message-filters/favorite": "Favoritos",
+  "message-filters/love": "ama",
+  "message-filters/remix": "remezclas",
+  "message-filters/follow": "Sigue",
+  "message-filters/invite": "invitaciones de estudio",
+  "message-filters/forum": "Actividad del foro",
+  "message-filters/promotion": "Promociones de estudio"
+}

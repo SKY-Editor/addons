@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Zobrazit zprávy od:",
+  "message-filters/studio": "Studiová činnost",
+  "message-filters/comment": "Komentáře",
+  "message-filters/favorite": "Oblíbené",
+  "message-filters/love": "lásky",
+  "message-filters/remix": "Remixy",
+  "message-filters/follow": "Následuje",
+  "message-filters/invite": "Studio zve",
+  "message-filters/forum": "Činnost fóra",
+  "message-filters/promotion": "Propagace studia"
+}

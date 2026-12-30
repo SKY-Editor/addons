@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Vis beskeder fra:",
+  "message-filters/studio": "Studie aktivitet",
+  "message-filters/comment": "Kommentarer",
+  "message-filters/favorite": "Favoritter",
+  "message-filters/love": "Elsker",
+  "message-filters/remix": "Remixer",
+  "message-filters/follow": "Følger",
+  "message-filters/invite": "Studio invitationer",
+  "message-filters/forum": "Forum aktivitet",
+  "message-filters/promotion": "Studiekampagner"
+}

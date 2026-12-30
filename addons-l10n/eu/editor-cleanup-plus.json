@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: kazetari umezurtz bloke bat ezabatu?} other {Garatzaile-tresnak: # kazetari umezurtz bloke ezabatu?}}",
+  "editor-cleanup-plus/unused-var": "{zenbaketa, plurala, bat {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} beste {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{zenbaketa, plurala, bat {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} beste {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Garbitu blokeak +"
+}

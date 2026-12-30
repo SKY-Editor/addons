@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importuoti ir pervardyti",
+  "asset-conflict-dialog/replace": "Importuoti ir pakeisti",
+  "asset-conflict-dialog/skip": "Praleisti ir neimportuoti",
+  "asset-conflict-dialog/applyToAll": "Darykite tai dėl visų konfliktų",
+  "asset-conflict-dialog/dialogText": "Išteklius pavadinimu {fileName} jau yra.",
+  "asset-conflict-dialog/title": "Pervardyti, pakeisti arba praleisti išteklius"
+}

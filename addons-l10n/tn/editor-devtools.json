@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Mofuta oo ga o yo...",
+  "editor-devtools/replace": "Didiriswa tsa motlhabolodi: Fetola tsotlhe {name} mo sprite eno tsa mofuta o o bidiwang:",
+  "editor-devtools/paste": "Kgomaretsa",
+  "editor-devtools/copy-all": "Kopolola Tsotlhe",
+  "editor-devtools/copy-block": "Kopolola Boloko",
+  "editor-devtools/cut-block": "Sega Boloko",
+  "editor-devtools/make-space": "Dira Sebaka",
+  "editor-devtools/swap": "Fapanya {var} mo Sprite",
+  "editor-devtools/lists": "manaane",
+  "editor-devtools/variables": "dipharologano"
+}

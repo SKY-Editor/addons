@@ -1,1 +1,13 @@
-{"_locale":"ro","_locale_name":"română"}
+{
+  "_locale": "ro",
+  "_locale_name": "română",
+  "_general/blocks/green-flag": "steag",
+  "_general/blocks/clockwise": "în sensul acelor de ceasornic",
+  "_general/blocks/anticlockwise": "în sens invers acelor de ceasornic",
+  "_general/restore/sprites": "Restaurați Sprites",
+  "_general/restore/costumes": "Refacere costume",
+  "_general/restore/sounds": "Restaurați sunete",
+  "_general/meta/managedBySa": "Gestionat de Scratch Addons",
+  "_general/meta/addonSettings": "Setări suplimente",
+  "_general/meta/message-from-sa": "Mesaj de la Scratch Addons"
+}

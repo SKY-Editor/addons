@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "“Faqat shu sprayt uchun”ga aylantiring",
+  "swap-local-global/to-global": "“Barcha spritlar uchun” ga aylantirish",
+  "swap-local-global/cant-convert-to-local": "Oʻzgartirib boʻlmadi, chunki u bir nechta spritlar tomonidan qoʻllaniladi: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Bulutli oʻzgaruvchilarni faqat ushbu spraytga aylantirib boʻlmaydi.",
+  "swap-local-global/cant-convert-stage": "Sahnada faqat ushbu sprayt uchun oʻzgaruvchilar boʻlishi mumkin emas.",
+  "swap-local-global/cant-convert-conflict": "Oʻzgartirib boʻlmadi, chunki u boshqa spraytdagi oʻzgaruvchilarga zid keladi: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Oʻzgartirib boʻlmadi, chunki u boshqa sprayt tomonidan ishlatilgan: {sprite}",
+  "swap-local-global/edit-variable-option": "O'zgaruvchining nomini o'zgartirish yoki tahrirlash",
+  "swap-local-global/edit-list-option": "Roʻyxat nomini oʻzgartiring yoki tahrirlang",
+  "swap-local-global/edit-variable-header": "O'zgaruvchini tahrirlash",
+  "swap-local-global/edit-list-header": "Roʻyxatni tahrirlash",
+  "swap-local-global/edit": "Xususiyatlarni tahrirlash:"
+}

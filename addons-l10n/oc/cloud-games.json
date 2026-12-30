@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Complements - Jòcs en nívol",
+  "cloud-games/no-users": "Cap d'utilizaire en jogant actualament",
+  "cloud-games/loading": "En cargament...",
+  "cloud-games/general-error": "Impossible de cargar de projèctes.",
+  "cloud-games/server-error": "Sembla que lo servidor Scratch a un problèma.",
+  "cloud-games/no-projects": "I a pas de projèctes a afichar.",
+  "cloud-games/change-display": "Podètz seleccionar quines projèctes o estudis afichar aicí dins lo {settings}.",
+  "cloud-games/change-display-open": "Podètz tanben clicar « {buttonName} » çai-jos per apondre dempuèi l'onglet actual.",
+  "cloud-games/change-display-2": "Podètz tanben dobrir un projècte o un estudi e picar sul boton « Apondre aqueste projècte » o « Apondre aqueste estudi » dins aquesta fenèstra emergenta.",
+  "cloud-games/addon-settings": "paramètres d'addon",
+  "cloud-games/add-project": "Apondètz aqueste projècte",
+  "cloud-games/add-project-desc": "Clicatz per apondre lo projècte dempuèi l'onglet actual a la lista.",
+  "cloud-games/add-studio": "Ajustar aqueste estudi",
+  "cloud-games/add-studio-desc": "Clicatz per apondre l'estudi dempuèi l'onglet actual a la lista.",
+  "cloud-games/added": "Ajustat!",
+  "cloud-games/fetch-error": "Impossible de cargar de donadas en nívol per aqueste projècte :"
+}

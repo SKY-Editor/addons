@@ -1,1 +1,3 @@
-{"jump-to-def/@name":"Saltar a definición de bloque personalizado"}
+{
+  "jump-to-def/to-def": "Ir a definición"
+}

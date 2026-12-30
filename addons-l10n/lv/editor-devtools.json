@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Šis mainīgais neeksistē...",
+  "editor-devtools/replace": "Izstrādātāja rīki: pārslēdziet visus {name} šajā spraitā mainīgajam ar nosaukumu:",
+  "editor-devtools/paste": "Ielīmēt",
+  "editor-devtools/copy-all": "Kopēt visu",
+  "editor-devtools/copy-block": "Kopēt bloku",
+  "editor-devtools/cut-block": "Izgriezt bloku",
+  "editor-devtools/make-space": "Izveidojiet telpu",
+  "editor-devtools/swap": "Apmainīt {var} Sprite",
+  "editor-devtools/lists": "sarakstus",
+  "editor-devtools/variables": "mainīgie"
+}

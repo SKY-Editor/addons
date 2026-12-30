@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Seda muutujat pole olemas...",
+  "editor-devtools/replace": "Arendaja tööriistad: lülitage kõik {name} selles spraidis muutuja nimega:",
+  "editor-devtools/paste": "Kleebi",
+  "editor-devtools/copy-all": "Kopeeri kõik",
+  "editor-devtools/copy-block": "Kopeeri blokk",
+  "editor-devtools/cut-block": "Lõika plokk",
+  "editor-devtools/make-space": "Tee ruumi",
+  "editor-devtools/swap": "Vahetage {var} Sprite'is",
+  "editor-devtools/lists": "nimekirjad",
+  "editor-devtools/variables": "muutujad"
+}

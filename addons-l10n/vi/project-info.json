@@ -1,0 +1,4 @@
+{
+  "project-info/sprite": "{num, plural, one {1 tinh thần} other {# yêu tinh}}",
+  "project-info/script": "{num, plural, one {1 kịch bản} other {# tập lệnh}}"
+}

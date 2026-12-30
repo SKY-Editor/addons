@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Vytvořte proměnnou \"{name}\" pro všechny sprity",
+  "editor-searchable-dropdowns/createLocalVariable": "Vytvořte proměnnou \"{name}\" pouze pro tohoto sprite",
+  "editor-searchable-dropdowns/createGlobalList": "Vytvořte seznam \"{name}\" pro všechny sprity",
+  "editor-searchable-dropdowns/createLocalList": "Vytvořte seznam \"{name}\" pouze pro tohoto sprite",
+  "editor-searchable-dropdowns/createBroadcast": "Vytvořit zprávu \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Žádné výsledky"
+}

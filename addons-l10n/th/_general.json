@@ -1,0 +1,13 @@
+{
+  "_locale": "ห้องน้ำในตัว",
+  "_locale_name": "อังกฤษ",
+  "_general/blocks/green-flag": "ธง",
+  "_general/blocks/clockwise": "ตามเข็มนาฬิกา",
+  "_general/blocks/anticlockwise": "ทวนเข็มนาฬิกา",
+  "_general/restore/sprites": "คืนค่าสไปรท์",
+  "_general/restore/costumes": "คืนค่าเครื่องแต่งกาย",
+  "_general/restore/sounds": "คืนค่าเสียง",
+  "_general/meta/managedBySa": "จัดการโดย Scratch Addons",
+  "_general/meta/addonSettings": "การตั้งค่าแอดออน",
+  "_general/meta/message-from-sa": "ข้อความจาก Scratch แอดออน"
+}

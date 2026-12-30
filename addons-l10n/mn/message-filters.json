@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Зурвасуудыг харуулах:",
+  "message-filters/studio": "Студийн үйл ажиллагаа",
+  "message-filters/comment": "Сэтгэгдэл",
+  "message-filters/favorite": "Дуртай",
+  "message-filters/love": "Хайртай",
+  "message-filters/remix": "Ремикс",
+  "message-filters/follow": "Дагадаг",
+  "message-filters/invite": "Studio урьж байна",
+  "message-filters/forum": "Форумын үйл ажиллагаа",
+  "message-filters/promotion": "Studio сурталчилгаа"
+}

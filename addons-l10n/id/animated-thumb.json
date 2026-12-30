@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Setel Gambar Kecil",
+  "animated-thumb/dropdown-upload": "Unggah Gambar Kecil Khusus",
+  "animated-thumb/added-by": "Tombol ditambahkan oleh Scratch ekstensi browser Addons",
+  "animated-thumb/close": "Tutup",
+  "animated-thumb/successful": "Gambar kecil telah diunggah.",
+  "animated-thumb/server-error": "Gambar kecil tidak dapat diunggah karena kesalahan server Scratch. Silakan coba lagi nanti.",
+  "animated-thumb/error": "Gambar kecil tidak dapat diunggah.",
+  "animated-thumb/too-big": "Filenya terlalu besar.",
+  "animated-thumb/gif": "Proyek dengan thumbnail animasi mungkin tidak muncul di halaman depan Scratch dan hasil pencarian. Tetap mengunggah?",
+  "animated-thumb/if-unsuccessful": "Jika ini bukan thumbnail yang baru saja Anda unggah, server Scratch mungkin mengalami masalah. Harap tunggu beberapa jam dan coba lagi."
+}

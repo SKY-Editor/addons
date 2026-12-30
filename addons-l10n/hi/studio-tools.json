@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "क्यूरेटर को बढ़ावा दें",
+  "studio-tools/remove-new": "क्यूरेटर हटाओ",
+  "studio-tools/leave": "छोड़ो",
+  "studio-tools/leave-new": "स्टूडियो छोड़ो",
+  "studio-tools/promote-btn": "प्रचार करें",
+  "studio-tools/remove-btn": "हटाओ",
+  "studio-tools/leave-confirm": "क्या आप वाकई यह स्टूडियो छोड़ना चाहते हैं?",
+  "studio-tools/added-by": "Scratch ऐडऑन ब्राउज़र एक्सटेंशन द्वारा जोड़ा गया बटन",
+  "studio-tools/invalid-username": "उपयोक्तानाम मान्य नहीं है.",
+  "studio-tools/not-curator": "उपयोगकर्ता क्यूरेटर नहीं है.",
+  "studio-tools/401": "हम्म, ऐसा लगता है जैसे आपको ऐसा करने की अनुमति नहीं है। सुनिश्चित करें कि आप लॉग इन हैं।",
+  "studio-tools/server-down": "ऐसा लगता है जैसे Scratch सर्वर डाउन है।",
+  "studio-tools/unknown-error": "कुछ ग़लत हो गया, पुनः प्रयास करें.",
+  "studio-tools/promoted": "प्रबंधक के पद पर पदोन्नत {username}।",
+  "studio-tools/removed": "{username} को स्टूडियो से हटा दिया गया।",
+  "studio-tools/max-managers-reached": "यह स्टूडियो {max} प्रबंधकों की सीमा तक पहुंच गया है।",
+  "studio-tools/too-many-managers": "प्रमोशन से पहले आपको कुछ प्रबंधकों को हटाना होगा।"
+}

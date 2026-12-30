@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Takahurihia te Mahinga",
+  "paint-snap/settings": "Tautuhinga Hopu",
+  "paint-snap/snapTo": "Hopu ki:",
+  "paint-snap/pageEdges": "Tapa o te wharangi",
+  "paint-snap/pageCenter": "Pokapū o te wharangi",
+  "paint-snap/pageAxes": "Whārangi x me y tuaka",
+  "paint-snap/pageCorners": "Nga kokonga o te wharangi",
+  "paint-snap/objectEdges": "Tapa o nga mea",
+  "paint-snap/objectCenters": "Pokapū taonga",
+  "paint-snap/objectMidlines": "Raina waenga o nga taonga",
+  "paint-snap/objectCorners": "Nga kokonga o nga taonga",
+  "paint-snap/snapFrom": "Hopu mai i:",
+  "paint-snap/boxCenter": "Pokapū whiriwhiri",
+  "paint-snap/boxCorners": "Nga kokonga whiriwhiri",
+  "paint-snap/boxEdgeMids": "Kowhiringa tapa waenganui",
+  "paint-snap/threshold": "Matara tawhiti",
+  "paint-snap/on": "Kei runga",
+  "paint-snap/off": "Wehe"
+}

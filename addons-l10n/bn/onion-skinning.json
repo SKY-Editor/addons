@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "পেঁয়াজ স্কিনিং টগল করুন",
+  "onion-skinning/settings": "পেঁয়াজ স্কিনিং সেটিংস",
+  "onion-skinning/previous": "আগের পোশাক",
+  "onion-skinning/next": "পরবর্তী পোশাক",
+  "onion-skinning/opacity": "অস্বচ্ছতা (%)",
+  "onion-skinning/opacityStep": "অস্বচ্ছতা ধাপ (%)",
+  "onion-skinning/mode": "মোড",
+  "onion-skinning/merge": "একত্রিত করুন",
+  "onion-skinning/tint": "আভা",
+  "onion-skinning/layering": "লেয়ারিং",
+  "onion-skinning/front": "সামনে",
+  "onion-skinning/behind": "পিছনে"
+}

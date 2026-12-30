@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "usuń inne",
+  "delete-others/confirmTitle": "Usuń inne",
+  "delete-others/infoCostume": "Czy na pewno chcesz usunąć wszystkie inne kostiumy?\nUsunięte kostiumy można przywrócić, przechodząc do opcji Edycja → Przywróć kostiumy.",
+  "delete-others/infoSound": "Czy na pewno chcesz usunąć wszystkie inne dźwięki?\nUsunięte dźwięki można przywrócić, przechodząc do opcji Edycja → Przywróć dźwięki."
+}

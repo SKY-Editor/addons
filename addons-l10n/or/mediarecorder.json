@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "ରେକର୍ଡ କରନ୍ତୁ |",
+  "mediarecorder/stop": "ରେକର୍ଡିଂ ବନ୍ଦ କରନ୍ତୁ |",
+  "mediarecorder/option-title": "ରେକର୍ଡ ବିକଳ୍ପଗୁଡ଼ିକ |",
+  "mediarecorder/record-duration": "ପରେ ରେକର୍ଡିଂ ଶେଷ:",
+  "mediarecorder/start-delay": "ପରେ ରେକର୍ଡିଂ ଆରମ୍ଭ କରନ୍ତୁ:",
+  "mediarecorder/seconds": "ସେକେଣ୍ଡ୍ |",
+  "mediarecorder/starting-in": "{secs} ରୁ ଆରମ୍ଭ ...",
+  "mediarecorder/record-audio": "ପ୍ରୋଜେକ୍ଟ ଅଡିଓ ରେକର୍ଡ କରନ୍ତୁ |",
+  "mediarecorder/record-mic": "ମାଇକ୍ରୋଫୋନ୍ ଅଡିଓ ରେକର୍ଡ କରନ୍ତୁ |",
+  "mediarecorder/record-audio-description": "ଏହା ଟେକ୍ସଟ୍-ଟୁ-ସ୍ପିଚ୍ ଅନ୍ତର୍ଭୂକ୍ତ କରେ ନାହିଁ |",
+  "mediarecorder/record-after-flag": "ସବୁଜ ପତାକା କ୍ଲିକ୍ ହେବା ପର୍ଯ୍ୟନ୍ତ ଅପେକ୍ଷା କରନ୍ତୁ |",
+  "mediarecorder/record-until-stop": "ପ୍ରୋଜେକ୍ଟ ବନ୍ଦ ହେଲେ ରେକର୍ଡିଂ ଶେଷ କରନ୍ତୁ |",
+  "mediarecorder/record-description": "ମଞ୍ଚର ଏକ ଭିଡିଓ ରେକର୍ଡ କର ଏବଂ ରେକର୍ଡିଂ ସମାପ୍ତ ହେବା ପରେ ଏହାକୁ ତୁମ କମ୍ପ୍ୟୁଟରରେ {extension} ଫାଇଲ୍ ଭାବରେ ସେଭ୍ କର |",
+  "mediarecorder/record-note": "ଟିପନ୍ତୁ: ଭେରିଏବଲ୍, ତାଲିକା, ଏବଂ ସାମ୍ବାଦିକ ମନିଟର, ଏବଂ ପଚାରିବା ପ୍ରମ୍ପ୍ଟଗୁଡିକ ରେକର୍ଡିଂରେ ଦୃଶ୍ୟମାନ ହେବ ନାହିଁ |",
+  "mediarecorder/start": "ଆରମ୍ଭ କରନ୍ତୁ |",
+  "mediarecorder/cancel": "ବାତିଲ୍ କରନ୍ତୁ |",
+  "mediarecorder/added-by": "Scratch ଆଡନ୍ସ ବ୍ରାଉଜର୍ ଏକ୍ସଟେନ୍ସନ୍ ଦ୍ୱାରା ଯୋଗ କରାଯାଇଛି |",
+  "mediarecorder/click-flag": "ଅପେକ୍ଷା ...",
+  "mediarecorder/click-flag-description": "ରେକର୍ଡିଂ ଆରମ୍ଭ କରିବାକୁ ସବୁଜ ପତାକା କ୍ଲିକ୍ କରନ୍ତୁ | ରେକର୍ଡିଂକୁ ପରିତ୍ୟାଗ କରିବାକୁ ଏଠାରେ କ୍ଲିକ୍ କରନ୍ତୁ |",
+  "mediarecorder/record-until-stop-disabled": "ଏହି ବିକଳ୍ପକୁ ବ୍ୟବହାର କରିବା ପାଇଁ ଆପଣଙ୍କୁ “{afterFlagOption} ସକ୍ଷମ କରିବାକୁ ପଡିବ |"
+}

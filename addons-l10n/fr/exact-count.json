@@ -1,1 +1,3 @@
-{"exact-count/@name":"Montrer le nombre exact","exact-count/@settings-name-user":"Nombre exact pour les profils"}
+{
+  "exact-count/studio-tooltip": "Cliquez pour afficher le nombre exact"
+}

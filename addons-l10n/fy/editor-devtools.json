@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Dy fariabele bestiet net...",
+  "editor-devtools/replace": "Untwikkeldersark: Skeakelje alle {name} yn dizze sprite foar de fariabele mei de namme:",
+  "editor-devtools/paste": "Paste",
+  "editor-devtools/copy-all": "Alles kopiearje",
+  "editor-devtools/copy-block": "Blok kopiearje",
+  "editor-devtools/cut-block": "Blok snije",
+  "editor-devtools/make-space": "Meitsje romte",
+  "editor-devtools/swap": "Ruilje {var} yn Sprite",
+  "editor-devtools/lists": "listen",
+  "editor-devtools/variables": "fariabelen"
+}

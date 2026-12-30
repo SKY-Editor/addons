@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Sim",
+  "confirm-actions/no": "Não",
+  "confirm-actions/share": "Você está pronto para compartilhar seu projeto?",
+  "confirm-actions/unshare": "Tem certeza de que deseja cancelar o compartilhamento?",
+  "confirm-actions/follow": "Tem certeza de que deseja seguir este usuário?",
+  "confirm-actions/unfollow": "Tem certeza de que deseja parar de seguir este usuário?",
+  "confirm-actions/accept-invite": "Aceitar convite",
+  "confirm-actions/joinstudio": "Tem certeza de que deseja ingressar neste estúdio?",
+  "confirm-actions/closetopic-title": "Fechar tópico",
+  "confirm-actions/closetopic": "Tem certeza de que deseja encerrar este tópico?",
+  "confirm-actions/cancelcomment-title": "Descartar comentário",
+  "confirm-actions/cancelcomment": "Tem certeza de que deseja descartar seu comentário?",
+  "confirm-actions/removeproject-title": "Excluir projeto",
+  "confirm-actions/removeproject": "Tem certeza de que deseja excluir este projeto?"
+}

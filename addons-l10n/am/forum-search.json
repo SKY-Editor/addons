@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "በመጫን ላይ...",
+  "forum-search/error": "ከScratch ዲቢ መጫን ላይ ስህተት!",
+  "forum-search/none": "ፍለጋህ ምንም ውጤት አላመጣም።",
+  "forum-search/username": "የተጠቃሚ ስም፡",
+  "forum-search/posts-here": "የተጠቃሚ ልጥፎች እዚህ",
+  "forum-search/posts-sitewide": "የተጠቃሚ ልጥፎች ጣቢያ-ሰፊ",
+  "forum-search/last-edited-by": "መጨረሻ የተስተካከለው በ {username} ({datetime})",
+  "forum-search/placeholder": "ልጥፎችን ይፈልጉ",
+  "forum-search/relevance": "አግባብነት",
+  "forum-search/newest": "አዲሱ",
+  "forum-search/oldest": "በጣም ጥንታዊ",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

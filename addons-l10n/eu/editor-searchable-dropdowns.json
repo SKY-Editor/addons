@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Sortu \"{name}\" aldagaia sprite guztietarako",
+  "editor-searchable-dropdowns/createLocalVariable": "Sortu \"{name}\" aldagaia sprite honetarako soilik",
+  "editor-searchable-dropdowns/createGlobalList": "Sortu \"{name}\" zerrenda sprite guztientzat",
+  "editor-searchable-dropdowns/createLocalList": "Sortu \"{name}\" zerrenda sprite honetarako soilik",
+  "editor-searchable-dropdowns/createBroadcast": "Sortu \"{name}\" mezua",
+  "editor-searchable-dropdowns/noResults": "Ez dago emaitzarik"
+}

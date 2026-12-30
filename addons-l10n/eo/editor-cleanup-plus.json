@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Purigado Plus: Ĉu forigi 1 orfigitan raportistblokon?} other {Iloj por programistoj: Ĉu forigi # orfigitajn raportistblokojn?}}",
+  "editor-cleanup-plus/unused-var": "{kalkulo, pluralo, unu {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} alia {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{kalkulo, pluralo, unu {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} alia {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Purigu Blokojn +"
+}

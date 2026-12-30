@@ -1,0 +1,5 @@
+{
+  "forum-post-countdown/seconds-left": "({seconds}วิ)",
+  "forum-post-countdown/cant-post": "คุณต้องรอก่อนที่จะส่งโพสต์นี้",
+  "forum-post-countdown/post-after-cooldown": "โพสต์หลังจากการนับถอยหลัง"
+}

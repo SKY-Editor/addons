@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: Dileu 1 bloc gohebydd amddifad?} other {Offer datblygwr: Dileu # bloc gohebydd amddifad?}}",
+  "editor-cleanup-plus/unused-var": "{cyfrif, lluosog, un {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} arall {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{cyfrif, lluosog, un {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} arall {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Glanhau Blocks +"
+}

@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "Завантаження ресурсів ({loaded}/{loading})...",
+  "progress-bar/loading-project": "Завантаження даних проекту..."
+}

@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Тоггле Снаппинг",
+  "paint-snap/settings": "Снап Сеттингс",
+  "paint-snap/snapTo": "Скачи на:",
+  "paint-snap/pageEdges": "Ивице странице",
+  "paint-snap/pageCenter": "Центар странице",
+  "paint-snap/pageAxes": "Страница к и и осе",
+  "paint-snap/pageCorners": "Углови странице",
+  "paint-snap/objectEdges": "Ивице објеката",
+  "paint-snap/objectCenters": "Центри објеката",
+  "paint-snap/objectMidlines": "Средње линије објеката",
+  "paint-snap/objectCorners": "Углови објеката",
+  "paint-snap/snapFrom": "Снимак са:",
+  "paint-snap/boxCenter": "Центар селекције",
+  "paint-snap/boxCorners": "Углови селекције",
+  "paint-snap/boxEdgeMids": "Средишње ивице избора",
+  "paint-snap/threshold": "Раздаљина хватања",
+  "paint-snap/on": "Он",
+  "paint-snap/off": "Офф"
+}

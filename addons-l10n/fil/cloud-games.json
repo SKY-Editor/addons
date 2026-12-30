@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Mga Addon - Mga laro sa ulap",
+  "cloud-games/no-users": "Walang mga gumagamit na kasalukuyang naglalaro",
+  "cloud-games/loading": "Naglo-load...",
+  "cloud-games/general-error": "Hindi ma-load ang mga proyekto.",
+  "cloud-games/server-error": "Mukhang nagkakaroon ng problema ang Scratch server.",
+  "cloud-games/no-projects": "Walang mga proyektong ipapakita.",
+  "cloud-games/change-display": "Maaari mong piliin kung aling mga proyekto o studio ang ipapakita dito sa {settings}.",
+  "cloud-games/change-display-open": "Maaari mo ring i-click ang \"{buttonName}\" sa ibaba upang idagdag mula sa kasalukuyang tab.",
+  "cloud-games/change-display-2": "Maaari ka ring magbukas ng proyekto o studio at i-click ang \"Idagdag ang proyektong ito\" o \"Idagdag ang studio na ito\" na button sa popup na ito.",
+  "cloud-games/addon-settings": "mga setting ng addon",
+  "cloud-games/add-project": "Idagdag ang proyektong ito",
+  "cloud-games/add-project-desc": "I-click upang idagdag ang proyekto mula sa kasalukuyang tab sa listahan.",
+  "cloud-games/add-studio": "Idagdag ang studio na ito",
+  "cloud-games/add-studio-desc": "I-click upang idagdag ang studio mula sa kasalukuyang tab sa listahan.",
+  "cloud-games/added": "Idinagdag!",
+  "cloud-games/fetch-error": "Hindi ma-load ang cloud data para sa proyektong ito:"
+}

@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "থাম্বনেইল সেট করুন",
+  "animated-thumb/dropdown-upload": "কাস্টম থাম্বনেইল আপলোড করুন",
+  "animated-thumb/added-by": "Scratch অ্যাডঅন ব্রাউজার এক্সটেনশন দ্বারা যোগ করা বোতাম",
+  "animated-thumb/close": "বন্ধ",
+  "animated-thumb/successful": "থাম্বনেইল আপলোড করা হয়েছে.",
+  "animated-thumb/server-error": "Scratch সার্ভার ত্রুটির কারণে থাম্বনেইল আপলোড করা যায়নি। পরে আবার চেষ্টা করুন.",
+  "animated-thumb/error": "থাম্বনেল আপলোড করা যায়নি.",
+  "animated-thumb/too-big": "ফাইলটি অনেক বড়।",
+  "animated-thumb/gif": "একটি অ্যানিমেটেড থাম্বনেইল সহ প্রকল্পগুলি Scratch প্রথম পৃষ্ঠায় এবং অনুসন্ধানের ফলাফলে প্রদর্শিত নাও হতে পারে। যাইহোক আপলোড করবেন?",
+  "animated-thumb/if-unsuccessful": "আপনি এই মুহূর্তে আপলোড করা থাম্বনেল না হলে, Scratch সার্ভারে সমস্যা হতে পারে। কয়েক ঘন্টা অপেক্ষা করুন এবং আবার চেষ্টা করুন."
+}

@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "هاوردەکردن و گۆڕینی ناوی",
+  "asset-conflict-dialog/replace": "هاوردە و گۆڕین",
+  "asset-conflict-dialog/skip": "Skip و هاوردە مەکە",
+  "asset-conflict-dialog/applyToAll": "بۆ هەموو ناکۆکییەک ئەمە بکە",
+  "asset-conflict-dialog/dialogText": "سەرمایەیەک بە ناوی {fileName} پێشتر بوونی هەیە.",
+  "asset-conflict-dialog/title": "ناوی سەروەت و سامانەکان بگۆڕە، بگۆڕە یان بەجێبهێڵە"
+}

@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "daoine eile a scriosadh",
+  "delete-others/confirmTitle": "Scrios Daoine Eile",
+  "delete-others/infoCostume": "An bhfuil tú cinnte gur mian leat gach culaith eile a scriosadh?\nIs féidir na cultacha scriosta a chur ar ais trí dul chuig Edit → Restore Costumes.",
+  "delete-others/infoSound": "An bhfuil tú cinnte gur mian leat gach fuaim eile a scriosadh?\nIs féidir na fuaimeanna scriosta a aischur trí dul chuig Edit → Restore Sounds."
+}

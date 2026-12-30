@@ -1,1 +1,9 @@
-{"blocks2image/@name":"Blokları resim olarak kaydedin"}
+{
+  "blocks2image/saveAll": "Tümünü Resim Olarak Kaydet",
+  "blocks2image/save": "Resim olarak kaydet",
+  "blocks2image/modalTitle": "Resim olarak kaydet",
+  "blocks2image/clipboard": "Kopyala",
+  "blocks2image/svg": "SVG olarak indir",
+  "blocks2image/png": "PNG olarak indir",
+  "blocks2image/loading": "Önizleme yükleniyor..."
+}

@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importuj i zmień nazwę",
+  "asset-conflict-dialog/replace": "Importuj i zamień",
+  "asset-conflict-dialog/skip": "Pomiń i nie importuj",
+  "asset-conflict-dialog/applyToAll": "Zrób to w przypadku wszystkich konfliktów",
+  "asset-conflict-dialog/dialogText": "Zasób o nazwie {fileName} już istnieje.",
+  "asset-conflict-dialog/title": "Zmień nazwę, zamień lub pomiń zasoby"
+}

@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "サムネイルの設定",
+  "animated-thumb/dropdown-upload": "カスタムサムネイルをアップロードする",
+  "animated-thumb/added-by": "Scratch アドオン ブラウザ拡張機能によって追加されたボタン",
+  "animated-thumb/close": "閉じる",
+  "animated-thumb/successful": "サムネイルがアップロードされました。",
+  "animated-thumb/server-error": "Scratch サーバー エラーのため、サムネイルをアップロードできませんでした。後でもう一度試してください。",
+  "animated-thumb/error": "サムネイルをアップロードできませんでした。",
+  "animated-thumb/too-big": "ファイルが大きすぎます。",
+  "animated-thumb/gif": "アニメーションのサムネイルを含むプロジェクトは、Scratch のトップ ページや検索結果に表示されない場合があります。とにかくアップロードしますか?",
+  "animated-thumb/if-unsuccessful": "これが先ほどアップロードしたサムネイルではない場合、Scratch サーバーに問題がある可能性があります。数時間待ってからもう一度お試しください。"
+}

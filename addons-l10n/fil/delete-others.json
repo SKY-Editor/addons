@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "tanggalin ang iba",
+  "delete-others/confirmTitle": "Tanggalin ang Iba",
+  "delete-others/infoCostume": "Sigurado ka bang gusto mong tanggalin ang lahat ng iba pang costume?\nMaaaring ibalik ang mga tinanggal na costume sa pamamagitan ng pagpunta sa Edit → Restore Costumes.",
+  "delete-others/infoSound": "Sigurado ka bang gusto mong tanggalin ang lahat ng iba pang tunog?\nMaaaring ibalik ang mga tinanggal na tunog sa pamamagitan ng pagpunta sa Edit → Restore Sounds."
+}

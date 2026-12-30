@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "იტვირთება აქტივები ({loaded}/{loading})...",
+  "progress-bar/loading-project": "მიმდინარეობს პროექტის მონაცემების ჩატვირთვა..."
+}

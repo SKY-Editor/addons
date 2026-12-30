@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ja",
+  "confirm-actions/no": "Nee",
+  "confirm-actions/share": "Is jy gereed om jou projek te deel?",
+  "confirm-actions/unshare": "Is jy seker jy wil ontdeel?",
+  "confirm-actions/follow": "Is jy seker jy wil hierdie gebruiker volg?",
+  "confirm-actions/unfollow": "Is jy seker jy wil hierdie gebruiker ontvolg?",
+  "confirm-actions/accept-invite": "Aanvaar uitnodiging",
+  "confirm-actions/joinstudio": "Is jy seker jy wil by hierdie ateljee aansluit?",
+  "confirm-actions/closetopic-title": "Maak Onderwerp toe",
+  "confirm-actions/closetopic": "Is jy seker jy wil hierdie onderwerp toemaak?",
+  "confirm-actions/cancelcomment-title": "Gooi opmerking weg",
+  "confirm-actions/cancelcomment": "Is jy seker jy wil jou opmerking weggooi?",
+  "confirm-actions/removeproject-title": "Vee Projek uit",
+  "confirm-actions/removeproject": "Is jy seker jy wil hierdie projek uitvee?"
+}

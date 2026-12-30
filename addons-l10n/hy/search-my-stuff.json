@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Որոնել նախագծեր",
+  "search-my-stuff/studio-placeholder": "Որոնել ստուդիաներ",
+  "search-my-stuff/trash-placeholder": "Որոնել աղբարկղ",
+  "search-my-stuff/search-by": "Որոնել ըստ",
+  "search-my-stuff/progress-header": "Որոնում...",
+  "search-my-stuff/progress-tip": "{number, plural, one {Մինչ այժմ որոնվել է 1 տարր:} other {# տարր որոնվել է մինչ այժմ:}}",
+  "search-my-stuff/load-more-header": "Դա այն ամենն է, ինչ մենք գտել ենք մինչ այժմ:",
+  "search-my-stuff/load-more-tip": "Եթե ​​չգտաք այն, ինչ փնտրում էիք, փորձեք ավելի շատ բեռնել կամ փոխել «Որոնել ըստ» բացվող ցանկը՝ տարբեր նախագծերի հավաքածու որոնելու համար:\nԵթե շատ անցանկալի արդյունքներ եք ստանում, փորձեք ավելի կոնկրետացնել ձեր որոնումը:",
+  "search-my-stuff/end-header": "Դա այն ամենն է, ինչ մենք գտանք ձեր որոնման համար:",
+  "search-my-stuff/end-tip": "Եթե ​​չեք գտել այն, ինչ փնտրում էիք, ստուգեք տառասխալների առկայությունը կամ փոխեք որոնման ձևակերպումը:",
+  "search-my-stuff/no-results-header": "Մենք չկարողացանք գտնել որևէ համընկնում ձեր որոնման համար:",
+  "search-my-stuff/no-results-tip": "Ստուգեք տառասխալների համար կամ փորձեք փոխել որոնման պայմանները:"
+}

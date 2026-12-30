@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Creeu la variable \"{name}\" per a tots els sprites",
+  "editor-searchable-dropdowns/createLocalVariable": "Creeu la variable \"{name}\" només per a aquest sprite",
+  "editor-searchable-dropdowns/createGlobalList": "Crea la llista \"{name}\" per a tots els sprites",
+  "editor-searchable-dropdowns/createLocalList": "Crea la llista \"{name}\" només per a aquest sprite",
+  "editor-searchable-dropdowns/createBroadcast": "Crea el missatge \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Sense resultats"
+}

@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: ¿Eliminar 1 bloque de reportero huérfano?} other {Herramientas de desarrollador: ¿Eliminar # bloques de reporteros huérfanos?}}",
+  "editor-cleanup-plus/unused-var": "{cuenta, plural, uno {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} otro {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{cuenta, plural, uno {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} otro {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Limpiar bloques +"
+}

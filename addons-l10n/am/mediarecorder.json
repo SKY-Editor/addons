@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "መዝገብ",
+  "mediarecorder/stop": "መቅዳት አቁም",
+  "mediarecorder/option-title": "የመዝገብ አማራጮች",
+  "mediarecorder/record-duration": "ቀረጻውን ካበቃ በኋላ፦",
+  "mediarecorder/start-delay": "ከዚህ በኋላ መቅዳት ይጀምሩ፦",
+  "mediarecorder/seconds": "ሰከንዶች",
+  "mediarecorder/starting-in": "ጀምሮ {secs}...",
+  "mediarecorder/record-audio": "የፕሮጀክት ኦዲዮ ይቅረጹ",
+  "mediarecorder/record-mic": "የማይክሮፎን ድምጽ ይቅረጹ",
+  "mediarecorder/record-audio-description": "ይህ ጽሑፍ-ወደ-ንግግር አያካትትም።",
+  "mediarecorder/record-after-flag": "አረንጓዴ ባንዲራ እስኪጫን ድረስ ይጠብቁ",
+  "mediarecorder/record-until-stop": "ፕሮጀክቱ ሲቆም መቅዳትን ጨርስ",
+  "mediarecorder/record-description": "የመድረኩን ቪዲዮ ይቅረጹ እና ቀረጻው ካለቀ በኋላ ወደ ኮምፒውተርዎ እንደ {extension} ያስቀምጡት።",
+  "mediarecorder/record-note": "ማሳሰቢያ፡ ተለዋዋጮች፣ ዝርዝር እና ዘጋቢዎች ተቆጣጣሪዎች እንዲሁም የጥያቄ ጥያቄዎች በቀረጻው ውስጥ አይታዩም።",
+  "mediarecorder/start": "ጀምር",
+  "mediarecorder/cancel": "ሰርዝ",
+  "mediarecorder/added-by": "የታከለው በ Scratch Addons አሳሽ ቅጥያ",
+  "mediarecorder/click-flag": "በመጠበቅ ላይ...",
+  "mediarecorder/click-flag-description": "መቅዳት ለመጀመር አረንጓዴውን ባንዲራ ጠቅ ያድርጉ። ቀረጻውን ለማቋረጥ እዚህ ጠቅ ያድርጉ።",
+  "mediarecorder/record-until-stop-disabled": "ይህንን አማራጭ ለመጠቀም \"{afterFlagOption}\"ን ማንቃት ያስፈልግዎታል።"
+}

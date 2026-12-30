@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Пошук праектаў",
+  "search-my-stuff/studio-placeholder": "Пошук студый",
+  "search-my-stuff/trash-placeholder": "Пошук у смецці",
+  "search-my-stuff/search-by": "Пошук па",
+  "search-my-stuff/progress-header": "Пошук...",
+  "search-my-stuff/progress-tip": "{number, plural, one {На дадзены момант знойдзены 1 элемент.} other {Пакуль што знойдзены # элемент.}}",
+  "search-my-stuff/load-more-header": "Гэта ўсё, што мы знайшлі на дадзены момант.",
+  "search-my-stuff/load-more-tip": "Калі вы не знайшлі тое, што шукалі, паспрабуйце загрузіць больш або змяніць выпадальнае меню «Пошук па», каб шукаць розныя наборы праектаў.\nКалі вы атрымліваеце шмат непажаданых вынікаў, паспрабуйце зрабіць пошук больш канкрэтным.",
+  "search-my-stuff/end-header": "Гэта ўсё, што мы знайшлі для вашага пошуку.",
+  "search-my-stuff/end-tip": "Калі вы не знайшлі тое, што шукалі, праверце памылку друку або змяніце фармулёўку пошуку.",
+  "search-my-stuff/no-results-header": "Мы не змаглі знайсці ніякіх супадзенняў па вашаму пошуку.",
+  "search-my-stuff/no-results-tip": "Праверце памылкі друку або паспрабуйце змяніць пошукавы запыт."
+}

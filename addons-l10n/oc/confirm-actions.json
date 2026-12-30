@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Òc",
+  "confirm-actions/no": "Non",
+  "confirm-actions/share": "Sètz prèst a partejar vòstre projècte?",
+  "confirm-actions/unshare": "Sètz segur que volètz despartatge?",
+  "confirm-actions/follow": "Sètz segur que volètz seguir aqueste utilizaire ?",
+  "confirm-actions/unfollow": "Sètz segur que volètz desseguir aqueste utilizaire ?",
+  "confirm-actions/accept-invite": "Acceptar l'invitacion",
+  "confirm-actions/joinstudio": "Sètz segur que volètz rejónher aqueste estudi?",
+  "confirm-actions/closetopic-title": "Barrar lo tèma",
+  "confirm-actions/closetopic": "Sètz segur que volètz tampar aqueste subjècte ?",
+  "confirm-actions/cancelcomment-title": "Escartar lo comentari",
+  "confirm-actions/cancelcomment": "Sètz segur que volètz abandonar vòstre comentari?",
+  "confirm-actions/removeproject-title": "Suprimir lo projècte",
+  "confirm-actions/removeproject": "Sètz segur que volètz suprimir aqueste projècte ?"
+}

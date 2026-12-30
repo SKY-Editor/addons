@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Tampilkan pesan dari:",
+  "message-filters/studio": "Aktivitas studio",
+  "message-filters/comment": "Komentar",
+  "message-filters/favorite": "Favorit",
+  "message-filters/love": "Mencintai",
+  "message-filters/remix": "Remix",
+  "message-filters/follow": "Mengikuti",
+  "message-filters/invite": "Undangan studio",
+  "message-filters/forum": "Kegiatan forum",
+  "message-filters/promotion": "Promosi studio"
+}

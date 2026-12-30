@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "ensku",
+  "_general/blocks/green-flag": "fána",
+  "_general/blocks/clockwise": "réttsælis",
+  "_general/blocks/anticlockwise": "rangsælis",
+  "_general/restore/sprites": "Endurheimtu Sprites",
+  "_general/restore/costumes": "Endurheimtu búninga",
+  "_general/restore/sounds": "Endurheimta hljóð",
+  "_general/meta/managedBySa": "Stjórnað af Scratch Addons",
+  "_general/meta/addonSettings": "Stillingar viðbótar",
+  "_general/meta/message-from-sa": "Skilaboð frá Scratch viðbótum"
+}

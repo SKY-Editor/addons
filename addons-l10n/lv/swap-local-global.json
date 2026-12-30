@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Konvertēt uz \"Tikai šim spraitam\"",
+  "swap-local-global/to-global": "Konvertēt uz \"Visiem spraitiem\"",
+  "swap-local-global/cant-convert-to-local": "Nevar konvertēt, jo to izmanto vairāki spraiti: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Mākoņa mainīgos nevar konvertēt tikai uz šo spraitu.",
+  "swap-local-global/cant-convert-stage": "Posmam nevar būt mainīgie tikai šim spraitam.",
+  "swap-local-global/cant-convert-conflict": "Nevar konvertēt, jo tas būtu pretrunā ar mainīgajiem citā spraitā: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Nevar konvertēt, jo to izmanto cits sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Pārdēvējiet vai rediģējiet mainīgo",
+  "swap-local-global/edit-list-option": "Pārdēvēt vai rediģēt sarakstu",
+  "swap-local-global/edit-variable-header": "Rediģēt mainīgo",
+  "swap-local-global/edit-list-header": "Rediģēt sarakstu",
+  "swap-local-global/edit": "Rediģēt rekvizītus:"
+}

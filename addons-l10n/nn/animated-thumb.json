@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Angi miniatyrbilde",
+  "animated-thumb/dropdown-upload": "Last opp egendefinert miniatyrbilde",
+  "animated-thumb/added-by": "Knapp lagt til av Scratch Nettleserutvidelse for tillegg",
+  "animated-thumb/close": "Lukk",
+  "animated-thumb/successful": "Miniatyrbilde ble lastet opp.",
+  "animated-thumb/server-error": "Miniatyrbildet kunne ikke lastes opp på grunn av Scratch serverfeil. Vennligst prøv igjen senere.",
+  "animated-thumb/error": "Miniatyrbildet kunne ikke lastes opp.",
+  "animated-thumb/too-big": "Filen er for stor.",
+  "animated-thumb/gif": "Prosjekter med et animert miniatyrbilde vises kanskje ikke på Scratch forsiden og søkeresultatene. Last opp likevel?",
+  "animated-thumb/if-unsuccessful": "Hvis dette ikke er miniatyrbildet du lastet opp akkurat nå, kan det hende at Scratch-serveren har et problem. Vent noen timer og prøv igjen."
+}

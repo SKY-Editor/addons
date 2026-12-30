@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Загрузка...",
+  "forum-search/error": "Памылка загрузкі з ScratchБД!",
+  "forum-search/none": "Ваш пошук не даў вынікаў",
+  "forum-search/username": "імя карыстальніка:",
+  "forum-search/posts-here": "Паведамленні карыстальнікаў тут",
+  "forum-search/posts-sitewide": "Паведамленні карыстальнікаў на ўсім сайце",
+  "forum-search/last-edited-by": "Апошні раз рэдагаваў {username} ({datetime})",
+  "forum-search/placeholder": "Пошук паведамленняў",
+  "forum-search/relevance": "дарэчнасць",
+  "forum-search/newest": "самы новы",
+  "forum-search/oldest": "найстарэйшы",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

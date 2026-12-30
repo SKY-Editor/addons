@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Yozib olish",
+  "mediarecorder/stop": "Yozishni to‘xtating",
+  "mediarecorder/option-title": "Yozib olish imkoniyatlari",
+  "mediarecorder/record-duration": "Yozishni tugatish:",
+  "mediarecorder/start-delay": "Quyidagidan keyin yozib olishni boshlang:",
+  "mediarecorder/seconds": "soniya",
+  "mediarecorder/starting-in": "{secs} dan boshlab...",
+  "mediarecorder/record-audio": "Loyiha audio yozib olish",
+  "mediarecorder/record-mic": "Mikrofon ovozini yozib oling",
+  "mediarecorder/record-audio-description": "Bu matndan nutqqa o'z ichiga olmaydi.",
+  "mediarecorder/record-after-flag": "Yashil bayroq bositilguncha kuting",
+  "mediarecorder/record-until-stop": "Loyiha to'xtatilganda yozib olishni tugatish",
+  "mediarecorder/record-description": "Sahnadagi videoni yozib oling va yozib tugatgandan so'ng uni {extension} fayl sifatida kompyuteringizga saqlang.",
+  "mediarecorder/record-note": "Eslatma: Yozuvda oʻzgaruvchi, roʻyxat va muxbir monitorlari, shuningdek, soʻrash koʻrsatmalari koʻrinmaydi.",
+  "mediarecorder/start": "Boshlash",
+  "mediarecorder/cancel": "Bekor qilish",
+  "mediarecorder/added-by": "Scratch Addons brauzer kengaytmasi tomonidan qoʻshilgan",
+  "mediarecorder/click-flag": "Kutilmoqda...",
+  "mediarecorder/click-flag-description": "Yozishni boshlash uchun yashil bayroqni bosing. Yozishni to'xtatish uchun shu yerni bosing.",
+  "mediarecorder/record-until-stop-disabled": "Ushbu parametrdan foydalanish uchun “{afterFlagOption}”ni yoqishingiz kerak."
+}

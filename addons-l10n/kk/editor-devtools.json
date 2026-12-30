@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Бұл айнымалы жоқ...",
+  "editor-devtools/replace": "Әзірлеуші құралдары: аталған айнымалы үшін осы спрайттағы барлық {name} ауыстырыңыз:",
+  "editor-devtools/paste": "Қою",
+  "editor-devtools/copy-all": "Барлығын көшіру",
+  "editor-devtools/copy-block": "Блокты көшіру",
+  "editor-devtools/cut-block": "Блокты кесу",
+  "editor-devtools/make-space": "Кеңістік жасаңыз",
+  "editor-devtools/swap": "Sprite қолданбасында {var} ауыстырыңыз",
+  "editor-devtools/lists": "тізімдер",
+  "editor-devtools/variables": "айнымалылар"
+}

@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Ingiza na Upe Jina Upya",
+  "asset-conflict-dialog/replace": "Ingiza na Ubadilishe",
+  "asset-conflict-dialog/skip": "Ruka na Usiingize",
+  "asset-conflict-dialog/applyToAll": "Fanya hivi kwa migogoro yote",
+  "asset-conflict-dialog/dialogText": "Kipengee kiitwacho {fileName} tayari kipo.",
+  "asset-conflict-dialog/title": "Badilisha jina, Badilisha au Ruka Vipengee"
+}

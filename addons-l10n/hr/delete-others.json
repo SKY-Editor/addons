@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "brisanje drugih",
+  "delete-others/confirmTitle": "Izbriši ostale",
+  "delete-others/infoCostume": "Jeste li sigurni da želite izbrisati sve ostale kostime?\nIzbrisani kostimi se mogu vratiti tako da odete na Uredi → Vrati kostime.",
+  "delete-others/infoSound": "Jeste li sigurni da želite izbrisati sve ostale zvukove?\nIzbrisani zvukovi se mogu vratiti tako da odete na Uredi → Vrati zvukove."
+}

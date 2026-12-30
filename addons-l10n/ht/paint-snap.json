@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Deklanchman",
+  "paint-snap/settings": "Anviwònman Snap",
+  "paint-snap/snapTo": "Snap sou:",
+  "paint-snap/pageEdges": "Bor paj la",
+  "paint-snap/pageCenter": "Sant paj la",
+  "paint-snap/pageAxes": "Paj x ak y aks",
+  "paint-snap/pageCorners": "Kwen paj la",
+  "paint-snap/objectEdges": "Kwen objè yo",
+  "paint-snap/objectCenters": "Sant objè yo",
+  "paint-snap/objectMidlines": "Midlines nan objè yo",
+  "paint-snap/objectCorners": "Kwen objè yo",
+  "paint-snap/snapFrom": "Snap soti nan:",
+  "paint-snap/boxCenter": "Sant seleksyon an",
+  "paint-snap/boxCorners": "Kwen seleksyon",
+  "paint-snap/boxEdgeMids": "Seleksyon kwen mitan pwen",
+  "paint-snap/threshold": "Akrochaj distans",
+  "paint-snap/on": "Sou",
+  "paint-snap/off": "Off"
+}

@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "ออกไปยังหน้าโครงการ",
+  "disable-auto-save/alert-subtitle": "ข้อความจากส่วนเสริม \"ปิดใช้งานการบันทึกอัตโนมัติ\"",
+  "disable-auto-save/unsaved-changes": "คุณต้องการบันทึกการเปลี่ยนแปลงก่อนออกจากโปรแกรมแก้ไขหรือไม่",
+  "disable-auto-save/save": "บันทึก",
+  "disable-auto-save/discard": "อย่าบันทึก",
+  "disable-auto-save/cancel": "กลับ"
+}

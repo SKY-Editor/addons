@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Commuta l'ajustament",
+  "paint-snap/settings": "Configuració d'ajustament",
+  "paint-snap/snapTo": "Ajusta a:",
+  "paint-snap/pageEdges": "Vores de la pàgina",
+  "paint-snap/pageCenter": "Centre de la pàgina",
+  "paint-snap/pageAxes": "Eixos x i y de la pàgina",
+  "paint-snap/pageCorners": "Racons de la pàgina",
+  "paint-snap/objectEdges": "Vores dels objectes",
+  "paint-snap/objectCenters": "Centres d'objectes",
+  "paint-snap/objectMidlines": "Línies mitjanes dels objectes",
+  "paint-snap/objectCorners": "Racons dels objectes",
+  "paint-snap/snapFrom": "Captura des de:",
+  "paint-snap/boxCenter": "Centre de selecció",
+  "paint-snap/boxCorners": "Racons de selecció",
+  "paint-snap/boxEdgeMids": "Punts mitjans de la vora de selecció",
+  "paint-snap/threshold": "Distància d'encaix",
+  "paint-snap/on": "Encès",
+  "paint-snap/off": "Apagat"
+}

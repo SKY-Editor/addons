@@ -1,1 +1,3 @@
-{"cat-blocks/@name":"Blocos de gato","cat-blocks/@settings-name-watch":"Monitorar ponteiro do mouse"}
+{
+  "cat-blocks/disable-message": "Use o menu Configurações de Scratch para desativar os bloqueios de gatos."
+}

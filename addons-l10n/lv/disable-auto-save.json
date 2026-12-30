@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Iziet uz projekta lapu",
+  "disable-auto-save/alert-subtitle": "Ziņojums no papildinājuma \"Atspējot automātisko saglabāšanu\".",
+  "disable-auto-save/unsaved-changes": "Vai vēlaties saglabāt izmaiņas pirms redaktora aiziešanas?",
+  "disable-auto-save/save": "Saglabāt",
+  "disable-auto-save/discard": "Netaupiet",
+  "disable-auto-save/cancel": "Atpakaļ"
+}

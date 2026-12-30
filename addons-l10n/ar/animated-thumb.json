@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "تعيين الصورة المصغرة",
+  "animated-thumb/dropdown-upload": "تحميل صورة مصغرة مخصصة",
+  "animated-thumb/added-by": "تمت إضافة الزر بواسطة Scratch ملحق المتصفح Addons",
+  "animated-thumb/close": "إغلاق",
+  "animated-thumb/successful": "تم تحميل الصورة المصغرة.",
+  "animated-thumb/server-error": "تعذر تحميل الصورة المصغرة بسبب خطأ في الخادم Scratch. يرجى المحاولة مرة أخرى لاحقا.",
+  "animated-thumb/error": "لا يمكن تحميل الصورة المصغرة.",
+  "animated-thumb/too-big": "الملف كبير جدًا.",
+  "animated-thumb/gif": "قد لا تظهر المشاريع ذات الصورة المصغرة المتحركة على الصفحة الأولى Scratch ونتائج البحث. تحميل على أي حال؟",
+  "animated-thumb/if-unsuccessful": "إذا لم تكن هذه هي الصورة المصغرة التي قمت بتحميلها الآن، فقد يكون هناك مشكلة في خادم Scratch. يرجى الانتظار بضع ساعات وحاول مرة أخرى."
+}

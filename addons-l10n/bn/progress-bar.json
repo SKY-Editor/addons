@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "সম্পদ লোড হচ্ছে ({loaded}/{loading})...",
+  "progress-bar/loading-project": "প্রকল্প ডেটা লোড হচ্ছে..."
+}

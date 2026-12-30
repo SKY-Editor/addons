@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Alihkan Gertakan",
+  "paint-snap/settings": "Pengaturan Jepret",
+  "paint-snap/snapTo": "Jepret ke:",
+  "paint-snap/pageEdges": "Tepi halaman",
+  "paint-snap/pageCenter": "Bagian tengah halaman",
+  "paint-snap/pageAxes": "Sumbu halaman x dan y",
+  "paint-snap/pageCorners": "Sudut halaman",
+  "paint-snap/objectEdges": "Tepi benda",
+  "paint-snap/objectCenters": "Pusat objek",
+  "paint-snap/objectMidlines": "Garis tengah objek",
+  "paint-snap/objectCorners": "Sudut benda",
+  "paint-snap/snapFrom": "Ambil dari:",
+  "paint-snap/boxCenter": "Pusat seleksi",
+  "paint-snap/boxCorners": "Sudut seleksi",
+  "paint-snap/boxEdgeMids": "Titik tengah tepi seleksi",
+  "paint-snap/threshold": "Jarak gertakan",
+  "paint-snap/on": "Aktif",
+  "paint-snap/off": "Mati"
+}

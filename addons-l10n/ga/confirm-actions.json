@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Tá",
+  "confirm-actions/no": "Níl",
+  "confirm-actions/share": "An bhfuil tú réidh do thionscadal a roinnt?",
+  "confirm-actions/unshare": "An bhfuil tú cinnte gur mhaith leat dí-roinnt?",
+  "confirm-actions/follow": "An bhfuil tú cinnte gur mhaith leat an t-úsáideoir seo a leanúint?",
+  "confirm-actions/unfollow": "An bhfuil tú cinnte gur mhaith leat an t-úsáideoir seo a dhíleanúint?",
+  "confirm-actions/accept-invite": "Glac le Cuireadh",
+  "confirm-actions/joinstudio": "An bhfuil tú cinnte gur mhaith leat dul isteach sa stiúideo seo?",
+  "confirm-actions/closetopic-title": "Dún an Topaic",
+  "confirm-actions/closetopic": "An bhfuil tú cinnte gur mhaith leat an t-ábhar seo a dhúnadh?",
+  "confirm-actions/cancelcomment-title": "Caith Nóta tráchta",
+  "confirm-actions/cancelcomment": "An bhfuil tú cinnte gur mhaith leat do nóta tráchta a scriosadh?",
+  "confirm-actions/removeproject-title": "Scrios Tionscadal",
+  "confirm-actions/removeproject": "An bhfuil tú cinnte gur mhaith leat an tionscadal seo a scriosadh?"
+}

@@ -1,1 +1,4 @@
-{"search-sprites/placeholder":"Rechercher des sprites...","search-sprites/@description":"Ajoute un champ de recherche au volet des sprites pour les rechercher par nom."}
+{
+  "search-sprites/placeholder": "Rechercher des sprites...",
+  "search-sprites/clear": "Effacer"
+}

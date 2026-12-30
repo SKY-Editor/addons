@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "অনুসন্ধান প্রকল্প",
+  "search-my-stuff/studio-placeholder": "স্টুডিও অনুসন্ধান করুন",
+  "search-my-stuff/trash-placeholder": "ট্র্যাশ অনুসন্ধান করুন",
+  "search-my-stuff/search-by": "দ্বারা অনুসন্ধান করুন",
+  "search-my-stuff/progress-header": "অনুসন্ধান করা হচ্ছে...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1টি আইটেম এ পর্যন্ত অনুসন্ধান করা হয়েছে৷} other {এখন পর্যন্ত #টি আইটেম সার্চ করা হয়েছে।}}",
+  "search-my-stuff/load-more-header": "এই পর্যন্ত আমরা খুঁজে পেয়েছি সব.",
+  "search-my-stuff/load-more-tip": "আপনি যা খুঁজছিলেন তা না পেলে, আরও লোড করার চেষ্টা করুন বা বিভিন্ন সেটের প্রকল্পগুলি অনুসন্ধান করতে ড্রপডাউন দ্বারা অনুসন্ধান পরিবর্তন করুন।",
+  "search-my-stuff/end-header": "আপনার অনুসন্ধানের জন্য আমরা এটিই পেয়েছি।",
+  "search-my-stuff/end-tip": "আপনি যা খুঁজছেন তা খুঁজে না পেলে, টাইপ করার জন্য পরীক্ষা করুন বা আপনার অনুসন্ধানের শব্দ পরিবর্তন করুন।",
+  "search-my-stuff/no-results-header": "আমরা আপনার অনুসন্ধানের জন্য কোনো মিল খুঁজে পাইনি.",
+  "search-my-stuff/no-results-tip": "টাইপোর জন্য পরীক্ষা করুন বা আপনার অনুসন্ধান পদ পরিবর্তন করার চেষ্টা করুন।"
+}

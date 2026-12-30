@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Khangela iiprojekthi",
+  "search-my-stuff/studio-placeholder": "Khangela izitudiyo",
+  "search-my-stuff/trash-placeholder": "Phendla inkunkuma",
+  "search-my-stuff/search-by": "Phendla nge",
+  "search-my-stuff/progress-header": "Iyakhangela...",
+  "search-my-stuff/progress-tip": "{number, plural, one {Into e-1 ekhangelweyo ukuza kuthi ga ngoku.} other {# izinto ezikhangelweyo ukuza kuthi ga ngoku.}}",
+  "search-my-stuff/load-more-header": "Yiloo nto kuphela esiyifumeneyo ukuza kuthi ga ngoku.",
+  "search-my-stuff/load-more-tip": "Ukuba awuyifumananga into obuyikhangela, zama ukulayisha ngakumbi okanye ukutshintsha uPhendlo Ngokuhla ukuze ukhangele iiseti ezahlukeneyo zeeprojekthi.\nUkuba ufumana iziphumo ezininzi ezingafunwayo, zama ukwenza uphando lwakho lucace ngakumbi.",
+  "search-my-stuff/end-header": "Yiloo nto kuphela esiyifumeneyo kukhangelo lwakho.",
+  "search-my-stuff/end-tip": "Ukuba awuyifumananga into obuyikhangela, khangela ii-typos okanye utshintshe amagama okhangelo lwakho.",
+  "search-my-stuff/no-results-header": "Asikwazanga kufumana okufanayo kuphendlo lwakho.",
+  "search-my-stuff/no-results-tip": "Jonga ii-typos okanye uzame ukutshintsha amagama okukhangela."
+}

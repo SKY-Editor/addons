@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "eliminar otros",
+  "delete-others/confirmTitle": "Eliminar otros",
+  "delete-others/infoCostume": "¿Estás seguro de que deseas eliminar todos los demás disfraces?\nLos disfraces eliminados se pueden restaurar yendo a Editar → Restaurar disfraces.",
+  "delete-others/infoSound": "¿Estás seguro de que deseas eliminar todos los demás sonidos?\nLos sonidos eliminados se pueden restaurar yendo a Editar → Restaurar sonidos."
+}

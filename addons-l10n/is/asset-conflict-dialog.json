@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Flytja inn og endurnefna",
+  "asset-conflict-dialog/replace": "Flytja inn og skipta út",
+  "asset-conflict-dialog/skip": "Slepptu og ekki flytja inn",
+  "asset-conflict-dialog/applyToAll": "Gerðu þetta fyrir öll átök",
+  "asset-conflict-dialog/dialogText": "Eign sem heitir {fileName} er þegar til.",
+  "asset-conflict-dialog/title": "Endurnefna, skipta út eða sleppa eignum"
+}

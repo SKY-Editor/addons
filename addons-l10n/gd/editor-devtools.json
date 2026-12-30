@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Chan eil an caochladair sin ann ...",
+  "editor-devtools/replace": "Innealan leasaiche: Atharraich a h-uile {name} san sprite seo airson an caochladair ainmichte:",
+  "editor-devtools/paste": "Paste",
+  "editor-devtools/copy-all": "Dèan lethbhreac de na h-uile",
+  "editor-devtools/copy-block": "Dèan lethbhreac den bhloc",
+  "editor-devtools/cut-block": "Gearr Bloc",
+  "editor-devtools/make-space": "Dèan Space",
+  "editor-devtools/swap": "Dèan iomlaid {var} ann an Sprite",
+  "editor-devtools/lists": "liostaichean",
+  "editor-devtools/variables": "caochladairean"
+}

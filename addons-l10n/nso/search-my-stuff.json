@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Batla diprotšeke",
+  "search-my-stuff/studio-placeholder": "Batla distudio",
+  "search-my-stuff/trash-placeholder": "Batla ditlakala",
+  "search-my-stuff/search-by": "Batla ka",
+  "search-my-stuff/progress-header": "Go nyaka...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 item searched so far.} other {# items searched so far.}} .",
+  "search-my-stuff/load-more-header": "Ke sohle seo re se hweditšego go fihla ga bjale.",
+  "search-my-stuff/load-more-tip": "Ge o sa hwetše seo o bego o se nyaka, leka go laetša tše ntši goba go fetoša go theoga ga Nyaka Ka go nyaka disete tše di fapanego tša diprotšeke.\nGe o hwetša dipoelo tše ntši tše di sa nyakegego, leka go dira gore nyakišišo ya gago e be ye e itšego kudu.",
+  "search-my-stuff/end-header": "Ke sohle seo re se hweditšego bakeng sa nyakišišo ya gago.",
+  "search-my-stuff/end-tip": "Ge e ba o sa hwetše seo o bego o se nyaka, hlahloba diphošo tša go thaepa goba o fetoše mantšu a nyakišišo ya gago.",
+  "search-my-stuff/no-results-header": "Ga se ra hwetša dilo tšeo di swanago le tša nyakišišo ya gago.",
+  "search-my-stuff/no-results-tip": "Lekola diphošo tša go thaepa goba o leke go fetoša mantšu a gago a nyakišišo."
+}

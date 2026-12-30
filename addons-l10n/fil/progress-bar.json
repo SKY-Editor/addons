@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "Naglo-load ng mga asset ({loaded}/{loading})...",
+  "progress-bar/loading-project": "Nilo-load ang data ng proyekto..."
+}

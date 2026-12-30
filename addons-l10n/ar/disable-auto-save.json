@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "الخروج إلى صفحة المشروع",
+  "disable-auto-save/alert-subtitle": "رسالة من الملحق \"تعطيل الحفظ التلقائي\".",
+  "disable-auto-save/unsaved-changes": "هل تريد حفظ تغييراتك قبل مغادرة المحرر؟",
+  "disable-auto-save/save": "حفظ",
+  "disable-auto-save/discard": "لا تحفظ",
+  "disable-auto-save/cancel": "العودة"
+}

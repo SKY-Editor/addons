@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "হ্যাঁ",
+  "confirm-actions/no": "না",
+  "confirm-actions/share": "আপনি আপনার প্রকল্প ভাগ করতে প্রস্তুত?",
+  "confirm-actions/unshare": "আপনি কি নিশ্চিত আপনি শেয়ার মুক্ত করতে চান?",
+  "confirm-actions/follow": "আপনি কি নিশ্চিত আপনি এই ব্যবহারকারীকে অনুসরণ করতে চান?",
+  "confirm-actions/unfollow": "আপনি কি এই ব্যবহারকারীকে অনুসরণ না করার বিষয়ে নিশ্চিত?",
+  "confirm-actions/accept-invite": "আমন্ত্রণ গ্রহণ করুন",
+  "confirm-actions/joinstudio": "আপনি কি এই স্টুডিওতে যোগদান করতে চান?",
+  "confirm-actions/closetopic-title": "বিষয় বন্ধ করুন",
+  "confirm-actions/closetopic": "আপনি কি নিশ্চিত আপনি এই বিষয় বন্ধ করতে চান?",
+  "confirm-actions/cancelcomment-title": "মন্তব্য বাতিল করুন",
+  "confirm-actions/cancelcomment": "আপনি কি আপনার মন্তব্য বাতিল করার বিষয়ে নিশ্চিত?",
+  "confirm-actions/removeproject-title": "প্রকল্প মুছুন",
+  "confirm-actions/removeproject": "আপনি কি এই প্রকল্পটি মুছে ফেলার বিষয়ে নিশ্চিত?"
+}

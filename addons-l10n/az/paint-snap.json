@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Snapping-i dəyişdirin",
+  "paint-snap/settings": "Snap Parametrləri",
+  "paint-snap/snapTo": "Bağlayın:",
+  "paint-snap/pageEdges": "Səhifənin kənarları",
+  "paint-snap/pageCenter": "Səhifənin mərkəzi",
+  "paint-snap/pageAxes": "Səhifə x və y oxları",
+  "paint-snap/pageCorners": "Səhifənin küncləri",
+  "paint-snap/objectEdges": "Obyektlərin kənarları",
+  "paint-snap/objectCenters": "Obyektlərin mərkəzləri",
+  "paint-snap/objectMidlines": "Obyektlərin orta xətləri",
+  "paint-snap/objectCorners": "Obyektlərin küncləri",
+  "paint-snap/snapFrom": "Snap from:",
+  "paint-snap/boxCenter": "Seçim mərkəzi",
+  "paint-snap/boxCorners": "Seçim küncləri",
+  "paint-snap/boxEdgeMids": "Seçim kənarının orta nöqtələri",
+  "paint-snap/threshold": "Sürtünmə məsafəsi",
+  "paint-snap/on": "Aktiv",
+  "paint-snap/off": "Söndür"
+}

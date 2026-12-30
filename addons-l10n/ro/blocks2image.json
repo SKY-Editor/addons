@@ -1,1 +1,9 @@
-{"blocks2image/@name":"Salvează blocurile ca imagine"}
+{
+  "blocks2image/saveAll": "Salvați totul ca imagine",
+  "blocks2image/save": "Salvați ca imagine",
+  "blocks2image/modalTitle": "Salvați ca imagine",
+  "blocks2image/clipboard": "Copiere",
+  "blocks2image/svg": "Descărcați ca SVG",
+  "blocks2image/png": "Descărcați ca PNG",
+  "blocks2image/loading": "Se încarcă previzualizarea..."
+}

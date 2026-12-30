@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Yi rikodin",
+  "mediarecorder/stop": "Dakatar da Rikodi",
+  "mediarecorder/option-title": "Zaɓuɓɓukan rikodin",
+  "mediarecorder/record-duration": "Ƙare rikodin bayan:",
+  "mediarecorder/start-delay": "Fara rikodi bayan:",
+  "mediarecorder/seconds": "seconds",
+  "mediarecorder/starting-in": "An fara daga {secs}...",
+  "mediarecorder/record-audio": "Yi rikodin sauti na aikin",
+  "mediarecorder/record-mic": "Yi rikodin sautin makirufo",
+  "mediarecorder/record-audio-description": "Wannan baya haɗa da Rubutu-zuwa-Magana.",
+  "mediarecorder/record-after-flag": "Jira har sai an danna koren tuta",
+  "mediarecorder/record-until-stop": "Ƙare rikodin lokacin da aka dakatar da aikin",
+  "mediarecorder/record-description": "Yi rikodin bidiyo na matakin kuma adana shi zuwa kwamfutarka azaman fayil {extension} bayan an gama rikodin.",
+  "mediarecorder/record-note": "Lura: Mai canzawa, jeri, da masu lura da masu rahoto, da tambayar tsokaci ba za su ganuwa a cikin rikodi ba.",
+  "mediarecorder/start": "Fara",
+  "mediarecorder/cancel": "Soke",
+  "mediarecorder/added-by": "Ƙarawa ta Scratch Ƙarawa mai bincike na Addons",
+  "mediarecorder/click-flag": "Ana jira...",
+  "mediarecorder/click-flag-description": "Danna alamar kore don fara rikodi. Danna nan don soke rikodin.",
+  "mediarecorder/record-until-stop-disabled": "Kuna buƙatar kunna \"{afterFlagOption}\" don amfani da wannan zaɓi."
+}

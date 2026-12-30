@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "İdxal edin və adını dəyişin",
+  "asset-conflict-dialog/replace": "İdxal edin və dəyişdirin",
+  "asset-conflict-dialog/skip": "Keçin və İdxal etməyin",
+  "asset-conflict-dialog/applyToAll": "Bunu bütün münaqişələr üçün edin",
+  "asset-conflict-dialog/dialogText": "{fileName} adlı aktiv artıq mövcuddur.",
+  "asset-conflict-dialog/title": "Aktivlərin adını dəyişdirin, dəyişdirin və ya keçin"
+}

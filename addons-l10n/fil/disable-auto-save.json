@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Lumabas sa Pahina ng Proyekto",
+  "disable-auto-save/alert-subtitle": "Mensahe mula sa addon na \"Huwag paganahin ang auto-save.\"",
+  "disable-auto-save/unsaved-changes": "Gusto mo bang i-save ang iyong mga pagbabago bago umalis sa editor?",
+  "disable-auto-save/save": "I-save",
+  "disable-auto-save/discard": "Huwag mag-ipon",
+  "disable-auto-save/cancel": "Bumalik"
+}

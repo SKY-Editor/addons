@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Xabarlarni ko'rsatish:",
+  "message-filters/studio": "Studiya faoliyati",
+  "message-filters/comment": "Fikrlar",
+  "message-filters/favorite": "Sevimlilar",
+  "message-filters/love": "Sevadi",
+  "message-filters/remix": "Remikslar",
+  "message-filters/follow": "Kuzatadi",
+  "message-filters/invite": "Studiya taklif qiladi",
+  "message-filters/forum": "Forum faoliyati",
+  "message-filters/promotion": "Studiya aksiyalari"
+}

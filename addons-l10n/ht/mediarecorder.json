@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Dosye",
+  "mediarecorder/stop": "Sispann anrejistreman",
+  "mediarecorder/option-title": "Opsyon dosye",
+  "mediarecorder/record-duration": "Fini anrejistreman apre:",
+  "mediarecorder/start-delay": "Kòmanse anrejistreman apre:",
+  "mediarecorder/seconds": "segonn",
+  "mediarecorder/starting-in": "Kòmanse nan {secs}...",
+  "mediarecorder/record-audio": "Anrejistre odyo pwojè a",
+  "mediarecorder/record-mic": "Ekri odyo mikwofòn",
+  "mediarecorder/record-audio-description": "Sa a pa enkli tèks-a-lapawòl.",
+  "mediarecorder/record-after-flag": "Rete tann jiskaske yo klike sou drapo vèt",
+  "mediarecorder/record-until-stop": "Fini anrejistreman lè pwojè a sispann",
+  "mediarecorder/record-description": "Anrejistre yon videyo sou etap la epi sove li sou òdinatè w lan kòm yon dosye {extension} apre anrejistreman an fini.",
+  "mediarecorder/record-note": "Remak: Varyab, lis, ak monitè repòtè yo, osi byen ke envit mande pa pral vizib nan anrejistreman an.",
+  "mediarecorder/start": "Kòmanse",
+  "mediarecorder/cancel": "Anile",
+  "mediarecorder/added-by": "Te ajoute pa Scratch ekstansyon navigatè Addons",
+  "mediarecorder/click-flag": "Ap tann...",
+  "mediarecorder/click-flag-description": "Klike sou drapo vèt la pou kòmanse anrejistreman. Klike la a pou avòte anrejistreman an.",
+  "mediarecorder/record-until-stop-disabled": "Ou bezwen aktive \"{afterFlagOption}\" pou itilize opsyon sa a."
+}

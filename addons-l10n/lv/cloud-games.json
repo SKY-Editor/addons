@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Papildinājumi — mākoņa spēles",
+  "cloud-games/no-users": "Pašlaik nespēlē neviens lietotājs",
+  "cloud-games/loading": "Notiek ielāde...",
+  "cloud-games/general-error": "Nevarēja ielādēt projektus.",
+  "cloud-games/server-error": "Šķiet, ka Scratch serverim ir problēma.",
+  "cloud-games/no-projects": "Nav projektu, ko parādīt.",
+  "cloud-games/change-display": "Šeit {settings} varat izvēlēties, kurus projektus vai studijas rādīt.",
+  "cloud-games/change-display-open": "Varat arī noklikšķināt tālāk uz \"{buttonName}\", lai pievienotu no pašreizējās cilnes.",
+  "cloud-games/change-display-2": "Varat arī atvērt projektu vai studiju un šajā uznirstošajā logā noklikšķināt uz pogas \"Pievienot šo projektu\" vai \"Pievienot šo studiju\".",
+  "cloud-games/addon-settings": "papildinājuma iestatījumi",
+  "cloud-games/add-project": "Pievienojiet šo projektu",
+  "cloud-games/add-project-desc": "Noklikšķiniet, lai sarakstam pievienotu projektu no pašreizējās cilnes.",
+  "cloud-games/add-studio": "Pievienojiet šo studiju",
+  "cloud-games/add-studio-desc": "Noklikšķiniet, lai sarakstam pievienotu studiju no pašreizējās cilnes.",
+  "cloud-games/added": "Pievienots!",
+  "cloud-games/fetch-error": "Nevarēja ielādēt mākoņa datus šim projektam:"
+}

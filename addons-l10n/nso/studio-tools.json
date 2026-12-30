@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Tšwetša pele Bahlokomedi",
+  "studio-tools/remove-new": "Tloša Bahlokomedi",
+  "studio-tools/leave": "Tloga",
+  "studio-tools/leave-new": "Tlogela Studio",
+  "studio-tools/promote-btn": "Tšwetša pele",
+  "studio-tools/remove-btn": "Tlosa",
+  "studio-tools/leave-confirm": "Naa o na le bonnete bja gore o nyaka go tlogela studio se?",
+  "studio-tools/added-by": "Konopo e okeditšwe ke Scratch Addons sephephediši katoloso",
+  "studio-tools/invalid-username": "Leina la mosediriši ga le šome.",
+  "studio-tools/not-curator": "Modiriši ga se mohlokomedi wa dilo.",
+  "studio-tools/401": "Hmm, go bonagala o sa dumelelwa go dira seo. Kgonthiša gore o tsene.",
+  "studio-tools/server-down": "Go bonagala eka seva ya Scratch e theogile.",
+  "studio-tools/unknown-error": "Se sengwe se ile sa sepela gabotse, leka gape.",
+  "studio-tools/promoted": "O ile a hlatlošetšwa maemong {username} go molaodi.",
+  "studio-tools/removed": "E tlošitšwe {username} go tšwa setudio.",
+  "studio-tools/max-managers-reached": "Studio se se fihlile moeding wa {max} balaodi.",
+  "studio-tools/too-many-managers": "O swanetše go tloša balaodi ba bangwe pele o hlatloša maemo."
+}

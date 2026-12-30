@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Mag-import at Palitan ang pangalan",
+  "asset-conflict-dialog/replace": "Mag-import at Palitan",
+  "asset-conflict-dialog/skip": "Laktawan at Huwag Mag-import",
+  "asset-conflict-dialog/applyToAll": "Gawin ito para sa lahat ng mga salungatan",
+  "asset-conflict-dialog/dialogText": "Umiiral na ang isang asset na pinangalanang {fileName}.",
+  "asset-conflict-dialog/title": "Palitan ang pangalan, Palitan o Laktawan ang mga Asset"
+}

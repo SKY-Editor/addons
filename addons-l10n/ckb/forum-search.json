@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "بارکردن...",
+  "forum-search/error": "هەڵە لە بارکردن لە ScratchDB!",
+  "forum-search/none": "گەڕانەکەت هیچ ئەنجامێکی نەبوو",
+  "forum-search/username": "ناوی بەکارهێنەر:",
+  "forum-search/posts-here": "پۆستەکانی بەکارهێنەر لێرە",
+  "forum-search/posts-sitewide": "پۆستەکانی بەکارهێنەر لە سەرانسەری ماڵپەڕەکەدا",
+  "forum-search/last-edited-by": "دوایین دەستکاری لەلایەن {username} ({datetime})",
+  "forum-search/placeholder": "گەڕان بەدوای پۆستەکاندا",
+  "forum-search/relevance": "پەیوەندیدارێتی",
+  "forum-search/newest": "نوێترین",
+  "forum-search/oldest": "کۆنترین",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

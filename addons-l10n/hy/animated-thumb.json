@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Սահմանել մանրապատկերը",
+  "animated-thumb/dropdown-upload": "Վերբեռնեք հատուկ մանրապատկեր",
+  "animated-thumb/added-by": "Կոճակն ավելացվել է Scratch Addons դիտարկիչի ընդլայնման կողմից",
+  "animated-thumb/close": "Փակել",
+  "animated-thumb/successful": "Մանրապատկերը վերբեռնվեց:",
+  "animated-thumb/server-error": "Մանրապատկերը չհաջողվեց վերբեռնել Scratch սերվերի սխալի պատճառով: Խնդրում ենք փորձել ավելի ուշ:",
+  "animated-thumb/error": "Մանրապատկերը չհաջողվեց վերբեռնել:",
+  "animated-thumb/too-big": "Ֆայլը չափազանց մեծ է:",
+  "animated-thumb/gif": "Անիմացիոն մանրապատկերով նախագծերը կարող են չհայտնվել Scratch առաջին էջում և որոնման արդյունքներում: Վերբեռնե՞լ, այնուամենայնիվ:",
+  "animated-thumb/if-unsuccessful": "Եթե ​​սա այն մանրապատկերը չէ, որը դուք հենց հիմա եք վերբեռնել, ապա Scratch սերվերը կարող է խնդիր ունենալ: Խնդրում ենք սպասել մի քանի ժամ և նորից փորձել:"
+}

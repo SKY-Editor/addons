@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "سجل",
+  "mediarecorder/stop": "إيقاف التسجيل",
+  "mediarecorder/option-title": "خيارات التسجيل",
+  "mediarecorder/record-duration": "إنهاء التسجيل بعد:",
+  "mediarecorder/start-delay": "ابدأ التسجيل بعد:",
+  "mediarecorder/seconds": "ثواني",
+  "mediarecorder/starting-in": "ابتداء من {secs}...",
+  "mediarecorder/record-audio": "تسجيل صوت المشروع",
+  "mediarecorder/record-mic": "تسجيل صوت الميكروفون",
+  "mediarecorder/record-audio-description": "وهذا لا يشمل تحويل النص إلى كلام.",
+  "mediarecorder/record-after-flag": "انتظر حتى يتم النقر على العلم الأخضر",
+  "mediarecorder/record-until-stop": "إنهاء التسجيل عند توقف المشروع",
+  "mediarecorder/record-description": "قم بتسجيل فيديو للمسرحية واحفظه على جهاز الكمبيوتر الخاص بك كملف {extension} بعد انتهاء التسجيل.",
+  "mediarecorder/record-note": "ملاحظة: لن تكون أدوات مراقبة المتغير والقائمة والمراسل بالإضافة إلى مطالبات السؤال مرئية في التسجيل.",
+  "mediarecorder/start": "ابدأ",
+  "mediarecorder/cancel": "إلغاء",
+  "mediarecorder/added-by": "تمت الإضافة بواسطة Scratch ملحق المتصفح الإضافي",
+  "mediarecorder/click-flag": "في انتظار...",
+  "mediarecorder/click-flag-description": "انقر فوق العلم الأخضر لبدء التسجيل. انقر هنا لإلغاء التسجيل.",
+  "mediarecorder/record-until-stop-disabled": "تحتاج إلى تمكين \"{afterFlagOption}\" لاستخدام هذا الخيار."
+}

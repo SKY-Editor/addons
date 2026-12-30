@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {清理 Plus：要刪除 1 個孤立的回報積木嗎？} other {清理 Plus：要刪除 # 個孤立的回報積木嗎？} }",
+  "editor-cleanup-plus/unused-var": "{count, plural, one {清理 Plus：要刪除 1 個未使用的區域變數嗎？它在這裡：\n{names}} other {清理 Plus：要刪除 # 個未使用的區域變數嗎？它們在這裡：\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{count, plural, one {清理 Plus：要刪除 1 個未使用的區域清單嗎？它在這裡：\n{names}} other {清理 Plus：要刪除 # 個未使用的區域清單嗎？它們在這裡：\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "整理積木 +"
+}

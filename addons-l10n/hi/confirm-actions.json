@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "हाँ",
+  "confirm-actions/no": "नहीं",
+  "confirm-actions/share": "क्या आप अपना प्रोजेक्ट साझा करने के लिए तैयार हैं?",
+  "confirm-actions/unshare": "क्या आप वाकई साझाकरण हटाना चाहते हैं?",
+  "confirm-actions/follow": "क्या आप वाकई इस उपयोगकर्ता का अनुसरण करना चाहते हैं?",
+  "confirm-actions/unfollow": "क्या आप वाकई इस उपयोगकर्ता को अनफ़ॉलो करना चाहते हैं?",
+  "confirm-actions/accept-invite": "आमंत्रण स्वीकार करें",
+  "confirm-actions/joinstudio": "क्या आप वाकई इस स्टूडियो से जुड़ना चाहते हैं?",
+  "confirm-actions/closetopic-title": "विषय बंद करें",
+  "confirm-actions/closetopic": "क्या आप वाकई इस विषय को बंद करना चाहते हैं?",
+  "confirm-actions/cancelcomment-title": "टिप्पणी त्यागें",
+  "confirm-actions/cancelcomment": "क्या आप वाकई अपनी टिप्पणी खारिज करना चाहते हैं?",
+  "confirm-actions/removeproject-title": "प्रोजेक्ट हटाएँ",
+  "confirm-actions/removeproject": "क्या आप वाकई इस प्रोजेक्ट को हटाना चाहते हैं?"
+}

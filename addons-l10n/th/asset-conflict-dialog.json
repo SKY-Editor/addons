@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "นำเข้าและเปลี่ยนชื่อ",
+  "asset-conflict-dialog/replace": "นำเข้าและแทนที่",
+  "asset-conflict-dialog/skip": "ข้ามและไม่นำเข้า",
+  "asset-conflict-dialog/applyToAll": "ทำเช่นนี้กับข้อขัดแย้งทั้งหมด",
+  "asset-conflict-dialog/dialogText": "มีเนื้อหาชื่อ {fileName} อยู่แล้ว",
+  "asset-conflict-dialog/title": "เปลี่ยนชื่อ แทนที่ หรือข้ามเนื้อหา"
+}

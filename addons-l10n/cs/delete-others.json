@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "smazat ostatní",
+  "delete-others/confirmTitle": "Smazat ostatní",
+  "delete-others/infoCostume": "Opravdu chcete smazat všechny ostatní kostýmy?\nSmazané kostýmy lze obnovit v nabídce Upravit → Obnovit kostýmy.",
+  "delete-others/infoSound": "Opravdu chcete smazat všechny ostatní zvuky?\nSmazané zvuky lze obnovit v nabídce Úpravy → Obnovit zvuky."
+}

@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Φόρτωση...",
+  "forum-search/error": "Σφάλμα φόρτωσης από ScratchDB!",
+  "forum-search/none": "Η αναζήτησή σας δεν επέστρεψε κανένα αποτέλεσμα",
+  "forum-search/username": "Όνομα χρήστη:",
+  "forum-search/posts-here": "Αναρτήσεις χρηστών εδώ",
+  "forum-search/posts-sitewide": "Αναρτήσεις χρηστών σε ολόκληρο τον ιστότοπο",
+  "forum-search/last-edited-by": "Τελευταία επεξεργασία από {username} ({datetime})",
+  "forum-search/placeholder": "Αναζήτηση αναρτήσεων",
+  "forum-search/relevance": "συνάφεια",
+  "forum-search/newest": "νεότερο",
+  "forum-search/oldest": "αρχαιότερος",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

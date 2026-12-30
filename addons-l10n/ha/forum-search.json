@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Ana lodawa...",
+  "forum-search/error": "Kuskuren loda daga Scratch DB!",
+  "forum-search/none": "Bincikenku bai samu sakamako ba",
+  "forum-search/username": "Sunan mai amfani:",
+  "forum-search/posts-here": "Rubutun Mai Amfani Anan",
+  "forum-search/posts-sitewide": "Saƙonnin mai amfani a faɗin rukunin yanar gizon",
+  "forum-search/last-edited-by": "An gyara ta ƙarshe {username} ({datetime})",
+  "forum-search/placeholder": "Nemo posts",
+  "forum-search/relevance": "dacewa",
+  "forum-search/newest": "sabuwa",
+  "forum-search/oldest": "mafi tsufa",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

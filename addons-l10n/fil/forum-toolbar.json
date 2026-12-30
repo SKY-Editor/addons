@@ -1,0 +1,16 @@
+{
+  "forum-toolbar/link": "Link sa:",
+  "forum-toolbar/wp": "Wikipedia",
+  "forum-toolbar/prompt-wp": "Pamagat sa Wikipedia:",
+  "forum-toolbar/wiki": "Scratch Wiki",
+  "forum-toolbar/prompt-wiki": "Pamagat sa Scratch Wiki:",
+  "forum-toolbar/google": "Paghahanap sa Google",
+  "forum-toolbar/prompt-google": "keyword sa paghahanap:",
+  "forum-toolbar/dictionary": "Dictionary.com",
+  "forum-toolbar/prompt-dictionary": "salita:",
+  "forum-toolbar/center": "Gitna",
+  "forum-toolbar/code": "Code",
+  "forum-toolbar/prompt-code": "Wika (para sa pag-highlight):",
+  "forum-toolbar/color": "Kulay",
+  "forum-toolbar/prompt-color": "Kulay:"
+}

@@ -1,1 +1,3 @@
-{"exact-count/@name":"Mutasd a pontos számokat","exact-count/@settings-name-user":"Pontos számok profiloknál"}
+{
+  "exact-count/studio-tooltip": "Kattintson a pontos szám megjelenítéséhez"
+}

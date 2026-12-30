@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "ištrinti kitus",
+  "delete-others/confirmTitle": "Ištrinti kitus",
+  "delete-others/infoCostume": "Ar tikrai norite ištrinti visus kitus kostiumus?\nIštrintus kostiumus galite atkurti nuėję į Redaguoti → Atkurti kostiumus.",
+  "delete-others/infoSound": "Ar tikrai norite ištrinti visus kitus garsus?\nIštrintus garsus galite atkurti nuėję į Redaguoti → Atkurti garsus."
+}

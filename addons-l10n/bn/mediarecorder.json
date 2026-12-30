@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "রেকর্ড",
+  "mediarecorder/stop": "রেকর্ডিং বন্ধ করুন",
+  "mediarecorder/option-title": "রেকর্ড অপশন",
+  "mediarecorder/record-duration": "এর পরে রেকর্ডিং শেষ করুন:",
+  "mediarecorder/start-delay": "এর পরে রেকর্ডিং শুরু করুন:",
+  "mediarecorder/seconds": "সেকেন্ড",
+  "mediarecorder/starting-in": "{secs} এ শুরু হচ্ছে...",
+  "mediarecorder/record-audio": "রেকর্ড প্রজেক্ট অডিও",
+  "mediarecorder/record-mic": "মাইক্রোফোন অডিও রেকর্ড করুন",
+  "mediarecorder/record-audio-description": "এতে টেক্সট-টু-স্পিচ অন্তর্ভুক্ত নয়।",
+  "mediarecorder/record-after-flag": "সবুজ পতাকা ক্লিক না হওয়া পর্যন্ত অপেক্ষা করুন",
+  "mediarecorder/record-until-stop": "প্রজেক্ট বন্ধ হয়ে গেলে রেকর্ডিং শেষ করুন",
+  "mediarecorder/record-description": "স্টেজের একটি ভিডিও রেকর্ড করুন এবং রেকর্ডিং শেষ হওয়ার পরে এটিকে একটি {extension} ফাইল হিসাবে আপনার কম্পিউটারে সংরক্ষণ করুন।",
+  "mediarecorder/record-note": "দ্রষ্টব্য: পরিবর্তনশীল, তালিকা, এবং রিপোর্টার মনিটর, সেইসাথে জিজ্ঞাসা প্রম্পট রেকর্ডিং দৃশ্যমান হবে না.",
+  "mediarecorder/start": "শুরু করুন",
+  "mediarecorder/cancel": "বাতিল করুন",
+  "mediarecorder/added-by": "অ্যাডঅনস ব্রাউজার এক্সটেনশন দ্বারা যোগ করা হয়েছে Scratch",
+  "mediarecorder/click-flag": "অপেক্ষা করছে...",
+  "mediarecorder/click-flag-description": "রেকর্ডিং শুরু করতে সবুজ পতাকা ক্লিক করুন. রেকর্ডিং বাতিল করতে এখানে ক্লিক করুন.",
+  "mediarecorder/record-until-stop-disabled": "এই বিকল্পটি ব্যবহার করতে আপনাকে \"{afterFlagOption}\" সক্ষম করতে হবে।"
+}

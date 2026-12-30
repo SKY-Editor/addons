@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Mostra missatges de:",
+  "message-filters/studio": "Activitat d'estudi",
+  "message-filters/comment": "Comentaris",
+  "message-filters/favorite": "Preferits",
+  "message-filters/love": "Amors",
+  "message-filters/remix": "Remescles",
+  "message-filters/follow": "Segueix",
+  "message-filters/invite": "Convida l'estudi",
+  "message-filters/forum": "Activitat del fòrum",
+  "message-filters/promotion": "Promocions d'estudi"
+}

@@ -1,1 +1,5 @@
-{"exact-count/@name":"Показывать точный счёт","exact-count/@settings-name-user":"Точный счёт для профилей"}
+{
+  "exact-count/@name": "Показывать точный счёт",
+  "exact-count/@settings-name-user": "Точный счёт для профилей",
+  "exact-count/studio-tooltip": "Нажмите, чтобы увидеть точное число"
+}

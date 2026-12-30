@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Registro",
+  "mediarecorder/stop": "Detener grabación",
+  "mediarecorder/option-title": "Opciones de grabación",
+  "mediarecorder/record-duration": "Finalizar la grabación después de:",
+  "mediarecorder/start-delay": "Comience a grabar después de:",
+  "mediarecorder/seconds": "segundos",
+  "mediarecorder/starting-in": "A partir de {secs}...",
+  "mediarecorder/record-audio": "Grabar audio del proyecto",
+  "mediarecorder/record-mic": "Grabar audio del micrófono",
+  "mediarecorder/record-audio-description": "Esto no incluye Texto a voz.",
+  "mediarecorder/record-after-flag": "Espere hasta que se haga clic en la bandera verde",
+  "mediarecorder/record-until-stop": "Finalizar la grabación cuando se detenga el proyecto",
+  "mediarecorder/record-description": "Graba un vídeo del escenario y guárdalo en tu computadora como un archivo {extension} una vez finalizada la grabación.",
+  "mediarecorder/record-note": "Nota: Los monitores de variables, listas y reporteros, así como las indicaciones de pregunta, no serán visibles en la grabación.",
+  "mediarecorder/start": "Empezar",
+  "mediarecorder/cancel": "Cancelar",
+  "mediarecorder/added-by": "Agregado por Scratch Extensión del navegador de complementos",
+  "mediarecorder/click-flag": "Esperando...",
+  "mediarecorder/click-flag-description": "Haga clic en la bandera verde para comenzar a grabar. Haga clic aquí para cancelar la grabación.",
+  "mediarecorder/record-until-stop-disabled": "Debe habilitar \"{afterFlagOption}\" para utilizar esta opción."
+}

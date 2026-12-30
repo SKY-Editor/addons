@@ -1,0 +1,16 @@
+{
+  "forum-toolbar/link": "リンク先:",
+  "forum-toolbar/wp": "ウィキペディア",
+  "forum-toolbar/prompt-wp": "ウィキペディアでのタイトル:",
+  "forum-toolbar/wiki": "Scratch ウィキ",
+  "forum-toolbar/prompt-wiki": "Scratch Wiki のタイトル:",
+  "forum-toolbar/google": "Google検索",
+  "forum-toolbar/prompt-google": "検索キーワード:",
+  "forum-toolbar/dictionary": "辞書.com",
+  "forum-toolbar/prompt-dictionary": "単語:",
+  "forum-toolbar/center": "センター",
+  "forum-toolbar/code": "コード",
+  "forum-toolbar/prompt-code": "言語 (ハイライト用):",
+  "forum-toolbar/color": "色",
+  "forum-toolbar/prompt-color": "色:"
+}

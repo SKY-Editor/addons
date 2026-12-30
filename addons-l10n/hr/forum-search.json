@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Učitavanje...",
+  "forum-search/error": "Pogreška pri učitavanju iz ScratchDB!",
+  "forum-search/none": "Vaša pretraga nije dala rezultate",
+  "forum-search/username": "Korisničko ime:",
+  "forum-search/posts-here": "Korisnički postovi ovdje",
+  "forum-search/posts-sitewide": "Korisničke objave na cijelom web-mjestu",
+  "forum-search/last-edited-by": "Posljednji put uredio {username} ({datetime})",
+  "forum-search/placeholder": "Pretraži postove",
+  "forum-search/relevance": "relevantnost",
+  "forum-search/newest": "najnoviji",
+  "forum-search/oldest": "najstariji",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

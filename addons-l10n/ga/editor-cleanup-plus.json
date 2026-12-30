@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Glanta Móide: Scrios 1 bhloc tuairisceora dílleachta?} other {Uirlisí forbróra: Scrios # bloic tuairisceora dílleachta?}}",
+  "editor-cleanup-plus/unused-var": "{comhaireamh, iolra, ceann amháin {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} eile {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{comhaireamh, iolra, ceann amháin {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} eile {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Glan suas Bloic +"
+}

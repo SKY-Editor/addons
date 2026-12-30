@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "กำลังโหลดเนื้อหา ({loaded}/{loading})...",
+  "progress-bar/loading-project": "กำลังโหลดข้อมูลโครงการ..."
+}

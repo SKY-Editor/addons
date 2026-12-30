@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Layihələri axtarın",
+  "search-my-stuff/studio-placeholder": "Studiyaları axtarın",
+  "search-my-stuff/trash-placeholder": "Zibil qutusunu axtarın",
+  "search-my-stuff/search-by": "Axtarış",
+  "search-my-stuff/progress-header": "Axtarılır...",
+  "search-my-stuff/progress-tip": "{number, plural, one {İndiyə qədər 1 element axtarılıb.} other {# element indiyə qədər axtarılıb.}}",
+  "search-my-stuff/load-more-header": "İndiyə qədər tapdığımız bütün bunlardır.",
+  "search-my-stuff/load-more-tip": "Axtardığınızı tapmadınızsa, daha çox yükləməyə və ya müxtəlif layihələr dəstini axtarmaq üçün Axtarış üzrə açılan menyunu dəyişməyə cəhd edin.\nBir çox arzuolunmaz nəticələr əldə edirsinizsə, axtarışınızı daha konkret etməyə çalışın.",
+  "search-my-stuff/end-header": "Axtarışınız üçün tapdığımız bütün bunlardır.",
+  "search-my-stuff/end-tip": "Axtardığınızı tapmadınızsa, yazı səhvlərini yoxlayın və ya axtarışınızın sözlərini dəyişdirin.",
+  "search-my-stuff/no-results-header": "Axtarışınız üçün heç bir uyğunluq tapa bilmədik.",
+  "search-my-stuff/no-results-tip": "Yazı səhvlərini yoxlayın və ya axtarış sözlərinizi dəyişdirməyə çalışın."
+}

@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "บันทึก",
+  "mediarecorder/stop": "หยุดการบันทึก",
+  "mediarecorder/option-title": "ตัวเลือกการบันทึก",
+  "mediarecorder/record-duration": "สิ้นสุดการบันทึกหลังจาก:",
+  "mediarecorder/start-delay": "เริ่มบันทึกหลังจาก:",
+  "mediarecorder/seconds": "วินาที",
+  "mediarecorder/starting-in": "เริ่มตั้งแต่ {secs}...",
+  "mediarecorder/record-audio": "บันทึกเสียงโครงการ",
+  "mediarecorder/record-mic": "บันทึกเสียงไมโครโฟน",
+  "mediarecorder/record-audio-description": "นี่ไม่รวมการอ่านออกเสียงข้อความ",
+  "mediarecorder/record-after-flag": "รอจนกระทั่งคลิกธงสีเขียว",
+  "mediarecorder/record-until-stop": "สิ้นสุดการบันทึกเมื่อหยุดโปรเจ็กต์",
+  "mediarecorder/record-description": "บันทึกวิดีโอของเวทีและบันทึกลงในคอมพิวเตอร์ของคุณเป็นไฟล์ {extension} หลังจากการบันทึกเสร็จสิ้น",
+  "mediarecorder/record-note": "หมายเหตุ: ตัวแปร รายการ และการตรวจสอบผู้รายงาน ตลอดจนข้อความถามจะไม่ปรากฏในการบันทึก",
+  "mediarecorder/start": "เริ่ม",
+  "mediarecorder/cancel": "ยกเลิก",
+  "mediarecorder/added-by": "เพิ่มโดย Scratch ส่วนขยายเบราว์เซอร์ Addons",
+  "mediarecorder/click-flag": "กำลังรอ...",
+  "mediarecorder/click-flag-description": "คลิกที่ธงสีเขียวเพื่อเริ่มการบันทึก คลิกที่นี่เพื่อยกเลิกการบันทึก",
+  "mediarecorder/record-until-stop-disabled": "คุณต้องเปิดใช้งาน \"{afterFlagOption}\" เพื่อใช้ตัวเลือกนี้"
+}

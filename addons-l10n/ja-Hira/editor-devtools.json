@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "その変数は存在しません...",
+  "editor-devtools/replace": "開発者ツール: このスプライト内のすべての {name} を次の名前の変数に切り替えます。",
+  "editor-devtools/paste": "ペースト",
+  "editor-devtools/copy-all": "すべてコピー",
+  "editor-devtools/copy-block": "コピーブロック",
+  "editor-devtools/cut-block": "カットブロック",
+  "editor-devtools/make-space": "スペースを作る",
+  "editor-devtools/swap": "スプライトの {var} を入れ替える",
+  "editor-devtools/lists": "リスト",
+  "editor-devtools/variables": "変数"
+}

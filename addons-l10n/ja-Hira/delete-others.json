@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "他の人を削除する",
+  "delete-others/confirmTitle": "他を削除",
+  "delete-others/infoCostume": "他のすべてのコスチュームを削除してもよろしいですか?\n削除されたコスチュームは、[編集] → [コスチュームの復元] に移動すると復元できます。",
+  "delete-others/infoSound": "他のすべてのサウンドを削除してもよろしいですか?\n削除したサウンドは、[編集] → [サウンドの復元] に移動すると復元できます。"
+}

@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "Ingles",
+  "_general/blocks/green-flag": "bandila",
+  "_general/blocks/clockwise": "clockwise",
+  "_general/blocks/anticlockwise": "anti-clockwise",
+  "_general/restore/sprites": "Ibalik ang mga Sprite",
+  "_general/restore/costumes": "Ibalik ang Mga Kasuotan",
+  "_general/restore/sounds": "Ibalik ang Mga Tunog",
+  "_general/meta/managedBySa": "Pinamamahalaan ng Scratch Addons",
+  "_general/meta/addonSettings": "Mga Setting ng Addon",
+  "_general/meta/message-from-sa": "Mensahe mula sa Scratch Addons"
+}

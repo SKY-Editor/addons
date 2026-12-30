@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "گۆڕینی بۆ \"تەنها بۆ ئەم سپرایتە\".",
+  "swap-local-global/to-global": "گۆڕینی بۆ \"بۆ هەموو سپرایتەکان\".",
+  "swap-local-global/cant-convert-to-local": "ناتوانرێت بگۆڕدرێت چونکە لەلایەن چەندین سپرایتەوە بەکاردەهێنرێت: {sprites}",
+  "swap-local-global/cant-convert-cloud": "گۆڕاوە هەورەکان ناتوانرێت تەنها بۆ ئەم سپرایتە بگۆڕدرێن.",
+  "swap-local-global/cant-convert-stage": "قۆناغەکە ناتوانێت گۆڕاوەی هەبێت تەنها بۆ ئەم سپرایت.",
+  "swap-local-global/cant-convert-conflict": "ناتوانرێت بگۆڕدرێت چونکە لەگەڵ گۆڕاوەکان لە سپرایتێکی تردا ناکۆک دەبێت: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "ناتوانرێت بگۆڕدرێت چونکە لەلایەن سپرایتێکی ترەوە بەکاردەهێنرێت: {sprite}",
+  "swap-local-global/edit-variable-option": "گۆڕاو ناوی بگۆڕە یان دەستکاری بکە",
+  "swap-local-global/edit-list-option": "ناوی بگۆڕە یان دەستکاری لیستەکە بکە",
+  "swap-local-global/edit-variable-header": "دەستکاری گۆڕاوە",
+  "swap-local-global/edit-list-header": "لیستی دەستکاریکردن",
+  "swap-local-global/edit": "دەستکاریکردنی تایبەتمەندییەکان:"
+}

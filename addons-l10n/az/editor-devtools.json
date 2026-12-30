@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Bu dəyişən mövcud deyil...",
+  "editor-devtools/replace": "Tərtibatçı alətləri: Adlandırılmış dəyişən üçün bu sprite bütün {name}-ni dəyişin:",
+  "editor-devtools/paste": "Yapışdırın",
+  "editor-devtools/copy-all": "Hamısını kopyalayın",
+  "editor-devtools/copy-block": "Kopyalama Bloku",
+  "editor-devtools/cut-block": "Blok kəsin",
+  "editor-devtools/make-space": "Məkan yaradın",
+  "editor-devtools/swap": "Sprite-da {var} dəyişdirin",
+  "editor-devtools/lists": "siyahıları",
+  "editor-devtools/variables": "dəyişənlər"
+}

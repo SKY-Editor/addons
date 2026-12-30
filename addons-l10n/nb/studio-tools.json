@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Fremme kuratorer",
+  "studio-tools/remove-new": "Fjern kuratorer",
+  "studio-tools/leave": "Gå",
+  "studio-tools/leave-new": "Forlat Studio",
+  "studio-tools/promote-btn": "Markedsfør",
+  "studio-tools/remove-btn": "Fjern",
+  "studio-tools/leave-confirm": "Er du sikker på at du vil forlate dette studioet?",
+  "studio-tools/added-by": "Knapp lagt til av Scratch Nettleserutvidelse for tillegg",
+  "studio-tools/invalid-username": "Brukernavnet er ikke gyldig.",
+  "studio-tools/not-curator": "Brukeren er ikke en kurator.",
+  "studio-tools/401": "Hmm, det virker som du ikke har lov til det. Sørg for at du er pålogget.",
+  "studio-tools/server-down": "Det virker som om Scratch-serveren er nede.",
+  "studio-tools/unknown-error": "Noe gikk galt, prøv igjen.",
+  "studio-tools/promoted": "Forfremmet {username} til manageren.",
+  "studio-tools/removed": "Fjernet {username} fra studioet.",
+  "studio-tools/max-managers-reached": "Dette studioet har nådd grensen på {max} managere.",
+  "studio-tools/too-many-managers": "Du må fjerne noen administratorer før du promoterer."
+}

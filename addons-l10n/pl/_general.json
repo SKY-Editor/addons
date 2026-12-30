@@ -1,1 +1,13 @@
-{"_locale":"pl","_locale_name":"polski"}
+{
+  "_locale": "pl",
+  "_locale_name": "polski",
+  "_general/blocks/green-flag": "flaga",
+  "_general/blocks/clockwise": "zgodnie z ruchem wskazówek zegara",
+  "_general/blocks/anticlockwise": "przeciwnie do ruchu wskazówek zegara",
+  "_general/restore/sprites": "Przywróć duszki",
+  "_general/restore/costumes": "Przywróć kostiumy",
+  "_general/restore/sounds": "Przywróć dźwięki",
+  "_general/meta/managedBySa": "Zarządzane przez Scratch dodatki",
+  "_general/meta/addonSettings": "Ustawienia dodatków",
+  "_general/meta/message-from-sa": "Wiadomość od Scratch dodatków"
+}

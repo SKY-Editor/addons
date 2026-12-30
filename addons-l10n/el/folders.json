@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Άνοιξε",
+  "folders/closed-folder": "Φάκελος",
+  "folders/create-folder": "δημιουργία φακέλου",
+  "folders/add-to-folder": "προσθήκη στον φάκελο: {folder}",
+  "folders/rename-folder": "μετονομασία φακέλου",
+  "folders/remove-folder": "αφαιρέστε το φάκελο",
+  "folders/remove-from-folder": "αφαιρέστε από το φάκελο",
+  "folders/rename-folder-prompt-title": "Μετονομασία φακέλου",
+  "folders/rename-folder-prompt": "Μετονομασία φακέλου σε:",
+  "folders/name-prompt-title": "Δημιουργία φακέλου",
+  "folders/name-prompt": "Όνομα φακέλου:",
+  "folders/name-not-allowed": "Μη έγκυρο όνομα φακέλου",
+  "folders/confirm-backpack-folder": "Αποθήκευση ολόκληρου του φακέλου στο σακίδιο;",
+  "folders/delete-folder-contents": "διαγράψτε όλα στο φάκελο",
+  "folders/delete-folder-contents-prompt-title": "Διαγραφή όλων στον φάκελο",
+  "folders/delete-sprites-folder-contents-prompt": "Είστε βέβαιοι ότι θέλετε να διαγράψετε όλα τα sprites στον φάκελο;\n\nΤα διαγραμμένα sprites μπορούν να επαναφερθούν μεταβαίνοντας στο Edit → Restore Sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Είστε βέβαιοι ότι θέλετε να διαγράψετε όλα τα κοστούμια στον φάκελο;\n\nΤα διαγραμμένα κοστούμια μπορούν να αποκατασταθούν μεταβαίνοντας στο Επεξεργασία → Επαναφορά κοστουμιών.",
+  "folders/delete-sounds-folder-contents-prompt": "Είστε βέβαιοι ότι θέλετε να διαγράψετε όλους τους ήχους στο φάκελο;\n\nΟι διαγραμμένοι ήχοι μπορούν να αποκατασταθούν μεταβαίνοντας στο Επεξεργασία → Επαναφορά ήχων."
+}

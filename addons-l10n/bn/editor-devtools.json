@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "সেই পরিবর্তনশীলটির অস্তিত্ব নেই...",
+  "editor-devtools/replace": "ডেভেলপার টুলস: নামক ভেরিয়েবলের জন্য এই স্প্রাইটে সমস্ত {name} স্যুইচ করুন:",
+  "editor-devtools/paste": "পেস্ট করুন",
+  "editor-devtools/copy-all": "সব কপি করুন",
+  "editor-devtools/copy-block": "অনুলিপি ব্লক",
+  "editor-devtools/cut-block": "ব্লক কাটা",
+  "editor-devtools/make-space": "স্থান তৈরি করুন",
+  "editor-devtools/swap": "স্প্রাইটে অদলবদল {var}",
+  "editor-devtools/lists": "তালিকা",
+  "editor-devtools/variables": "ভেরিয়েবল"
+}

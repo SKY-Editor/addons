@@ -1,1 +1,10 @@
-{"blocks2image/@name":"블럭을 이미지로 저장"}
+{
+  "blocks2image/@name": "블럭을 이미지로 저장",
+  "blocks2image/saveAll": "모두 이미지로 저장",
+  "blocks2image/save": "이미지로 저장",
+  "blocks2image/modalTitle": "이미지로 저장",
+  "blocks2image/clipboard": "복사",
+  "blocks2image/svg": "SVG로 다운로드",
+  "blocks2image/png": "PNG로 다운로드",
+  "blocks2image/loading": "미리보기 불러오는 중..."
+}

@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "Зареждат се активи ({loaded}/{loading})...",
+  "progress-bar/loading-project": "Данните за проекта се зареждат..."
+}

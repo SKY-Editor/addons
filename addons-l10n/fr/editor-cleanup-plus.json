@@ -1,1 +1,6 @@
-{"editor-cleanup-plus/@name":"Outil de nettoyage de bloc amélioré.","editor-cleanup-plus/@settings-name-promptUnused":"Recherche des variables inutilisées."}
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus : Supprimer 1 bloc de rapporteur orphelin ?} other {Outils de développement : Supprimer # blocs de rapporteur orphelins ?}}",
+  "editor-cleanup-plus/unused-var": "{compte, pluriel, un {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} autre {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{compte, pluriel, un {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} autre {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Nettoyer les blocs +"
+}

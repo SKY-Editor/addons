@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "ចេញទៅទំព័រគម្រោង",
+  "disable-auto-save/alert-subtitle": "សារពី \"បិទការរក្សាទុកដោយស្វ័យប្រវត្តិ\" addon",
+  "disable-auto-save/unsaved-changes": "តើអ្នកចង់រក្សាទុកការផ្លាស់ប្តូររបស់អ្នកមុនពេលចាកចេញពីកម្មវិធីនិពន្ធទេ?",
+  "disable-auto-save/save": "រក្សាទុក",
+  "disable-auto-save/discard": "កុំរក្សាទុក",
+  "disable-auto-save/cancel": "ត្រឡប់មកវិញ"
+}

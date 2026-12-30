@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importer og gi nytt navn",
+  "asset-conflict-dialog/replace": "Importer og erstatt",
+  "asset-conflict-dialog/skip": "Hopp over og ikke importer",
+  "asset-conflict-dialog/applyToAll": "Gjør dette for alle konflikter",
+  "asset-conflict-dialog/dialogText": "En ressurs kalt {fileName} eksisterer allerede.",
+  "asset-conflict-dialog/title": "Gi nytt navn, erstatt eller hopp over eiendeler"
+}

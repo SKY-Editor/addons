@@ -1,1 +1,16 @@
-{"confirm-actions/@settings-name-projectsharing":"Confirmă partajarea proiectelor","confirm-actions/@settings-name-followinguser":"Confirmă urmărirea/încetarea urmăririi utilizatorilor","confirm-actions/@settings-name-joiningstudio":"Confirmă alăturarea sudiourilor"}
+{
+  "confirm-actions/yes": "Da",
+  "confirm-actions/no": "Nu",
+  "confirm-actions/share": "Sunteți gata să vă împărtășiți proiectul?",
+  "confirm-actions/unshare": "Sigur doriți să anulați distribuirea?",
+  "confirm-actions/follow": "Sigur doriți să urmăriți acest utilizator?",
+  "confirm-actions/unfollow": "Sigur doriți să anulați urmărirea acestui utilizator?",
+  "confirm-actions/accept-invite": "Acceptă invitația",
+  "confirm-actions/joinstudio": "Sigur vrei să te alături acestui studio?",
+  "confirm-actions/closetopic-title": "Închideți subiectul",
+  "confirm-actions/closetopic": "Sigur vrei să închizi acest subiect?",
+  "confirm-actions/cancelcomment-title": "Eliminați comentariul",
+  "confirm-actions/cancelcomment": "Sigur vrei să renunți la comentariul tău?",
+  "confirm-actions/removeproject-title": "Ștergeți proiectul",
+  "confirm-actions/removeproject": "Sigur doriți să ștergeți acest proiect?"
+}

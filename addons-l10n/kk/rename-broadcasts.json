@@ -1,0 +1,5 @@
+{
+  "rename-broadcasts/RENAME_BROADCAST": "Хабардың атын өзгерту",
+  "rename-broadcasts/RENAME_BROADCAST_TITLE": "Барлық \"{name}\" хабарларының атын өзгерту:",
+  "rename-broadcasts/RENAME_BROADCAST_MODAL_TITLE": "Хабардың атын өзгерту"
+}

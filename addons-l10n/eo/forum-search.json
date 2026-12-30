@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Ŝargante...",
+  "forum-search/error": "Eraro dum ŝarĝo de ScratchDB!",
+  "forum-search/none": "Via serĉo ne donis rezultojn",
+  "forum-search/username": "Uzantnomo:",
+  "forum-search/posts-here": "Uzanto Afiŝoj Ĉi tie",
+  "forum-search/posts-sitewide": "Uzanto Afiŝoj en la tuta retejo",
+  "forum-search/last-edited-by": "Laste redaktite de {username} ({datetime})",
+  "forum-search/placeholder": "Serĉu afiŝojn",
+  "forum-search/relevance": "graveco",
+  "forum-search/newest": "plej nova",
+  "forum-search/oldest": "plej malnova",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

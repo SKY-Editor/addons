@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Tiontaigh go \"Don sprite seo amháin\"",
+  "swap-local-global/to-global": "Tiontaigh go \"Do gach sprites\"",
+  "swap-local-global/cant-convert-to-local": "Ní féidir é a thiontú toisc go n-úsáideann sprites iolracha é: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Ní féidir athróga néal a thiontú go dtí an sprite seo amháin.",
+  "swap-local-global/cant-convert-stage": "Ní féidir athróga a bheith ag an gcéim don sprite seo amháin.",
+  "swap-local-global/cant-convert-conflict": "Ní féidir tiontú toisc go mbeadh sé contrártha le hathróga i sprite eile: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Ní féidir é a thiontú toisc go n-úsáideann sprite eile é: {sprite}",
+  "swap-local-global/edit-variable-option": "Athainmnigh nó cuir in eagar athróg",
+  "swap-local-global/edit-list-option": "Athainmnigh nó cuir in eagar an liosta",
+  "swap-local-global/edit-variable-header": "Cuir Athróg in Eagar",
+  "swap-local-global/edit-list-header": "Cuir an Liosta in Eagar",
+  "swap-local-global/edit": "Cuir airíonna in eagar:"
+}

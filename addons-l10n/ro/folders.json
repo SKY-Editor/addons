@@ -1,1 +1,20 @@
-{"folders/open-folder":"Deschis","folders/closed-folder":"Dosar","folders/create-folder":"creează dosar","folders/add-to-folder":"adaugă în dosar: {folder}","folders/rename-folder":"redenumește dosar","folders/remove-folder":"elimină dosar","folders/remove-from-folder":"elimină din dosar","folders/rename-folder-prompt":"Redenumește dosar la:","folders/name-prompt":"Numele dosarului:","folders/name-not-allowed":"Nume de dosar invalid","folders/confirm-backpack-folder":"Salvezi întregul folder în Rucsac?","folders/@name":"Dosare de Personaje","folders/@info-notice-folders-are-public":"Utilizatorii cu această funcție activată vor putea să vadă dosarele din proiectul tău. Oricine altcineva va vedea lista personajelor normal (fără dosare)."}
+{
+  "folders/open-folder": "Deschis",
+  "folders/closed-folder": "Dosar",
+  "folders/create-folder": "creează dosar",
+  "folders/add-to-folder": "adaugă în dosar: {folder}",
+  "folders/rename-folder": "redenumește dosar",
+  "folders/remove-folder": "elimină dosar",
+  "folders/remove-from-folder": "elimină din dosar",
+  "folders/rename-folder-prompt-title": "Redenumiți folderul",
+  "folders/rename-folder-prompt": "Redenumește dosar la:",
+  "folders/name-prompt-title": "Creați dosar",
+  "folders/name-prompt": "Numele dosarului:",
+  "folders/name-not-allowed": "Nume de dosar invalid",
+  "folders/confirm-backpack-folder": "Salvezi întregul folder în Rucsac?",
+  "folders/delete-folder-contents": "ștergeți totul din dosar",
+  "folders/delete-folder-contents-prompt-title": "Ștergeți totul din dosar",
+  "folders/delete-sprites-folder-contents-prompt": "Sigur doriți să ștergeți toate sprite-urile din dosar?\n\nSpriturile șterse pot fi restaurate accesând Editare → Restaurare sprite-uri.",
+  "folders/delete-costumes-folder-contents-prompt": "Sigur doriți să ștergeți toate costumele din dosar?\n\nCostumele șterse pot fi restaurate accesând Editare → Restaurare costume.",
+  "folders/delete-sounds-folder-contents-prompt": "Sigur doriți să ștergeți toate sunetele din dosar?\n\nSunetele șterse pot fi restaurate accesând Editare → Restaurare sunete."
+}

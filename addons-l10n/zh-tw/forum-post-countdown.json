@@ -1,0 +1,5 @@
+{
+  "forum-post-countdown/seconds-left": "（{seconds} 秒）",
+  "forum-post-countdown/cant-post": "你必須等待一段時間才能送出這篇貼文。",
+  "forum-post-countdown/post-after-cooldown": "倒數結束後張貼"
+}

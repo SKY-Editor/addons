@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: Smazat 1 osiřelý blok reportérů?} other {Nástroje pro vývojáře: Smazat # osiřelých bloků reportérů?}}",
+  "editor-cleanup-plus/unused-var": "{počet, množné číslo, jeden {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} jiný {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{počet, množné číslo, jeden {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} jiný {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Vyčistit bloky +"
+}

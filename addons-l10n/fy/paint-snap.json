@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Skeakelje Snapping",
+  "paint-snap/settings": "Snap ynstellings",
+  "paint-snap/snapTo": "Snap to:",
+  "paint-snap/pageEdges": "Rânen fan 'e side",
+  "paint-snap/pageCenter": "Midden fan 'e side",
+  "paint-snap/pageAxes": "Side x en y assen",
+  "paint-snap/pageCorners": "Hoeken fan 'e side",
+  "paint-snap/objectEdges": "Rânen fan objekten",
+  "paint-snap/objectCenters": "Centers fan objekten",
+  "paint-snap/objectMidlines": "Midlinen fan objekten",
+  "paint-snap/objectCorners": "Hoeken fan objekten",
+  "paint-snap/snapFrom": "Snap fan:",
+  "paint-snap/boxCenter": "Sintrum fan seleksje",
+  "paint-snap/boxCorners": "Hoeken fan seleksje",
+  "paint-snap/boxEdgeMids": "Seleksje râne midpoints",
+  "paint-snap/threshold": "Snap ôfstân",
+  "paint-snap/on": "Oan",
+  "paint-snap/off": "Off"
+}

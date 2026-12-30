@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Rodyti pranešimus iš:",
+  "message-filters/studio": "Studijos veikla",
+  "message-filters/comment": "Komentarai",
+  "message-filters/favorite": "Mėgstamiausi",
+  "message-filters/love": "Meilės",
+  "message-filters/remix": "Remiksai",
+  "message-filters/follow": "Seka",
+  "message-filters/invite": "Studija kviečia",
+  "message-filters/forum": "Forumo veikla",
+  "message-filters/promotion": "Studijos akcijos"
+}

@@ -1,0 +1,16 @@
+{
+  "forum-toolbar/link": "লিঙ্ক করুন:",
+  "forum-toolbar/wp": "উইকিপিডিয়া",
+  "forum-toolbar/prompt-wp": "উইকিপিডিয়ায় শিরোনাম:",
+  "forum-toolbar/wiki": "Scratch উইকি",
+  "forum-toolbar/prompt-wiki": "উইকিতে Scratch শিরোনাম:",
+  "forum-toolbar/google": "Google অনুসন্ধান",
+  "forum-toolbar/prompt-google": "অনুসন্ধান কীওয়ার্ড:",
+  "forum-toolbar/dictionary": "অভিধান ডট কম",
+  "forum-toolbar/prompt-dictionary": "শব্দ:",
+  "forum-toolbar/center": "কেন্দ্র",
+  "forum-toolbar/code": "কোড",
+  "forum-toolbar/prompt-code": "ভাষা (হাইলাইট করার জন্য):",
+  "forum-toolbar/color": "রঙ",
+  "forum-toolbar/prompt-color": "রঙ:"
+}

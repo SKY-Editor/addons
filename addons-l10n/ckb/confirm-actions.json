@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "بەڵێ",
+  "confirm-actions/no": "نەخێر",
+  "confirm-actions/share": "ئامادەی پڕۆژەکەت بڵاو بکەیتەوە؟",
+  "confirm-actions/unshare": "دڵنیای کە دەتەوێت بڵاوی بکەیتەوە؟",
+  "confirm-actions/follow": "ئایا دڵنیای کە دەتەوێت فۆڵۆوی ئەم بەکارهێنەرە بکەیت؟",
+  "confirm-actions/unfollow": "دڵنیای کە دەتەوێت فۆڵۆوی ئەم بەکارهێنەرە بکەیت؟",
+  "confirm-actions/accept-invite": "بانگهێشتنامە قبوڵ بکە",
+  "confirm-actions/joinstudio": "دڵنیای کە دەتەوێت بەشداری ئەم ستۆدیۆیە بکەیت؟",
+  "confirm-actions/closetopic-title": "داخستنی بابەت",
+  "confirm-actions/closetopic": "دڵنیای کە دەتەوێت ئەم بابەتە دابخەیت؟",
+  "confirm-actions/cancelcomment-title": "کۆمێنت فڕێ بدە",
+  "confirm-actions/cancelcomment": "دڵنیای کە دەتەوێت کۆمێنتەکەت فڕێ بدەیت؟",
+  "confirm-actions/removeproject-title": "پرۆژەی سڕینەوە",
+  "confirm-actions/removeproject": "دڵنیای کە دەتەوێت ئەم پڕۆژەیە بسڕیتەوە؟"
+}

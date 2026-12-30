@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Fetola Go tshwara",
+  "paint-snap/settings": "Diseting tsa Snap",
+  "paint-snap/snapTo": "Snap go:",
+  "paint-snap/pageEdges": "Dintlha tsa tsebe",
+  "paint-snap/pageCenter": "Bogare jwa tsebe",
+  "paint-snap/pageAxes": "Tsebe ya x le y",
+  "paint-snap/pageCorners": "Dikhutlo tsa tsebe",
+  "paint-snap/objectEdges": "Dintlha tsa dilo",
+  "paint-snap/objectCenters": "Disenthara tsa dilo",
+  "paint-snap/objectMidlines": "Mela e e fa gare ya dilo",
+  "paint-snap/objectCorners": "Dikhutlo tsa dilo",
+  "paint-snap/snapFrom": "Tsaya go tswa go:",
+  "paint-snap/boxCenter": "Lefelo la tlhopho",
+  "paint-snap/boxCorners": "Dikhutlo tsa tlhopho",
+  "paint-snap/boxEdgeMids": "Dintlhagare tsa molelwane wa tlhopho",
+  "paint-snap/threshold": "Sekgala sa go tshwara",
+  "paint-snap/on": "On",
+  "paint-snap/off": "Tima"
+}

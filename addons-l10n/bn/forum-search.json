@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "লোড হচ্ছে...",
+  "forum-search/error": "ScratchDB থেকে লোড করার সময় ত্রুটি!",
+  "forum-search/none": "আপনার অনুসন্ধান কোন ফলাফল ফেরত",
+  "forum-search/username": "ব্যবহারকারীর নাম:",
+  "forum-search/posts-here": "ব্যবহারকারী পোস্ট এখানে",
+  "forum-search/posts-sitewide": "ব্যবহারকারী পোস্ট সাইট ব্যাপী",
+  "forum-search/last-edited-by": "সর্বশেষ সম্পাদনা করেছেন {username} ({datetime})",
+  "forum-search/placeholder": "পোস্ট অনুসন্ধান করুন",
+  "forum-search/relevance": "প্রাসঙ্গিকতা",
+  "forum-search/newest": "নতুন",
+  "forum-search/oldest": "প্রাচীনতম",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

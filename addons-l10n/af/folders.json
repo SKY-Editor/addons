@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Oopgemaak",
+  "folders/closed-folder": "Folder",
+  "folders/create-folder": "skep gids",
+  "folders/add-to-folder": "voeg by vouer: {folder}",
+  "folders/rename-folder": "hernoem gids",
+  "folders/remove-folder": "verwyder gids",
+  "folders/remove-from-folder": "verwyder uit gids",
+  "folders/rename-folder-prompt-title": "Hernoem gids",
+  "folders/rename-folder-prompt": "Hernoem vouer na:",
+  "folders/name-prompt-title": "Skep gids",
+  "folders/name-prompt": "Naam van vouer:",
+  "folders/name-not-allowed": "Ongeldige vouernaam",
+  "folders/confirm-backpack-folder": "Stoor die hele vouer in die rugsak?",
+  "folders/delete-folder-contents": "verwyder alles in die gids",
+  "folders/delete-folder-contents-prompt-title": "Vee alles in vouer uit",
+  "folders/delete-sprites-folder-contents-prompt": "Is jy seker jy wil alle sprites in die vouer uitvee?\n\nDie geskrapte sprites kan herstel word deur na Redigeer → Herstel Sprites te gaan.",
+  "folders/delete-costumes-folder-contents-prompt": "Is jy seker jy wil alle kostuums in die vouer uitvee?\n\nDie geskrapte kostuums kan herstel word deur na Redigeer → Herstel kostuums te gaan.",
+  "folders/delete-sounds-folder-contents-prompt": "Is jy seker jy wil alle klanke in die vouer uitvee?\n\nDie geskrapte klanke kan herstel word deur na Redigeer → Herstel klanke te gaan."
+}

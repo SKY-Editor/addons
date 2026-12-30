@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "I-convert sa \"Para sa sprite na ito lang\"",
+  "swap-local-global/to-global": "I-convert sa \"Para sa lahat ng sprite\"",
+  "swap-local-global/cant-convert-to-local": "Hindi ma-convert dahil ginagamit ito ng maraming sprite: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Ang mga cloud variable ay hindi mako-convert sa sprite na ito lamang.",
+  "swap-local-global/cant-convert-stage": "Ang yugto ay hindi maaaring magkaroon ng mga variable para sa sprite na ito lamang.",
+  "swap-local-global/cant-convert-conflict": "Hindi ma-convert dahil sasalungat ito sa mga variable sa isa pang sprite: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Hindi ma-convert dahil ginagamit ito ng isa pang sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Palitan ang pangalan o i-edit ang variable",
+  "swap-local-global/edit-list-option": "Palitan ang pangalan o i-edit ang listahan",
+  "swap-local-global/edit-variable-header": "I-edit ang Variable",
+  "swap-local-global/edit-list-header": "I-edit ang Listahan",
+  "swap-local-global/edit": "I-edit ang mga katangian:"
+}

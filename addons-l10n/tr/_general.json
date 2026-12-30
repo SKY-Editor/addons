@@ -1,1 +1,13 @@
-{"_locale":"tr","_locale_name":"Türkçe","_general/blocks/green-flag":"bayrak","_general/blocks/clockwise":"saat yönünde","_general/blocks/anticlockwise":"saat yönünün tersine","_general/meta/managedBySa":"Scratch Eklentileri tarafından yönetilmektedir","_general/meta/addonSettings":"Eklenti Ayarları"}
+{
+  "_locale": "tr",
+  "_locale_name": "Türkçe",
+  "_general/blocks/green-flag": "bayrak",
+  "_general/blocks/clockwise": "saat yönünde",
+  "_general/blocks/anticlockwise": "saat yönünün tersine",
+  "_general/restore/sprites": "Spriteları Geri Yükle",
+  "_general/restore/costumes": "Kostümleri Geri Yükle",
+  "_general/restore/sounds": "Sesleri Geri Yükle",
+  "_general/meta/managedBySa": "Scratch Eklentileri tarafından yönetilmektedir",
+  "_general/meta/addonSettings": "Eklenti Ayarları",
+  "_general/meta/message-from-sa": "Scratch Eklentiden Mesaj"
+}

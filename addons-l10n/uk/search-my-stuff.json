@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Пошукові проекти",
+  "search-my-stuff/studio-placeholder": "Пошук студій",
+  "search-my-stuff/trash-placeholder": "Шукати смітник",
+  "search-my-stuff/search-by": "Пошук за",
+  "search-my-stuff/progress-header": "Пошук...",
+  "search-my-stuff/progress-tip": "{number, plural, one {На даний момент знайдено 1 елемент.} other {Наразі знайдено # елементів.}}",
+  "search-my-stuff/load-more-header": "Це все, що ми знайшли.",
+  "search-my-stuff/load-more-tip": "Якщо ви не знайшли те, що шукали, спробуйте завантажити більше або змініть спадне меню «Пошук за», щоб шукати різні набори проектів.\nЯкщо ви отримуєте багато небажаних результатів, спробуйте зробити пошук більш конкретним.",
+  "search-my-stuff/end-header": "Це все, що ми знайшли для вашого пошуку.",
+  "search-my-stuff/end-tip": "Якщо ви не знайшли те, що шукали, перевірте на помилки або змініть формулювання пошуку.",
+  "search-my-stuff/no-results-header": "Нам не вдалося знайти відповідності вашому запиту.",
+  "search-my-stuff/no-results-tip": "Перевірте помилки або спробуйте змінити пошуковий термін."
+}

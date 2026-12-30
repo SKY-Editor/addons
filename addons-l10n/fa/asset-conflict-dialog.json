@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "واردات و تغییر نام",
+  "asset-conflict-dialog/replace": "واردات و جایگزینی",
+  "asset-conflict-dialog/skip": "پرش کنید و وارد نکنید",
+  "asset-conflict-dialog/applyToAll": "این کار را برای همه درگیری ها انجام دهید",
+  "asset-conflict-dialog/dialogText": "دارایی به نام {fileName} از قبل وجود دارد.",
+  "asset-conflict-dialog/title": "تغییر نام، جایگزینی یا رد شدن از دارایی ها"
+}

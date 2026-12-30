@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Opnað",
+  "folders/closed-folder": "Mappa",
+  "folders/create-folder": "búa til möppu",
+  "folders/add-to-folder": "bæta við möppu: {folder}",
+  "folders/rename-folder": "endurnefna möppu",
+  "folders/remove-folder": "fjarlægja möppu",
+  "folders/remove-from-folder": "fjarlægja úr möppu",
+  "folders/rename-folder-prompt-title": "Endurnefna möppu",
+  "folders/rename-folder-prompt": "Endurnefna möppu í:",
+  "folders/name-prompt-title": "Búa til möppu",
+  "folders/name-prompt": "Nafn möppu:",
+  "folders/name-not-allowed": "Ógilt möppuheiti",
+  "folders/confirm-backpack-folder": "Vista alla möppuna í bakpoka?",
+  "folders/delete-folder-contents": "eyða öllu í möppu",
+  "folders/delete-folder-contents-prompt-title": "Eyða öllu í möppu",
+  "folders/delete-sprites-folder-contents-prompt": "Ertu viss um að þú viljir eyða öllum sprites í möppunni?\n\nHægt er að endurheimta eyddu sprites með því að fara í Edit → Restore Sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Ertu viss um að þú viljir eyða öllum búningum í möppunni?\n\nHægt er að endurheimta búningana sem var eytt með því að fara í Breyta → Endurheimta búninga.",
+  "folders/delete-sounds-folder-contents-prompt": "Ertu viss um að þú viljir eyða öllum hljóðum í möppunni?\n\nHægt er að endurheimta eyddu hljóðin með því að fara í Breyta → Endurheimta hljóð."
+}

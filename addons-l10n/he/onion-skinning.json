@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "החלף את פילינג בצל",
+  "onion-skinning/settings": "הגדרות קליפת בצל",
+  "onion-skinning/previous": "תחפושות קודמות",
+  "onion-skinning/next": "התחפושות הבאות",
+  "onion-skinning/opacity": "אטימות (%)",
+  "onion-skinning/opacityStep": "שלב אטימות (%)",
+  "onion-skinning/mode": "מצב",
+  "onion-skinning/merge": "מיזוג",
+  "onion-skinning/tint": "גוון",
+  "onion-skinning/layering": "שכבות",
+  "onion-skinning/front": "חזית",
+  "onion-skinning/behind": "מאחור"
+}

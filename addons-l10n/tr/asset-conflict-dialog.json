@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "İçe Aktarma ve Yeniden Adlandırma",
+  "asset-conflict-dialog/replace": "İçe Aktar ve Değiştir",
+  "asset-conflict-dialog/skip": "Atla ve İçe Aktarma",
+  "asset-conflict-dialog/applyToAll": "Bunu tüm çatışmalar için yapın",
+  "asset-conflict-dialog/dialogText": "{fileName} adlı bir öğe zaten mevcut.",
+  "asset-conflict-dialog/title": "Varlıkları Yeniden Adlandırın, Değiştirin veya Atlayın"
+}

@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "به صفحه پروژه خارج شوید",
+  "disable-auto-save/alert-subtitle": "پیامی از افزونه \"غیرفعال کردن ذخیره خودکار\".",
+  "disable-auto-save/unsaved-changes": "آیا می خواهید تغییرات خود را قبل از خروج از ویرایشگر ذخیره کنید؟",
+  "disable-auto-save/save": "ذخیره کنید",
+  "disable-auto-save/discard": "پس انداز نکن",
+  "disable-auto-save/cancel": "برگشت"
+}

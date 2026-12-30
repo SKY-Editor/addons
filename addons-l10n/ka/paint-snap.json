@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Snapping-ის გადართვა",
+  "paint-snap/settings": "Snap პარამეტრები",
+  "paint-snap/snapTo": "გადატვირთვა:",
+  "paint-snap/pageEdges": "გვერდის კიდეები",
+  "paint-snap/pageCenter": "გვერდის ცენტრი",
+  "paint-snap/pageAxes": "გვერდი x და y ღერძი",
+  "paint-snap/pageCorners": "გვერდის კუთხეები",
+  "paint-snap/objectEdges": "ობიექტების კიდეები",
+  "paint-snap/objectCenters": "ობიექტების ცენტრები",
+  "paint-snap/objectMidlines": "ობიექტების შუა ხაზები",
+  "paint-snap/objectCorners": "ობიექტების კუთხეები",
+  "paint-snap/snapFrom": "გადაღება:",
+  "paint-snap/boxCenter": "შერჩევის ცენტრი",
+  "paint-snap/boxCorners": "შერჩევის კუთხეები",
+  "paint-snap/boxEdgeMids": "შერჩევის კიდეების შუა წერტილები",
+  "paint-snap/threshold": "დაჭერის მანძილი",
+  "paint-snap/on": "ჩართულია",
+  "paint-snap/off": "გამორთულია"
+}

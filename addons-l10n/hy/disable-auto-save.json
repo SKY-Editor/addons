@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Ելք Ծրագրի էջ",
+  "disable-auto-save/alert-subtitle": "Հաղորդագրություն «Անջատել ավտոմատ պահպանումը» հավելումից",
+  "disable-auto-save/unsaved-changes": "Ցանկանու՞մ եք պահպանել ձեր փոփոխությունները խմբագրից դուրս գալուց առաջ:",
+  "disable-auto-save/save": "Պահպանել",
+  "disable-auto-save/discard": "Մի խնայիր",
+  "disable-auto-save/cancel": "Ետ"
+}

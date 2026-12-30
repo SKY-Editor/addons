@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Snapping ቀይር",
+  "paint-snap/settings": "ፈጣን ቅንጅቶች",
+  "paint-snap/snapTo": "ያንሱ ወደ፡",
+  "paint-snap/pageEdges": "የገጹ ጫፎች",
+  "paint-snap/pageCenter": "የገጹ መሃል",
+  "paint-snap/pageAxes": "ገጽ x እና y መጥረቢያ",
+  "paint-snap/pageCorners": "የገጹ ማዕዘኖች",
+  "paint-snap/objectEdges": "የነገሮች ጫፎች",
+  "paint-snap/objectCenters": "የነገሮች ማዕከሎች",
+  "paint-snap/objectMidlines": "የነገሮች መካከለኛ መስመሮች",
+  "paint-snap/objectCorners": "የነገሮች ማዕዘኖች",
+  "paint-snap/snapFrom": "ያንሱ ከ፡",
+  "paint-snap/boxCenter": "የምርጫ ማእከል",
+  "paint-snap/boxCorners": "የምርጫ ማዕዘኖች",
+  "paint-snap/boxEdgeMids": "ምርጫ ጠርዝ መካከለኛ ነጥቦች",
+  "paint-snap/threshold": "የመንኮራኩር ርቀት",
+  "paint-snap/on": "በርቷል",
+  "paint-snap/off": "ጠፍቷል"
+}

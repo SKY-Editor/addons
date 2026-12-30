@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Төслийн хуудас руу гарах",
+  "disable-auto-save/alert-subtitle": "\"Автоматаар хадгалах\" нэмэлтээс ирсэн мессеж",
+  "disable-auto-save/unsaved-changes": "Та засварлагчаас гарахын өмнө өөрчлөлтөө хадгалахыг хүсэж байна уу?",
+  "disable-auto-save/save": "Хадгалах",
+  "disable-auto-save/discard": "Хадгалах хэрэггүй",
+  "disable-auto-save/cancel": "Буцах"
+}

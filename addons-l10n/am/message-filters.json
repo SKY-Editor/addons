@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "መልዕክቶችን አሳይ ከ፡",
+  "message-filters/studio": "የስቱዲዮ እንቅስቃሴ",
+  "message-filters/comment": "አስተያየቶች",
+  "message-filters/favorite": "ተወዳጆች",
+  "message-filters/love": "ይወዳል።",
+  "message-filters/remix": "ቅልቅሎች",
+  "message-filters/follow": "ይከተላል",
+  "message-filters/invite": "የስቱዲዮ ግብዣዎች",
+  "message-filters/forum": "መድረክ እንቅስቃሴ",
+  "message-filters/promotion": "የስቱዲዮ ማስተዋወቂያዎች"
+}

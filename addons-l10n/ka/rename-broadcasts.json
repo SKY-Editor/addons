@@ -1,0 +1,5 @@
+{
+  "rename-broadcasts/RENAME_BROADCAST": "შეტყობინების გადარქმევა",
+  "rename-broadcasts/RENAME_BROADCAST_TITLE": "გადაარქვით ყველა \"{name}\" შეტყობინებას:",
+  "rename-broadcasts/RENAME_BROADCAST_MODAL_TITLE": "შეტყობინების გადარქმევა"
+}

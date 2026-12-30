@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Ари аԥсахга ыҟаӡам...",
+  "editor-devtools/replace": "Аԥҵаҩы имыругақәа: Зегьы еиҭактәуп {name} абри аспрайт аҟны аԥсахга ахьӡ змоу:",
+  "editor-devtools/paste": "Аҷабра",
+  "editor-devtools/copy-all": "Зегьы рықәҭыхра",
+  "editor-devtools/copy-block": "Акопиа аблок",
+  "editor-devtools/cut-block": "Аблок ԥҟатәуп",
+  "editor-devtools/make-space": "Аҭыԥ ҟаҵатәуп",
+  "editor-devtools/swap": "Аиҭныԥсахлара {var} Спрайт аҟны",
+  "editor-devtools/lists": "Ахьӡынҵақәа",
+  "editor-devtools/variables": "Аҽеиҭакқәа"
+}

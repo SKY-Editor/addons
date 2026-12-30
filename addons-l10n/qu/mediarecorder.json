@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Grabar",
+  "mediarecorder/stop": "Grabacionta saqey",
+  "mediarecorder/option-title": "Grabacionpaq Akllanakuna",
+  "mediarecorder/record-duration": "Grabacionta tukuchiy:",
+  "mediarecorder/start-delay": "Grabacionta qallariy:",
+  "mediarecorder/seconds": "segundos nisqapi",
+  "mediarecorder/starting-in": "{secs} watamanta qallarispa...",
+  "mediarecorder/record-audio": "Proyectopa uyariyninta grabay",
+  "mediarecorder/record-mic": "Microfonopi uyarinapaq grabay",
+  "mediarecorder/record-audio-description": "Kayqa manam Textomanta Rimaykamachu.",
+  "mediarecorder/record-after-flag": "Suyay verde bandera ñit’inakama",
+  "mediarecorder/record-until-stop": "Grabacionta tukuchiy proyecto sayachisqa kaptin",
+  "mediarecorder/record-description": "Escenariomanta videota grabay hinaspa computadoraykipi {extension} archivo hina waqaychay grabacion tukusqaña kaptin.",
+  "mediarecorder/record-note": "Qhaway: Variable, lista, willakuq qhawaqkuna, chaymanta tapuy tapuykuna mana grabacionpi rikukunqachu.",
+  "mediarecorder/start": "Qallariy",
+  "mediarecorder/cancel": "Cancelar",
+  "mediarecorder/added-by": "Yapachisqa Scratch Addons maskaq mast'arisqa",
+  "mediarecorder/click-flag": "Suyaspa...",
+  "mediarecorder/click-flag-description": "Grabayta qallarinaykipaqqa verde banderapi ñitiy. Kaypi ñit’iy grabacionta abortanaykipaq.",
+  "mediarecorder/record-until-stop-disabled": "Kay akllanata llamk'achinaykipaqqa \"{afterFlagOption}\" nisqatam atichinayki."
+}

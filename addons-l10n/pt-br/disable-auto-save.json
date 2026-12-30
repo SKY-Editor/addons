@@ -1,1 +1,8 @@
-{"disable-auto-save/@name":"Desativar auto-save","disable-auto-save/@description":"Desativa salvamento automático de projetos enquanto você edita.","disable-auto-save/@info-manuallysave":"Isso vai desativar todo o salvamento automático em projetos. Salve suas mudanças frequentemente para não perdê-las."}
+{
+  "disable-auto-save/alert-title": "Sair para a página do projeto",
+  "disable-auto-save/alert-subtitle": "Mensagem do complemento \"Desativar salvamento automático\"",
+  "disable-auto-save/unsaved-changes": "Quer salvar suas alterações antes de sair do editor?",
+  "disable-auto-save/save": "Salvar",
+  "disable-auto-save/discard": "Não salve",
+  "disable-auto-save/cancel": "Voltar"
+}

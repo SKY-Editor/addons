@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Socraigh Mionsamhail",
+  "animated-thumb/dropdown-upload": "Uaslódáil Mionsamhail Saincheaptha",
+  "animated-thumb/added-by": "Cnaipe curtha leis ag Scratch síneadh bhrabhsálaí Addons",
+  "animated-thumb/close": "Dún",
+  "animated-thumb/successful": "Uaslódáladh mionsamhail.",
+  "animated-thumb/server-error": "Níorbh fhéidir mionsamhail a uaslódáil mar gheall ar Scratch earráid fhreastalaí. Bain triail eile as ar ball.",
+  "animated-thumb/error": "Níorbh fhéidir mionsamhail a uaslódáil.",
+  "animated-thumb/too-big": "Tá an file rómhór.",
+  "animated-thumb/gif": "Seans nach mbeidh tionscadail le mionsamhail bheoite le feiceáil ar an leathanach tosaigh Scratch agus ar thorthaí cuardaigh. Uaslódáil mar sin féin?",
+  "animated-thumb/if-unsuccessful": "Murab é seo an mionsamhail a d’uaslódáil tú díreach anois, seans go bhfuil fadhb ag an bhfreastalaí Scratch. Fan cúpla uair agus bain triail eile as."
+}

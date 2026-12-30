@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch ऐडऑन - क्लाउड गेम्स",
+  "cloud-games/no-users": "वर्तमान में कोई उपयोगकर्ता नहीं खेल रहा है",
+  "cloud-games/loading": "लोड हो रहा है...",
+  "cloud-games/general-error": "प्रोजेक्ट लोड नहीं हो सके.",
+  "cloud-games/server-error": "ऐसा लगता है जैसे Scratch सर्वर में कोई समस्या है।",
+  "cloud-games/no-projects": "प्रदर्शित करने के लिए कोई प्रोजेक्ट नहीं हैं.",
+  "cloud-games/change-display": "आप यहां {settings} में चुन सकते हैं कि कौन से प्रोजेक्ट या स्टूडियो प्रदर्शित करने हैं।",
+  "cloud-games/change-display-open": "आप वर्तमान टैब से जोड़ने के लिए नीचे \"{buttonName}\" पर भी क्लिक कर सकते हैं।",
+  "cloud-games/change-display-2": "आप कोई प्रोजेक्ट या स्टूडियो भी खोल सकते हैं और इस पॉपअप में \"यह प्रोजेक्ट जोड़ें\" या \"यह स्टूडियो जोड़ें\" बटन पर क्लिक कर सकते हैं।",
+  "cloud-games/addon-settings": "ऐडऑन सेटिंग्स",
+  "cloud-games/add-project": "यह प्रोजेक्ट जोड़ें",
+  "cloud-games/add-project-desc": "प्रोजेक्ट को वर्तमान टैब से सूची में जोड़ने के लिए क्लिक करें।",
+  "cloud-games/add-studio": "इस स्टूडियो को जोड़ें",
+  "cloud-games/add-studio-desc": "वर्तमान टैब से स्टूडियो को सूची में जोड़ने के लिए क्लिक करें।",
+  "cloud-games/added": "जोड़ा गया!",
+  "cloud-games/fetch-error": "इस प्रोजेक्ट के लिए क्लाउड डेटा लोड नहीं किया जा सका:"
+}

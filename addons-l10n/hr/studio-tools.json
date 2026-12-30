@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Promovirajte kustose",
+  "studio-tools/remove-new": "Ukloni kustose",
+  "studio-tools/leave": "Otiđi",
+  "studio-tools/leave-new": "Napusti Studio",
+  "studio-tools/promote-btn": "promovirati",
+  "studio-tools/remove-btn": "Ukloniti",
+  "studio-tools/leave-confirm": "Jeste li sigurni da želite napustiti ovaj studio?",
+  "studio-tools/added-by": "Gumb je dodao proširenje preglednika Scratch Addons",
+  "studio-tools/invalid-username": "Korisničko ime nije važeće.",
+  "studio-tools/not-curator": "Korisnik nije kustos.",
+  "studio-tools/401": "Hmm, izgleda da ti to nije dopušteno. Provjerite jeste li prijavljeni.",
+  "studio-tools/server-down": "Čini se da Scratch poslužitelj ne radi.",
+  "studio-tools/unknown-error": "Nešto nije u redu, pokušajte ponovo.",
+  "studio-tools/promoted": "Promaknut {username} u upravitelja.",
+  "studio-tools/removed": "Uklonjen {username} iz studija.",
+  "studio-tools/max-managers-reached": "Ovaj studio je dosegao ograničenje {max} upravitelja.",
+  "studio-tools/too-many-managers": "Morate ukloniti neke upravitelje prije promicanja."
+}

@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Стварыце зменную \"{name}\" для ўсіх спрайтаў",
+  "editor-searchable-dropdowns/createLocalVariable": "Стварыце зменную \"{name}\" толькі для гэтага спрайта",
+  "editor-searchable-dropdowns/createGlobalList": "Стварыце спіс \"{name}\" для ўсіх спрайтаў",
+  "editor-searchable-dropdowns/createLocalList": "Стварыце спіс \"{name}\" толькі для гэтага спрайта",
+  "editor-searchable-dropdowns/createBroadcast": "Стварыць паведамленне \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Няма вынікаў"
+}

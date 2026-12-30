@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Saír á páxina do proxecto",
+  "disable-auto-save/alert-subtitle": "Mensaxe do complemento \"Desactivar o gardado automático\".",
+  "disable-auto-save/unsaved-changes": "Queres gardar os teus cambios antes de saír do editor?",
+  "disable-auto-save/save": "Gardar",
+  "disable-auto-save/discard": "Non gardar",
+  "disable-auto-save/cancel": "De volta"
+}

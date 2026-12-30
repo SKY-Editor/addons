@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "جار التحميل...",
+  "forum-search/error": "خطأ في التحميل من Scratch قاعدة البيانات!",
+  "forum-search/none": "لم ينتج عن بحثك أية نتائج",
+  "forum-search/username": "اسم المستخدم:",
+  "forum-search/posts-here": "مشاركات المستخدم هنا",
+  "forum-search/posts-sitewide": "مشاركات المستخدم على مستوى الموقع",
+  "forum-search/last-edited-by": "التعديل الأخير تم بواسطة {username} ({datetime})",
+  "forum-search/placeholder": "بحث في المشاركات",
+  "forum-search/relevance": "الملاءمة",
+  "forum-search/newest": "الأحدث",
+  "forum-search/oldest": "الأقدم",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

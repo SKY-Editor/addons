@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "eliminar altres",
+  "delete-others/confirmTitle": "Suprimeix Altres",
+  "delete-others/infoCostume": "Esteu segur que voleu suprimir tots els altres vestits?\nEls vestits suprimits es poden restaurar anant a Edita → Restaura els vestits.",
+  "delete-others/infoSound": "Esteu segur que voleu suprimir tots els altres sons?\nEls sons suprimits es poden restaurar anant a Edita → Restaurar sons."
+}

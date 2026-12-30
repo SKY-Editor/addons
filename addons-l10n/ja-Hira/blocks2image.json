@@ -1,0 +1,9 @@
+{
+  "blocks2image/saveAll": "すべてを画像として保存",
+  "blocks2image/save": "画像として保存",
+  "blocks2image/modalTitle": "画像として保存",
+  "blocks2image/clipboard": "コピー",
+  "blocks2image/svg": "SVG としてダウンロード",
+  "blocks2image/png": "PNG としてダウンロード",
+  "blocks2image/loading": "プレビューを読み込んでいます..."
+}

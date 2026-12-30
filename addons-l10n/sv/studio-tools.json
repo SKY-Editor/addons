@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Marknadsför kuratorer",
+  "studio-tools/remove-new": "Ta bort kuratorer",
+  "studio-tools/leave": "Lämna",
+  "studio-tools/leave-new": "Lämna Studio",
+  "studio-tools/promote-btn": "Marknadsföra",
+  "studio-tools/remove-btn": "Ta bort",
+  "studio-tools/leave-confirm": "Är du säker på att du vill lämna den här studion?",
+  "studio-tools/added-by": "Knapp tillagd av Scratch Addons webbläsartillägg",
+  "studio-tools/invalid-username": "Användarnamnet är inte giltigt.",
+  "studio-tools/not-curator": "Användaren är inte en curator.",
+  "studio-tools/401": "Hmm, det verkar som att du inte får göra det. Se till att du är inloggad.",
+  "studio-tools/server-down": "Det verkar som om Scratch-servern är nere.",
+  "studio-tools/unknown-error": "Något gick fel, försök igen.",
+  "studio-tools/promoted": "Befordrad {username} till managern.",
+  "studio-tools/removed": "Tog bort {username} från studion.",
+  "studio-tools/max-managers-reached": "Denna studio har nått gränsen för {max} chefer.",
+  "studio-tools/too-many-managers": "Du måste ta bort vissa chefer innan du marknadsför."
+}

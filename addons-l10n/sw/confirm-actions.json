@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ndiyo",
+  "confirm-actions/no": "Hapana",
+  "confirm-actions/share": "Je, uko tayari kushiriki mradi wako?",
+  "confirm-actions/unshare": "Je, una uhakika unataka kutoshiriki?",
+  "confirm-actions/follow": "Je, una uhakika unataka kumfuata mtumiaji huyu?",
+  "confirm-actions/unfollow": "Je, una uhakika unataka kuacha kumfuata mtumiaji huyu?",
+  "confirm-actions/accept-invite": "Kubali Mwaliko",
+  "confirm-actions/joinstudio": "Je, una uhakika ungependa kujiunga na studio hii?",
+  "confirm-actions/closetopic-title": "Funga Mada",
+  "confirm-actions/closetopic": "Je, una uhakika unataka kufunga mada hii?",
+  "confirm-actions/cancelcomment-title": "Tupa Maoni",
+  "confirm-actions/cancelcomment": "Je, una uhakika unataka kutupa maoni yako?",
+  "confirm-actions/removeproject-title": "Futa Mradi",
+  "confirm-actions/removeproject": "Je, una uhakika unataka kufuta mradi huu?"
+}

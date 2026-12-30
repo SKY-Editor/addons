@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Rotloetsa Batlhokomedi",
+  "studio-tools/remove-new": "Tlosa Batlhokomedi",
+  "studio-tools/leave": "Tlogela",
+  "studio-tools/leave-new": "Tlogela Setudio",
+  "studio-tools/promote-btn": "Rotloetsa",
+  "studio-tools/remove-btn": "Tlosa",
+  "studio-tools/leave-confirm": "A o tlhomamisa gore o batla go tswa mo setudio seno?",
+  "studio-tools/added-by": "Konopo e tsentswe ke Scratch Katoloso ya sebatli sa Addons",
+  "studio-tools/invalid-username": "Leina la modirisi ga le a siama.",
+  "studio-tools/not-curator": "Modirisi ga se motlhokomedi.",
+  "studio-tools/401": "Hmm, go lebega o sa letlelelwe go dira jalo. Tlhomamisa gore o tsene.",
+  "studio-tools/server-down": "Go lebega e kete sefara ya Scratch ga e a dira.",
+  "studio-tools/unknown-error": "Sengwe se senyegile, leka gape.",
+  "studio-tools/promoted": "O tlhatlhositswe {username} go nna motsamaisi.",
+  "studio-tools/removed": "E tlositswe {username} mo setudio.",
+  "studio-tools/max-managers-reached": "Setudio seno se fitlheletse selekanyo sa {max} batsamaisi.",
+  "studio-tools/too-many-managers": "O tshwanetse go tlosa batsamaisi bangwe pele o tlhatlosa."
+}

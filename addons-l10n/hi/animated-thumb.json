@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "थंबनेल सेट करें",
+  "animated-thumb/dropdown-upload": "कस्टम थंबनेल अपलोड करें",
+  "animated-thumb/added-by": "Scratch ऐडऑन ब्राउज़र एक्सटेंशन द्वारा जोड़ा गया बटन",
+  "animated-thumb/close": "बंद करें",
+  "animated-thumb/successful": "थंबनेल अपलोड किया गया.",
+  "animated-thumb/server-error": "Scratch सर्वर त्रुटि के कारण थंबनेल अपलोड नहीं किया जा सका। कृपया बाद में पुन: प्रयास करें।",
+  "animated-thumb/error": "थंबनेल अपलोड नहीं किया जा सका.",
+  "animated-thumb/too-big": "फ़ाइल बहुत बड़ी है.",
+  "animated-thumb/gif": "एनिमेटेड थंबनेल वाले प्रोजेक्ट शायद Scratch फ्रंट पेज और खोज परिणामों पर दिखाई न दें। फिर भी अपलोड करें?",
+  "animated-thumb/if-unsuccessful": "यदि यह वह थंबनेल नहीं है जिसे आपने अभी अपलोड किया है, तो Scratch सर्वर में समस्या हो सकती है। कृपया कुछ घंटे प्रतीक्षा करें और पुनः प्रयास करें।"
+}

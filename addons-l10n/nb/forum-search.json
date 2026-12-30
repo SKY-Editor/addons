@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Laster inn...",
+  "forum-search/error": "Feil ved innlasting fra ScratchDB!",
+  "forum-search/none": "Søket ditt ga ingen resultater",
+  "forum-search/username": "Brukernavn:",
+  "forum-search/posts-here": "Brukerinnlegg her",
+  "forum-search/posts-sitewide": "Brukerinnlegg på hele nettstedet",
+  "forum-search/last-edited-by": "Sist redigert av {username} ({datetime})",
+  "forum-search/placeholder": "Søk etter innlegg",
+  "forum-search/relevance": "relevans",
+  "forum-search/newest": "nyeste",
+  "forum-search/oldest": "eldste",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

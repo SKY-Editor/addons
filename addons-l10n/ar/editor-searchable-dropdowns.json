@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "قم بإنشاء المتغير \"{name}\" لجميع الكائنات",
+  "editor-searchable-dropdowns/createLocalVariable": "قم بإنشاء متغير \"{name}\" لهذا الكائن فقط",
+  "editor-searchable-dropdowns/createGlobalList": "أنشئ قائمة \"{name}\" لجميع الكائنات",
+  "editor-searchable-dropdowns/createLocalList": "أنشئ قائمة \"{name}\" لهذا الكائن فقط",
+  "editor-searchable-dropdowns/createBroadcast": "إنشاء رسالة \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "لا توجد نتائج"
+}

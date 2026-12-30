@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Ձայնագրեք",
+  "mediarecorder/stop": "Դադարեցնել ձայնագրումը",
+  "mediarecorder/option-title": "Ձայնագրման ընտրանքներ",
+  "mediarecorder/record-duration": "Ավարտել ձայնագրությունը հետո՝",
+  "mediarecorder/start-delay": "Սկսեք ձայնագրումը հետևյալից հետո.",
+  "mediarecorder/seconds": "վայրկյան",
+  "mediarecorder/starting-in": "Սկսած {secs}...",
+  "mediarecorder/record-audio": "Ձայնագրեք նախագծի աուդիո",
+  "mediarecorder/record-mic": "Ձայնագրեք խոսափողի ձայնը",
+  "mediarecorder/record-audio-description": "Սա չի ներառում «Text-to-Speech»:",
+  "mediarecorder/record-after-flag": "Սպասեք մինչև կանաչ դրոշը սեղմվի",
+  "mediarecorder/record-until-stop": "Ավարտեք ձայնագրությունը, երբ նախագիծը դադարեցվի",
+  "mediarecorder/record-description": "Ձայնագրեք բեմի տեսագրությունը և ձայնագրման ավարտից հետո պահեք այն ձեր համակարգչում որպես {extension} ֆայլ:",
+  "mediarecorder/record-note": "Նշում. Փոփոխական, ցուցակի և թղթակցի մոնիտորները, ինչպես նաև հարցման հուշումները տեսանելի չեն լինի ձայնագրության մեջ:",
+  "mediarecorder/start": "Սկսել",
+  "mediarecorder/cancel": "Չեղարկել",
+  "mediarecorder/added-by": "Ավելացրել է Scratch Addons բրաուզերի ընդլայնումը",
+  "mediarecorder/click-flag": "Սպասում...",
+  "mediarecorder/click-flag-description": "Սեղմեք կանաչ դրոշակը՝ ձայնագրումը սկսելու համար: Սեղմեք այստեղ՝ ձայնագրությունը ընդհատելու համար:",
+  "mediarecorder/record-until-stop-disabled": "Այս տարբերակն օգտագործելու համար անհրաժեշտ է միացնել «{afterFlagOption}»:"
+}

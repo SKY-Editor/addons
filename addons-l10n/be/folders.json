@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Адчынены",
+  "folders/closed-folder": "Папка",
+  "folders/create-folder": "стварыць тэчку",
+  "folders/add-to-folder": "дадаць у тэчку: {folder}",
+  "folders/rename-folder": "перайменаваць тэчку",
+  "folders/remove-folder": "выдаліць тэчку",
+  "folders/remove-from-folder": "выдаліць з папкі",
+  "folders/rename-folder-prompt-title": "Перайменаваць тэчку",
+  "folders/rename-folder-prompt": "Перайменаваць тэчку ў:",
+  "folders/name-prompt-title": "Стварыць тэчку",
+  "folders/name-prompt": "Назва папкі:",
+  "folders/name-not-allowed": "Няправільная назва папкі",
+  "folders/confirm-backpack-folder": "Захаваць усю папку ў заплечнік?",
+  "folders/delete-folder-contents": "выдаліць усё ў тэчцы",
+  "folders/delete-folder-contents-prompt-title": "Выдаліць усё ў тэчцы",
+  "folders/delete-sprites-folder-contents-prompt": "Вы ўпэўнены, што хочаце выдаліць усе спрайты ў тэчцы?\n\nВыдаленыя спрайты можна аднавіць, перайшоўшы ў «Праўка» → «Аднавіць спрайты».",
+  "folders/delete-costumes-folder-contents-prompt": "Вы ўпэўнены, што жадаеце выдаліць усе касцюмы ў тэчцы? \n\nВыдаленыя касцюмы можна аднавіць, перайшоўшы ў «Праўка» → «Аднавіць касцюмы».",
+  "folders/delete-sounds-folder-contents-prompt": "Вы ўпэўнены, што хочаце выдаліць усе гукі ў тэчцы?\n\nВыдаленыя гукі можна аднавіць, перайшоўшы ў «Праўка» → «Аднавіць гукі»."
+}

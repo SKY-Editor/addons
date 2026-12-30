@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - Lîstikên Cloud",
+  "cloud-games/no-users": "Tu bikarhêner niha dilîzin",
+  "cloud-games/loading": "Barkirin...",
+  "cloud-games/general-error": "Proje nehat barkirin.",
+  "cloud-games/server-error": "Wusa dixuye ku servera Scratch pirsgirêkek heye.",
+  "cloud-games/no-projects": "Projeyên ku werin nîşandan tune.",
+  "cloud-games/change-display": "Hûn dikarin hilbijêrin ka kîjan proje an studyoyên ku li vir di {settings} de werin xuyang kirin.",
+  "cloud-games/change-display-open": "Her weha hûn dikarin li jêr \"{buttonName}\" bikirtînin da ku ji tabloya heyî zêde bikin.",
+  "cloud-games/change-display-2": "Her weha hûn dikarin projeyek an stûdyoyek vekin û bişkoja \"Vê projeyê lê zêde bike\" an \"Vê ​​studyoyê lê zêde bike\" di vê popupê de bikirtînin.",
+  "cloud-games/addon-settings": "mîhengên pêvekê",
+  "cloud-games/add-project": "Vê projeyê zêde bikin",
+  "cloud-games/add-project-desc": "Bikirtînin da ku projeyê ji tabloya heyî li navnîşê zêde bikin.",
+  "cloud-games/add-studio": "Vê studyoyê zêde bikin",
+  "cloud-games/add-studio-desc": "Bikirtînin da ku studyoyê ji tabloya heyî li navnîşê zêde bikin.",
+  "cloud-games/added": "Zêde kirin!",
+  "cloud-games/fetch-error": "Ji bo vê projeyê daneyên ewr nehat barkirin:"
+}

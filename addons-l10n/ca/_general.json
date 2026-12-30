@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "Anglès",
+  "_general/blocks/green-flag": "bandera",
+  "_general/blocks/clockwise": "en sentit horari",
+  "_general/blocks/anticlockwise": "en sentit contrari a les agulles del rellotge",
+  "_general/restore/sprites": "Restaura Sprites",
+  "_general/restore/costumes": "Restaurar vestuari",
+  "_general/restore/sounds": "Restaura els sons",
+  "_general/meta/managedBySa": "Gestionat per Scratch Addons",
+  "_general/meta/addonSettings": "Configuració del complement",
+  "_general/meta/message-from-sa": "Missatge de Scratch Addons"
+}

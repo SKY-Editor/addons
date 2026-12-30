@@ -1,0 +1,4 @@
+{
+  "progress-bar/loading-assets": "Laster inn eiendeler ({loaded}/{loading})...",
+  "progress-bar/loading-project": "Laster inn prosjektdata ..."
+}

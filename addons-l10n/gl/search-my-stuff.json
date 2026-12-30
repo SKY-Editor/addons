@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Busca proxectos",
+  "search-my-stuff/studio-placeholder": "Busca estudos",
+  "search-my-stuff/trash-placeholder": "Buscar lixo",
+  "search-my-stuff/search-by": "Busca por",
+  "search-my-stuff/progress-header": "Buscando...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 elemento buscado ata agora.} other {# elementos buscados ata agora.}}",
+  "search-my-stuff/load-more-header": "Iso é todo o que atopamos ata agora.",
+  "search-my-stuff/load-more-tip": "Se non atopaches o que buscabas, proba a cargar máis ou a cambiar o menú despregable Buscar por para buscar diferentes conxuntos de proxectos.\nSe estás a obter moitos resultados non desexados, proba a facer a túa busca máis específica.",
+  "search-my-stuff/end-header": "Isto é todo o que atopamos para a túa busca.",
+  "search-my-stuff/end-tip": "Se non atopaches o que buscabas, comproba se hai erros tipográficos ou cambia a redacción da busca.",
+  "search-my-stuff/no-results-header": "Non puidemos atopar ningunha coincidencia para a túa busca.",
+  "search-my-stuff/no-results-tip": "Comproba se hai erros tipográficos ou proba a cambiar os termos de busca."
+}

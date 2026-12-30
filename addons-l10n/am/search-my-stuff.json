@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "ፕሮጀክቶችን ፈልግ",
+  "search-my-stuff/studio-placeholder": "ስቱዲዮዎችን ፈልግ",
+  "search-my-stuff/trash-placeholder": "መጣያ ይፈልጉ",
+  "search-my-stuff/search-by": "ፈልግ በ",
+  "search-my-stuff/progress-header": "በመፈለግ ላይ...",
+  "search-my-stuff/progress-tip": "{number, plural, one {እስካሁን 1 ንጥል ተፈልጎአል።} other {እስካሁን ድረስ # ንጥሎች ተፈልጓል።}}",
+  "search-my-stuff/load-more-header": "እስካሁን ያገኘነው ያ ብቻ ነው።",
+  "search-my-stuff/load-more-tip": "የሚፈልጉትን ካላገኙ ብዙ ለመጫን ይሞክሩ ወይም ፍለጋውን በተቆልቋይ ለመቀየር ይሞክሩ።",
+  "search-my-stuff/end-header": "ለፍለጋህ ያገኘነው ያ ብቻ ነው።",
+  "search-my-stuff/end-tip": "የሚፈልጉትን ካላገኙ፣ የትየባ መኖራቸውን ያረጋግጡ ወይም የፍለጋ ቃላትን ይቀይሩ።",
+  "search-my-stuff/no-results-header": "ለፍለጋዎ ምንም ተዛማጅ ማግኘት አልቻልንም።",
+  "search-my-stuff/no-results-tip": "የትየባዎችን ይፈትሹ ወይም የፍለጋ ቃላትዎን ለመቀየር ይሞክሩ።"
+}

@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Otvorené",
+  "folders/closed-folder": "Priečinok",
+  "folders/create-folder": "vytvoriť priečinok",
+  "folders/add-to-folder": "pridať do priečinka: {folder}",
+  "folders/rename-folder": "premenovať priečinok",
+  "folders/remove-folder": "odstrániť priečinok",
+  "folders/remove-from-folder": "odstrániť z priečinka",
+  "folders/rename-folder-prompt-title": "Premenovať priečinok",
+  "folders/rename-folder-prompt": "Premenovať priečinok na:",
+  "folders/name-prompt-title": "Vytvoriť priečinok",
+  "folders/name-prompt": "Názov priečinka:",
+  "folders/name-not-allowed": "Neplatný názov priečinka",
+  "folders/confirm-backpack-folder": "Chcete uložiť celý priečinok do batohu?",
+  "folders/delete-folder-contents": "vymazať všetko v priečinku",
+  "folders/delete-folder-contents-prompt-title": "Odstrániť všetko v priečinku",
+  "folders/delete-sprites-folder-contents-prompt": "Naozaj chcete vymazať všetky sprity v priečinku?\n\nOdstránené sprity môžete obnoviť v časti Upraviť → Obnoviť sprite.",
+  "folders/delete-costumes-folder-contents-prompt": "Naozaj chcete odstrániť všetky kostýmy v priečinku?\n\nOdstránené kostýmy môžete obnoviť v časti Upraviť → Obnoviť kostýmy.",
+  "folders/delete-sounds-folder-contents-prompt": "Naozaj chcete vymazať všetky zvuky v priečinku?\n\nOdstránené zvuky je možné obnoviť tak, že prejdete na Upraviť → Obnoviť zvuky."
+}

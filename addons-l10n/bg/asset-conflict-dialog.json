@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Импортиране и преименуване",
+  "asset-conflict-dialog/replace": "Импортиране и замяна",
+  "asset-conflict-dialog/skip": "Пропуснете и не импортирайте",
+  "asset-conflict-dialog/applyToAll": "Направете това за всички конфликти",
+  "asset-conflict-dialog/dialogText": "Актив с име {fileName} вече съществува.",
+  "asset-conflict-dialog/title": "Преименуване, замяна или пропускане на активи"
+}

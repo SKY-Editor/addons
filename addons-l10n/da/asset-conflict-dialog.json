@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importer og omdøb",
+  "asset-conflict-dialog/replace": "Importer og erstat",
+  "asset-conflict-dialog/skip": "Spring over og importer ikke",
+  "asset-conflict-dialog/applyToAll": "Gør dette for alle konflikter",
+  "asset-conflict-dialog/dialogText": "Et aktiv med navnet {fileName} eksisterer allerede.",
+  "asset-conflict-dialog/title": "Omdøb, Erstat eller Spring over aktiver"
+}

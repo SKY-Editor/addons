@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Імпарт і перайменаванне",
+  "asset-conflict-dialog/replace": "Імпарт і замена",
+  "asset-conflict-dialog/skip": "Прапусціць і не імпартаваць",
+  "asset-conflict-dialog/applyToAll": "Рабіце гэта для ўсіх канфліктаў",
+  "asset-conflict-dialog/dialogText": "Аб'ект з імем {fileName} ужо існуе.",
+  "asset-conflict-dialog/title": "Перайменаваць, замяніць або прапусціць актывы"
+}

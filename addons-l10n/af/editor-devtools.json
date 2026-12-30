@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Daardie veranderlike bestaan nie...",
+  "editor-devtools/replace": "Ontwikkelaarnutsgoed: Skakel alle {name} in hierdie sprite vir die veranderlike genaamd:",
+  "editor-devtools/paste": "Plak",
+  "editor-devtools/copy-all": "Kopieer Alles",
+  "editor-devtools/copy-block": "Kopieer Blok",
+  "editor-devtools/cut-block": "Sny Blok",
+  "editor-devtools/make-space": "Maak ruimte",
+  "editor-devtools/swap": "Ruil {var} in Sprite",
+  "editor-devtools/lists": "lyste",
+  "editor-devtools/variables": "veranderlikes"
+}

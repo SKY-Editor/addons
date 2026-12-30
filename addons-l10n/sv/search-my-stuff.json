@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Sök efter projekt",
+  "search-my-stuff/studio-placeholder": "Sök efter studior",
+  "search-my-stuff/trash-placeholder": "Sök i papperskorgen",
+  "search-my-stuff/search-by": "Sök efter",
+  "search-my-stuff/progress-header": "Söker...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 objekt sökt hittills.} other {# objekt har sökts hittills.}}",
+  "search-my-stuff/load-more-header": "Det är allt vi har hittat hittills.",
+  "search-my-stuff/load-more-tip": "Om du inte hittade det du letade efter, prova att ladda mer eller ändra rullgardinsmenyn Sök efter för att söka i olika uppsättningar av projekt.\nOm du får många oönskade resultat, försök att göra din sökning mer specifik.",
+  "search-my-stuff/end-header": "Det är allt vi hittade för din sökning.",
+  "search-my-stuff/end-tip": "Om du inte hittade det du letade efter, kolla efter stavfel eller ändra sökningens ordalydelse.",
+  "search-my-stuff/no-results-header": "Vi kunde inte hitta några matchningar för din sökning.",
+  "search-my-stuff/no-results-tip": "Kontrollera om det finns stavfel eller försök att ändra dina söktermer."
+}

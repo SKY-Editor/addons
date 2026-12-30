@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: წაშალოთ 1 ობოლი რეპორტიორის ბლოკი?} other {დეველოპერის ხელსაწყოები: წაშალოთ # ობოლი რეპორტიორის ბლოკი?}}",
+  "editor-cleanup-plus/unused-var": "{თვლა, მრავლობითი, ერთი {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} სხვა {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{თვლა, მრავლობითი, ერთი {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} სხვა {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "ბლოკების გასუფთავება +"
+}

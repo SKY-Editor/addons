@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "IsiNgesi",
+  "_general/blocks/green-flag": "iflegi",
+  "_general/blocks/clockwise": "ngasekunene",
+  "_general/blocks/anticlockwise": "ngokuchasene newotshi",
+  "_general/restore/sprites": "Buyisela i-Sprites",
+  "_general/restore/costumes": "Buyisela Iimpahla",
+  "_general/restore/sounds": "Buyisela Izandi",
+  "_general/meta/managedBySa": "Ilawulwa ngu Scratch Addons",
+  "_general/meta/addonSettings": "Izicwangciso zeAddon",
+  "_general/meta/message-from-sa": "Umyalezo ovela Scratch Addons"
+}

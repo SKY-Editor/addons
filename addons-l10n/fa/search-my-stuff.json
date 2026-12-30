@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "جستجوی پروژه ها",
+  "search-my-stuff/studio-placeholder": "جستجو در استودیوها",
+  "search-my-stuff/trash-placeholder": "سطل زباله را جستجو کنید",
+  "search-my-stuff/search-by": "جستجو بر اساس",
+  "search-my-stuff/progress-header": "در حال جستجو...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 مورد تا کنون جستجو شده است.} other {# مورد تاکنون جستجو شده است.}}",
+  "search-my-stuff/load-more-header": "این تمام چیزی است که تا به حال پیدا کرده ایم.",
+  "search-my-stuff/load-more-tip": "اگر آنچه را که به دنبال آن بودید پیدا نکردید، سعی کنید بیشتر بارگیری کنید یا فهرست کشویی Search By را برای جستجوی مجموعه‌های مختلف پروژه تغییر دهید.\nاگر نتایج ناخواسته زیادی دریافت می‌کنید، سعی کنید جستجوی خود را خاص‌تر کنید.",
+  "search-my-stuff/end-header": "این تمام چیزی است که ما برای جستجوی شما پیدا کردیم.",
+  "search-my-stuff/end-tip": "اگر آنچه را که به دنبال آن بودید پیدا نکردید، اشتباهات تایپی را بررسی کنید یا عبارت جستجوی خود را تغییر دهید.",
+  "search-my-stuff/no-results-header": "ما نتوانستیم هیچ منطبقی برای جستجوی شما پیدا کنیم.",
+  "search-my-stuff/no-results-tip": "اشتباهات تایپی را بررسی کنید یا عبارات جستجوی خود را تغییر دهید."
+}

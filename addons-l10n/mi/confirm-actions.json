@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ae",
+  "confirm-actions/no": "Kao",
+  "confirm-actions/share": "Kua reri koe ki te tiri i to kaupapa?",
+  "confirm-actions/unshare": "Kei te tino hiahia koe ki te wetewete?",
+  "confirm-actions/follow": "Kei te tino hiahia koe ki te whai i tenei kaiwhakamahi?",
+  "confirm-actions/unfollow": "Kei te tino hiahia koe ki te whakakore i tenei kaiwhakamahi?",
+  "confirm-actions/accept-invite": "Whakaaetia te Powhiri",
+  "confirm-actions/joinstudio": "Kei te tino hiahia koe ki te uru mai ki tenei whare taiwhanga?",
+  "confirm-actions/closetopic-title": "Kati Kaupapa",
+  "confirm-actions/closetopic": "Kei te tino hiahia koe ki te kati i tenei kaupapa?",
+  "confirm-actions/cancelcomment-title": "Makahia te korero",
+  "confirm-actions/cancelcomment": "E tino hiahia ana koe ki te whakakore i to korero?",
+  "confirm-actions/removeproject-title": "Muku Kaupapa",
+  "confirm-actions/removeproject": "E tino hiahia ana koe ki te muku i tenei kaupapa?"
+}

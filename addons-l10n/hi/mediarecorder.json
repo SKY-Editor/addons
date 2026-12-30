@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "अभिलेख",
+  "mediarecorder/stop": "रिकॉर्डिंग बंद करो",
+  "mediarecorder/option-title": "रिकॉर्ड विकल्प",
+  "mediarecorder/record-duration": "इसके बाद रिकॉर्डिंग समाप्त करें:",
+  "mediarecorder/start-delay": "इसके बाद रिकॉर्डिंग प्रारंभ करें:",
+  "mediarecorder/seconds": "सेकंड",
+  "mediarecorder/starting-in": "{secs} से प्रारंभ...",
+  "mediarecorder/record-audio": "प्रोजेक्ट ऑडियो रिकॉर्ड करें",
+  "mediarecorder/record-mic": "माइक्रोफ़ोन ऑडियो रिकॉर्ड करें",
+  "mediarecorder/record-audio-description": "इसमें टेक्स्ट-टू-स्पीच शामिल नहीं है।",
+  "mediarecorder/record-after-flag": "हरे झंडे पर क्लिक होने तक प्रतीक्षा करें",
+  "mediarecorder/record-until-stop": "प्रोजेक्ट बंद होने पर रिकॉर्डिंग समाप्त करें",
+  "mediarecorder/record-description": "मंच का एक वीडियो रिकॉर्ड करें और रिकॉर्डिंग समाप्त होने के बाद इसे {extension} फ़ाइल के रूप में अपने कंप्यूटर में सहेजें।",
+  "mediarecorder/record-note": "नोट: वेरिएबल, सूची और रिपोर्टर मॉनिटर, साथ ही पूछने के संकेत रिकॉर्डिंग में दिखाई नहीं देंगे।",
+  "mediarecorder/start": "प्रारंभ करें",
+  "mediarecorder/cancel": "रद्द करें",
+  "mediarecorder/added-by": "Scratch ऐडऑन ब्राउज़र एक्सटेंशन द्वारा जोड़ा गया",
+  "mediarecorder/click-flag": "इंतज़ार कर रहा हूँ...",
+  "mediarecorder/click-flag-description": "रिकॉर्डिंग शुरू करने के लिए हरे झंडे पर क्लिक करें। रिकॉर्डिंग निरस्त करने के लिए यहां क्लिक करें।",
+  "mediarecorder/record-until-stop-disabled": "इस विकल्प का उपयोग करने के लिए आपको \"{afterFlagOption}\" को सक्षम करना होगा।"
+}

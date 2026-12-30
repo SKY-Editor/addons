@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "تحويل إلى \"لهذا الكائن فقط\"",
+  "swap-local-global/to-global": "تحويل إلى \"لجميع الكائنات\"",
+  "swap-local-global/cant-convert-to-local": "لا يمكن التحويل لأنه يستخدم من قبل العديد من الكائنات: {sprites}",
+  "swap-local-global/cant-convert-cloud": "لا يمكن تحويل متغيرات السحابة إلى هذا الكائن فقط.",
+  "swap-local-global/cant-convert-stage": "لا يمكن أن تحتوي المرحلة على متغيرات لهذا الكائن فقط.",
+  "swap-local-global/cant-convert-conflict": "لا يمكن التحويل لأنه قد يتعارض مع المتغيرات في كائن آخر: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "لا يمكن التحويل لأنه مستخدم بواسطة كائن آخر: {sprite}",
+  "swap-local-global/edit-variable-option": "إعادة تسمية أو تحرير المتغير",
+  "swap-local-global/edit-list-option": "إعادة تسمية القائمة أو تحريرها",
+  "swap-local-global/edit-variable-header": "تحرير المتغير",
+  "swap-local-global/edit-list-header": "تحرير القائمة",
+  "swap-local-global/edit": "تحرير الخصائص:"
+}

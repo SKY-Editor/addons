@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Bontsha melaetsa go tswa go:",
+  "message-filters/studio": "Tiro ya setudio",
+  "message-filters/comment": "Ditshwaelo",
+  "message-filters/favorite": "Ditlhopho",
+  "message-filters/love": "Lorato",
+  "message-filters/remix": "Dikopantsho",
+  "message-filters/follow": "Latela",
+  "message-filters/invite": "Ditaletso tsa Setudio",
+  "message-filters/forum": "Tiro ya foramo",
+  "message-filters/promotion": "Dipapatso tsa setudio"
+}

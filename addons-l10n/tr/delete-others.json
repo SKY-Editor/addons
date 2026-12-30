@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "diğerlerini sil",
+  "delete-others/confirmTitle": "Diğerlerini Sil",
+  "delete-others/infoCostume": "Diğer tüm kostümleri silmek istediğinizden emin misiniz?\nSilinen kostümler, Düzenle → Kostümleri Geri Yükle seçeneğine gidilerek geri yüklenebilir.",
+  "delete-others/infoSound": "Diğer tüm sesleri silmek istediğinizden emin misiniz?\nSilinen sesler, Düzenle → Sesleri Geri Yükle seçeneğine gidilerek geri yüklenebilir."
+}

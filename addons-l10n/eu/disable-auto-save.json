@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Irten proiektuaren orrialdera",
+  "disable-auto-save/alert-subtitle": "\"Desgaitu gordetze automatikoa\" gehigarriaren mezua",
+  "disable-auto-save/unsaved-changes": "Zure aldaketak gorde nahi dituzu editoretik irten aurretik?",
+  "disable-auto-save/save": "Gorde",
+  "disable-auto-save/discard": "Ez gorde",
+  "disable-auto-save/cancel": "Itzuli"
+}

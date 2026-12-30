@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Promocionar els comissaris",
+  "studio-tools/remove-new": "Elimina els comissaris",
+  "studio-tools/leave": "marxar",
+  "studio-tools/leave-new": "Surt de l'estudi",
+  "studio-tools/promote-btn": "Promocionar",
+  "studio-tools/remove-btn": "Eliminar",
+  "studio-tools/leave-confirm": "Esteu segur que voleu deixar aquest estudi?",
+  "studio-tools/added-by": "Botó afegit per l'extensió del navegador Scratch Addons",
+  "studio-tools/invalid-username": "El nom d'usuari no és vàlid.",
+  "studio-tools/not-curator": "L'usuari no és un curador.",
+  "studio-tools/401": "Hmm, sembla que no tens permís per fer-ho. Assegureu-vos que heu iniciat sessió.",
+  "studio-tools/server-down": "Sembla que el servidor Scratch està inactiu.",
+  "studio-tools/unknown-error": "S'ha produït un error, torna-ho a provar.",
+  "studio-tools/promoted": "Promogut {username} a gestor.",
+  "studio-tools/removed": "S'ha eliminat {username} de l'estudi.",
+  "studio-tools/max-managers-reached": "Aquest estudi ha arribat al límit de {max} gestors.",
+  "studio-tools/too-many-managers": "Heu de suprimir alguns gestors abans de promocionar."
+}

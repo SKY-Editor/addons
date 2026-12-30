@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Weka Kijipicha",
+  "animated-thumb/dropdown-upload": "Pakia Kijipicha Maalum",
+  "animated-thumb/added-by": "Kitufe kimeongezwa na Scratch kiendelezi cha kivinjari cha Addons",
+  "animated-thumb/close": "Funga",
+  "animated-thumb/successful": "Kijipicha kilipakiwa.",
+  "animated-thumb/server-error": "Kijipicha hakikuweza kupakiwa kwa sababu ya hitilafu ya seva ya Scratch. Tafadhali jaribu tena baadaye.",
+  "animated-thumb/error": "Kijipicha hakikuweza kupakiwa.",
+  "animated-thumb/too-big": "Faili ni kubwa sana.",
+  "animated-thumb/gif": "Miradi iliyo na kijipicha kilichohuishwa inaweza isionekane kwenye ukurasa wa mbele wa Scratch na matokeo ya utafutaji. Pakia hata hivyo?",
+  "animated-thumb/if-unsuccessful": "Ikiwa hiki si kijipicha ulichopakia sasa hivi, seva ya Scratch inaweza kuwa na tatizo. Tafadhali subiri kwa saa chache na ujaribu tena."
+}

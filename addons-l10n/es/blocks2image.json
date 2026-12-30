@@ -1,1 +1,9 @@
-{"blocks2image/@name":"Guardar bloques como imagen"}
+{
+  "blocks2image/saveAll": "Guardar todo como imagen",
+  "blocks2image/save": "Guardar como imagen",
+  "blocks2image/modalTitle": "Guardar como imagen",
+  "blocks2image/clipboard": "Copiar",
+  "blocks2image/svg": "Descargar como SVG",
+  "blocks2image/png": "Descargar como PNG",
+  "blocks2image/loading": "Cargando vista previa..."
+}

@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Establecer miniatura",
+  "animated-thumb/dropdown-upload": "Cargar miniatura personalizada",
+  "animated-thumb/added-by": "Botón agregado por Scratch Extensión del navegador de complementos",
+  "animated-thumb/close": "Cerrar",
+  "animated-thumb/successful": "Se subió la miniatura.",
+  "animated-thumb/server-error": "No se pudo cargar la miniatura debido a un error del servidor Scratch. Inténtelo de nuevo más tarde.",
+  "animated-thumb/error": "No se pudo cargar la miniatura.",
+  "animated-thumb/too-big": "El archivo es demasiado grande.",
+  "animated-thumb/gif": "Es posible que los proyectos con una miniatura animada no aparezcan en la página principal Scratch ni en los resultados de búsqueda. ¿Subir de todos modos?",
+  "animated-thumb/if-unsuccessful": "Si esta no es la miniatura que acabas de subir, es posible que el servidor Scratch esté teniendo un problema. Espere unas horas e inténtelo de nuevo."
+}

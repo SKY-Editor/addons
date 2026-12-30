@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Hætta á verkefnasíðu",
+  "disable-auto-save/alert-subtitle": "Skilaboð frá viðbótinni „Slökkva á sjálfvirkri vistun“",
+  "disable-auto-save/unsaved-changes": "Viltu vista breytingarnar þínar áður en þú ferð úr ritlinum?",
+  "disable-auto-save/save": "Vista",
+  "disable-auto-save/discard": "Ekki spara",
+  "disable-auto-save/cancel": "Til baka"
+}

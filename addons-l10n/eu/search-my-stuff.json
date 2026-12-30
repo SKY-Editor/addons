@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Bilatu proiektuak",
+  "search-my-stuff/studio-placeholder": "Bilatu estudioak",
+  "search-my-stuff/trash-placeholder": "Bilatu zakarrontzira",
+  "search-my-stuff/search-by": "Bilatu arabera",
+  "search-my-stuff/progress-header": "Bilatzen...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 elementu bilatu da orain arte.} other {# elementu bilatu dira orain arte.}}",
+  "search-my-stuff/load-more-header": "Hori da orain arte aurkitu dugun guztia.",
+  "search-my-stuff/load-more-tip": "Ez baduzu aurkitzen bilatzen ari zarena, saiatu gehiago kargatzen edo Bilatu arabera goitibeherako goitibeherako aukerak aldatzen proiektu multzo desberdinak bilatzeko.\nNahi ez dituzun emaitza asko lortzen ari bazara, saiatu bilaketa zehatzagoa egiten.",
+  "search-my-stuff/end-header": "Hori da zure bilaketarako aurkitu dugun guztia.",
+  "search-my-stuff/end-tip": "Ez baduzu aurkitu bilatzen ari zarena, begiratu akatsik edo aldatu bilaketaren hitza.",
+  "search-my-stuff/no-results-header": "Ezin izan dugu zure bilaketarako bat-etorrik aurkitu.",
+  "search-my-stuff/no-results-tip": "Egiaztatu akatsik ez dagoenik edo saiatu bilaketa-terminoak aldatzen."
+}

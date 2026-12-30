@@ -1,0 +1,6 @@
+{
+  "delete-others/deleteOthers": "eliminar outros",
+  "delete-others/confirmTitle": "Eliminar Outros",
+  "delete-others/infoCostume": "Estás seguro de que queres eliminar todos os demais traxes?\nOs traxes eliminados pódense restaurar indo a Editar → Restaurar traxes.",
+  "delete-others/infoSound": "Estás seguro de que queres eliminar todos os demais sons?\nOs sons eliminados pódense restaurar indo a Editar → Restaurar sons."
+}

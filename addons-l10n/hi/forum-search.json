@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "लोड हो रहा है...",
+  "forum-search/error": "Scratchडीबी से लोड करने में त्रुटि!",
+  "forum-search/none": "आपकी खोज से कोई परिणाम नहीं मिला",
+  "forum-search/username": "उपयोगकर्ता नाम:",
+  "forum-search/posts-here": "उपयोगकर्ता यहां पोस्ट करें",
+  "forum-search/posts-sitewide": "उपयोगकर्ता पोस्ट साइट-व्यापी",
+  "forum-search/last-edited-by": "अंतिम बार {username} द्वारा संपादित ({datetime})",
+  "forum-search/placeholder": "पोस्ट खोजें",
+  "forum-search/relevance": "प्रासंगिकता",
+  "forum-search/newest": "नवीनतम",
+  "forum-search/oldest": "सबसे पुराना",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

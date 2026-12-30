@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Record",
+  "mediarecorder/stop": "Rawestandina Tomarkirinê",
+  "mediarecorder/option-title": "Vebijêrkên Record",
+  "mediarecorder/record-duration": "Piştî tomarkirinê bi dawî bibe:",
+  "mediarecorder/start-delay": "Piştî tomarkirinê dest pê bikin:",
+  "mediarecorder/seconds": "seconds",
+  "mediarecorder/starting-in": "Di {secs} de dest pê dike...",
+  "mediarecorder/record-audio": "Projeya dengî tomar bikin",
+  "mediarecorder/record-mic": "Dengê mîkrofonê tomar bikin",
+  "mediarecorder/record-audio-description": "Ev tê de Text-to-Speech nîne.",
+  "mediarecorder/record-after-flag": "Li bendê bin heya ku ala kesk were tikandin",
+  "mediarecorder/record-until-stop": "Dema ku proje hate rawestandin tomarkirinê bi dawî bike",
+  "mediarecorder/record-description": "Vîdyoyek qonaxê tomar bikin û piştî ku tomar qediya wê wekî pelek {extension} li komputera xwe hilînin.",
+  "mediarecorder/record-note": "Nîşe: Guherbar, lîste, û çavdêrên nûçegihan, û her weha daxwaznameyên pirsê dê di tomarê de neyên xuyang kirin.",
+  "mediarecorder/start": "Destpêk",
+  "mediarecorder/cancel": "Betal bike",
+  "mediarecorder/added-by": "Ji hêla Scratch Zêdekirina gerokê ve hatî zêdekirin",
+  "mediarecorder/click-flag": "Li benda...",
+  "mediarecorder/click-flag-description": "Bikirtînin ala kesk da ku dest bi tomarkirinê bikin. Ji bo betalkirina tomarê li vir bikirtînin.",
+  "mediarecorder/record-until-stop-disabled": "Pêdivî ye ku hûn \"{afterFlagOption}\" çalak bikin ku vê vebijarkê bikar bînin."
+}

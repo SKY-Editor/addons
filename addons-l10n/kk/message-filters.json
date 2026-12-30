@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Хабарларды көрсету:",
+  "message-filters/studio": "Студия қызметі",
+  "message-filters/comment": "Пікірлер",
+  "message-filters/favorite": "Таңдаулылар",
+  "message-filters/love": "Сүйеді",
+  "message-filters/remix": "Ремикстер",
+  "message-filters/follow": "Бақылайды",
+  "message-filters/invite": "Студия шақырады",
+  "message-filters/forum": "Форумдағы белсенділік",
+  "message-filters/promotion": "Студия жарнамалары"
+}

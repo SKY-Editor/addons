@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Խթանել համադրողներին",
+  "studio-tools/remove-new": "Հեռացնել կուրատորներին",
+  "studio-tools/leave": "Հեռանալ",
+  "studio-tools/leave-new": "Դուրս գալ ստուդիայից",
+  "studio-tools/promote-btn": "Խթանել",
+  "studio-tools/remove-btn": "Հեռացնել",
+  "studio-tools/leave-confirm": "Իսկապե՞ս ուզում եք լքել այս ստուդիան:",
+  "studio-tools/added-by": "Կոճակն ավելացվել է Scratch Addons դիտարկիչի ընդլայնման կողմից",
+  "studio-tools/invalid-username": "Օգտվողի անունը վավեր չէ:",
+  "studio-tools/not-curator": "Օգտագործողը համադրող չէ:",
+  "studio-tools/401": "Հմմ, թվում է, որ քեզ դա թույլ չեն տալիս: Համոզվեք, որ մուտք եք գործել:",
+  "studio-tools/server-down": "Թվում է, թե Scratch սերվերն անջատված է:",
+  "studio-tools/unknown-error": "Սխալ առաջացավ, նորից փորձեք:",
+  "studio-tools/promoted": "Առաջարկվել է {username} կառավարչի մոտ։",
+  "studio-tools/removed": "Հեռացվել է {username} ստուդիայից։",
+  "studio-tools/max-managers-reached": "Այս ստուդիան հասել է {max} մենեջերի սահմանաչափին:",
+  "studio-tools/too-many-managers": "Նախքան առաջխաղացումը պետք է հեռացնեք որոշ մենեջերների:"
+}

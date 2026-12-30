@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: Eyða 1 munaðarlausri fréttamannablokk?} other {Verkfæri þróunaraðila: Eyða # munaðarlausum fréttamannablokkum?}}",
+  "editor-cleanup-plus/unused-var": "{telja, fleirtala, einn {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} annar {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{telja, fleirtala, einn {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} annar {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Hreinsaðu upp blokkir +"
+}

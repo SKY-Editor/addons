@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "ашылды",
+  "folders/closed-folder": "Қалта",
+  "folders/create-folder": "қалта жасау",
+  "folders/add-to-folder": "қалтаға қосу: {folder}",
+  "folders/rename-folder": "қалтаның атын өзгерту",
+  "folders/remove-folder": "қалтаны жою",
+  "folders/remove-from-folder": "қалтадан алып тастаңыз",
+  "folders/rename-folder-prompt-title": "Қалтаның атын өзгерту",
+  "folders/rename-folder-prompt": "Қалтаның атын өзгерту:",
+  "folders/name-prompt-title": "Қалта жасау",
+  "folders/name-prompt": "Қалта атауы:",
+  "folders/name-not-allowed": "Қалта атауы жарамсыз",
+  "folders/confirm-backpack-folder": "Қалтаны толығымен рюкзакқа сақтау керек пе?",
+  "folders/delete-folder-contents": "қалтадағы барлығын жою",
+  "folders/delete-folder-contents-prompt-title": "Қалтадағы барлығын жою",
+  "folders/delete-sprites-folder-contents-prompt": "Қалтадағы барлық спрайттарды шынымен жойғыңыз келе ме?\n\nЖойылған спрайттарды Өңдеу → Спрайттарды қалпына келтіру тармағына өту арқылы қалпына келтіруге болады.",
+  "folders/delete-costumes-folder-contents-prompt": "Қалтадағы барлық костюмдерді шынымен жойғыңыз келе ме?\n\nЖойылған костюмдерді Өңдеу → Костюмдерді қалпына келтіру тармағына өту арқылы қалпына келтіруге болады.",
+  "folders/delete-sounds-folder-contents-prompt": "Қалтадағы барлық дыбыстарды шынымен жойғыңыз келе ме?\n\nЖойылған дыбыстарды Өңдеу → Дыбыстарды қалпына келтіру тармағына өту арқылы қалпына келтіруге болады."
+}

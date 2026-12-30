@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Thoát đến trang dự án",
+  "disable-auto-save/alert-subtitle": "Thông báo từ tiện ích bổ sung \"Tắt tính năng tự động lưu\"",
+  "disable-auto-save/unsaved-changes": "Bạn có muốn lưu các thay đổi của mình trước khi rời khỏi trình chỉnh sửa không?",
+  "disable-auto-save/save": "Lưu",
+  "disable-auto-save/discard": "Đừng lưu",
+  "disable-auto-save/cancel": "Quay lại"
+}

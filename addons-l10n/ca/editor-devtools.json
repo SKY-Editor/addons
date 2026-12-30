@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Aquesta variable no existeix...",
+  "editor-devtools/replace": "Eines per a desenvolupadors: canvieu tots els {name} d'aquest sprite per a la variable anomenada:",
+  "editor-devtools/paste": "Enganxa",
+  "editor-devtools/copy-all": "Copia-ho tot",
+  "editor-devtools/copy-block": "Bloc de còpia",
+  "editor-devtools/cut-block": "Bloc de tall",
+  "editor-devtools/make-space": "Fer espai",
+  "editor-devtools/swap": "Canvia {var} a Sprite",
+  "editor-devtools/lists": "llistes",
+  "editor-devtools/variables": "variables"
+}

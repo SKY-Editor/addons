@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Reklamējiet kuratorus",
+  "studio-tools/remove-new": "Noņemt kuratorus",
+  "studio-tools/leave": "Aiziet",
+  "studio-tools/leave-new": "Pamet studiju",
+  "studio-tools/promote-btn": "Veicināt",
+  "studio-tools/remove-btn": "Noņemt",
+  "studio-tools/leave-confirm": "Vai tiešām vēlaties pamest šo studiju?",
+  "studio-tools/added-by": "Pogu pievienoja Scratch Addons pārlūkprogrammas paplašinājums",
+  "studio-tools/invalid-username": "Lietotājvārds nav derīgs.",
+  "studio-tools/not-curator": "Lietotājs nav kurators.",
+  "studio-tools/401": "Hmm, šķiet, ka jums tas nav atļauts. Pārliecinieties, vai esat pieteicies.",
+  "studio-tools/server-down": "Šķiet, ka Scratch serveris nedarbojas.",
+  "studio-tools/unknown-error": "Radās problēma. Mēģiniet vēlreiz.",
+  "studio-tools/promoted": "Paaugstināts {username} par vadītāju.",
+  "studio-tools/removed": "Izņemts {username} no studijas.",
+  "studio-tools/max-managers-reached": "Šajā studijā ir sasniegts {max} vadītāju skaita ierobežojums.",
+  "studio-tools/too-many-managers": "Pirms paaugstināšanas jums ir jānoņem daži pārvaldnieki."
+}

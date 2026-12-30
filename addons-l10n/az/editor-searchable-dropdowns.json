@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Bütün spritlər üçün \"{name}\" dəyişəni yaradın",
+  "editor-searchable-dropdowns/createLocalVariable": "Yalnız bu sprite üçün \"{name}\" dəyişəni yaradın",
+  "editor-searchable-dropdowns/createGlobalList": "Bütün spritlər üçün \"{name}\" siyahısını yaradın",
+  "editor-searchable-dropdowns/createLocalList": "Yalnız bu sprite üçün \"{name}\" siyahısını yaradın",
+  "editor-searchable-dropdowns/createBroadcast": "\"{name}\" mesajı yaradın",
+  "editor-searchable-dropdowns/noResults": "Nəticə yoxdur"
+}

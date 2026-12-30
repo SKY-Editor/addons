@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Пераключыць прывязку",
+  "paint-snap/settings": "Налады прывязкі",
+  "paint-snap/snapTo": "Прывязаць да:",
+  "paint-snap/pageEdges": "Краі старонкі",
+  "paint-snap/pageCenter": "Цэнтр старонкі",
+  "paint-snap/pageAxes": "Восі х і у старонкі",
+  "paint-snap/pageCorners": "Куты старонкі",
+  "paint-snap/objectEdges": "Грані прадметаў",
+  "paint-snap/objectCenters": "Цэнтры аб'ектаў",
+  "paint-snap/objectMidlines": "Сярэднія лініі прадметаў",
+  "paint-snap/objectCorners": "Вуглы прадметаў",
+  "paint-snap/snapFrom": "Здымак з:",
+  "paint-snap/boxCenter": "Цэнтр селекцыі",
+  "paint-snap/boxCorners": "Куткі падбору",
+  "paint-snap/boxEdgeMids": "Сярэднія кропкі краю выбару",
+  "paint-snap/threshold": "Шчоўкваючы адлегласць",
+  "paint-snap/on": "Укл",
+  "paint-snap/off": "Выкл"
+}

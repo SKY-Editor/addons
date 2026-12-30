@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Loading...",
+  "forum-search/error": "Flater by it laden fan ScratchDB!",
+  "forum-search/none": "Jo sykopdracht joech gjin resultaten op",
+  "forum-search/username": "Brûkersnamme:",
+  "forum-search/posts-here": "Brûkersberjochten hjir",
+  "forum-search/posts-sitewide": "Meidogger Posts Site-wide",
+  "forum-search/last-edited-by": "Lêst bewurke troch {username} ({datetime})",
+  "forum-search/placeholder": "Sykje berjochten",
+  "forum-search/relevance": "relevânsje",
+  "forum-search/newest": "nijste",
+  "forum-search/oldest": "âldste",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

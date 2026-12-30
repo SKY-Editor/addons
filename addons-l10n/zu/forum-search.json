@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Iyalayisha...",
+  "forum-search/error": "Iphutha ekulayisheni kusuka ku-ScratchDB!",
+  "forum-search/none": "Usesho lwakho alubuyisanga miphumela",
+  "forum-search/username": "Igama lomsebenzisi:",
+  "forum-search/posts-here": "Okuthunyelwe komsebenzisi Lapha",
+  "forum-search/posts-sitewide": "Okuthunyelwe komsebenzisi Isayithi lonke",
+  "forum-search/last-edited-by": "Kugcine ukuhlelwa ngu-{username} ({datetime})",
+  "forum-search/placeholder": "Sesha okuthunyelwe",
+  "forum-search/relevance": "ukuhlobana",
+  "forum-search/newest": "okusha kakhulu",
+  "forum-search/oldest": "endala kunawo wonke",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

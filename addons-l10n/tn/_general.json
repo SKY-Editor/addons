@@ -1,0 +1,13 @@
+{
+  "_locale": "tn",
+  "_locale_name": "Setswana",
+  "_general/blocks/green-flag": "folaga",
+  "_general/blocks/clockwise": "ka fa letlhakoreng la tshupanako",
+  "_general/blocks/anticlockwise": "kgatlhanong le tshupanako",
+  "_general/restore/sprites": "Busetsa Di-Sprite",
+  "_general/restore/costumes": "Busetsa Diaparo",
+  "_general/restore/sounds": "Busetsa Medumo",
+  "_general/meta/managedBySa": "E laolwa ke Scratch Ditlaleletso",
+  "_general/meta/addonSettings": "Diseting tsa Addon",
+  "_general/meta/message-from-sa": "Molaetsa go tswa go Scratch Ditlaleletso"
+}

@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Guherbarek \"{name}\" ji bo hemî spritan biafirîne",
+  "editor-searchable-dropdowns/createLocalVariable": "Guherbara \"{name}\" tenê ji bo vê sprite biafirîne",
+  "editor-searchable-dropdowns/createGlobalList": "Lîsteya \"{name}\" ji bo hemî spritan çêbikin",
+  "editor-searchable-dropdowns/createLocalList": "Lîsteya \"{name}\" tenê ji bo vê sprite biafirîne",
+  "editor-searchable-dropdowns/createBroadcast": "Peyama \"{name}\" biafirîne",
+  "editor-searchable-dropdowns/noResults": "Encam tune"
+}

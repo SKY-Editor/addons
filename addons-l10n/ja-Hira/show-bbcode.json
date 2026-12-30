@@ -1,0 +1,6 @@
+{
+  "show-bbcode/source-button": "ソースを見る",
+  "show-bbcode/source-button-active": "投稿を見る",
+  "show-bbcode/source-button-tooltip": "この投稿のBBコードを表示します。",
+  "show-bbcode/loading": "読み込み中..."
+}

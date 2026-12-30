@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Postavi sličicu",
+  "animated-thumb/dropdown-upload": "Prenesi prilagođenu sličicu",
+  "animated-thumb/added-by": "Gumb je dodao proširenje preglednika Scratch Addons",
+  "animated-thumb/close": "Zatvori",
+  "animated-thumb/successful": "Sličica je prenesena.",
+  "animated-thumb/server-error": "Sličica se ne može učitati zbog Scratch pogreške poslužitelja. Pokušajte ponovno kasnije.",
+  "animated-thumb/error": "Sličica se ne može učitati.",
+  "animated-thumb/too-big": "Datoteka je prevelika.",
+  "animated-thumb/gif": "Projekti s animiranom sličicom možda se neće pojaviti na Scratch naslovnoj stranici i u rezultatima pretraživanja. Svejedno prenijeti?",
+  "animated-thumb/if-unsuccessful": "Ako ovo nije sličica koju ste upravo prenijeli, Scratch poslužitelj možda ima problema. Pričekajte nekoliko sati i pokušajte ponovno."
+}

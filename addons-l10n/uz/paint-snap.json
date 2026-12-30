@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Snapping-ni o'zgartirish",
+  "paint-snap/settings": "Snap sozlamalari",
+  "paint-snap/snapTo": "Quyidagiga yopish:",
+  "paint-snap/pageEdges": "Sahifaning chetlari",
+  "paint-snap/pageCenter": "Sahifaning markazi",
+  "paint-snap/pageAxes": "Sahifa x va y o'qlari",
+  "paint-snap/pageCorners": "Sahifaning burchaklari",
+  "paint-snap/objectEdges": "Ob'ektlarning qirralari",
+  "paint-snap/objectCenters": "Ob'ektlarning markazlari",
+  "paint-snap/objectMidlines": "Ob'ektlarning o'rta chiziqlari",
+  "paint-snap/objectCorners": "Ob'ektlarning burchaklari",
+  "paint-snap/snapFrom": "Surat:",
+  "paint-snap/boxCenter": "Tanlov markazi",
+  "paint-snap/boxCorners": "Tanlov burchaklari",
+  "paint-snap/boxEdgeMids": "Chekka o'rta nuqtalarni tanlash",
+  "paint-snap/threshold": "O'chirish masofasi",
+  "paint-snap/on": "Yoniq",
+  "paint-snap/off": "Oʻchirilgan"
+}

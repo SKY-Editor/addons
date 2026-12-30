@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Scoránaigh Feannadh Oinniún",
+  "onion-skinning/settings": "Socruithe Feannadh Oinniún",
+  "onion-skinning/previous": "cultacha roimhe seo",
+  "onion-skinning/next": "Cultacha seo chugainn",
+  "onion-skinning/opacity": "Teimhneacht (%)",
+  "onion-skinning/opacityStep": "Céim teimhneachta (%)",
+  "onion-skinning/mode": "Mód",
+  "onion-skinning/merge": "Cumaisc",
+  "onion-skinning/tint": "Tint",
+  "onion-skinning/layering": "Cisealú",
+  "onion-skinning/front": "Tosaigh",
+  "onion-skinning/behind": "Taobh thiar"
+}

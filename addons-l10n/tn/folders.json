@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "E butswe",
+  "folders/closed-folder": "Setsholadifaele",
+  "folders/create-folder": "Tlhama setsholadifaele",
+  "folders/add-to-folder": "tsenya mo foltareng: {folder}",
+  "folders/rename-folder": "reina setsholadifaele",
+  "folders/remove-folder": "tlosa setsholadifaele",
+  "folders/remove-from-folder": "tlosa mo foltareng",
+  "folders/rename-folder-prompt-title": "Reina Setsholadifaele",
+  "folders/rename-folder-prompt": "Reina setsholadifaele go nna:",
+  "folders/name-prompt-title": "Tlhama Setsholadifaele",
+  "folders/name-prompt": "Leina la setsholadifaele:",
+  "folders/name-not-allowed": "Leina la setsholadifaele le le sa direng",
+  "folders/confirm-backpack-folder": "Boloka foltara yotlhe mo kgetsaneng?",
+  "folders/delete-folder-contents": "phimola tsotlhe mo foltareng",
+  "folders/delete-folder-contents-prompt-title": "Phimola Tsotlhe mo Setsholadifaeleng",
+  "folders/delete-sprites-folder-contents-prompt": "A o tlhomamisa gore o batla go phimola di-sprite tsotlhe mo foltareng?\n\nDi-sprite tse di phimotsweng di ka busediwa ka go ya kwa go Tseleganya → Busetsa Di-Sprite.",
+  "folders/delete-costumes-folder-contents-prompt": "A o tlhomamisa gore o batla go phimola diaparo tsotlhe mo foltareng?\n\nDiaparo tse di phimotsweng di ka busediwa ka go ya kwa go Tseleganya → Busetsa Diaparo.",
+  "folders/delete-sounds-folder-contents-prompt": "A o netefatsa gore o batla go phimola medumo yotlhe e e mo foltareng?\n\nMedumo e e phimotsweng e ka busediwa ka go ya kwa go Tseleganya → Busetsa Medumo."
+}

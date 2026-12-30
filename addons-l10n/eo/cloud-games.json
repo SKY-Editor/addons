@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Aldonaĵoj - Nubaj ludoj",
+  "cloud-games/no-users": "Neniuj uzantoj nuntempe ludas",
+  "cloud-games/loading": "Ŝargante...",
+  "cloud-games/general-error": "Ne eblis ŝargi projektojn.",
+  "cloud-games/server-error": "Ŝajnas, ke la Scratch servilo havas problemon.",
+  "cloud-games/no-projects": "Ne estas projektoj por montri.",
+  "cloud-games/change-display": "Vi povas elekti kiujn projektojn aŭ studiojn montri ĉi tie en la {settings}.",
+  "cloud-games/change-display-open": "Vi ankaŭ povas klaki \"{buttonName}\" malsupre por aldoni de la nuna langeto.",
+  "cloud-games/change-display-2": "Vi ankaŭ povas malfermi projekton aŭ studion kaj klaki \"Aldoni ĉi tiun projekton\" aŭ \"Aldoni ĉi tiun studion\" butonon en ĉi tiu ŝprucfenestro.",
+  "cloud-games/addon-settings": "aldonaj agordoj",
+  "cloud-games/add-project": "Aldonu ĉi tiun projekton",
+  "cloud-games/add-project-desc": "Klaku por aldoni la projekton de la nuna langeto al la listo.",
+  "cloud-games/add-studio": "Aldonu ĉi tiun studion",
+  "cloud-games/add-studio-desc": "Klaku por aldoni la studion de la nuna langeto al la listo.",
+  "cloud-games/added": "Aldonita!",
+  "cloud-games/fetch-error": "Ne eblis ŝargi nubajn datumojn por ĉi tiu projekto:"
+}

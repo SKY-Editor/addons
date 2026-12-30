@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ναι",
+  "confirm-actions/no": "Όχι",
+  "confirm-actions/share": "Είστε έτοιμοι να μοιραστείτε το έργο σας;",
+  "confirm-actions/unshare": "Είστε βέβαιοι ότι θέλετε να καταργήσετε την κοινή χρήση;",
+  "confirm-actions/follow": "Είστε βέβαιοι ότι θέλετε να ακολουθήσετε αυτόν τον χρήστη;",
+  "confirm-actions/unfollow": "Είστε βέβαιοι ότι θέλετε να καταργήσετε την παρακολούθηση αυτού του χρήστη;",
+  "confirm-actions/accept-invite": "Αποδοχή πρόσκλησης",
+  "confirm-actions/joinstudio": "Είστε βέβαιοι ότι θέλετε να εγγραφείτε σε αυτό το στούντιο;",
+  "confirm-actions/closetopic-title": "Κλείσιμο θέματος",
+  "confirm-actions/closetopic": "Είστε βέβαιοι ότι θέλετε να κλείσετε αυτό το θέμα;",
+  "confirm-actions/cancelcomment-title": "Απόρριψη σχολίου",
+  "confirm-actions/cancelcomment": "Είστε βέβαιοι ότι θέλετε να απορρίψετε το σχόλιό σας;",
+  "confirm-actions/removeproject-title": "Διαγραφή έργου",
+  "confirm-actions/removeproject": "Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτό το έργο;"
+}

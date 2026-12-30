@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus፡ 1 ወላጅ አልባ ዘጋቢ ይሰረዝ?} other {የገንቢ መሳሪያዎች፡ # ወላጅ አልባ ዘጋቢ ብሎኮች ይሰረዙ?}}",
+  "editor-cleanup-plus/unused-var": "{መቁጠር፣ ብዙ፣ አንድ {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} ሌላ {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}}}",
+  "editor-cleanup-plus/unused-list": "{መቁጠር፣ ብዙ፣ አንድ {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} ሌላ {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}}}",
+  "editor-cleanup-plus/clean-plus": "ብሎኮችን + ያጽዱ"
+}

@@ -1,0 +1,16 @@
+{
+  "forum-toolbar/link": "Посилання на:",
+  "forum-toolbar/wp": "Вікіпедія",
+  "forum-toolbar/prompt-wp": "Назва у Вікіпедії:",
+  "forum-toolbar/wiki": "Scratch Wiki",
+  "forum-toolbar/prompt-wiki": "Назва на Scratch Wiki:",
+  "forum-toolbar/google": "Пошук Google",
+  "forum-toolbar/prompt-google": "Ключове слово пошуку:",
+  "forum-toolbar/dictionary": "Dictionary.com",
+  "forum-toolbar/prompt-dictionary": "слово:",
+  "forum-toolbar/center": "центр",
+  "forum-toolbar/code": "Код",
+  "forum-toolbar/prompt-code": "Мова (для виділення):",
+  "forum-toolbar/color": "Колір",
+  "forum-toolbar/prompt-color": "колір:"
+}

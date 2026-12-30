@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "\"केवल इस स्प्राइट के लिए\" में कनवर्ट करें",
+  "swap-local-global/to-global": "\"सभी स्प्राइट्स के लिए\" में कनवर्ट करें",
+  "swap-local-global/cant-convert-to-local": "परिवर्तित नहीं किया जा सकता क्योंकि इसका उपयोग एकाधिक स्प्राइट्स द्वारा किया जाता है: {sprites}",
+  "swap-local-global/cant-convert-cloud": "क्लाउड वेरिएबल्स को केवल इस स्प्राइट में परिवर्तित नहीं किया जा सकता है।",
+  "swap-local-global/cant-convert-stage": "स्टेज में केवल इस स्प्राइट के लिए वेरिएबल नहीं हो सकते।",
+  "swap-local-global/cant-convert-conflict": "परिवर्तित नहीं किया जा सकता क्योंकि यह किसी अन्य स्प्राइट में चर के साथ विरोध करेगा: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "परिवर्तित नहीं किया जा सकता क्योंकि इसका उपयोग किसी अन्य स्प्राइट द्वारा किया जाता है: {sprite}",
+  "swap-local-global/edit-variable-option": "वेरिएबल का नाम बदलें या संपादित करें",
+  "swap-local-global/edit-list-option": "सूची का नाम बदलें या संपादित करें",
+  "swap-local-global/edit-variable-header": "वेरिएबल संपादित करें",
+  "swap-local-global/edit-list-header": "सूची संपादित करें",
+  "swap-local-global/edit": "गुण संपादित करें:"
+}

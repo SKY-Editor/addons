@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "ตั้งค่ารูปขนาดย่อ",
+  "animated-thumb/dropdown-upload": "อัปโหลดภาพขนาดย่อที่กำหนดเอง",
+  "animated-thumb/added-by": "เพิ่มปุ่มโดย Scratch ส่วนขยายเบราว์เซอร์ Addons",
+  "animated-thumb/close": "ปิด",
+  "animated-thumb/successful": "อัปโหลดภาพขนาดย่อแล้ว",
+  "animated-thumb/server-error": "ไม่สามารถอัปโหลดภาพขนาดย่อได้เนื่องจากข้อผิดพลาดของเซิร์ฟเวอร์ Scratch โปรดลองอีกครั้งในภายหลัง",
+  "animated-thumb/error": "ไม่สามารถอัปโหลดภาพขนาดย่อได้",
+  "animated-thumb/too-big": "ไฟล์มีขนาดใหญ่เกินไป",
+  "animated-thumb/gif": "โปรเจ็กต์ที่มีภาพย่อแบบเคลื่อนไหวอาจไม่ปรากฏในหน้าแรกของ Scratch และผลการค้นหา อัพโหลดต่อใช่ไหม?",
+  "animated-thumb/if-unsuccessful": "หากนี่ไม่ใช่ภาพขนาดย่อที่คุณอัปโหลดเมื่อกี้ แสดงว่าเซิร์ฟเวอร์ Scratch อาจมีปัญหา โปรดรอสองสามชั่วโมงแล้วลองอีกครั้ง"
+}

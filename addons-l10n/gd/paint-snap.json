@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Toggle Snapping",
+  "paint-snap/settings": "Roghainnean Snap",
+  "paint-snap/snapTo": "Snap gu:",
+  "paint-snap/pageEdges": "Oirean na duilleige",
+  "paint-snap/pageCenter": "Ionad na duilleige",
+  "paint-snap/pageAxes": "Duilleag x agus y tuaghan",
+  "paint-snap/pageCorners": "Oiseanan na duilleige",
+  "paint-snap/objectEdges": "Iomall nithean",
+  "paint-snap/objectCenters": "Ionadan de nithean",
+  "paint-snap/objectMidlines": "Meadhan-loidhne de nithean",
+  "paint-snap/objectCorners": "Oiseanan de nithean",
+  "paint-snap/snapFrom": "Snap bho:",
+  "paint-snap/boxCenter": "Ionad taghaidh",
+  "paint-snap/boxCorners": "Oiseanan taghaidh",
+  "paint-snap/boxEdgeMids": "Meadhan-phuingean iomall taghaidh",
+  "paint-snap/threshold": "Astar snìomh",
+  "paint-snap/on": "Air adhart",
+  "paint-snap/off": "dheth"
+}

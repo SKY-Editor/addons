@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "დიახ",
+  "confirm-actions/no": "არა",
+  "confirm-actions/share": "მზად ხართ თქვენი პროექტის გასაზიარებლად?",
+  "confirm-actions/unshare": "დარწმუნებული ხართ, რომ გსურთ გააუქმოთ გაზიარება?",
+  "confirm-actions/follow": "დარწმუნებული ხართ, რომ გსურთ ამ მომხმარებლის თვალყურის დევნება?",
+  "confirm-actions/unfollow": "დარწმუნებული ხართ, რომ გსურთ ამ მომხმარებლის თვალის დევნების გაუქმება?",
+  "confirm-actions/accept-invite": "მიიღეთ მოწვევა",
+  "confirm-actions/joinstudio": "დარწმუნებული ხართ, რომ გსურთ შეუერთდეთ ამ სტუდიას?",
+  "confirm-actions/closetopic-title": "დახურეთ თემა",
+  "confirm-actions/closetopic": "დარწმუნებული ხართ, რომ გსურთ ამ თემის დახურვა?",
+  "confirm-actions/cancelcomment-title": "კომენტარის გაუქმება",
+  "confirm-actions/cancelcomment": "დარწმუნებული ხართ, რომ გსურთ თქვენი კომენტარის გაუქმება?",
+  "confirm-actions/removeproject-title": "პროექტის წაშლა",
+  "confirm-actions/removeproject": "დარწმუნებული ხართ, რომ გსურთ ამ პროექტის წაშლა?"
+}

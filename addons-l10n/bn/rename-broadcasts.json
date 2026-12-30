@@ -1,0 +1,5 @@
+{
+  "rename-broadcasts/RENAME_BROADCAST": "বার্তার নাম পরিবর্তন করুন",
+  "rename-broadcasts/RENAME_BROADCAST_TITLE": "সমস্ত \"{name}\" বার্তাগুলির নাম পরিবর্তন করুন:",
+  "rename-broadcasts/RENAME_BROADCAST_MODAL_TITLE": "বার্তার নাম পরিবর্তন করুন"
+}

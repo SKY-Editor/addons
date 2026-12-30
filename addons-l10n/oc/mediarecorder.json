@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Enregistrament",
+  "mediarecorder/stop": "Arrestar l'enregistrament",
+  "mediarecorder/option-title": "Opcions d'enregistrament",
+  "mediarecorder/record-duration": "Acabatz l'enregistrament après:",
+  "mediarecorder/start-delay": "Començatz l'enregistrament après:",
+  "mediarecorder/seconds": "segondas",
+  "mediarecorder/starting-in": "A partir de {secs}...",
+  "mediarecorder/record-audio": "Enregistrar l'àudio del projècte",
+  "mediarecorder/record-mic": "Enregistrar l'àudio del micrò",
+  "mediarecorder/record-audio-description": "Aquò inclutz pas Tèxte-a-Discors.",
+  "mediarecorder/record-after-flag": "Esperatz que lo bandièra verda siá clicat",
+  "mediarecorder/record-until-stop": "Acabatz l'enregistrament quand lo projècte es arrestat",
+  "mediarecorder/record-description": "Enregistratz una vidèo de l'estadi e enregistratz-la sus vòstre ordenador coma un fichièr {extension} après que l'enregistrament siá acabat.",
+  "mediarecorder/record-note": "Nota: Los monitors de variabla, de lista e de reportaire, e tanben las indicacions de demanda seràn pas visibles dins l'enregistrament.",
+  "mediarecorder/start": "Començar",
+  "mediarecorder/cancel": "Anullar",
+  "mediarecorder/added-by": "Ajustat per Scratch Extension del navigador Addons",
+  "mediarecorder/click-flag": "Espèra...",
+  "mediarecorder/click-flag-description": "Clicatz sus la bandièra verda per començar l'enregistrament. Clicatz aicí per arrestar l'enregistrament.",
+  "mediarecorder/record-until-stop-disabled": "Vos cal activar « {afterFlagOption} » per utilizar aquesta opcion."
+}

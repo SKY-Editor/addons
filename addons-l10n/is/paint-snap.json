@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Víxla Snapping",
+  "paint-snap/settings": "Snap Stillingar",
+  "paint-snap/snapTo": "Smella á:",
+  "paint-snap/pageEdges": "Brúnir síðunnar",
+  "paint-snap/pageCenter": "Miðja síðunnar",
+  "paint-snap/pageAxes": "Síða x og y ásar",
+  "paint-snap/pageCorners": "Horn síðunnar",
+  "paint-snap/objectEdges": "Brúnir hluta",
+  "paint-snap/objectCenters": "Miðstöðvar hluta",
+  "paint-snap/objectMidlines": "Miðlínur hluta",
+  "paint-snap/objectCorners": "Horn af hlutum",
+  "paint-snap/snapFrom": "Smelltu frá:",
+  "paint-snap/boxCenter": "Miðstöð val",
+  "paint-snap/boxCorners": "Horn val",
+  "paint-snap/boxEdgeMids": "Miðpunktar valbrún",
+  "paint-snap/threshold": "Smelltu fjarlægð",
+  "paint-snap/on": "Á",
+  "paint-snap/off": "Slökkt"
+}

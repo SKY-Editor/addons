@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "เปิดแล้ว",
+  "folders/closed-folder": "โฟลเดอร์",
+  "folders/create-folder": "สร้างโฟลเดอร์",
+  "folders/add-to-folder": "เพิ่มไปยังโฟลเดอร์: {folder}",
+  "folders/rename-folder": "เปลี่ยนชื่อโฟลเดอร์",
+  "folders/remove-folder": "ลบโฟลเดอร์",
+  "folders/remove-from-folder": "ลบออกจากโฟลเดอร์",
+  "folders/rename-folder-prompt-title": "เปลี่ยนชื่อโฟลเดอร์",
+  "folders/rename-folder-prompt": "เปลี่ยนชื่อโฟลเดอร์เป็น:",
+  "folders/name-prompt-title": "สร้างโฟลเดอร์",
+  "folders/name-prompt": "ชื่อโฟลเดอร์:",
+  "folders/name-not-allowed": "ชื่อโฟลเดอร์ไม่ถูกต้อง",
+  "folders/confirm-backpack-folder": "บันทึกทั้งโฟลเดอร์ลงในกระเป๋าเป้สะพายหลังใช่ไหม",
+  "folders/delete-folder-contents": "ลบทั้งหมดในโฟลเดอร์",
+  "folders/delete-folder-contents-prompt-title": "ลบทั้งหมดในโฟลเดอร์",
+  "folders/delete-sprites-folder-contents-prompt": "คุณแน่ใจหรือไม่ว่าต้องการลบสไปรท์ทั้งหมดในโฟลเดอร์\n\nสไปรท์ที่ถูกลบสามารถกู้คืนได้โดยไปที่แก้ไข → กู้คืนสไปรท์",
+  "folders/delete-costumes-folder-contents-prompt": "คุณแน่ใจหรือไม่ว่าต้องการลบเครื่องแต่งกายทั้งหมดในโฟลเดอร์\n\nเครื่องแต่งกายที่ถูกลบสามารถกู้คืนได้โดยไปที่แก้ไข → กู้คืนเครื่องแต่งกาย",
+  "folders/delete-sounds-folder-contents-prompt": "คุณแน่ใจหรือไม่ว่าต้องการลบเสียงทั้งหมดในโฟลเดอร์\n\nเสียงที่ถูกลบสามารถกู้คืนได้โดยไปที่แก้ไข → กู้คืนเสียง"
+}

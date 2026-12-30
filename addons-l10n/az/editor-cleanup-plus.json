@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: 1 yetim müxbir bloku silinsin?} other {Tərtibatçı alətləri: # yetim reportyor bloku silinsin?}}",
+  "editor-cleanup-plus/unused-var": "{saymaq, cəm, bir {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} digər {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{saymaq, cəm, bir {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} digər {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Blokları təmizləyin +"
+}

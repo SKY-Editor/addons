@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Kuratoran pêşve bibin",
+  "studio-tools/remove-new": "Kuratoran rakin",
+  "studio-tools/leave": "Bihêle",
+  "studio-tools/leave-new": "Ji Studio derkeve",
+  "studio-tools/promote-btn": "Pêşvebirin",
+  "studio-tools/remove-btn": "Rakirin",
+  "studio-tools/leave-confirm": "Ma hûn guman dikin ku hûn ji vê studyoyê derkevin?",
+  "studio-tools/added-by": "Bişkok ji hêla Scratch Zêdekirina geroka pêvekirî ve hatî zêdekirin",
+  "studio-tools/invalid-username": "Navê bikarhêner ne derbasdar e.",
+  "studio-tools/not-curator": "Bikarhêner ne kurator e.",
+  "studio-tools/401": "Hmm, wusa dixuye ku hûn destûr nadin ku hûn wiya bikin. Piştrast bike ku tu têkevî.",
+  "studio-tools/server-down": "Wusa dixuye ku servera Scratch daketiye.",
+  "studio-tools/unknown-error": "Tiştek xelet derket, dîsa biceribîne.",
+  "studio-tools/promoted": "Ji gerînendeyê re {username} hate pêşve xistin.",
+  "studio-tools/removed": "Ji studyoyê {username} hat derxistin.",
+  "studio-tools/max-managers-reached": "Vê studyoyê gihîştiye sînorê {max} rêveberan.",
+  "studio-tools/too-many-managers": "Berî teşwîqkirinê divê hûn hin rêvebiran derxînin."
+}

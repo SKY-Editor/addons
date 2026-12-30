@@ -1,0 +1,9 @@
+{
+  "blocks2image/saveAll": "บันทึกทั้งหมดเป็นรูปภาพ",
+  "blocks2image/save": "บันทึกเป็นรูปภาพ",
+  "blocks2image/modalTitle": "บันทึกเป็นรูปภาพ",
+  "blocks2image/clipboard": "คัดลอก",
+  "blocks2image/svg": "ดาวน์โหลดเป็น SVG",
+  "blocks2image/png": "ดาวน์โหลดเป็น PNG",
+  "blocks2image/loading": "กำลังโหลดตัวอย่าง..."
+}

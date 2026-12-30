@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importēt un pārdēvēt",
+  "asset-conflict-dialog/replace": "Importēt un aizstāt",
+  "asset-conflict-dialog/skip": "Izlaist un neimportēt",
+  "asset-conflict-dialog/applyToAll": "Dariet to visiem konfliktiem",
+  "asset-conflict-dialog/dialogText": "Īpašums ar nosaukumu {fileName} jau pastāv.",
+  "asset-conflict-dialog/title": "Pārdēvēt, aizstāt vai izlaist līdzekļus"
+}

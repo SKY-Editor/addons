@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Projeyên lêgerînê",
+  "search-my-stuff/studio-placeholder": "Li studyoyan bigerin",
+  "search-my-stuff/trash-placeholder": "çopê bigerin",
+  "search-my-stuff/search-by": "Bigerin",
+  "search-my-stuff/progress-header": "Lêgerîn...",
+  "search-my-stuff/progress-tip": "{number, plural, one {Heta niha 1 babetek hatiye lêgerîn.} other {# hêman heta niha hatin lêgerîn.}}",
+  "search-my-stuff/load-more-header": "Tiştê ku me heta niha dîtiye ev e.",
+  "search-my-stuff/load-more-tip": "Ger we tiştê ku hûn lê digeriyan nedît, biceribînin ku bêtir bar bikin an jî pelika \"Lêgerîn By\" biguhezînin da ku li komek projeyên cihê bigerin.\nHeke hûn gelek encamên nexwestî distînin, biceribînin ku lêgerîna xwe taybetîtir bikin.",
+  "search-my-stuff/end-header": "Tiştê ku me ji bo lêgerîna we dît ev e.",
+  "search-my-stuff/end-tip": "Ger we tiştê ku hûn lê digeriyan nedît, xeletiyên tîpan kontrol bikin an peyva lêgerîna xwe biguherînin.",
+  "search-my-stuff/no-results-header": "Me ji bo lêgerîna te tu hevber nedît.",
+  "search-my-stuff/no-results-tip": "Ji bo tîpan kontrol bikin an jî biceribînin ku peyvên lêgerîna xwe biguhezînin."
+}

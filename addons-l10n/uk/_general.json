@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "англійська",
+  "_general/blocks/green-flag": "прапор",
+  "_general/blocks/clockwise": "за годинниковою стрілкою",
+  "_general/blocks/anticlockwise": "проти годинникової стрілки",
+  "_general/restore/sprites": "Відновлення спрайтів",
+  "_general/restore/costumes": "Відновити костюми",
+  "_general/restore/sounds": "Відновити звуки",
+  "_general/meta/managedBySa": "Керується Scratch Addons",
+  "_general/meta/addonSettings": "Налаштування доповнення",
+  "_general/meta/message-from-sa": "Повідомлення від Scratch Addons"
+}

@@ -1,0 +1,13 @@
+{
+  "_locale": "vi",
+  "_locale_name": "Tiếng Anh",
+  "_general/blocks/green-flag": "cờ",
+  "_general/blocks/clockwise": "theo chiều kim đồng hồ",
+  "_general/blocks/anticlockwise": "ngược chiều kim đồng hồ",
+  "_general/restore/sprites": "Khôi phục các họa tiết",
+  "_general/restore/costumes": "Khôi phục trang phục",
+  "_general/restore/sounds": "Khôi phục âm thanh",
+  "_general/meta/managedBySa": "Được quản lý bởi Scratch Addons",
+  "_general/meta/addonSettings": "Cài đặt bổ trợ",
+  "_general/meta/message-from-sa": "Tin nhắn từ Scratch Addons"
+}

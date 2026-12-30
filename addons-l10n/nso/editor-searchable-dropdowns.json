@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Bopa phetogo \"{name}\" bakeng sa di-sprite ka moka",
+  "editor-searchable-dropdowns/createLocalVariable": "Hlama phetogo \"{name}\" bakeng sa sprite ye fela",
+  "editor-searchable-dropdowns/createGlobalList": "Theha lenaneo \"{name}\" bakeng sa sprites tsohle",
+  "editor-searchable-dropdowns/createLocalList": "Theha lenaneo \"{name}\" bakeng sa sprite ena feela",
+  "editor-searchable-dropdowns/createBroadcast": "Hlama molaetša \"{name}\".",
+  "editor-searchable-dropdowns/noResults": "Ga go na dipoelo"
+}

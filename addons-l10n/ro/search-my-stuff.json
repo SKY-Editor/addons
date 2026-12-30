@@ -1,1 +1,14 @@
-{"search-my-stuff/project-placeholder":"Caută proiecte","search-my-stuff/studio-placeholder":"Caută studiouri","search-my-stuff/trash-placeholder":"Caută în gunoi","search-my-stuff/search-by":"Caută după","search-my-stuff/progress-header":"Se caută...","search-my-stuff/progress-tip":"{number, plural, one {1 item căutat până acum.} few {# itemi căutate până acum.} other {# de itemi căutate până acum.}}"}
+{
+  "search-my-stuff/project-placeholder": "Caută proiecte",
+  "search-my-stuff/studio-placeholder": "Caută studiouri",
+  "search-my-stuff/trash-placeholder": "Caută în gunoi",
+  "search-my-stuff/search-by": "Caută după",
+  "search-my-stuff/progress-header": "Se caută...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 item căutat până acum.} few {# itemi căutate până acum.} other {# de itemi căutate până acum.}}",
+  "search-my-stuff/load-more-header": "Atât am găsit până acum.",
+  "search-my-stuff/load-more-tip": "Dacă nu ați găsit ceea ce căutați, încercați să încărcați mai multe sau să modificați meniul derulant Căutare după pentru a căuta diferite seturi de proiecte.\nDacă obțineți o mulțime de rezultate nedorite, încercați să faceți căutarea mai precisă.",
+  "search-my-stuff/end-header": "Asta e tot ce am găsit pentru căutarea ta.",
+  "search-my-stuff/end-tip": "Dacă nu ați găsit ceea ce căutați, verificați dacă există greșeli de scriere sau modificați formularea căutării.",
+  "search-my-stuff/no-results-header": "Nu am găsit nicio potrivire pentru căutarea dvs.",
+  "search-my-stuff/no-results-tip": "Verificați dacă există greșeli de scriere sau încercați să schimbați termenii de căutare."
+}

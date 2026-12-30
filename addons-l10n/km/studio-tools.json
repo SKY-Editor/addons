@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "ផ្សព្វផ្សាយអ្នកថែរក្សា",
+  "studio-tools/remove-new": "លុបអ្នកថែរក្សា",
+  "studio-tools/leave": "ចាកចេញ",
+  "studio-tools/leave-new": "ចាកចេញពីស្ទូឌីយោ",
+  "studio-tools/promote-btn": "ផ្សព្វផ្សាយ",
+  "studio-tools/remove-btn": "ដកចេញ",
+  "studio-tools/leave-confirm": "តើអ្នកប្រាកដថាចង់ចាកចេញពីស្ទូឌីយ៉ូនេះទេ?",
+  "studio-tools/added-by": "ប៊ូតុងត្រូវបានបន្ថែមដោយ Scratch ផ្នែកបន្ថែមកម្មវិធីរុករកតាមអ៊ីនធឺណិត Addons",
+  "studio-tools/invalid-username": "ឈ្មោះ​អ្នក​ប្រើ​មិន​ត្រឹមត្រូវ។",
+  "studio-tools/not-curator": "អ្នកប្រើប្រាស់មិនមែនជាអ្នកថែរក្សាទេ។",
+  "studio-tools/401": "ហ៊ឺ វាហាក់ដូចជាអ្នកមិនត្រូវបានអនុញ្ញាតឱ្យធ្វើដូច្នោះទេ។ ត្រូវប្រាកដថាអ្នកបានចូល។",
+  "studio-tools/server-down": "វាហាក់ដូចជាម៉ាស៊ីនមេ Scratch ធ្លាក់ចុះ។",
+  "studio-tools/unknown-error": "មានអ្វីមួយខុសប្រក្រតី សូមព្យាយាមម្តងទៀត។",
+  "studio-tools/promoted": "បានដំឡើងឋានៈ {username} ដល់អ្នកគ្រប់គ្រង។",
+  "studio-tools/removed": "បានយក {username} ចេញពីស្ទូឌីយ៉ូ។",
+  "studio-tools/max-managers-reached": "ស្ទូឌីយោនេះបានឈានដល់ដែនកំណត់នៃអ្នកគ្រប់គ្រង {max} ។",
+  "studio-tools/too-many-managers": "អ្នកត្រូវដកអ្នកគ្រប់គ្រងមួយចំនួនចេញ មុនពេលផ្សព្វផ្សាយ។"
+}

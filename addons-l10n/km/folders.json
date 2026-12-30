@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "បានបើក",
+  "folders/closed-folder": "ថតឯកសារ",
+  "folders/create-folder": "បង្កើតថតឯកសារ",
+  "folders/add-to-folder": "បន្ថែមទៅថតឯកសារ៖ {folder}",
+  "folders/rename-folder": "ប្តូរឈ្មោះថត",
+  "folders/remove-folder": "យកថតចេញ",
+  "folders/remove-from-folder": "យកចេញពីថត",
+  "folders/rename-folder-prompt-title": "ប្តូរឈ្មោះថតឯកសារ",
+  "folders/rename-folder-prompt": "ប្តូរឈ្មោះថតទៅជា៖",
+  "folders/name-prompt-title": "បង្កើត Folder",
+  "folders/name-prompt": "ឈ្មោះ​ថត៖",
+  "folders/name-not-allowed": "ឈ្មោះ​ថត​មិន​ត្រឹមត្រូវ",
+  "folders/confirm-backpack-folder": "រក្សាទុកថតទាំងមូលទៅកាបូបស្ពាយ?",
+  "folders/delete-folder-contents": "លុបទាំងអស់នៅក្នុងថតឯកសារ",
+  "folders/delete-folder-contents-prompt-title": "លុបទាំងអស់នៅក្នុងថតឯកសារ",
+  "folders/delete-sprites-folder-contents-prompt": "តើអ្នកប្រាកដថាចង់លុប sprites ទាំងអស់នៅក្នុងថតឯកសារ?\n \n sprites ដែលបានលុបអាចត្រូវបានស្ដារឡើងវិញដោយចូលទៅកាន់ កែសម្រួល → ស្តារ Sprites ។",
+  "folders/delete-costumes-folder-contents-prompt": "តើ​អ្នក​ប្រាកដ​ជា​ចង់​លុប​សំលៀកបំពាក់​ទាំងអស់​ក្នុង​ថត​ឬ?\n\nសំលៀកបំពាក់​ដែល​បាន​លុប​អាច​ត្រូវ​បាន​ស្ដារ​ឡើង​វិញ​ដោយ​ចូល​ទៅ Edit → Restore Costumes។",
+  "folders/delete-sounds-folder-contents-prompt": "តើ​អ្នក​ប្រាកដ​ជា​ចង់​លុប​សំឡេង​ទាំង​អស់​ក្នុង​ថត​ឬ?\n\nសំឡេង​ដែល​បាន​លុប​អាច​ត្រូវ​បាន​ស្ដារ​ឡើង​វិញ​ដោយ​ចូល​ទៅ​កាន់ Edit → Restore Sounds។"
+}

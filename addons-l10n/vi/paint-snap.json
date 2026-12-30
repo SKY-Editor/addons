@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Chuyển đổi chụp nhanh",
+  "paint-snap/settings": "Cài đặt chụp nhanh",
+  "paint-snap/snapTo": "Bám vào:",
+  "paint-snap/pageEdges": "Các cạnh của trang",
+  "paint-snap/pageCenter": "Trung tâm của trang",
+  "paint-snap/pageAxes": "Trục trang x và y",
+  "paint-snap/pageCorners": "Các góc của trang",
+  "paint-snap/objectEdges": "Các cạnh của đồ vật",
+  "paint-snap/objectCenters": "Tâm của các vật thể",
+  "paint-snap/objectMidlines": "Đường giữa của vật thể",
+  "paint-snap/objectCorners": "Các góc của đồ vật",
+  "paint-snap/snapFrom": "Chụp từ:",
+  "paint-snap/boxCenter": "Trung tâm tuyển chọn",
+  "paint-snap/boxCorners": "Các góc lựa chọn",
+  "paint-snap/boxEdgeMids": "Điểm giữa của cạnh lựa chọn",
+  "paint-snap/threshold": "Khoảng cách chụp",
+  "paint-snap/on": "Bật",
+  "paint-snap/off": "Tắt"
+}

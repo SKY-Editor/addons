@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Ochilgan",
+  "folders/closed-folder": "Jild",
+  "folders/create-folder": "papka yaratish",
+  "folders/add-to-folder": "jildga qo'shish: {folder}",
+  "folders/rename-folder": "papka nomini o'zgartiring",
+  "folders/remove-folder": "jildni olib tashlang",
+  "folders/remove-from-folder": "jilddan olib tashlang",
+  "folders/rename-folder-prompt-title": "Jild nomini o'zgartirish",
+  "folders/rename-folder-prompt": "Jild nomini o'zgartiring:",
+  "folders/name-prompt-title": "Jild yaratish",
+  "folders/name-prompt": "Jild nomi:",
+  "folders/name-not-allowed": "Jild nomi noto‘g‘ri",
+  "folders/confirm-backpack-folder": "Butun jild ryukzakka saqlansinmi?",
+  "folders/delete-folder-contents": "papkadagi hammasini o'chirib tashlang",
+  "folders/delete-folder-contents-prompt-title": "Jilddagi hammasini o'chirish",
+  "folders/delete-sprites-folder-contents-prompt": "Haqiqatan ham jilddagi barcha spritlarni oʻchirib tashlamoqchimisiz?\n\nOʻchirilgan spritlarni Tahrirlash → Spritlarni tiklash boʻlimiga oʻtish orqali tiklash mumkin.",
+  "folders/delete-costumes-folder-contents-prompt": "Haqiqatan ham jilddagi barcha kostyumlarni oʻchirib tashlamoqchimisiz?\n\nOʻchirilgan kostyumlarni Tahrirlash → Kostyumlarni tiklash boʻlimiga oʻtish orqali tiklash mumkin.",
+  "folders/delete-sounds-folder-contents-prompt": "Haqiqatan ham jilddagi barcha tovushlarni oʻchirib tashlamoqchimisiz?\n\nOʻchirilgan tovushlarni Tahrirlash → Ovozlarni tiklash boʻlimiga oʻtish orqali tiklash mumkin."
+}

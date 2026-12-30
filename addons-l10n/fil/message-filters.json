@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Ipakita ang mga mensahe mula sa:",
+  "message-filters/studio": "Aktibidad sa studio",
+  "message-filters/comment": "Mga komento",
+  "message-filters/favorite": "Mga paborito",
+  "message-filters/love": "Nagmamahal",
+  "message-filters/remix": "Mga remix",
+  "message-filters/follow": "Sumusunod",
+  "message-filters/invite": "Mga imbitasyon sa studio",
+  "message-filters/forum": "Aktibidad sa forum",
+  "message-filters/promotion": "Mga promo sa studio"
+}

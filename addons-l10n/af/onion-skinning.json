@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Wissel uieskil",
+  "onion-skinning/settings": "Instellings vir uieskil",
+  "onion-skinning/previous": "Vorige kostuums",
+  "onion-skinning/next": "Volgende kostuums",
+  "onion-skinning/opacity": "Deursigtigheid (%)",
+  "onion-skinning/opacityStep": "Ondeursigtigheidstap (%)",
+  "onion-skinning/mode": "Modus",
+  "onion-skinning/merge": "Voeg saam",
+  "onion-skinning/tint": "Tint",
+  "onion-skinning/layering": "Gelaagdheid",
+  "onion-skinning/front": "Voorkant",
+  "onion-skinning/behind": "Agter"
+}

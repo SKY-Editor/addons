@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Inapakia...",
+  "forum-search/error": "Hitilafu katika upakiaji kutoka ScratchDB!",
+  "forum-search/none": "Utafutaji wako haukuleta matokeo",
+  "forum-search/username": "Jina la mtumiaji:",
+  "forum-search/posts-here": "Machapisho ya Mtumiaji Hapa",
+  "forum-search/posts-sitewide": "Machapisho ya Mtumiaji Tovuti nzima",
+  "forum-search/last-edited-by": "Ilihaririwa mwisho na {username} ({datetime})",
+  "forum-search/placeholder": "Tafuta machapisho",
+  "forum-search/relevance": "umuhimu",
+  "forum-search/newest": "mpya zaidi",
+  "forum-search/oldest": "kongwe",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

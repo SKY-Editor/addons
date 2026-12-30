@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Salir a la página del proyecto",
+  "disable-auto-save/alert-subtitle": "Mensaje del complemento \"Desactivar guardado automático\"",
+  "disable-auto-save/unsaved-changes": "¿Quieres guardar tus cambios antes de salir del editor?",
+  "disable-auto-save/save": "Guardar",
+  "disable-auto-save/discard": "no guardar",
+  "disable-auto-save/cancel": "Atrás"
+}

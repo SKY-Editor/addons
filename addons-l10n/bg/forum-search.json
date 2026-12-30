@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Зареждане...",
+  "forum-search/error": "Грешка при зареждане от ScratchDB!",
+  "forum-search/none": "Вашето търсене не даде резултати",
+  "forum-search/username": "потребителско име:",
+  "forum-search/posts-here": "Потребителски публикации тук",
+  "forum-search/posts-sitewide": "Потребителски публикации в целия сайт",
+  "forum-search/last-edited-by": "Последно редактирано от {username} ({datetime})",
+  "forum-search/placeholder": "Търсене на публикации",
+  "forum-search/relevance": "уместност",
+  "forum-search/newest": "най-новите",
+  "forum-search/oldest": "най-старият",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

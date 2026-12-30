@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Notiek ielāde...",
+  "forum-search/error": "Ielādējot no ScratchDB, radās kļūda!",
+  "forum-search/none": "Jūsu meklēšana nedeva nekādus rezultātus",
+  "forum-search/username": "Lietotājvārds:",
+  "forum-search/posts-here": "Lietotāju ziņas šeit",
+  "forum-search/posts-sitewide": "Lietotāju ziņas visā vietnē",
+  "forum-search/last-edited-by": "Pēdējo reizi rediģēja {username} ({datetime})",
+  "forum-search/placeholder": "Meklēt ziņas",
+  "forum-search/relevance": "atbilstība",
+  "forum-search/newest": "jaunākais",
+  "forum-search/oldest": "vecākais",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

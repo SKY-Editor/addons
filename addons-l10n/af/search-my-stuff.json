@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Soek projekte",
+  "search-my-stuff/studio-placeholder": "Soek ateljees",
+  "search-my-stuff/trash-placeholder": "Soek asblik",
+  "search-my-stuff/search-by": "Soek deur",
+  "search-my-stuff/progress-header": "Soek tans …",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 item tot dusver gesoek.} other {# items is tot dusver gesoek.}}",
+  "search-my-stuff/load-more-header": "Dit is al wat ons tot dusver gevind het.",
+  "search-my-stuff/load-more-tip": "As jy nie gekry het waarna jy gesoek het nie, probeer om meer te laai of die Soek deur aftreklys te verander om verskillende stelle projekte te soek.\nAs jy baie ongewenste resultate kry, probeer om jou soektog meer spesifiek te maak.",
+  "search-my-stuff/end-header": "Dit is al wat ons gevind het vir jou soektog.",
+  "search-my-stuff/end-tip": "As jy nie gekry het waarna jy gesoek het nie, kyk vir tikfoute of verander jou soektog se bewoording.",
+  "search-my-stuff/no-results-header": "Ons kon geen passings vir jou soektog vind nie.",
+  "search-my-stuff/no-results-tip": "Kyk vir tikfoute of probeer om jou soekterme te verander."
+}

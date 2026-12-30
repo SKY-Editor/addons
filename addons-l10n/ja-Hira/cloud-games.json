@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch アドオン - クラウド ゲーム",
+  "cloud-games/no-users": "現在プレイしているユーザーはいません",
+  "cloud-games/loading": "読み込み中...",
+  "cloud-games/general-error": "プロジェクトをロードできませんでした。",
+  "cloud-games/server-error": "Scratch サーバーに問題があるようです。",
+  "cloud-games/no-projects": "表示するプロジェクトはありません。",
+  "cloud-games/change-display": "ここ {settings} で表示するプロジェクトまたはスタジオを選択できます。",
+  "cloud-games/change-display-open": "下の「{buttonName}」をクリックして現在のタブから追加することもできます。",
+  "cloud-games/change-display-2": "プロジェクトまたはスタジオを開いて、このポップアップの「このプロジェクトを追加」または「このスタジオを追加」ボタンをクリックすることもできます。",
+  "cloud-games/addon-settings": "アドオン設定",
+  "cloud-games/add-project": "このプロジェクトを追加",
+  "cloud-games/add-project-desc": "クリックすると、現在のタブからリストにプロジェクトが追加されます。",
+  "cloud-games/add-studio": "このスタジオを追加",
+  "cloud-games/add-studio-desc": "クリックして、現在のタブからリストにスタジオを追加します。",
+  "cloud-games/added": "追加した！",
+  "cloud-games/fetch-error": "このプロジェクトのクラウド データをロードできませんでした:"
+}

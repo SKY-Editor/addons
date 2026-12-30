@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Ukuhlanza Okungeziwe: Susa ibhulokhi yentatheli eyizintandane engu-1?} other {Amathuluzi kanjiniyela: Susa amabhulokhi wezintatheli eziyizintandane ezingu-#?}}",
+  "editor-cleanup-plus/unused-var": "{ibala, ubuningi, eyodwa {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} enye {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{ibala, ubuningi, eyodwa {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} enye {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Hlanza ama-Blocks +"
+}

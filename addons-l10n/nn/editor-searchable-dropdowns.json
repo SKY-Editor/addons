@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Lag variabel \"{name}\" for alle sprites",
+  "editor-searchable-dropdowns/createLocalVariable": "Lag variabelen \"{name}\" kun for denne spriten",
+  "editor-searchable-dropdowns/createGlobalList": "Lag liste \"{name}\" for alle sprites",
+  "editor-searchable-dropdowns/createLocalList": "Lag liste \"{name}\" kun for denne spriten",
+  "editor-searchable-dropdowns/createBroadcast": "Opprett melding \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Ingen resultater"
+}

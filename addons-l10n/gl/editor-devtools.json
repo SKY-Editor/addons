@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Esa variable non existe...",
+  "editor-devtools/replace": "Ferramentas para programadores: cambia todas as {name} deste sprite pola variable chamada:",
+  "editor-devtools/paste": "Pegar",
+  "editor-devtools/copy-all": "Copiar todo",
+  "editor-devtools/copy-block": "Copiar bloque",
+  "editor-devtools/cut-block": "Bloque de corte",
+  "editor-devtools/make-space": "Fai espazo",
+  "editor-devtools/swap": "Cambia {var} en Sprite",
+  "editor-devtools/lists": "listas",
+  "editor-devtools/variables": "variables"
+}

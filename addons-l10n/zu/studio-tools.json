@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Nyusa ama-Curators",
+  "studio-tools/remove-new": "Susa ama-Curators",
+  "studio-tools/leave": "Hamba",
+  "studio-tools/leave-new": "Shiya Isitudiyo",
+  "studio-tools/promote-btn": "Nyusa",
+  "studio-tools/remove-btn": "Susa",
+  "studio-tools/leave-confirm": "Uqinisekile ukuthi ufuna ukusishiya lesi situdiyo?",
+  "studio-tools/added-by": "Inkinobho yengezwe yi-Scratch Isandiso sesiphequluli se-Addons",
+  "studio-tools/invalid-username": "Igama lomsebenzisi alivumelekile.",
+  "studio-tools/not-curator": "Umsebenzisi akayena umlondolozi.",
+  "studio-tools/401": "Hmm, kubonakala sengathi awuvunyelwe ukwenza lokho. Qiniseka ukuthi ungenile.",
+  "studio-tools/server-down": "Kubonakala sengathi iseva ye-Scratch iphansi.",
+  "studio-tools/unknown-error": "Kukhona okungahambanga kahle, zama futhi.",
+  "studio-tools/promoted": "Unyuselwe {username} waba umphathi.",
+  "studio-tools/removed": "Kususiwe {username} esitudiyo.",
+  "studio-tools/max-managers-reached": "Lesi situdiyo sifinyelele umkhawulo wabaphathi {max}.",
+  "studio-tools/too-many-managers": "Kufanele ususe abanye abaphathi ngaphambi kokuphromotha."
+}

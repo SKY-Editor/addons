@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch დამატებები - ღრუბლოვანი თამაშები",
+  "cloud-games/no-users": "ამჟამად არ თამაშობს მომხმარებელი",
+  "cloud-games/loading": "იტვირთება...",
+  "cloud-games/general-error": "პროექტების ჩატვირთვა ვერ მოხერხდა.",
+  "cloud-games/server-error": "როგორც ჩანს, Scratch სერვერს პრობლემა აქვს.",
+  "cloud-games/no-projects": "საჩვენებელი პროექტები არ არის.",
+  "cloud-games/change-display": "თქვენ შეგიძლიათ აირჩიოთ რომელი პროექტები ან სტუდიები აჩვენოთ აქ {settings}-ში.",
+  "cloud-games/change-display-open": "თქვენ ასევე შეგიძლიათ დააწკაპუნოთ „{buttonName}“-ზე ქვემოთ, რათა დაამატოთ მიმდინარე ჩანართიდან.",
+  "cloud-games/change-display-2": "თქვენ ასევე შეგიძლიათ გახსნათ პროექტი ან სტუდია და დააწკაპუნოთ \"ამ პროექტის დამატება\" ან \"ამ სტუდიის დამატება\" ღილაკზე ამ ამომხტარ ფანჯარაში.",
+  "cloud-games/addon-settings": "დანამატის პარამეტრები",
+  "cloud-games/add-project": "დაამატეთ ეს პროექტი",
+  "cloud-games/add-project-desc": "დააწკაპუნეთ პროექტის დასამატებლად მიმდინარე ჩანართიდან სიაში.",
+  "cloud-games/add-studio": "დაამატეთ ეს სტუდია",
+  "cloud-games/add-studio-desc": "დააწკაპუნეთ სტუდიის დასამატებლად მიმდინარე ჩანართიდან სიაში.",
+  "cloud-games/added": "დამატებულია!",
+  "cloud-games/fetch-error": "ამ პროექტის ღრუბლოვანი მონაცემების ჩატვირთვა ვერ მოხერხდა:"
+}

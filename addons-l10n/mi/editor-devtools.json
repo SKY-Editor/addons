@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Karekau taua taurangi i te noho...",
+  "editor-devtools/replace": "Utauta kaiwhakawhanake: Hurihia {name} katoa i roto i tenei sprite mo te taurangi kua whakaingoatia:",
+  "editor-devtools/paste": "Whakapiri",
+  "editor-devtools/copy-all": "Tārua Katoa",
+  "editor-devtools/copy-block": "Poraka Tārua",
+  "editor-devtools/cut-block": "Tapahia Poraka",
+  "editor-devtools/make-space": "Hanga Mokowā",
+  "editor-devtools/swap": "Hurihia {var} ki te Sprite",
+  "editor-devtools/lists": "rārangi",
+  "editor-devtools/variables": "taurangi"
+}

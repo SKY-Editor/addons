@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Bascular l'encastre",
+  "paint-snap/settings": "Paramètres de Snap",
+  "paint-snap/snapTo": "Encastrar a:",
+  "paint-snap/pageEdges": "Bòrds de la pagina",
+  "paint-snap/pageCenter": "Centre de la pagina",
+  "paint-snap/pageAxes": "Axes de pagina x e y",
+  "paint-snap/pageCorners": "Racons de la pagina",
+  "paint-snap/objectEdges": "Bòrds d'objèctes",
+  "paint-snap/objectCenters": "Centres d'objèctes",
+  "paint-snap/objectMidlines": "Linhas mejanas dels objèctes",
+  "paint-snap/objectCorners": "Cantons d'objèctes",
+  "paint-snap/snapFrom": "Prenètz dempuèi:",
+  "paint-snap/boxCenter": "Centre de seleccion",
+  "paint-snap/boxCorners": "Cantons de seleccion",
+  "paint-snap/boxEdgeMids": "Punts mejans de bòrd de seleccion",
+  "paint-snap/threshold": "Distància de presa",
+  "paint-snap/on": "Sus",
+  "paint-snap/off": "Desactivat"
+}

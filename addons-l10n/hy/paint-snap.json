@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Միացնել Snapping-ը",
+  "paint-snap/settings": "Snap-ի կարգավորումներ",
+  "paint-snap/snapTo": "Անցնել՝",
+  "paint-snap/pageEdges": "Էջի ծայրերը",
+  "paint-snap/pageCenter": "Էջի կենտրոն",
+  "paint-snap/pageAxes": "Էջի x և y առանցքները",
+  "paint-snap/pageCorners": "Էջի անկյունները",
+  "paint-snap/objectEdges": "Օբյեկտների եզրեր",
+  "paint-snap/objectCenters": "Օբյեկտների կենտրոններ",
+  "paint-snap/objectMidlines": "Օբյեկտների միջին գծեր",
+  "paint-snap/objectCorners": "Օբյեկտների անկյուններ",
+  "paint-snap/snapFrom": "Նկարագրություն՝",
+  "paint-snap/boxCenter": "Ընտրության կենտրոն",
+  "paint-snap/boxCorners": "Ընտրության անկյուններ",
+  "paint-snap/boxEdgeMids": "Ընտրված եզրերի միջնակետեր",
+  "paint-snap/threshold": "Կտրելու հեռավորությունը",
+  "paint-snap/on": "Միացված է",
+  "paint-snap/off": "Անջատված"
+}

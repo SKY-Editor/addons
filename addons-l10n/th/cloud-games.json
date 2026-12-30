@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch ส่วนเสริม - เกมบนคลาวด์",
+  "cloud-games/no-users": "ไม่มีผู้ใช้ที่กำลังเล่นอยู่",
+  "cloud-games/loading": "กำลังโหลด...",
+  "cloud-games/general-error": "ไม่สามารถโหลดโปรเจ็กต์",
+  "cloud-games/server-error": "ดูเหมือนว่าเซิร์ฟเวอร์ Scratch กำลังมีปัญหา",
+  "cloud-games/no-projects": "ไม่มีโครงการที่จะแสดง",
+  "cloud-games/change-display": "คุณสามารถเลือกโปรเจ็กต์หรือสตูดิโอที่จะแสดงได้ที่นี่ใน {settings}",
+  "cloud-games/change-display-open": "คุณยังสามารถคลิก \"{buttonName}\" ด้านล่างเพื่อเพิ่มจากแท็บปัจจุบันได้",
+  "cloud-games/change-display-2": "คุณยังสามารถเปิดโปรเจ็กต์หรือสตูดิโอแล้วคลิกปุ่ม \"เพิ่มโปรเจ็กต์นี้\" หรือ \"เพิ่มสตูดิโอนี้\" ในป๊อปอัปนี้",
+  "cloud-games/addon-settings": "การตั้งค่าเสริม",
+  "cloud-games/add-project": "เพิ่มโครงการนี้",
+  "cloud-games/add-project-desc": "คลิกเพื่อเพิ่มโครงการจากแท็บปัจจุบันลงในรายการ",
+  "cloud-games/add-studio": "เพิ่มสตูดิโอนี้",
+  "cloud-games/add-studio-desc": "คลิกเพื่อเพิ่มสตูดิโอจากแท็บปัจจุบันลงในรายการ",
+  "cloud-games/added": "เพิ่มแล้ว!",
+  "cloud-games/fetch-error": "ไม่สามารถโหลดข้อมูลระบบคลาวด์สำหรับโปรเจ็กต์นี้ได้:"
+}

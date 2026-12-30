@@ -1,1 +1,3 @@
-{"jump-to-def/@name":"Przejdź do definicji bloku"}
+{
+  "jump-to-def/to-def": "Przejdź do definicji"
+}

@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Преобразуване в „Само за този спрайт“",
+  "swap-local-global/to-global": "Преобразуване в „За всички спрайтове“",
+  "swap-local-global/cant-convert-to-local": "Не може да се конвертира, защото се използва от множество спрайтове: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Облачните променливи не могат да бъдат преобразувани само в този спрайт.",
+  "swap-local-global/cant-convert-stage": "Сцената не може да има променливи само за този спрайт.",
+  "swap-local-global/cant-convert-conflict": "Не може да се преобразува, защото ще влезе в конфликт с променливи в друг спрайт: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Не може да се конвертира, защото се използва от друг спрайт: {sprite}",
+  "swap-local-global/edit-variable-option": "Преименувайте или редактирайте променлива",
+  "swap-local-global/edit-list-option": "Преименувайте или редактирайте списъка",
+  "swap-local-global/edit-variable-header": "Редактиране на променлива",
+  "swap-local-global/edit-list-header": "Редактиране на списък",
+  "swap-local-global/edit": "Редактиране на свойства:"
+}

@@ -1,0 +1,16 @@
+{
+  "forum-toolbar/link": "Σύνδεσμος προς:",
+  "forum-toolbar/wp": "Βικιπαίδεια",
+  "forum-toolbar/prompt-wp": "Τίτλος στη Wikipedia:",
+  "forum-toolbar/wiki": "Scratch Wiki",
+  "forum-toolbar/prompt-wiki": "Τίτλος στο Scratch Wiki:",
+  "forum-toolbar/google": "Αναζήτηση Google",
+  "forum-toolbar/prompt-google": "Λέξη-κλειδί αναζήτησης:",
+  "forum-toolbar/dictionary": "Dictionary.com",
+  "forum-toolbar/prompt-dictionary": "Λέξη:",
+  "forum-toolbar/center": "Κέντρο",
+  "forum-toolbar/code": "Κωδικός",
+  "forum-toolbar/prompt-code": "Γλώσσα (για επισήμανση):",
+  "forum-toolbar/color": "Χρώμα",
+  "forum-toolbar/prompt-color": "Χρώμα:"
+}

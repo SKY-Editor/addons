@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Izlaz na stranicu projekta",
+  "disable-auto-save/alert-subtitle": "Poruka dodatka \"Onemogući automatsko spremanje\".",
+  "disable-auto-save/unsaved-changes": "Želite li spremiti promjene prije nego napustite uređivač?",
+  "disable-auto-save/save": "spremiti",
+  "disable-auto-save/discard": "Ne štedi",
+  "disable-auto-save/cancel": "natrag"
+}

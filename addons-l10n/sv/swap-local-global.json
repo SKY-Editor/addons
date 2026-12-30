@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Konvertera till \"Endast för denna sprite\"",
+  "swap-local-global/to-global": "Konvertera till \"För alla sprites\"",
+  "swap-local-global/cant-convert-to-local": "Det går inte att konvertera eftersom det används av flera sprites: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Molnvariabler kan inte endast konverteras till denna sprite.",
+  "swap-local-global/cant-convert-stage": "Scenen kan inte ha variabler endast för denna sprite.",
+  "swap-local-global/cant-convert-conflict": "Det går inte att konvertera eftersom det skulle komma i konflikt med variabler i en annan sprite: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Kan inte konvertera eftersom den används av en annan sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Byt namn på eller redigera variabel",
+  "swap-local-global/edit-list-option": "Byt namn på eller redigera lista",
+  "swap-local-global/edit-variable-header": "Redigera variabel",
+  "swap-local-global/edit-list-header": "Redigera lista",
+  "swap-local-global/edit": "Redigera egenskaper:"
+}

@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Ներմուծում և վերանվանում",
+  "asset-conflict-dialog/replace": "Ներմուծում և փոխարինում",
+  "asset-conflict-dialog/skip": "Բաց թողնել և մի ներմուծել",
+  "asset-conflict-dialog/applyToAll": "Դա արեք բոլոր կոնֆլիկտների համար",
+  "asset-conflict-dialog/dialogText": "{fileName} անունով ակտիվն արդեն գոյություն ունի:",
+  "asset-conflict-dialog/title": "Վերանվանել, փոխարինել կամ բաց թողնել ակտիվները"
+}

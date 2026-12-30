@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch תוספות - משחקי ענן",
+  "cloud-games/no-users": "אין משתמשים שמשחקים כרגע",
+  "cloud-games/loading": "טוען...",
+  "cloud-games/general-error": "לא ניתן לטעון פרויקטים.",
+  "cloud-games/server-error": "נראה שלשרת Scratch יש בעיה.",
+  "cloud-games/no-projects": "אין פרויקטים להצגה.",
+  "cloud-games/change-display": "אתה יכול לבחור אילו פרויקטים או אולפנים להציג כאן ב-{settings}.",
+  "cloud-games/change-display-open": "אתה יכול גם ללחוץ על \"{buttonName}\" למטה כדי להוסיף מהכרטיסייה הנוכחית.",
+  "cloud-games/change-display-2": "ניתן גם לפתוח פרויקט או סטודיו וללחוץ על כפתור \"הוסף פרויקט זה\" או \"הוסף סטודיו זה\" בחלון הקופץ הזה.",
+  "cloud-games/addon-settings": "הגדרות תוסף",
+  "cloud-games/add-project": "הוסף את הפרויקט הזה",
+  "cloud-games/add-project-desc": "לחץ כדי להוסיף את הפרויקט מהכרטיסייה הנוכחית לרשימה.",
+  "cloud-games/add-studio": "הוסף את הסטודיו הזה",
+  "cloud-games/add-studio-desc": "לחץ כדי להוסיף את הסטודיו מהכרטיסייה הנוכחית לרשימה.",
+  "cloud-games/added": "נוסף!",
+  "cloud-games/fetch-error": "לא ניתן לטעון נתוני ענן עבור הפרויקט הזה:"
+}

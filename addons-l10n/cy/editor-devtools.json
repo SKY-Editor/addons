@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Nid yw'r newidyn hwnnw'n bodoli ...",
+  "editor-devtools/replace": "Offer datblygwr: Newidiwch bob un {name} yn y corlun hwn ar gyfer y newidyn a enwir:",
+  "editor-devtools/paste": "Gludo",
+  "editor-devtools/copy-all": "Copïo Pawb",
+  "editor-devtools/copy-block": "Copi Bloc",
+  "editor-devtools/cut-block": "Torri Bloc",
+  "editor-devtools/make-space": "Gwneud Gofod",
+  "editor-devtools/swap": "Cyfnewid {var} yn Sprite",
+  "editor-devtools/lists": "rhestrau",
+  "editor-devtools/variables": "newidynnau"
+}

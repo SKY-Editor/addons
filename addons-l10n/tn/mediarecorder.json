@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Rekota",
+  "mediarecorder/stop": "Emisa go Rekota",
+  "mediarecorder/option-title": "Ditlhopho tsa Rekoto",
+  "mediarecorder/record-duration": "Fetsa go rekota morago ga:",
+  "mediarecorder/start-delay": "Simolola go rekota morago ga:",
+  "mediarecorder/seconds": "metsotswana",
+  "mediarecorder/starting-in": "Go simolola ka {secs}...",
+  "mediarecorder/record-audio": "Rekota modumo wa porojeke",
+  "mediarecorder/record-mic": "Rekota modumo wa maekerofouno",
+  "mediarecorder/record-audio-description": "Seno ga se akaretse Mokwalo-go-Puo.",
+  "mediarecorder/record-after-flag": "Ema go fitlha folaga e tala e tobediwa",
+  "mediarecorder/record-until-stop": "Fedisa go rekota fa porojeke e emisitswe",
+  "mediarecorder/record-description": "Rekota bidio ya serala mme o e boloke mo khomphuteng ya gago jaaka faele ya {extension} fa go rekota go sena go wediwa.",
+  "mediarecorder/record-note": "Ela tlhoko: Dimonithara tsa diphetogo, tsa lenaane, le tsa mmegadikgang, mmogo le dipotso tsa go botsa ga di kitla di bonala mo kgatisong.",
+  "mediarecorder/start": "Simolola",
+  "mediarecorder/cancel": "Khansela",
+  "mediarecorder/added-by": "E tsentswe ke Scratch Katoloso ya sebatli sa Addons",
+  "mediarecorder/click-flag": "Ke letile...",
+  "mediarecorder/click-flag-description": "Tobetsa folaga e tala go simolola go rekota. Tobetsa fa go emisa kgatiso.",
+  "mediarecorder/record-until-stop-disabled": "O tlhoka go kgontsha \"{afterFlagOption}\" go dirisa tlhopho eno."
+}

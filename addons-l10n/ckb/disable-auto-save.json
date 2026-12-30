@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "دەرچوون بۆ لاپەڕەی پڕۆژە",
+  "disable-auto-save/alert-subtitle": "پەیامێک لە زیادکەری \"Disable auto-save\"ەوە",
+  "disable-auto-save/unsaved-changes": "ئایا دەتەوێت گۆڕانکارییەکانت پاشەکەوت بکەیت پێش ئەوەی سەرنوسەرەکە بەجێبهێڵیت؟",
+  "disable-auto-save/save": "پاشەکەوت بکە",
+  "disable-auto-save/discard": "پاشەکەوت مەکە",
+  "disable-auto-save/cancel": "گەڕانەوە"
+}

@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "ଖୋଲିଲା |",
+  "folders/closed-folder": "ଫୋଲ୍ଡର",
+  "folders/create-folder": "ଫୋଲ୍ଡର୍ ସୃଷ୍ଟି କରନ୍ତୁ |",
+  "folders/add-to-folder": "ଫୋଲ୍ଡରରେ ଯୋଡନ୍ତୁ: {folder}",
+  "folders/rename-folder": "ଫୋଲ୍ଡର ନାମ ପରିବର୍ତ୍ତନ କରନ୍ତୁ |",
+  "folders/remove-folder": "ଫୋଲ୍ଡର୍ ଅପସାରଣ କରନ୍ତୁ |",
+  "folders/remove-from-folder": "ଫୋଲ୍ଡରରୁ ବାହାର କରନ୍ତୁ |",
+  "folders/rename-folder-prompt-title": "ଫୋଲ୍ଡରର ନାମ ପରିବର୍ତ୍ତନ କରନ୍ତୁ |",
+  "folders/rename-folder-prompt": "ଫୋଲ୍ଡରକୁ ପୁନ ame ନାମ କରନ୍ତୁ:",
+  "folders/name-prompt-title": "ଫୋଲ୍ଡର୍ ସୃଷ୍ଟି କରନ୍ତୁ |",
+  "folders/name-prompt": "ଫୋଲ୍ଡରର ନାମ:",
+  "folders/name-not-allowed": "ଅବ val ଧ ଫୋଲ୍ଡର ନାମ |",
+  "folders/confirm-backpack-folder": "ପୁରା ଫୋଲ୍ଡରକୁ ବ୍ୟାକପ୍ୟାକ୍ ରେ ସେଭ୍ କରନ୍ତୁ?",
+  "folders/delete-folder-contents": "ସମସ୍ତ ଫୋଲ୍ଡରରେ ଡିଲିଟ୍ କରନ୍ତୁ |",
+  "folders/delete-folder-contents-prompt-title": "ସମସ୍ତ ଫୋଲ୍ଡରରେ ଡିଲିଟ୍ କରନ୍ତୁ |",
+  "folders/delete-sprites-folder-contents-prompt": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ଫୋଲ୍ଡରରେ ଥିବା ସମସ୍ତ ସ୍ପ୍ରିଟ୍ ଡିଲିଟ୍ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି? \n",
+  "folders/delete-costumes-folder-contents-prompt": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ଫୋଲ୍ଡରରେ ଥିବା ସମସ୍ତ ପୋଷାକ ବିଲୋପ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି?",
+  "folders/delete-sounds-folder-contents-prompt": "ଆପଣ ନିଶ୍ଚିତ କି ଫୋଲ୍ଡରରେ ଥିବା ସମସ୍ତ ଧ୍ୱନି ବିଲୋପ କରିବାକୁ ଚାହୁଁଛନ୍ତି କି? \n"
+}

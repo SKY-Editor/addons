@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Tog sgàineadh Onion",
+  "onion-skinning/settings": "Roghainnean craiceann oinniún",
+  "onion-skinning/previous": "Aodach roimhe",
+  "onion-skinning/next": "An ath aodach",
+  "onion-skinning/opacity": "Neo-sheasmhachd (%)",
+  "onion-skinning/opacityStep": "Ceum neo-sheasmhachd (%)",
+  "onion-skinning/mode": "Modh",
+  "onion-skinning/merge": "Thig còmhla",
+  "onion-skinning/tint": "Tint",
+  "onion-skinning/layering": "A' cromadh",
+  "onion-skinning/front": "Aghaidh",
+  "onion-skinning/behind": "Air cùlaibh"
+}

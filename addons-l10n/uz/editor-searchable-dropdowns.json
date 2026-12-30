@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Barcha spritlar uchun \"{name}\" o'zgaruvchisini yarating",
+  "editor-searchable-dropdowns/createLocalVariable": "Faqat ushbu sprayt uchun \"{name}\" o'zgaruvchisini yarating",
+  "editor-searchable-dropdowns/createGlobalList": "Barcha spritlar uchun “{name}” roʻyxatini yarating",
+  "editor-searchable-dropdowns/createLocalList": "Faqat ushbu sprayt uchun “{name}” roʻyxatini yarating",
+  "editor-searchable-dropdowns/createBroadcast": "“{name}” xabarini yaratish",
+  "editor-searchable-dropdowns/noResults": "Natija yoʻq"
+}

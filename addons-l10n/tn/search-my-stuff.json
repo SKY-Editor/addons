@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Batla diporojeke",
+  "search-my-stuff/studio-placeholder": "Batla distudio",
+  "search-my-stuff/trash-placeholder": "Batla matlakala",
+  "search-my-stuff/search-by": "Batla ka",
+  "search-my-stuff/progress-header": "Ke a batla...",
+  "search-my-stuff/progress-tip": "{number, plural, one {Ntlha e le 1 e e batlilwe go fitlha ga jaana.} other {# dilwana tse di batlilwe go fitlha ga jaana.}}",
+  "search-my-stuff/load-more-header": "Ke sone se re se boneng go fitlha jaanong.",
+  "search-my-stuff/load-more-tip": "Fa o sa bona se o se batlang, leka go laisa tse dingwe kgotsa fetola lenaneo le le latlhegang la Batla Ka go batla disete tse di farologaneng tsa diporojeke.\nFa o bona dipholo tse dintsi tse o sa di batlegeng, leka go dira gore patlo ya gago e nne e e tlhamaletseng.",
+  "search-my-stuff/end-header": "Ke sone sotlhe se re se boneng mo patlong ya gago.",
+  "search-my-stuff/end-tip": "Fa o sa bona se o se batlang, tlhola diphoso tsa go thaepa kgotsa fetola mafoko a patlo ya gago.",
+  "search-my-stuff/no-results-header": "Ga re a bona sepe se se tshwanang le patlo ya gago.",
+  "search-my-stuff/no-results-tip": "Tlhola diphoso tsa go thaepa kgotsa leka go fetola mareo a gago a go batla."
+}

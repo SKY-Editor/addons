@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "ଲୋଡିଂ ...",
+  "forum-search/error": "Scratch DB ରୁ ଲୋଡିଂରେ ତ୍ରୁଟି!",
+  "forum-search/none": "ତୁମର ସନ୍ଧାନ କ results ଣସି ଫଳାଫଳ ଫେରିଲା ନାହିଁ |",
+  "forum-search/username": "ଉପଯୋଗକର୍ତ୍ତା ନାମ:",
+  "forum-search/posts-here": "ଉପଭୋକ୍ତା ପୋଷ୍ଟଗୁଡିକ ଏଠାରେ |",
+  "forum-search/posts-sitewide": "ଉପଭୋକ୍ତା ପୋଷ୍ଟଗୁଡିକ ସାଇଟ୍-ୱାଇଡ୍ |",
+  "forum-search/last-edited-by": "{username} ଦ୍ୱାରା ଶେଷ ସମ୍ପାଦିତ ({datetime})",
+  "forum-search/placeholder": "ପୋଷ୍ଟଗୁଡିକ ସନ୍ଧାନ କରନ୍ତୁ |",
+  "forum-search/relevance": "ପ୍ରାସଙ୍ଗିକତା",
+  "forum-search/newest": "ନୂତନ",
+  "forum-search/oldest": "ପୁରାତନ",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

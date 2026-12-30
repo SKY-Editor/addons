@@ -1,1 +1,5 @@
-{"last-edit-tooltip/modified":"Изменено: {date}","last-edit-tooltip/shared":"Размещено: {date}"}
+{
+  "last-edit-tooltip/modified": "Изменено: {date}",
+  "last-edit-tooltip/shared": "Размещено: {date}",
+  "last-edit-tooltip/created": "Создан: {date}"
+}

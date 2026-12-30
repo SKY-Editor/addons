@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Mostrar mensagens de:",
+  "message-filters/studio": "Atividade de estúdio",
+  "message-filters/comment": "Comentários",
+  "message-filters/favorite": "Favoritos",
+  "message-filters/love": "Amores",
+  "message-filters/remix": "Remixes",
+  "message-filters/follow": "Segue",
+  "message-filters/invite": "Convites de estúdio",
+  "message-filters/forum": "Atividade do fórum",
+  "message-filters/promotion": "Promoções de estúdio"
+}

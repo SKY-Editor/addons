@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Έξοδος στη σελίδα του έργου",
+  "disable-auto-save/alert-subtitle": "Μήνυμα από το πρόσθετο \"Απενεργοποίηση αυτόματης αποθήκευσης\".",
+  "disable-auto-save/unsaved-changes": "Θέλετε να αποθηκεύσετε τις αλλαγές σας πριν αποχωρήσετε από το πρόγραμμα επεξεργασίας;",
+  "disable-auto-save/save": "Αποθήκευση",
+  "disable-auto-save/discard": "Μην αποθηκεύετε",
+  "disable-auto-save/cancel": "Πίσω"
+}

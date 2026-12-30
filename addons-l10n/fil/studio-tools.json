@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "I-promote ang mga Curator",
+  "studio-tools/remove-new": "Alisin ang Mga Curator",
+  "studio-tools/leave": "umalis",
+  "studio-tools/leave-new": "Umalis sa Studio",
+  "studio-tools/promote-btn": "I-promote",
+  "studio-tools/remove-btn": "Alisin",
+  "studio-tools/leave-confirm": "Sigurado ka bang gusto mong umalis sa studio na ito?",
+  "studio-tools/added-by": "Button na idinagdag ng Scratch Addons browser extension",
+  "studio-tools/invalid-username": "Ang username ay hindi wasto.",
+  "studio-tools/not-curator": "Ang gumagamit ay hindi isang tagapangasiwa.",
+  "studio-tools/401": "Hmm, parang bawal kang gawin yun. Tiyaking naka-log in ka.",
+  "studio-tools/server-down": "Mukhang down ang Scratch server.",
+  "studio-tools/unknown-error": "Nagkaproblema, subukang muli.",
+  "studio-tools/promoted": "Na-promote {username} sa manager.",
+  "studio-tools/removed": "Inalis {username} sa studio.",
+  "studio-tools/max-managers-reached": "Naabot ng studio na ito ang limitasyon ng {max} mga tagapamahala.",
+  "studio-tools/too-many-managers": "Kailangan mong mag-alis ng ilang manager bago mag-promote."
+}

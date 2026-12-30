@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Cruthaigh athróg \"{name}\" do gach sprites",
+  "editor-searchable-dropdowns/createLocalVariable": "Cruthaigh athróg \"{name}\" don sprite seo amháin",
+  "editor-searchable-dropdowns/createGlobalList": "Cruthaigh liosta \"{name}\" do gach sprites",
+  "editor-searchable-dropdowns/createLocalList": "Cruthaigh liosta \"{name}\" don sprite seo amháin",
+  "editor-searchable-dropdowns/createBroadcast": "Cruthaigh teachtaireacht \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Gan torthaí"
+}

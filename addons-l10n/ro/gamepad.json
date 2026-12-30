@@ -1,1 +1,24 @@
-{"gamepad/settings":"Setări gamepad","gamepad/key-space":"Spațiu","gamepad/key-up":"Sus","gamepad/key-down":"Jos","gamepad/key-left":"Stânga","gamepad/key-right":"Dreapta","gamepad/key-none":"(nimic)","gamepad/key-click":"Clic","gamepad/axis-none":"Nimic","gamepad/axis-arrows":"Taste săgeți","gamepad/no-controllers":"Niciun controller detectat. Încearcă să conectezi unul și să apeși un buton de pe el.","gamepad/button-n":"Buton {n}","gamepad/axes-a-b":"Axele {a} și {b}","gamepad/@name":"Suport gamepad"}
+{
+  "gamepad/settings": "Setări gamepad",
+  "gamepad/key-space": "Spațiu",
+  "gamepad/key-up": "Sus",
+  "gamepad/key-down": "Jos",
+  "gamepad/key-left": "Stânga",
+  "gamepad/key-right": "Dreapta",
+  "gamepad/key-enter": "Intră",
+  "gamepad/key-none": "(nimic)",
+  "gamepad/key-click": "Clic",
+  "gamepad/axis-none": "Nimic",
+  "gamepad/axis-arrows": "Taste săgeți",
+  "gamepad/axis-cursor": "Cursorul",
+  "gamepad/axis-custom": "Personalizat",
+  "gamepad/no-controllers": "Niciun controller detectat. Încearcă să conectezi unul și să apeși un buton de pe el.",
+  "gamepad/button-n": "Buton {n}",
+  "gamepad/axes-a-b": "Axele {a} și {b}",
+  "gamepad/keyinput-title": "Faceți clic și apăsați pe o tastă sau faceți clic pe butonul pentru a schimba. Evadare pentru a anula. Backspace sau ștergeți pentru a șterge.",
+  "gamepad/browser-support": "Acest browser și sistemul de operare au erori cunoscute care pot face acest supliment dificil de utilizat. Încercați alt browser dacă întâmpinați probleme.",
+  "gamepad/config-header": "Acest comentariu conține configurații pentru suportul gamepad-ului în instrumente sau site-uri web terță parte, cum ar fi https://turbowarp.org/\nNu editați manual",
+  "gamepad/store-in-project": "Stocați mapările setate mai sus în interiorul proiectului. După salvarea proiectului, aceste mapări vor deveni noua configurație implicită.",
+  "gamepad/reset": "Resetați toate comenzile la valorile implicite ale proiectului",
+  "gamepad/clear": "Șterge toate comenzile"
+}

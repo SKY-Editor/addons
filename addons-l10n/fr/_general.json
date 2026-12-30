@@ -1,1 +1,13 @@
-{"_locale":"fr","_locale_name":"français","_general/blocks/green-flag":"drapeau","_general/blocks/clockwise":"sens des aiguilles d'une montre","_general/blocks/anticlockwise":"sens inverse des aiguilles d'une montre","_general/meta/managedBySa":"Géré par Scratch Addons","_general/meta/addonSettings":"Paramètres de l'addon"}
+{
+  "_locale": "fr",
+  "_locale_name": "français",
+  "_general/blocks/green-flag": "drapeau",
+  "_general/blocks/clockwise": "sens des aiguilles d'une montre",
+  "_general/blocks/anticlockwise": "sens inverse des aiguilles d'une montre",
+  "_general/restore/sprites": "Restaurer les sprites",
+  "_general/restore/costumes": "Restaurer les costumes",
+  "_general/restore/sounds": "Restaurer les sons",
+  "_general/meta/managedBySa": "Géré par Scratch Addons",
+  "_general/meta/addonSettings": "Paramètres de l'addon",
+  "_general/meta/message-from-sa": "Message de Scratch modules complémentaires"
+}

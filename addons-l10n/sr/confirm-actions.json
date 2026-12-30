@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Да",
+  "confirm-actions/no": "бр",
+  "confirm-actions/share": "Да ли сте спремни да поделите свој пројекат?",
+  "confirm-actions/unshare": "Да ли сте сигурни да желите да опозовете дељење?",
+  "confirm-actions/follow": "Да ли сте сигурни да желите да пратите овог корисника?",
+  "confirm-actions/unfollow": "Да ли сте сигурни да желите да опозовете праћење овог корисника?",
+  "confirm-actions/accept-invite": "Прихвати позив",
+  "confirm-actions/joinstudio": "Да ли сте сигурни да желите да се придружите овом студију?",
+  "confirm-actions/closetopic-title": "Затвори тему",
+  "confirm-actions/closetopic": "Да ли сте сигурни да желите да затворите ову тему?",
+  "confirm-actions/cancelcomment-title": "Одбаци коментар",
+  "confirm-actions/cancelcomment": "Да ли сте сигурни да желите да одбаците свој коментар?",
+  "confirm-actions/removeproject-title": "Избриши пројекат",
+  "confirm-actions/removeproject": "Да ли сте сигурни да желите да избришете овај пројекат?"
+}

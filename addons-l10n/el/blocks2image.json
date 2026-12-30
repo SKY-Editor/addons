@@ -1,0 +1,9 @@
+{
+  "blocks2image/saveAll": "Αποθήκευση όλων ως εικόνα",
+  "blocks2image/save": "Αποθήκευση ως εικόνα",
+  "blocks2image/modalTitle": "Αποθήκευση ως εικόνα",
+  "blocks2image/clipboard": "Αντιγραφή",
+  "blocks2image/svg": "Λήψη ως SVG",
+  "blocks2image/png": "Λήψη ως PNG",
+  "blocks2image/loading": "Φόρτωση προεπισκόπησης..."
+}

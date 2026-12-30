@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Μετατροπή σε \"Μόνο για αυτό το sprite\"",
+  "swap-local-global/to-global": "Μετατροπή σε \"Για όλα τα ξωτικά\"",
+  "swap-local-global/cant-convert-to-local": "Δεν είναι δυνατή η μετατροπή επειδή χρησιμοποιείται από πολλά sprites: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Οι μεταβλητές Cloud δεν μπορούν να μετατραπούν μόνο σε αυτό το sprite.",
+  "swap-local-global/cant-convert-stage": "Το στάδιο δεν μπορεί να έχει μεταβλητές μόνο για αυτό το sprite.",
+  "swap-local-global/cant-convert-conflict": "Δεν είναι δυνατή η μετατροπή γιατί θα έριχνε σε διένεξη με μεταβλητές σε άλλο sprite: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Δεν είναι δυνατή η μετατροπή επειδή χρησιμοποιείται από άλλο sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Μετονομασία ή επεξεργασία μεταβλητής",
+  "swap-local-global/edit-list-option": "Μετονομασία ή επεξεργασία λίστας",
+  "swap-local-global/edit-variable-header": "Επεξεργασία μεταβλητής",
+  "swap-local-global/edit-list-header": "Επεξεργασία λίστας",
+  "swap-local-global/edit": "Επεξεργασία ιδιοτήτων:"
+}

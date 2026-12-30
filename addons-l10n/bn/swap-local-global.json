@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "\"শুধুমাত্র এই স্প্রাইটের জন্য\" তে রূপান্তর করুন",
+  "swap-local-global/to-global": "\"সমস্ত স্প্রিটের জন্য\" তে রূপান্তর করুন",
+  "swap-local-global/cant-convert-to-local": "রূপান্তর করা যাবে না কারণ এটি একাধিক স্প্রাইট ব্যবহার করে: {sprites}",
+  "swap-local-global/cant-convert-cloud": "ক্লাউড ভেরিয়েবল শুধুমাত্র এই স্প্রাইট রূপান্তর করা যাবে না.",
+  "swap-local-global/cant-convert-stage": "পর্যায় শুধুমাত্র এই পরী জন্য ভেরিয়েবল থাকতে পারে না.",
+  "swap-local-global/cant-convert-conflict": "রূপান্তর করা যাবে না কারণ এটি অন্য স্প্রাইটের ভেরিয়েবলের সাথে বিরোধ করবে: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "রূপান্তর করা যাবে না কারণ এটি অন্য স্প্রাইট দ্বারা ব্যবহৃত হয়: {sprite}",
+  "swap-local-global/edit-variable-option": "পরিবর্তনশীল নাম পরিবর্তন করুন বা সম্পাদনা করুন",
+  "swap-local-global/edit-list-option": "পুনঃনামকরণ বা তালিকা সম্পাদনা করুন",
+  "swap-local-global/edit-variable-header": "পরিবর্তনশীল সম্পাদনা করুন",
+  "swap-local-global/edit-list-header": "তালিকা সম্পাদনা করুন",
+  "swap-local-global/edit": "বৈশিষ্ট্য সম্পাদনা করুন:"
+}

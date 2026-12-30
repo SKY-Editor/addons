@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Tạo biến \"{name}\" cho tất cả các họa tiết",
+  "editor-searchable-dropdowns/createLocalVariable": "Tạo biến \"{name}\" chỉ cho sprite này",
+  "editor-searchable-dropdowns/createGlobalList": "Tạo danh sách \"{name}\" cho tất cả các họa tiết",
+  "editor-searchable-dropdowns/createLocalList": "Tạo danh sách \"{name}\" chỉ cho sprite này",
+  "editor-searchable-dropdowns/createBroadcast": "Tạo tin nhắn \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Không có kết quả"
+}

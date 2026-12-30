@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "ସମସ୍ତ ସ୍ପ୍ରିଟ୍ସ ପାଇଁ ଭେରିଏବଲ୍ \"{name}\" ସୃଷ୍ଟି କରନ୍ତୁ |",
+  "editor-searchable-dropdowns/createLocalVariable": "କେବଳ ଏହି ସ୍ପ୍ରିଟ୍ ପାଇଁ ଭେରିଏବଲ୍ “{name}” ସୃଷ୍ଟି କରନ୍ତୁ |",
+  "editor-searchable-dropdowns/createGlobalList": "ସମସ୍ତ ସ୍ପ୍ରିଟ୍ ପାଇଁ ତାଲିକା ସୃଷ୍ଟି କରନ୍ତୁ {name} |",
+  "editor-searchable-dropdowns/createLocalList": "କେବଳ ଏହି ସ୍ପ୍ରିଟ୍ ପାଇଁ ତାଲିକା \"{name}\" ସୃଷ୍ଟି କରନ୍ତୁ |",
+  "editor-searchable-dropdowns/createBroadcast": "ବାର୍ତ୍ତା ସୃଷ୍ଟି କରନ୍ତୁ \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "କ results ଣସି ଫଳାଫଳ ନାହିଁ |"
+}

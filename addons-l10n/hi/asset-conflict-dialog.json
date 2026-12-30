@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "आयात करें और नाम बदलें",
+  "asset-conflict-dialog/replace": "आयात करें और बदलें",
+  "asset-conflict-dialog/skip": "छोड़ें और आयात न करें",
+  "asset-conflict-dialog/applyToAll": "सभी विवादों के लिए ऐसा करें",
+  "asset-conflict-dialog/dialogText": "{fileName} नाम की एक संपत्ति पहले से मौजूद है।",
+  "asset-conflict-dialog/title": "संपत्तियों का नाम बदलें, बदलें या छोड़ें"
+}

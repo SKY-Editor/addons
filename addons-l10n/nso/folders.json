@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "E butšwe",
+  "folders/closed-folder": "Foltara ya",
+  "folders/create-folder": "bopa foltara",
+  "folders/add-to-folder": "oketša go foltara: {folder}.",
+  "folders/rename-folder": "recha foltara lebitso",
+  "folders/remove-folder": "tlosa foltara",
+  "folders/remove-from-folder": "tlosa go tšwa go foltara",
+  "folders/rename-folder-prompt-title": "Rena Foltara e reha",
+  "folders/rename-folder-prompt": "Rena foltara go:",
+  "folders/name-prompt-title": "Hlama Foltara",
+  "folders/name-prompt": "Lebitso la foltara: .",
+  "folders/name-not-allowed": "Leina la foltara ye e sa šomego",
+  "folders/confirm-backpack-folder": "Boloka foltara ka moka go mokotla wa mokokotlo?",
+  "folders/delete-folder-contents": "hlakola tsohle ka foltara",
+  "folders/delete-folder-contents-prompt-title": "Phimola Tsohle ka Foltara",
+  "folders/delete-sprites-folder-contents-prompt": "Na o na le bonnete bja gore o nyaka go phumola di-sprite ka moka ka gare ga foltara?\n\nDi-sprite tše di phumotšwego di ka bušetšwa ka go ya go Edita → Bušetša di-Sprite.",
+  "folders/delete-costumes-folder-contents-prompt": "Na o na le bonnete bja gore o nyaka go phumola diaparo ka moka ka gare ga foltara?\n\nDiaparo tše di phumotšwego di ka bušetšwa ka go ya go Edita → Bušetša Diaparo.",
+  "folders/delete-sounds-folder-contents-prompt": "Na o na le bonnete bja gore o nyaka go phumola medumo ka moka ka gare ga foltara?\n\nMedumo ye e phumotšwego e ka bušetšwa ka go ya go Edita → Bušetša Medumo."
+}

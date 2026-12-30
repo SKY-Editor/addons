@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Запіс",
+  "mediarecorder/stop": "Спыніць запіс",
+  "mediarecorder/option-title": "Параметры запісу",
+  "mediarecorder/record-duration": "Скончыць запіс пасля:",
+  "mediarecorder/start-delay": "Пачаць запіс пасля:",
+  "mediarecorder/seconds": "секунд",
+  "mediarecorder/starting-in": "Пачынаючы з {secs}...",
+  "mediarecorder/record-audio": "Запіс аўдыё праекта",
+  "mediarecorder/record-mic": "Запіс гуку з мікрафона",
+  "mediarecorder/record-audio-description": "Гэта не ўключае тэкст у маўленне.",
+  "mediarecorder/record-after-flag": "Пачакайце, пакуль не пстрыкне зялёны сцяг",
+  "mediarecorder/record-until-stop": "Скончыць запіс, калі праект спынены",
+  "mediarecorder/record-description": "Запішыце відэа сцэны і захавайце яго на свой кампутар у выглядзе файла {extension} пасля завяршэння запісу.",
+  "mediarecorder/record-note": "Заўвага: маніторы зменных, спісаў і рэпарцёраў, а таксама запыты не будуць бачныя ў запісе.",
+  "mediarecorder/start": "Пачаць",
+  "mediarecorder/cancel": "Адмяніць",
+  "mediarecorder/added-by": "Дададзена пашырэннем браўзера Scratch Addons",
+  "mediarecorder/click-flag": "Чаканне...",
+  "mediarecorder/click-flag-description": "Націсніце зялёны сцяг, каб пачаць запіс. Націсніце тут, каб спыніць запіс.",
+  "mediarecorder/record-until-stop-disabled": "Вам неабходна ўключыць \"{afterFlagOption}\", каб выкарыстоўваць гэтую опцыю."
+}

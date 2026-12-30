@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "កំណត់រូបភាពតូច",
+  "animated-thumb/dropdown-upload": "បង្ហោះរូបភាពតូចផ្ទាល់ខ្លួន",
+  "animated-thumb/added-by": "ប៊ូតុងត្រូវបានបន្ថែមដោយ Scratch ផ្នែកបន្ថែមកម្មវិធីរុករកតាមអ៊ីនធឺណិត Addons",
+  "animated-thumb/close": "បិទ",
+  "animated-thumb/successful": "រូបភាពតូចត្រូវបានបង្ហោះ។",
+  "animated-thumb/server-error": "រូបភាពតូចមិនអាចផ្ទុកឡើងបានទេដោយសារ Scratch កំហុសម៉ាស៊ីនមេ។ សូមព្យាយាមម្តងទៀតនៅពេលក្រោយ។",
+  "animated-thumb/error": "រូបភាពតូចមិនអាចផ្ទុកឡើងបានទេ។",
+  "animated-thumb/too-big": "ឯកសារធំពេក។",
+  "animated-thumb/gif": "គម្រោងដែលមានរូបភាពតូចៗដែលមានចលនាប្រហែលជាមិនបង្ហាញនៅលើទំព័រមុខ Scratch និងលទ្ធផលស្វែងរកទេ។ អាប់ឡូតទេ?",
+  "animated-thumb/if-unsuccessful": "ប្រសិនបើនេះមិនមែនជារូបភាពតូចដែលអ្នកបានបង្ហោះនាពេលនេះទេ នោះម៉ាស៊ីនមេ Scratch អាចនឹងមានបញ្ហា។ សូមរង់ចាំពីរបីម៉ោង ហើយព្យាយាមម្តងទៀត។"
+}

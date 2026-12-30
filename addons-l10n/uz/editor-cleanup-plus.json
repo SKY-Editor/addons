@@ -1,0 +1,6 @@
+{
+  "editor-cleanup-plus/orphaned": "{count, plural, one {Cleanup Plus: 1 ta yetim muxbir bloki oʻchirilsinmi?} other {Dasturchi vositalari: # yetim muxbir bloklari oʻchirilsinmi?}}",
+  "editor-cleanup-plus/unused-var": "{hisoblash, koʻplik, bir {Cleanup Plus: Delete 1 unused local variable? Here it is:\n{names}} boshqa {Cleanup Plus: Delete # unused local variables? Here they are:\n{names}} }",
+  "editor-cleanup-plus/unused-list": "{hisoblash, koʻplik, bir {Cleanup Plus: Delete 1 unused local list? Here it is:\n{names}} boshqa {Cleanup Plus: Delete # unused local lists? Here they are:\n{names}} }",
+  "editor-cleanup-plus/clean-plus": "Bloklarni tozalash +"
+}

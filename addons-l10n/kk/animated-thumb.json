@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Нобайды орнату",
+  "animated-thumb/dropdown-upload": "Теңшелетін нобайды жүктеп салу",
+  "animated-thumb/added-by": "Scratch Қосымша браузер кеңейтімі арқылы қосылған түйме",
+  "animated-thumb/close": "Жабу",
+  "animated-thumb/successful": "Нобай жүктеп салынды.",
+  "animated-thumb/server-error": "Scratch сервер қатесіне байланысты нобайды жүктеп салу мүмкін болмады. Тағы жасауды сәл кейінірек көріңізді өтінеміз.",
+  "animated-thumb/error": "Нобайды жүктеп салу мүмкін емес.",
+  "animated-thumb/too-big": "Файл тым үлкен.",
+  "animated-thumb/gif": "Анимацияланған нобайы бар жобалар Scratch алдыңғы бетінде және іздеу нәтижелерінде көрсетілмеуі мүмкін. Бәрібір жүктеп салу керек пе?",
+  "animated-thumb/if-unsuccessful": "Бұл сіз қазір жүктеп салған нобай болмаса, Scratch серверінде мәселе болуы мүмкін. Бірнеше сағат күтіп, әрекетті қайталаңыз."
+}

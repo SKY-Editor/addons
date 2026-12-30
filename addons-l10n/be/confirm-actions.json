@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "так",
+  "confirm-actions/no": "няма",
+  "confirm-actions/share": "Ці гатовыя вы падзяліцца сваім праектам?",
+  "confirm-actions/unshare": "Вы ўпэўнены, што хочаце скасаваць доступ?",
+  "confirm-actions/follow": "Вы ўпэўнены, што хочаце падпісацца на гэтага карыстальніка?",
+  "confirm-actions/unfollow": "Вы ўпэўнены, што хочаце перастаць сачыць за гэтым карыстальнікам?",
+  "confirm-actions/accept-invite": "Прыняць запрашэнне",
+  "confirm-actions/joinstudio": "Вы ўпэўнены, што хочаце далучыцца да гэтай студыі?",
+  "confirm-actions/closetopic-title": "Закрыць тэму",
+  "confirm-actions/closetopic": "Вы ўпэўнены, што хочаце закрыць гэтую тэму?",
+  "confirm-actions/cancelcomment-title": "Адхіліць каментар",
+  "confirm-actions/cancelcomment": "Вы ўпэўнены, што хочаце адхіліць свой каментар?",
+  "confirm-actions/removeproject-title": "Выдаліць праект",
+  "confirm-actions/removeproject": "Вы ўпэўнены, што хочаце выдаліць гэты праект?"
+}

@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Rekordo",
+  "mediarecorder/stop": "Ĉesu Registradon",
+  "mediarecorder/option-title": "Rekordaj Opcioj",
+  "mediarecorder/record-duration": "Finu registradon post:",
+  "mediarecorder/start-delay": "Komencu registri post:",
+  "mediarecorder/seconds": "sekundoj",
+  "mediarecorder/starting-in": "Komencante en {secs}...",
+  "mediarecorder/record-audio": "Registri projektan audio",
+  "mediarecorder/record-mic": "Registri mikrofonan audio",
+  "mediarecorder/record-audio-description": "Ĉi tio ne inkluzivas Teksto-al-Parolado.",
+  "mediarecorder/record-after-flag": "Atendu ĝis klako de verda flago",
+  "mediarecorder/record-until-stop": "Finu registradon kiam la projekto estas ĉesigita",
+  "mediarecorder/record-description": "Registru videon de la scenejo kaj konservu ĝin al via komputilo kiel {extension} dosiero post kiam la registrado estas finita.",
+  "mediarecorder/record-note": "Noto: Variaj, listo, kaj raportisto-monitoroj, same kiel demand-instigoj ne estos videblaj en la registrado.",
+  "mediarecorder/start": "Komencu",
+  "mediarecorder/cancel": "Nuligi",
+  "mediarecorder/added-by": "Aldonita de Scratch Aldonaĵoj-retumila etendo",
+  "mediarecorder/click-flag": "Atendante...",
+  "mediarecorder/click-flag-description": "Alklaku la verdan flagon por komenci registri. Klaku ĉi tie por ĉesigi la registradon.",
+  "mediarecorder/record-until-stop-disabled": "Vi devas aktivigi \"{afterFlagOption}\" por uzi ĉi tiun opcion."
+}

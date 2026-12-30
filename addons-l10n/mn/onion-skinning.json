@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Сонгины хальслах горимыг асаах/унтраах",
+  "onion-skinning/settings": "Сонгины хальслах тохиргоо",
+  "onion-skinning/previous": "Өмнөх хувцаснууд",
+  "onion-skinning/next": "Дараагийн хувцаснууд",
+  "onion-skinning/opacity": "Тунгалаг байдал (%)",
+  "onion-skinning/opacityStep": "Тунгалаг байдлын алхам (%)",
+  "onion-skinning/mode": "Горим",
+  "onion-skinning/merge": "Нэгтгэх",
+  "onion-skinning/tint": "Өнгө",
+  "onion-skinning/layering": "Давхарга",
+  "onion-skinning/front": "Урд",
+  "onion-skinning/behind": "Ард нь"
+}

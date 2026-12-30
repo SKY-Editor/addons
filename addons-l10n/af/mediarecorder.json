@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Rekord",
+  "mediarecorder/stop": "Hou op opname",
+  "mediarecorder/option-title": "Rekordopsies",
+  "mediarecorder/record-duration": "Beëindig opname na:",
+  "mediarecorder/start-delay": "Begin opname na:",
+  "mediarecorder/seconds": "sekondes",
+  "mediarecorder/starting-in": "Begin oor {secs}...",
+  "mediarecorder/record-audio": "Neem projekklank op",
+  "mediarecorder/record-mic": "Neem mikrofoonklank op",
+  "mediarecorder/record-audio-description": "Dit sluit nie teks-na-spraak in nie.",
+  "mediarecorder/record-after-flag": "Wag totdat die groen vlag geklik word",
+  "mediarecorder/record-until-stop": "Beëindig opname wanneer projek gestop word",
+  "mediarecorder/record-description": "Neem 'n video van die verhoog op en stoor dit op jou rekenaar as 'n {extension}-lêer nadat die opname voltooi is.",
+  "mediarecorder/record-note": "Let wel: Veranderlike, lys- en verslaggewermonitors, sowel as vra-aanwysings sal nie in die opname sigbaar wees nie.",
+  "mediarecorder/start": "Begin",
+  "mediarecorder/cancel": "Kanselleer",
+  "mediarecorder/added-by": "Bygevoeg deur Scratch Addons-blaaieruitbreiding",
+  "mediarecorder/click-flag": "Wag tans...",
+  "mediarecorder/click-flag-description": "Klik op die groen vlag om die opname te begin. Klik hier om die opname te staak.",
+  "mediarecorder/record-until-stop-disabled": "Jy moet \"{afterFlagOption}\" aktiveer om hierdie opsie te gebruik."
+}

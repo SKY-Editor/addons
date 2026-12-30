@@ -1,1 +1,13 @@
-{"_locale":"nl","_locale_name":"Nederlands","_general/blocks/green-flag":"vlag","_general/blocks/clockwise":"met de klok mee","_general/blocks/anticlockwise":"tegen de klok in","_general/meta/managedBySa":"Beheerd door Scratch Addons","_general/meta/addonSettings":"Addoninstellingen"}
+{
+  "_locale": "nl",
+  "_locale_name": "Nederlands",
+  "_general/blocks/green-flag": "vlag",
+  "_general/blocks/clockwise": "met de klok mee",
+  "_general/blocks/anticlockwise": "tegen de klok in",
+  "_general/restore/sprites": "Herstel Sprites",
+  "_general/restore/costumes": "Herstel kostuums",
+  "_general/restore/sounds": "Herstel geluiden",
+  "_general/meta/managedBySa": "Beheerd door Scratch Addons",
+  "_general/meta/addonSettings": "Addoninstellingen",
+  "_general/meta/message-from-sa": "Bericht van Scratch Add-ons"
+}

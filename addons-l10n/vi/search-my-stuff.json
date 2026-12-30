@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Tìm kiếm dự án",
+  "search-my-stuff/studio-placeholder": "Tìm kiếm studio",
+  "search-my-stuff/trash-placeholder": "Tìm kiếm thùng rác",
+  "search-my-stuff/search-by": "Tìm kiếm theo",
+  "search-my-stuff/progress-header": "Đang tìm kiếm...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 mục được tìm kiếm cho đến nay.} other {# mục đã được tìm kiếm cho đến nay.}}",
+  "search-my-stuff/load-more-header": "Đó là tất cả những gì chúng tôi đã tìm thấy cho đến nay.",
+  "search-my-stuff/load-more-tip": "Nếu bạn không tìm thấy những gì mình đang tìm kiếm, hãy thử tải thêm hoặc thay đổi menu thả xuống Tìm kiếm theo để tìm kiếm các nhóm dự án khác nhau.\nNếu bạn nhận được nhiều kết quả không mong muốn, hãy thử tìm kiếm cụ thể hơn.",
+  "search-my-stuff/end-header": "Đó là tất cả những gì chúng tôi tìm thấy cho tìm kiếm của bạn.",
+  "search-my-stuff/end-tip": "Nếu bạn không tìm thấy những gì mình đang tìm kiếm, hãy kiểm tra lỗi chính tả hoặc thay đổi cách diễn đạt tìm kiếm của bạn.",
+  "search-my-stuff/no-results-header": "Chúng tôi không thể tìm thấy bất kỳ kết quả phù hợp với tìm kiếm của bạn.",
+  "search-my-stuff/no-results-tip": "Kiểm tra lỗi chính tả hoặc thử thay đổi cụm từ tìm kiếm của bạn."
+}

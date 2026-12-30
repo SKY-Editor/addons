@@ -1,0 +1,13 @@
+{
+  "_locale": "uz",
+  "_locale_name": "Ingliz",
+  "_general/blocks/green-flag": "bayroq",
+  "_general/blocks/clockwise": "soat yo'nalishi bo'yicha",
+  "_general/blocks/anticlockwise": "soat miliga teskari",
+  "_general/restore/sprites": "Spritlarni tiklash",
+  "_general/restore/costumes": "Kostyumlarni tiklash",
+  "_general/restore/sounds": "Ovozlarni tiklash",
+  "_general/meta/managedBySa": "Scratch qoʻshimchalar tomonidan boshqariladi",
+  "_general/meta/addonSettings": "Qo'shimcha sozlamalari",
+  "_general/meta/message-from-sa": "Scratch qoʻshimchalaridan xabar"
+}

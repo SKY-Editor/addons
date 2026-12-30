@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Clàr",
+  "mediarecorder/stop": "Cuir stad air clàradh",
+  "mediarecorder/option-title": "Roghainnean Clàraidh",
+  "mediarecorder/record-duration": "Cuir crìoch air clàradh às deidh:",
+  "mediarecorder/start-delay": "Tòisich clàradh às deidh:",
+  "mediarecorder/seconds": "diogan",
+  "mediarecorder/starting-in": "A’ tòiseachadh ann an {secs}...",
+  "mediarecorder/record-audio": "A ' clàradh fuaim am pròiseact a",
+  "mediarecorder/record-mic": "Clàraich fuaim bho microphone",
+  "mediarecorder/record-audio-description": "Chan eil seo a’ gabhail a-steach Teacs-gu-Òraid.",
+  "mediarecorder/record-after-flag": "Fuirich gus an tèid bratach uaine a bhriogadh",
+  "mediarecorder/record-until-stop": "Cuir crìoch air clàradh nuair a tha am pròiseact air a stad",
+  "mediarecorder/record-description": "Clàraich bhidio den àrd-ùrlar agus sàbhail don choimpiutair agad mar fhaidhle {extension} às deidh don chlàradh a bhith deiseil.",
+  "mediarecorder/record-note": "Nota: Cha bhi sgrùdairean caochlaideach, liosta, agus neach-aithris, a bharrachd air molaidhean faighneachd rim faicinn sa chlàradh.",
+  "mediarecorder/start": "Tòisich",
+  "mediarecorder/cancel": "Sguir dheth",
+  "mediarecorder/added-by": "Air a chur ris le Scratch leudachadh brabhsair Addons",
+  "mediarecorder/click-flag": "A' feitheamh...",
+  "mediarecorder/click-flag-description": "Cliog air a’ bhratach uaine gus tòiseachadh air clàradh. Cliog an seo gus sgur dhen chlàradh.",
+  "mediarecorder/record-until-stop-disabled": "Feumaidh tu \"{afterFlagOption}\" a chur an comas an roghainn seo a chleachdadh."
+}

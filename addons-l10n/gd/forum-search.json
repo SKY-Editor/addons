@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "A' luchdachadh...",
+  "forum-search/error": "Thachair mearachd le luchdachadh o ScratchDB!",
+  "forum-search/none": "Cha d'fhuair an rannsachadh agad toradh sam bith",
+  "forum-search/username": "Ainm-cleachdaidh:",
+  "forum-search/posts-here": "Postan cleachdaiche an seo",
+  "forum-search/posts-sitewide": "Postan cleachdaiche air feadh na làraich",
+  "forum-search/last-edited-by": "Deasaichte mu dheireadh le {username} ({datetime})",
+  "forum-search/placeholder": "Rannsaich puist",
+  "forum-search/relevance": "buntainneachd",
+  "forum-search/newest": "as ùire",
+  "forum-search/oldest": "as sine",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

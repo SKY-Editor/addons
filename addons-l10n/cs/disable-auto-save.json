@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Návrat na stránku projektu",
+  "disable-auto-save/alert-subtitle": "Zpráva z doplňku „Zakázat automatické ukládání“.",
+  "disable-auto-save/unsaved-changes": "Chcete uložit změny, než opustíte editor?",
+  "disable-auto-save/save": "Uložit",
+  "disable-auto-save/discard": "Neukládat",
+  "disable-auto-save/cancel": "Zpět"
+}

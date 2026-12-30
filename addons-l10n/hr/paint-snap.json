@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Uključi/isključi snimanje",
+  "paint-snap/settings": "Snap postavke",
+  "paint-snap/snapTo": "Priključi na:",
+  "paint-snap/pageEdges": "Rubovi stranice",
+  "paint-snap/pageCenter": "Središte stranice",
+  "paint-snap/pageAxes": "Stranica x i y osi",
+  "paint-snap/pageCorners": "Kutovi stranice",
+  "paint-snap/objectEdges": "Rubovi predmeta",
+  "paint-snap/objectCenters": "Središta objekata",
+  "paint-snap/objectMidlines": "Srednje linije objekata",
+  "paint-snap/objectCorners": "Kutovi predmeta",
+  "paint-snap/snapFrom": "Snimak iz:",
+  "paint-snap/boxCenter": "Središte selekcije",
+  "paint-snap/boxCorners": "Kutovi odabira",
+  "paint-snap/boxEdgeMids": "Srednje točke ruba odabira",
+  "paint-snap/threshold": "Udaljenost snimanja",
+  "paint-snap/on": "Uključeno",
+  "paint-snap/off": "Isključeno"
+}

@@ -1,0 +1,5 @@
+{
+  "rename-broadcasts/RENAME_BROADCAST": "Renomenar lo messatge",
+  "rename-broadcasts/RENAME_BROADCAST_TITLE": "Renomenar totes los messatges « {name} » a :",
+  "rename-broadcasts/RENAME_BROADCAST_MODAL_TITLE": "Renomenar lo messatge"
+}

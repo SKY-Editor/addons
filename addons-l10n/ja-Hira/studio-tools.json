@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "キュレーターの促進",
+  "studio-tools/remove-new": "キュレーターを削除する",
+  "studio-tools/leave": "休暇を取る",
+  "studio-tools/leave-new": "スタジオを離れる",
+  "studio-tools/promote-btn": "宣伝する",
+  "studio-tools/remove-btn": "削除",
+  "studio-tools/leave-confirm": "このスタジオを離れてもよろしいですか?",
+  "studio-tools/added-by": "Scratch アドオン ブラウザ拡張機能によって追加されたボタン",
+  "studio-tools/invalid-username": "ユーザー名が無効です。",
+  "studio-tools/not-curator": "ユーザーはキュレーターではありません。",
+  "studio-tools/401": "うーん、それは許されないようですね。ログインしていることを確認してください。",
+  "studio-tools/server-down": "Scratch サーバーがダウンしているようです。",
+  "studio-tools/unknown-error": "問題が発生しました。もう一度お試しください。",
+  "studio-tools/promoted": "{username} マネージャーに昇進。",
+  "studio-tools/removed": "{username} をスタジオから削除しました。",
+  "studio-tools/max-managers-reached": "このスタジオは管理者の数が {max} 人に達しました。",
+  "studio-tools/too-many-managers": "昇格する前に、一部のマネージャーを削除する必要があります。"
+}

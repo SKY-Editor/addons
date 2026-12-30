@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Guqula i-Snapping",
+  "paint-snap/settings": "Snap Izilungiselelo",
+  "paint-snap/snapTo": "Qhubekela ku:",
+  "paint-snap/pageEdges": "Imiphetho yekhasi",
+  "paint-snap/pageCenter": "Maphakathi nekhasi",
+  "paint-snap/pageAxes": "Ikhasi x kanye nezimbazo y",
+  "paint-snap/pageCorners": "Amakhona ekhasi",
+  "paint-snap/objectEdges": "Imiphetho yezinto",
+  "paint-snap/objectCenters": "Izikhungo zezinto",
+  "paint-snap/objectMidlines": "Imigqa emaphakathi yezinto",
+  "paint-snap/objectCorners": "Amakhona ezinto",
+  "paint-snap/snapFrom": "Thatha kusuka:",
+  "paint-snap/boxCenter": "Isikhungo sokukhetha",
+  "paint-snap/boxCorners": "Amakhona okukhetha",
+  "paint-snap/boxEdgeMids": "Amaphoyinti amaphakathi onqenqemeni",
+  "paint-snap/threshold": "Ibanga elisheshayo",
+  "paint-snap/on": "Vuliwe",
+  "paint-snap/off": "Valiwe"
+}

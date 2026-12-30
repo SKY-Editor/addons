@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Přepnout přichytávání",
+  "paint-snap/settings": "Nastavení přichycení",
+  "paint-snap/snapTo": "Přichytit na:",
+  "paint-snap/pageEdges": "Okraje stránky",
+  "paint-snap/pageCenter": "Střed stránky",
+  "paint-snap/pageAxes": "Osy stránky x a y",
+  "paint-snap/pageCorners": "Rohy stránky",
+  "paint-snap/objectEdges": "Okraje objektů",
+  "paint-snap/objectCenters": "Středy objektů",
+  "paint-snap/objectMidlines": "Středové čáry objektů",
+  "paint-snap/objectCorners": "Rohy objektů",
+  "paint-snap/snapFrom": "Snímek z:",
+  "paint-snap/boxCenter": "Střed výběru",
+  "paint-snap/boxCorners": "Rohy výběru",
+  "paint-snap/boxEdgeMids": "Středy hran výběru",
+  "paint-snap/threshold": "Vzdálenost odlomení",
+  "paint-snap/on": "Zapnuto",
+  "paint-snap/off": "Vypnuto"
+}

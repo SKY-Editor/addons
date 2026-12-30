@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Lülitage Snapping",
+  "paint-snap/settings": "Snapi sätted",
+  "paint-snap/snapTo": "Kinnitage:",
+  "paint-snap/pageEdges": "Lehe servad",
+  "paint-snap/pageCenter": "Lehe keskel",
+  "paint-snap/pageAxes": "Lehekülje x- ja y-telg",
+  "paint-snap/pageCorners": "Lehe nurgad",
+  "paint-snap/objectEdges": "Objektide servad",
+  "paint-snap/objectCenters": "Objektide keskpunktid",
+  "paint-snap/objectMidlines": "Objektide keskjooned",
+  "paint-snap/objectCorners": "Objektide nurgad",
+  "paint-snap/snapFrom": "Snap from:",
+  "paint-snap/boxCenter": "Valiku keskus",
+  "paint-snap/boxCorners": "Valiku nurgad",
+  "paint-snap/boxEdgeMids": "Valiku serva keskpunktid",
+  "paint-snap/threshold": "Lõhkumiskaugus",
+  "paint-snap/on": "Sees",
+  "paint-snap/off": "Väljas"
+}

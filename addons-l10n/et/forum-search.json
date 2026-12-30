@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Laadimine...",
+  "forum-search/error": "Viga failist ScratchDB laadimisel!",
+  "forum-search/none": "Teie otsing ei andnud tulemusi",
+  "forum-search/username": "Kasutajanimi:",
+  "forum-search/posts-here": "Kasutaja postitab siia",
+  "forum-search/posts-sitewide": "Kasutajate postitused kogu saidi ulatuses",
+  "forum-search/last-edited-by": "Viimati redigeerinud {username} ({datetime})",
+  "forum-search/placeholder": "Otsi postitusi",
+  "forum-search/relevance": "asjakohasust",
+  "forum-search/newest": "uusim",
+  "forum-search/oldest": "vanim",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

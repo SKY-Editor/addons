@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Juya Snapping",
+  "paint-snap/settings": "Saitunan ɗauka",
+  "paint-snap/snapTo": "Tsaya zuwa:",
+  "paint-snap/pageEdges": "Gefen shafin",
+  "paint-snap/pageCenter": "Cibiyar shafin",
+  "paint-snap/pageAxes": "Page x da gatari y",
+  "paint-snap/pageCorners": "Kusurwoyin shafi",
+  "paint-snap/objectEdges": "Gefen abubuwa",
+  "paint-snap/objectCenters": "Cibiyoyin abubuwa",
+  "paint-snap/objectMidlines": "Tsakanin abubuwa",
+  "paint-snap/objectCorners": "Kusurwoyin abubuwa",
+  "paint-snap/snapFrom": "Ɗauki daga:",
+  "paint-snap/boxCenter": "Cibiyar zabe",
+  "paint-snap/boxCorners": "Kusurwoyin zaɓi",
+  "paint-snap/boxEdgeMids": "Zabi gefen tsakiya",
+  "paint-snap/threshold": "Nisa tsinkewa",
+  "paint-snap/on": "Kunna",
+  "paint-snap/off": "Kashe"
+}

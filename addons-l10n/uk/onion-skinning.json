@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Увімкнути чищення цибулі",
+  "onion-skinning/settings": "Налаштування очищення цибулі",
+  "onion-skinning/previous": "Попередні костюми",
+  "onion-skinning/next": "Наступні костюми",
+  "onion-skinning/opacity": "Непрозорість (%)",
+  "onion-skinning/opacityStep": "Крок непрозорості (%)",
+  "onion-skinning/mode": "Режим",
+  "onion-skinning/merge": "Об’єднати",
+  "onion-skinning/tint": "Відтінок",
+  "onion-skinning/layering": "Багатошаровість",
+  "onion-skinning/front": "Фронт",
+  "onion-skinning/behind": "Позаду"
+}

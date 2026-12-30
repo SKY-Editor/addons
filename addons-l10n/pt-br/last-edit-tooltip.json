@@ -1,1 +1,5 @@
-{"last-edit-tooltip/modified":"Modificado em: {date}","last-edit-tooltip/shared":"Compartilhado em: {date}"}
+{
+  "last-edit-tooltip/modified": "Modificado em: {date}",
+  "last-edit-tooltip/shared": "Compartilhado em: {date}",
+  "last-edit-tooltip/created": "Criado: {date}"
+}

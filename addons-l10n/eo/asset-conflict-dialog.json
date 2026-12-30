@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importi kaj Alinomi",
+  "asset-conflict-dialog/replace": "Importi kaj Anstataŭigi",
+  "asset-conflict-dialog/skip": "Preterpasi kaj Ne Importi",
+  "asset-conflict-dialog/applyToAll": "Faru ĉi tion por ĉiuj konfliktoj",
+  "asset-conflict-dialog/dialogText": "Aktivaĵo nomita {fileName} jam ekzistas.",
+  "asset-conflict-dialog/title": "Alinomi, Anstataŭigi aŭ Salti Aktivaĵojn"
+}

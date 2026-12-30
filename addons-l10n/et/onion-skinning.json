@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Sibula koorimise sisse- ja väljalülitamine",
+  "onion-skinning/settings": "Sibula koorimise seaded",
+  "onion-skinning/previous": "Varasemad kostüümid",
+  "onion-skinning/next": "Järgmised kostüümid",
+  "onion-skinning/opacity": "Läbipaistmatus (%)",
+  "onion-skinning/opacityStep": "Läbipaistmatuse samm (%)",
+  "onion-skinning/mode": "Režiim",
+  "onion-skinning/merge": "Ühendage",
+  "onion-skinning/tint": "Toon",
+  "onion-skinning/layering": "Kihistamine",
+  "onion-skinning/front": "Esiosa",
+  "onion-skinning/behind": "Taga"
+}

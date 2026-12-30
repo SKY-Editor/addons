@@ -1,1 +1,18 @@
-{"cloud-games/popup-title":"Adaosuri Scratch - Jocuri Cloud","cloud-games/no-users":"Niciun utilizator nu joacă în acest moment","cloud-games/addon-settings":"setările adaosului","cloud-games/@name":"Jocuri Cloud","cloud-games/@description":"Disponibil când dați click pe pictograma Adaosuri Scratch. Vă arată cât de mulți Scratcheri joacă în acest moment jocuri multiplayer, și numele lor de utilizator.","cloud-games/@popup-name":"Jocuri"}
+{
+  "cloud-games/popup-title": "Adaosuri Scratch - Jocuri Cloud",
+  "cloud-games/no-users": "Niciun utilizator nu joacă în acest moment",
+  "cloud-games/loading": "Se încarcă...",
+  "cloud-games/general-error": "Proiectele nu au putut fi încărcate.",
+  "cloud-games/server-error": "Se pare că serverul Scratch are o problemă.",
+  "cloud-games/no-projects": "Nu există proiecte de afișat.",
+  "cloud-games/change-display": "Puteți selecta ce proiecte sau studiouri să afișați aici în {settings}.",
+  "cloud-games/change-display-open": "De asemenea, puteți face clic pe „{buttonName}” de mai jos pentru a adăuga din fila curentă.",
+  "cloud-games/change-display-2": "De asemenea, puteți deschide un proiect sau un studio și faceți clic pe butonul „Adăugați acest proiect” sau „Adăugați acest studio” în acest pop-up.",
+  "cloud-games/addon-settings": "setările adaosului",
+  "cloud-games/add-project": "Adăugați acest proiect",
+  "cloud-games/add-project-desc": "Faceți clic pentru a adăuga proiectul din fila curentă la listă.",
+  "cloud-games/add-studio": "Adăugați acest studio",
+  "cloud-games/add-studio-desc": "Faceți clic pentru a adăuga studioul din fila curentă la listă.",
+  "cloud-games/added": "Adăugat!",
+  "cloud-games/fetch-error": "Nu s-au putut încărca datele din cloud pentru acest proiect:"
+}

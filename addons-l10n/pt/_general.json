@@ -1,0 +1,13 @@
+{
+  "_locale": "pt",
+  "_locale_name": "Inglês",
+  "_general/blocks/green-flag": "bandeira",
+  "_general/blocks/clockwise": "sentido horário",
+  "_general/blocks/anticlockwise": "sentido anti-horário",
+  "_general/restore/sprites": "Restaurar Sprites",
+  "_general/restore/costumes": "Restaurar fantasias",
+  "_general/restore/sounds": "Restaurar sons",
+  "_general/meta/managedBySa": "Gerenciado por Scratch Complementos",
+  "_general/meta/addonSettings": "Configurações de complemento",
+  "_general/meta/message-from-sa": "Mensagem de Scratch complementos"
+}

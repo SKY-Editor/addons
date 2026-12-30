@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Išeikite į projekto puslapį",
+  "disable-auto-save/alert-subtitle": "Pranešimas iš priedo „Išjungti automatinį išsaugojimą“.",
+  "disable-auto-save/unsaved-changes": "Ar norite išsaugoti pakeitimus prieš išeidami iš redaktoriaus?",
+  "disable-auto-save/save": "Išsaugoti",
+  "disable-auto-save/discard": "Netaupyk",
+  "disable-auto-save/cancel": "Atgal"
+}

@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Scoránaigh Snapping",
+  "paint-snap/settings": "Socruithe Snap",
+  "paint-snap/snapTo": "Léim go:",
+  "paint-snap/pageEdges": "Imill an leathanaigh",
+  "paint-snap/pageCenter": "Lár an leathanaigh",
+  "paint-snap/pageAxes": "Leathanach x agus y aiseanna",
+  "paint-snap/pageCorners": "Cúinní an leathanaigh",
+  "paint-snap/objectEdges": "Imill rudaí",
+  "paint-snap/objectCenters": "Lárionaid rudaí",
+  "paint-snap/objectMidlines": "Lárlínte na rudaí",
+  "paint-snap/objectCorners": "Cúinní de rudaí",
+  "paint-snap/snapFrom": "Léim ó:",
+  "paint-snap/boxCenter": "Lárionad roghnúcháin",
+  "paint-snap/boxCorners": "Cúinní roghnúcháin",
+  "paint-snap/boxEdgeMids": "Lárphointí imeall an roghnúcháin",
+  "paint-snap/threshold": "achar snapping",
+  "paint-snap/on": "Ar",
+  "paint-snap/off": "as"
+}

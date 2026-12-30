@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "読み込み中...",
+  "forum-search/error": "ScratchDB からのロード中にエラーが発生しました!",
+  "forum-search/none": "検索結果がありませんでした",
+  "forum-search/username": "ユーザー名:",
+  "forum-search/posts-here": "ここにユーザーが投稿します",
+  "forum-search/posts-sitewide": "サイト全体のユーザー投稿",
+  "forum-search/last-edited-by": "最終編集者: {username} ({datetime})",
+  "forum-search/placeholder": "投稿の検索",
+  "forum-search/relevance": "関連性",
+  "forum-search/newest": "最新の",
+  "forum-search/oldest": "最古の",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

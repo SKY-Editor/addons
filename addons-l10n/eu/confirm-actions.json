@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Bai",
+  "confirm-actions/no": "Ez",
+  "confirm-actions/share": "Prest al zaude zure proiektua partekatzeko?",
+  "confirm-actions/unshare": "Ziur partekatzea kendu nahi duzula?",
+  "confirm-actions/follow": "Ziur erabiltzaile honi jarraitu nahi duzula?",
+  "confirm-actions/unfollow": "Ziur erabiltzaile honi jarraitzeari utzi nahi diozula?",
+  "confirm-actions/accept-invite": "Onartu Gonbidapena",
+  "confirm-actions/joinstudio": "Ziur estudio honetan sartu nahi duzula?",
+  "confirm-actions/closetopic-title": "Itxi Gaia",
+  "confirm-actions/closetopic": "Ziur gai hau itxi nahi duzula?",
+  "confirm-actions/cancelcomment-title": "Baztertu iruzkina",
+  "confirm-actions/cancelcomment": "Ziur zure iruzkina baztertu nahi duzula?",
+  "confirm-actions/removeproject-title": "Ezabatu proiektua",
+  "confirm-actions/removeproject": "Ziur proiektu hau ezabatu nahi duzula?"
+}

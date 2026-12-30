@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "បិទ/បើកការខ្ទាស់",
+  "paint-snap/settings": "ការកំណត់ខ្ទាស់",
+  "paint-snap/snapTo": "ខ្ទាស់ទៅ៖",
+  "paint-snap/pageEdges": "គែមនៃទំព័រ",
+  "paint-snap/pageCenter": "កណ្តាលនៃទំព័រ",
+  "paint-snap/pageAxes": "ទំព័រ x និង y អ័ក្ស",
+  "paint-snap/pageCorners": "ជ្រុងនៃទំព័រ",
+  "paint-snap/objectEdges": "គែមនៃវត្ថុ",
+  "paint-snap/objectCenters": "មជ្ឈមណ្ឌលនៃវត្ថុ",
+  "paint-snap/objectMidlines": "បន្ទាត់កណ្តាលនៃវត្ថុ",
+  "paint-snap/objectCorners": "ជ្រុងនៃវត្ថុ",
+  "paint-snap/snapFrom": "ខ្ទាស់ពី៖",
+  "paint-snap/boxCenter": "មជ្ឈមណ្ឌលជ្រើសរើស",
+  "paint-snap/boxCorners": "ជ្រុងនៃការជ្រើសរើស",
+  "paint-snap/boxEdgeMids": "ចំណុចកណ្តាលនៃគែមជ្រើសរើស",
+  "paint-snap/threshold": "ចម្ងាយខ្ទាស់",
+  "paint-snap/on": "បើក",
+  "paint-snap/off": "បិទ"
+}

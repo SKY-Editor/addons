@@ -1,0 +1,20 @@
+{
+  "paint-snap/toggle": "Geuza Snapping",
+  "paint-snap/settings": "Mipangilio ya Snap",
+  "paint-snap/snapTo": "Nenda kwa:",
+  "paint-snap/pageEdges": "Mipaka ya ukurasa",
+  "paint-snap/pageCenter": "Katikati ya ukurasa",
+  "paint-snap/pageAxes": "Ukurasa x na shoka y",
+  "paint-snap/pageCorners": "Pembe za ukurasa",
+  "paint-snap/objectEdges": "Mipaka ya vitu",
+  "paint-snap/objectCenters": "Vituo vya vitu",
+  "paint-snap/objectMidlines": "Mistari ya kati ya vitu",
+  "paint-snap/objectCorners": "Pembe za vitu",
+  "paint-snap/snapFrom": "Piga picha kutoka:",
+  "paint-snap/boxCenter": "Kituo cha uteuzi",
+  "paint-snap/boxCorners": "Pembe za uteuzi",
+  "paint-snap/boxEdgeMids": "Sehemu za katikati za ukingo",
+  "paint-snap/threshold": "Umbali wa kuruka",
+  "paint-snap/on": "Washa",
+  "paint-snap/off": "Imezimwa"
+}

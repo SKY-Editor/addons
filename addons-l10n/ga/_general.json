@@ -1,0 +1,13 @@
+{
+  "_locale": "ga",
+  "_locale_name": "Béarla",
+  "_general/blocks/green-flag": "bratach",
+  "_general/blocks/clockwise": "deiseal",
+  "_general/blocks/anticlockwise": "tuathal",
+  "_general/restore/sprites": "Athchóirigh Sprites",
+  "_general/restore/costumes": "Athchóirigh Éadaí",
+  "_general/restore/sounds": "Fuaimeanna Athchóirigh",
+  "_general/meta/managedBySa": "Á bhainistiú ag Scratch Addons",
+  "_general/meta/addonSettings": "Socruithe Addon",
+  "_general/meta/message-from-sa": "Teachtaireacht ó Scratch Addons"
+}

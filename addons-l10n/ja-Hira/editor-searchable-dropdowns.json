@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "すべてのスプライトに変数「{name}」を作成",
+  "editor-searchable-dropdowns/createLocalVariable": "このスプライトのみに変数「{name}」を作成します",
+  "editor-searchable-dropdowns/createGlobalList": "すべてのスプライトのリスト「{name}」を作成",
+  "editor-searchable-dropdowns/createLocalList": "このスプライトのみにリスト「{name}」を作成します",
+  "editor-searchable-dropdowns/createBroadcast": "メッセージ「{name}」を作成",
+  "editor-searchable-dropdowns/noResults": "結果はありません"
+}

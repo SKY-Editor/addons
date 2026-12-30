@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Выхад на старонку праекта",
+  "disable-auto-save/alert-subtitle": "Паведамленне ад адона «Адключыць аўтазахаванне».",
+  "disable-auto-save/unsaved-changes": "Вы хочаце захаваць змены перад выхадам з рэдактара?",
+  "disable-auto-save/save": "Захаваць",
+  "disable-auto-save/discard": "Не эканомце",
+  "disable-auto-save/cancel": "Назад"
+}

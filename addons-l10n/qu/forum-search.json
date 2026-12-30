@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Cargachkanki...",
+  "forum-search/error": "ScratchDB nisqamanta pantasqa kargasqa!",
+  "forum-search/none": "Maskhasqaykiqa manan ima resultadotapas kutichirqanchu",
+  "forum-search/username": "Ruraqpa sutin:",
+  "forum-search/posts-here": "Usuario Posts Kaypi",
+  "forum-search/posts-sitewide": "Usuario Posts Sitio-niraq",
+  "forum-search/last-edited-by": "Qhipa kaq allichasqa {username} ({datetime})",
+  "forum-search/placeholder": "Qillqakunata maskay",
+  "forum-search/relevance": "relevancia nisqa",
+  "forum-search/newest": "aswan musuq",
+  "forum-search/oldest": "aswan kuraq",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

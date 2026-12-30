@@ -1,0 +1,16 @@
+{
+  "forum-toolbar/link": "เชื่อมโยงไปยัง:",
+  "forum-toolbar/wp": "วิกิพีเดีย",
+  "forum-toolbar/prompt-wp": "ชื่อเรื่องใน Wikipedia:",
+  "forum-toolbar/wiki": "Scratch วิกิ",
+  "forum-toolbar/prompt-wiki": "หัวข้อบน Scratch วิกิ:",
+  "forum-toolbar/google": "ค้นหาโดย Google",
+  "forum-toolbar/prompt-google": "คำค้นหา:",
+  "forum-toolbar/dictionary": "ดิกชันนารี.คอม",
+  "forum-toolbar/prompt-dictionary": "คำ:",
+  "forum-toolbar/center": "ศูนย์",
+  "forum-toolbar/code": "รหัส",
+  "forum-toolbar/prompt-code": "ภาษา (สำหรับเน้น):",
+  "forum-toolbar/color": "สี",
+  "forum-toolbar/prompt-color": "สี:"
+}

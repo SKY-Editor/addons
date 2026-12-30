@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Itakda ang Thumbnail",
+  "animated-thumb/dropdown-upload": "Mag-upload ng Custom na Thumbnail",
+  "animated-thumb/added-by": "Button na idinagdag ng Scratch Addons browser extension",
+  "animated-thumb/close": "Isara",
+  "animated-thumb/successful": "Na-upload ang thumbnail.",
+  "animated-thumb/server-error": "Hindi ma-upload ang thumbnail dahil sa Scratch error sa server. Pakisubukang muli mamaya.",
+  "animated-thumb/error": "Hindi ma-upload ang thumbnail.",
+  "animated-thumb/too-big": "Masyadong malaki ang file.",
+  "animated-thumb/gif": "Ang mga proyektong may animated na thumbnail ay maaaring hindi lumabas sa Scratch front page at mga resulta ng paghahanap. Mag-upload pa rin?",
+  "animated-thumb/if-unsuccessful": "Kung hindi ito ang thumbnail na na-upload mo ngayon, maaaring may problema ang Scratch server. Mangyaring maghintay ng ilang oras at subukang muli."
+}

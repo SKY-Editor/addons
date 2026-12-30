@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Εμφάνιση μηνυμάτων από:",
+  "message-filters/studio": "Δραστηριότητα στούντιο",
+  "message-filters/comment": "Σχόλια",
+  "message-filters/favorite": "Αγαπημένα",
+  "message-filters/love": "Αγάπες",
+  "message-filters/remix": "Remixes",
+  "message-filters/follow": "Ακολουθεί",
+  "message-filters/invite": "Το στούντιο προσκαλεί",
+  "message-filters/forum": "Δραστηριότητα φόρουμ",
+  "message-filters/promotion": "Προσφορές στούντιο"
+}

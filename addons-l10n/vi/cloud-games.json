@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - Trò chơi trên nền tảng đám mây",
+  "cloud-games/no-users": "Hiện không có người dùng nào đang chơi",
+  "cloud-games/loading": "Đang tải...",
+  "cloud-games/general-error": "Không thể tải dự án.",
+  "cloud-games/server-error": "Có vẻ như máy chủ Scratch đang gặp sự cố.",
+  "cloud-games/no-projects": "Không có dự án nào để hiển thị.",
+  "cloud-games/change-display": "Bạn có thể chọn dự án hoặc studio nào sẽ hiển thị ở đây trong {settings}.",
+  "cloud-games/change-display-open": "Bạn cũng có thể nhấp vào \"{buttonName}\" bên dưới để thêm từ tab hiện tại.",
+  "cloud-games/change-display-2": "Bạn cũng có thể mở một dự án hoặc studio và nhấp vào nút \"Thêm dự án này\" hoặc \"Thêm studio này\" trong cửa sổ bật lên này.",
+  "cloud-games/addon-settings": "cài đặt bổ trợ",
+  "cloud-games/add-project": "Thêm dự án này",
+  "cloud-games/add-project-desc": "Bấm để thêm dự án từ tab hiện tại vào danh sách.",
+  "cloud-games/add-studio": "Thêm studio này",
+  "cloud-games/add-studio-desc": "Nhấp để thêm studio từ tab hiện tại vào danh sách.",
+  "cloud-games/added": "Đã thêm!",
+  "cloud-games/fetch-error": "Không thể tải dữ liệu đám mây cho dự án này:"
+}

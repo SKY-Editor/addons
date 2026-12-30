@@ -1,1 +1,22 @@
-{"mediarecorder/stop":"Oprește Înregistrarea","mediarecorder/option-title":"Opțiuni pentru Înregistrare","mediarecorder/record-audio-description":"Asta nu include Text-în-Vorbire.","mediarecorder/start":"Pornește","mediarecorder/cancel":"Anulează","mediarecorder/added-by":"Adăugat de extensia pentru browser Adaosuri Scratch","mediarecorder/click-flag":"Se așteaptă...","mediarecorder/record-until-stop-disabled":"Ai nevoie să activezi „{afterFlagOption}” pentru a folosi această opțiune."}
+{
+  "mediarecorder/record": "Înregistrează",
+  "mediarecorder/stop": "Oprește Înregistrarea",
+  "mediarecorder/option-title": "Opțiuni pentru Înregistrare",
+  "mediarecorder/record-duration": "Încheiați înregistrarea după:",
+  "mediarecorder/start-delay": "Începeți înregistrarea după:",
+  "mediarecorder/seconds": "secunde",
+  "mediarecorder/starting-in": "Începând în {secs}...",
+  "mediarecorder/record-audio": "Înregistrați sunetul proiectului",
+  "mediarecorder/record-mic": "Înregistrați sunetul microfonului",
+  "mediarecorder/record-audio-description": "Asta nu include Text-în-Vorbire.",
+  "mediarecorder/record-after-flag": "Așteptați până când se face clic pe steag verde",
+  "mediarecorder/record-until-stop": "Opriți înregistrarea când proiectul este oprit",
+  "mediarecorder/record-description": "Înregistrați un videoclip al scenei și salvați-l pe computer ca fișier {extension} după ce înregistrarea este terminată.",
+  "mediarecorder/record-note": "Notă: Monitoarele pentru variabile, listă și reporter, precum și solicitările de solicitare nu vor fi vizibile în înregistrare.",
+  "mediarecorder/start": "Pornește",
+  "mediarecorder/cancel": "Anulează",
+  "mediarecorder/added-by": "Adăugat de extensia pentru browser Adaosuri Scratch",
+  "mediarecorder/click-flag": "Se așteaptă...",
+  "mediarecorder/click-flag-description": "Faceți clic pe steag verde pentru a începe înregistrarea. Faceți clic aici pentru a anula înregistrarea.",
+  "mediarecorder/record-until-stop-disabled": "Ai nevoie să activezi „{afterFlagOption}” pentru a folosi această opțiune."
+}

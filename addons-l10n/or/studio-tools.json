@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "କ୍ୟୁରେଟରମାନଙ୍କୁ ପ୍ରୋତ୍ସାହିତ କରନ୍ତୁ |",
+  "studio-tools/remove-new": "କ୍ୟୁରେଟରଗୁଡିକ ଅପସାରଣ କରନ୍ତୁ |",
+  "studio-tools/leave": "ଛାଡ",
+  "studio-tools/leave-new": "ଷ୍ଟୁଡିଓ ଛାଡନ୍ତୁ |",
+  "studio-tools/promote-btn": "ପ୍ରମୋଟ୍ କରନ୍ତୁ |",
+  "studio-tools/remove-btn": "ଅପସାରଣ କରନ୍ତୁ |",
+  "studio-tools/leave-confirm": "ଆପଣ ନିଶ୍ଚିତ କି ଆପଣ ଏହି ଷ୍ଟୁଡିଓ ଛାଡିବାକୁ ଚାହୁଁଛନ୍ତି?",
+  "studio-tools/added-by": "Scratch ଆଡନ୍ସ ବ୍ରାଉଜର୍ ଏକ୍ସଟେନ୍ସନ୍ ଦ୍ୱାରା ବଟନ୍ ଯୋଡା ଯାଇଛି |",
+  "studio-tools/invalid-username": "ଉପଯୋଗକର୍ତ୍ତା ନାମ ବ valid ଧ ନୁହେଁ |",
+  "studio-tools/not-curator": "ଉପଭୋକ୍ତା ଜଣେ କ୍ୟୁରେଟର ନୁହଁନ୍ତି |",
+  "studio-tools/401": "ହମ୍, ଲାଗୁଛି ଯେ ତୁମକୁ ତାହା କରିବାକୁ ଅନୁମତି ନାହିଁ | ନିଶ୍ଚିତ କରନ୍ତୁ ଯେ ଆପଣ ଲଗ୍ ଇନ୍ କରିଛନ୍ତି |",
+  "studio-tools/server-down": "ଲାଗୁଛି ଯେ Scratch ସର୍ଭର ଡାଉନ୍ ଅଛି |",
+  "studio-tools/unknown-error": "କିଛି ଭୁଲ ହୋଇଗଲା, ପୁନର୍ବାର ଚେଷ୍ଟା କର |",
+  "studio-tools/promoted": "ପରିଚାଳକଙ୍କୁ {username} ପଦୋନ୍ନତି |",
+  "studio-tools/removed": "ଷ୍ଟୁଡିଓରୁ {username} ଅପସାରିତ ହୋଇଛି |",
+  "studio-tools/max-managers-reached": "ଏହି ଷ୍ଟୁଡିଓ {max} ପରିଚାଳକଙ୍କ ସୀମାରେ ପହଞ୍ଚିଛି |",
+  "studio-tools/too-many-managers": "ପଦୋନ୍ନତି ପୂର୍ବରୁ ଆପଣଙ୍କୁ କିଛି ପରିଚାଳକ ଅପସାରଣ କରିବାକୁ ପଡିବ |"
+}

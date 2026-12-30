@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "থেকে বার্তা দেখান:",
+  "message-filters/studio": "স্টুডিও কার্যকলাপ",
+  "message-filters/comment": "মন্তব্য",
+  "message-filters/favorite": "প্রিয়",
+  "message-filters/love": "ভালোবাসে",
+  "message-filters/remix": "রিমিক্স",
+  "message-filters/follow": "অনুসরণ করে",
+  "message-filters/invite": "স্টুডিও আমন্ত্রণ",
+  "message-filters/forum": "ফোরাম কার্যকলাপ",
+  "message-filters/promotion": "স্টুডিও প্রচার"
+}

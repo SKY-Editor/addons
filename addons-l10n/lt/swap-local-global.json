@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Konvertuoti į „Tik šiam sprite“",
+  "swap-local-global/to-global": "Konvertuoti į \"Visiems sprite\"",
+  "swap-local-global/cant-convert-to-local": "Negalima konvertuoti, nes jį naudoja keli sprite: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Debesų kintamųjų negalima konvertuoti tik į šį sprite.",
+  "swap-local-global/cant-convert-stage": "Etapas negali turėti kintamųjų tik šiam sprite.",
+  "swap-local-global/cant-convert-conflict": "Negalima konvertuoti, nes tai prieštarautų kito sprite kintamiesiems: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Negalima konvertuoti, nes jį naudoja kitas sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Pervardykite arba redaguokite kintamąjį",
+  "swap-local-global/edit-list-option": "Pervardyti arba redaguoti sąrašą",
+  "swap-local-global/edit-variable-header": "Redaguoti kintamąjį",
+  "swap-local-global/edit-list-header": "Redaguoti sąrašą",
+  "swap-local-global/edit": "Redaguoti ypatybes:"
+}

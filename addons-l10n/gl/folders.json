@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Aberto",
+  "folders/closed-folder": "Cartafol",
+  "folders/create-folder": "crear cartafol",
+  "folders/add-to-folder": "engadir ao cartafol: {folder}",
+  "folders/rename-folder": "renomear o cartafol",
+  "folders/remove-folder": "eliminar cartafol",
+  "folders/remove-from-folder": "eliminar do cartafol",
+  "folders/rename-folder-prompt-title": "Cambiar o nome do cartafol",
+  "folders/rename-folder-prompt": "Cambia o nome do cartafol a:",
+  "folders/name-prompt-title": "Crear cartafol",
+  "folders/name-prompt": "Nome do cartafol:",
+  "folders/name-not-allowed": "Nome do cartafol non válido",
+  "folders/confirm-backpack-folder": "Queres gardar o cartafol enteiro na mochila?",
+  "folders/delete-folder-contents": "eliminar todo no cartafol",
+  "folders/delete-folder-contents-prompt-title": "Eliminar todo no cartafol",
+  "folders/delete-sprites-folder-contents-prompt": "Estás seguro de que queres eliminar todos os sprites do cartafol?\n\nOs sprites eliminados pódense restaurar indo a Editar → Restaurar sprites.",
+  "folders/delete-costumes-folder-contents-prompt": "Estás seguro de que queres eliminar todos os traxes do cartafol?\n\nOs traxes eliminados pódense restaurar indo a Editar → Restaurar traxes.",
+  "folders/delete-sounds-folder-contents-prompt": "Estás seguro de que queres eliminar todos os sons do cartafol?\n\nOs sons eliminados pódense restaurar indo a Editar → Restaurar sons."
+}

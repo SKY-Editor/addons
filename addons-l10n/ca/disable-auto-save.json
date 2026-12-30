@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "Sortir a la pàgina del projecte",
+  "disable-auto-save/alert-subtitle": "Missatge del complement \"Desactiva el desament automàtic\".",
+  "disable-auto-save/unsaved-changes": "Voleu desar els vostres canvis abans de sortir de l'editor?",
+  "disable-auto-save/save": "Desa",
+  "disable-auto-save/discard": "No deseu",
+  "disable-auto-save/cancel": "Enrere"
+}

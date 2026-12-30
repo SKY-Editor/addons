@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "Quechua",
+  "_general/blocks/green-flag": "bandera",
+  "_general/blocks/clockwise": "relojpa purisqanman hina",
+  "_general/blocks/anticlockwise": "anti reloj nisqa",
+  "_general/restore/sprites": "Sprites nisqakunata kutichiy",
+  "_general/restore/costumes": "Trajes de Restaurar",
+  "_general/restore/sounds": "T’uqyaykunata kutichiy",
+  "_general/meta/managedBySa": "Scratch Addons sutiyuq runap kamachisqan",
+  "_general/meta/addonSettings": "Addonpa Ajustes nisqa",
+  "_general/meta/message-from-sa": "Scratch Addons nisqamanta willakuy"
+}

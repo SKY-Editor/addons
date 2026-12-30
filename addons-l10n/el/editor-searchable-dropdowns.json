@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "Δημιουργήστε τη μεταβλητή \"{name}\" για όλα τα ξωτικά",
+  "editor-searchable-dropdowns/createLocalVariable": "Δημιουργήστε τη μεταβλητή \"{name}\" μόνο για αυτό το sprite",
+  "editor-searchable-dropdowns/createGlobalList": "Δημιουργήστε λίστα \"{name}\" για όλα τα sprites",
+  "editor-searchable-dropdowns/createLocalList": "Δημιουργία λίστας \"{name}\" μόνο για αυτό το sprite",
+  "editor-searchable-dropdowns/createBroadcast": "Δημιουργία μηνύματος \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "Κανένα αποτέλεσμα"
+}

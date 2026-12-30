@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "Otvoreno",
+  "folders/closed-folder": "Mapa",
+  "folders/create-folder": "stvoriti mapu",
+  "folders/add-to-folder": "dodaj u mapu: {folder}",
+  "folders/rename-folder": "preimenuj mapu",
+  "folders/remove-folder": "ukloniti mapu",
+  "folders/remove-from-folder": "ukloniti iz mape",
+  "folders/rename-folder-prompt-title": "Preimenuj mapu",
+  "folders/rename-folder-prompt": "Preimenuj mapu u:",
+  "folders/name-prompt-title": "Stvori mapu",
+  "folders/name-prompt": "Naziv mape:",
+  "folders/name-not-allowed": "Nevažeći naziv mape",
+  "folders/confirm-backpack-folder": "Spremiti cijelu mapu u ruksak?",
+  "folders/delete-folder-contents": "izbriši sve u mapi",
+  "folders/delete-folder-contents-prompt-title": "Izbriši sve u mapi",
+  "folders/delete-sprites-folder-contents-prompt": "Jeste li sigurni da želite izbrisati sve spriteove u mapi?\n\nIzbrisane spriteove možete vratiti tako da odete na Uredi → Vrati spriteove.",
+  "folders/delete-costumes-folder-contents-prompt": "Jeste li sigurni da želite izbrisati sve kostime u mapi?\n\nIzbrisani kostimi se mogu vratiti tako da odete na Uredi → Vrati kostime.",
+  "folders/delete-sounds-folder-contents-prompt": "Jeste li sigurni da želite izbrisati sve zvukove u mapi?\n\nIzbrisani zvukovi se mogu vratiti tako da odete na Uredi → Vrati zvukove."
+}

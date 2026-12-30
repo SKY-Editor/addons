@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Нэмэлтүүд - Үүлэн тоглоомууд",
+  "cloud-games/no-users": "Одоогоор тоглож байгаа хэрэглэгч алга",
+  "cloud-games/loading": "Ачааж байна...",
+  "cloud-games/general-error": "Төсөлүүдийг ачаалж чадсангүй.",
+  "cloud-games/server-error": "Scratch серверт асуудал гарсан бололтой.",
+  "cloud-games/no-projects": "Харуулах төсөл алга.",
+  "cloud-games/change-display": "Та эндээс {settings} ямар төсөл эсвэл студи харуулахаа сонгож болно.",
+  "cloud-games/change-display-open": "Та мөн доорх \"{buttonName}\" дээр дарж одоогийн табаас нэмэх боломжтой.",
+  "cloud-games/change-display-2": "Та мөн төсөл эсвэл студи нээж, энэ цонхон дээр \"Энэ төслийг нэмэх\" эсвэл \"Энэ студийг нэмэх\" товчийг дарж болно.",
+  "cloud-games/addon-settings": "нэмэлт тохиргоо",
+  "cloud-games/add-project": "Энэ төслийг нэмнэ үү",
+  "cloud-games/add-project-desc": "Төслийг одоогийн табаас жагсаалтад нэмэхийн тулд товшино уу.",
+  "cloud-games/add-studio": "Энэ студийг нэмнэ үү",
+  "cloud-games/add-studio-desc": "Жагсаалтад одоогийн табаас студи нэмэхийн тулд товшино уу.",
+  "cloud-games/added": "Нэмсэн!",
+  "cloud-games/fetch-error": "Энэ төслийн үүлэн датаг ачаалж чадсангүй:"
+}

@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Rekhoda",
+  "mediarecorder/stop": "Misa ukuRekhoda",
+  "mediarecorder/option-title": "Record Iinketho",
+  "mediarecorder/record-duration": "Phelisa ukurekhodwa emva:",
+  "mediarecorder/start-delay": "Qalisa ukurekhoda emva:",
+  "mediarecorder/seconds": "imizuzwana",
+  "mediarecorder/starting-in": "Iqala ngo {secs}...",
+  "mediarecorder/record-audio": "Rekhoda umsindo weprojekthi",
+  "mediarecorder/record-mic": "Rekhoda isandi semakrofoni",
+  "mediarecorder/record-audio-description": "Oku akubandakanyi i-Text-to-Speech.",
+  "mediarecorder/record-after-flag": "Linda de iflegi eluhlaza ucofe",
+  "mediarecorder/record-until-stop": "Phelisa ukurekhodwa xa iprojekthi iyekisiwe",
+  "mediarecorder/record-description": "Rekhoda ividiyo yeqonga kwaye uyigcine kwikhompyuter yakho njenge {extension} ifayile emva kokuba ukurekhodwa kugqityiwe.",
+  "mediarecorder/record-note": "Qaphela: Izinto eziguquguqukayo, uluhlu, kunye nabahloli bentatheli, kunye nokubuza imiyalelo ayizukubonakala ekurekhodweni.",
+  "mediarecorder/start": "Qala",
+  "mediarecorder/cancel": "Rhoxisa",
+  "mediarecorder/added-by": "Yongezwe ngu Scratch Isandiso sebhrawuza yeAddons",
+  "mediarecorder/click-flag": "Ilindile...",
+  "mediarecorder/click-flag-description": "Cofa iflegi eluhlaza ukuqalisa ukurekhoda. Cofa apha ukuze uyeke ukurekhodwa.",
+  "mediarecorder/record-until-stop-disabled": "Kufuneka uvule \"{afterFlagOption}\" ukusebenzisa olu khetho."
+}

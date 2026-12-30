@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Aldagai hori ez da existitzen...",
+  "editor-devtools/replace": "Garatzaile-tresnak: aldatu sprite honetako {name} guztiak izeneko aldagaiarekin:",
+  "editor-devtools/paste": "Itsatsi",
+  "editor-devtools/copy-all": "Kopiatu guztiak",
+  "editor-devtools/copy-block": "Kopiatu blokea",
+  "editor-devtools/cut-block": "Ebaki blokea",
+  "editor-devtools/make-space": "Egin espazioa",
+  "editor-devtools/swap": "Trukatu {var} Sprite-n",
+  "editor-devtools/lists": "zerrendak",
+  "editor-devtools/variables": "aldagaiak"
+}

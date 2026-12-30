@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "បាទ",
+  "confirm-actions/no": "ទេ",
+  "confirm-actions/share": "តើអ្នកត្រៀមខ្លួនចែករំលែកគម្រោងរបស់អ្នកហើយឬនៅ?",
+  "confirm-actions/unshare": "តើអ្នកប្រាកដថាចង់ឈប់ចែករំលែកទេ?",
+  "confirm-actions/follow": "តើអ្នកប្រាកដថាចង់តាមដានអ្នកប្រើប្រាស់នេះទេ?",
+  "confirm-actions/unfollow": "តើអ្នកប្រាកដថាចង់ឈប់តាមដានអ្នកប្រើប្រាស់នេះទេ?",
+  "confirm-actions/accept-invite": "ទទួលយកការអញ្ជើញ",
+  "confirm-actions/joinstudio": "តើអ្នកប្រាកដថាចង់ចូលរួមស្ទូឌីយ៉ូនេះទេ?",
+  "confirm-actions/closetopic-title": "បិទប្រធានបទ",
+  "confirm-actions/closetopic": "តើអ្នកប្រាកដថាចង់បិទប្រធានបទនេះទេ?",
+  "confirm-actions/cancelcomment-title": "បោះបង់​មតិ",
+  "confirm-actions/cancelcomment": "តើ​អ្នក​ប្រាកដ​ជា​ចង់​បោះបង់​មតិ​របស់​អ្នក​ឬ?",
+  "confirm-actions/removeproject-title": "លុបគម្រោង",
+  "confirm-actions/removeproject": "តើអ្នកប្រាកដថាចង់លុបគម្រោងនេះទេ?"
+}

@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Претвори у „Само за овај спрајт“",
+  "swap-local-global/to-global": "Претвори у „За све духове“",
+  "swap-local-global/cant-convert-to-local": "Не може да се конвертује јер га користи више срајтова: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Променљиве облака не могу да се конвертују само у овај сприте.",
+  "swap-local-global/cant-convert-stage": "Сцена не може имати променљиве само за овај сприте.",
+  "swap-local-global/cant-convert-conflict": "Не може да се конвертује јер би било у сукобу са променљивим у другом духу: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Не може да се конвертује јер га користи други дух: {sprite}",
+  "swap-local-global/edit-variable-option": "Преименујте или уредите променљиву",
+  "swap-local-global/edit-list-option": "Преименујте или уредите листу",
+  "swap-local-global/edit-variable-header": "Уреди променљиву",
+  "swap-local-global/edit-list-header": "Уреди листу",
+  "swap-local-global/edit": "Измени својства:"
+}

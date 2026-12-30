@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch ଆଡନ୍ସ - କ୍ଲାଉଡ୍ ଖେଳ |",
+  "cloud-games/no-users": "ବର୍ତ୍ତମାନ କ users ଣସି ଉପଭୋକ୍ତା ଖେଳୁ ନାହାଁନ୍ତି |",
+  "cloud-games/loading": "ଲୋଡିଂ ...",
+  "cloud-games/general-error": "ପ୍ରୋଜେକ୍ଟ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ |",
+  "cloud-games/server-error": "ଲାଗୁଛି ଯେ Scratch ସର୍ଭରରେ ଏକ ଅସୁବିଧା ଅଛି |",
+  "cloud-games/no-projects": "ପ୍ରଦର୍ଶନ କରିବାକୁ କ projects ଣସି ପ୍ରୋଜେକ୍ଟ ନାହିଁ |",
+  "cloud-games/change-display": "{settings} ରେ ଏଠାରେ କେଉଁ ପ୍ରୋଜେକ୍ଟ କିମ୍ବା ଷ୍ଟୁଡିଓ ପ୍ରଦର୍ଶନ କରିବାକୁ ଆପଣ ଚୟନ କରିପାରିବେ |",
+  "cloud-games/change-display-open": "ସାମ୍ପ୍ରତିକ ଟ୍ୟାବରୁ ଯୋଡିବାକୁ ଆପଣ ନିମ୍ନରେ “{buttonName}” କ୍ଲିକ୍ କରିପାରିବେ |",
+  "cloud-games/change-display-2": "ଆପଣ ଏକ ପ୍ରୋଜେକ୍ଟ କିମ୍ବା ଷ୍ଟୁଡିଓ ମଧ୍ୟ ଖୋଲିପାରିବେ ଏବଂ ଏହି ପପ୍ଅପ୍ ରେ “ଏହି ପ୍ରୋଜେକ୍ଟ ଯୋଡନ୍ତୁ” କିମ୍ବା “ଏହି ଷ୍ଟୁଡିଓ ଯୋଡନ୍ତୁ” ବଟନ୍ କ୍ଲିକ୍ କରିପାରିବେ |",
+  "cloud-games/addon-settings": "ଆଡନ୍ ସେଟିଙ୍ଗ୍ |",
+  "cloud-games/add-project": "ଏହି ପ୍ରୋଜେକ୍ଟ ଯୋଡନ୍ତୁ |",
+  "cloud-games/add-project-desc": "ପ୍ରୋଜେକ୍ଟକୁ ସାମ୍ପ୍ରତିକ ଟ୍ୟାବରୁ ତାଲିକାରେ ଯୋଡିବାକୁ କ୍ଲିକ୍ କରନ୍ତୁ |",
+  "cloud-games/add-studio": "ଏହି ଷ୍ଟୁଡିଓ ଯୋଡନ୍ତୁ |",
+  "cloud-games/add-studio-desc": "ତାଲିକାରେ ସାମ୍ପ୍ରତିକ ଟ୍ୟାବରୁ ଷ୍ଟୁଡିଓ ଯୋଡିବାକୁ କ୍ଲିକ୍ କରନ୍ତୁ |",
+  "cloud-games/added": "ଯୋଡା ଯାଇଛି!",
+  "cloud-games/fetch-error": "ଏହି ପ୍ରକଳ୍ପ ପାଇଁ କ୍ଲାଉଡ୍ ଡାଟା ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ:"
+}

@@ -1,0 +1,13 @@
+{
+  "_locale": "lt",
+  "_locale_name": "anglų kalba",
+  "_general/blocks/green-flag": "vėliava",
+  "_general/blocks/clockwise": "pagal laikrodžio rodyklę",
+  "_general/blocks/anticlockwise": "prieš laikrodžio rodyklę",
+  "_general/restore/sprites": "Atkurti Sprites",
+  "_general/restore/costumes": "Atkurti kostiumus",
+  "_general/restore/sounds": "Atkurti garsus",
+  "_general/meta/managedBySa": "Tvarko Scratch Addons",
+  "_general/meta/addonSettings": "Priedo nustatymai",
+  "_general/meta/message-from-sa": "Pranešimas iš Scratch Addons"
+}

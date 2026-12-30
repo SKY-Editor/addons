@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Кураторуудыг сурталчлах",
+  "studio-tools/remove-new": "Кураторуудыг хас",
+  "studio-tools/leave": "Гарах",
+  "studio-tools/leave-new": "Studio-г орхи",
+  "studio-tools/promote-btn": "Дэмжих",
+  "studio-tools/remove-btn": "Устгах",
+  "studio-tools/leave-confirm": "Та энэ студиэс гарахдаа итгэлтэй байна уу?",
+  "studio-tools/added-by": "Товчлуур Scratch Нэмэлт хөтчийн өргөтгөлөөр нэмэгдсэн",
+  "studio-tools/invalid-username": "Хэрэглэгчийн нэр буруу байна.",
+  "studio-tools/not-curator": "Хэрэглэгч нь куратор биш юм.",
+  "studio-tools/401": "Хмм, та үүнийг хийх эрхгүй юм шиг байна. Та нэвтэрсэн эсэхээ шалгана уу.",
+  "studio-tools/server-down": "Scratch сервер унтарсан бололтой.",
+  "studio-tools/unknown-error": "Алдаа гарлаа, дахин оролдоно уу.",
+  "studio-tools/promoted": "{username}-ыг менежерт дэвшүүлсэн.",
+  "studio-tools/removed": "{username}-г студиос хассан.",
+  "studio-tools/max-managers-reached": "Энэ студи {max} менежерийн хязгаарт хүрсэн байна.",
+  "studio-tools/too-many-managers": "Та албан тушаал ахихаасаа өмнө зарим менежерүүдийг зайлуулах хэрэгтэй."
+}

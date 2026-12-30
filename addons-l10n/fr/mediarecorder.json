@@ -1,1 +1,22 @@
-{"mediarecorder/record":"Enregistrer l'écran","mediarecorder/stop":"Arrêter l'enregistrement","mediarecorder/option-title":"Options d'enregistrement","mediarecorder/seconds":"secondes","mediarecorder/starting-in":"Démarrage dans{secs} ...","mediarecorder/record-audio-description":"Cela n'inclut pas la synthèse vocale.","mediarecorder/start":"Commencer","mediarecorder/cancel":"Annuler","mediarecorder/added-by":"Ajouté par l'extension de navigateur Scratch Addons","mediarecorder/click-flag":"En attente...","mediarecorder/record-until-stop-disabled":"Vous devez activer \"{afterFlagOption}\" pour utiliser cette option.","mediarecorder/@name":"Enregistreur vidéo de projet","mediarecorder/@update":"La durée maximale d'enregistrement a été augmentée à 10 minutes (600 secondes)."}
+{
+  "mediarecorder/record": "Enregistrer l'écran",
+  "mediarecorder/stop": "Arrêter l'enregistrement",
+  "mediarecorder/option-title": "Options d'enregistrement",
+  "mediarecorder/record-duration": "Terminer l'enregistrement après :",
+  "mediarecorder/start-delay": "Commencez l'enregistrement après :",
+  "mediarecorder/seconds": "secondes",
+  "mediarecorder/starting-in": "Démarrage dans{secs} ...",
+  "mediarecorder/record-audio": "Enregistrer l'audio du projet",
+  "mediarecorder/record-mic": "Enregistrer le son du microphone",
+  "mediarecorder/record-audio-description": "Cela n'inclut pas la synthèse vocale.",
+  "mediarecorder/record-after-flag": "Attendez que le drapeau vert soit cliqué",
+  "mediarecorder/record-until-stop": "Terminer l'enregistrement lorsque le projet est arrêté",
+  "mediarecorder/record-description": "Enregistrez une vidéo de la scène et sauvegardez-la sur votre ordinateur sous forme de fichier {extension} une fois l'enregistrement terminé.",
+  "mediarecorder/record-note": "Remarque : Les moniteurs de variables, de listes et de rapporteurs, ainsi que les invites de demande, ne seront pas visibles dans l'enregistrement.",
+  "mediarecorder/start": "Commencer",
+  "mediarecorder/cancel": "Annuler",
+  "mediarecorder/added-by": "Ajouté par l'extension de navigateur Scratch Addons",
+  "mediarecorder/click-flag": "En attente...",
+  "mediarecorder/click-flag-description": "Cliquez sur le drapeau vert pour démarrer l'enregistrement. Cliquez ici pour abandonner l'enregistrement.",
+  "mediarecorder/record-until-stop-disabled": "Vous devez activer \"{afterFlagOption}\" pour utiliser cette option."
+}

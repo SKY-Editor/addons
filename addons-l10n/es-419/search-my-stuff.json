@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Buscar proyectos",
+  "search-my-stuff/studio-placeholder": "Buscar estudios",
+  "search-my-stuff/trash-placeholder": "buscar basura",
+  "search-my-stuff/search-by": "Buscar por",
+  "search-my-stuff/progress-header": "Buscando...",
+  "search-my-stuff/progress-tip": "{number, plural, one {1 artículo buscado hasta el momento.} other {# elementos buscados hasta el momento.}}",
+  "search-my-stuff/load-more-header": "Eso es todo lo que hemos encontrado hasta ahora.",
+  "search-my-stuff/load-more-tip": "Si no encontró lo que buscaba, intente cargar más o cambiar el menú desplegable Buscar por para buscar diferentes conjuntos de proyectos.\nSi obtiene muchos resultados no deseados, intente hacer su búsqueda más específica.",
+  "search-my-stuff/end-header": "Eso es todo lo que encontramos para su búsqueda.",
+  "search-my-stuff/end-tip": "Si no encontró lo que buscaba, revise si hay errores tipográficos o cambie el texto de su búsqueda.",
+  "search-my-stuff/no-results-header": "No pudimos encontrar ninguna coincidencia para su búsqueda.",
+  "search-my-stuff/no-results-tip": "Compruebe si hay errores tipográficos o intente cambiar los términos de búsqueda."
+}

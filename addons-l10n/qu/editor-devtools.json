@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "Chay variableqa manam kanchu...",
+  "editor-devtools/replace": "Paqarichiqpa yanapakuyninkuna: Kay sprite nisqapi llapa {name} nisqakunata tikray sutiyuq tikraqpaq:",
+  "editor-devtools/paste": "K’askachiy",
+  "editor-devtools/copy-all": "Tukuy Copia",
+  "editor-devtools/copy-block": "Copia Bloque",
+  "editor-devtools/cut-block": "Kuchuy Bloque",
+  "editor-devtools/make-space": "Espaciota ruway",
+  "editor-devtools/swap": "Sprite nisqapi {var} nisqawan t'inkinakuy",
+  "editor-devtools/lists": "listakuna",
+  "editor-devtools/variables": "variables nisqakuna"
+}

@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "ინგლისური",
+  "_general/blocks/green-flag": "დროშა",
+  "_general/blocks/clockwise": "საათის ისრის მიმართულებით",
+  "_general/blocks/anticlockwise": "საათის ისრის საწინააღმდეგოდ",
+  "_general/restore/sprites": "Sprites-ის აღდგენა",
+  "_general/restore/costumes": "კოსტიუმების აღდგენა",
+  "_general/restore/sounds": "ხმების აღდგენა",
+  "_general/meta/managedBySa": "მართავს Scratch Addons",
+  "_general/meta/addonSettings": "დანამატის პარამეტრები",
+  "_general/meta/message-from-sa": "შეტყობინება Scratch დანამატებიდან"
+}

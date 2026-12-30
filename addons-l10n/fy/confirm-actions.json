@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Ja",
+  "confirm-actions/no": "Nee",
+  "confirm-actions/share": "Binne jo ree om jo projekt te dielen?",
+  "confirm-actions/unshare": "Binne jo wis dat jo diele opheffe wolle?",
+  "confirm-actions/follow": "Binne jo wis dat jo dizze brûker folgje wolle?",
+  "confirm-actions/unfollow": "Binne jo wis dat jo dizze brûker net folgje wolle?",
+  "confirm-actions/accept-invite": "Akseptearje útnoeging",
+  "confirm-actions/joinstudio": "Binne jo wis dat jo meidwaan wolle oan dizze studio?",
+  "confirm-actions/closetopic-title": "Underwerp slute",
+  "confirm-actions/closetopic": "Binne jo wis dat jo dit ûnderwerp slute wolle?",
+  "confirm-actions/cancelcomment-title": "Ferwiderje Comment",
+  "confirm-actions/cancelcomment": "Binne jo wis dat jo jo opmerking negearje wolle?",
+  "confirm-actions/removeproject-title": "Projekt wiskje",
+  "confirm-actions/removeproject": "Binne jo wis dat jo dit projekt fuortsmite wolle?"
+}

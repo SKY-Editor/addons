@@ -1,1 +1,3 @@
-{"editor-messages/@name":"Messages dans l'éditeur","editor-messages/@description":"Affiche votre nombre de messages dans l'éditeur"}
+{
+  "editor-messages/messages": "Messages"
+}

@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "Англи",
+  "_general/blocks/green-flag": "туг",
+  "_general/blocks/clockwise": "цагийн зүүний дагуу",
+  "_general/blocks/anticlockwise": "цагийн зүүний эсрэг",
+  "_general/restore/sprites": "Спрайтуудыг сэргээх",
+  "_general/restore/costumes": "Хувцасыг сэргээх",
+  "_general/restore/sounds": "Дууг сэргээх",
+  "_general/meta/managedBySa": "Scratch Нэмэлтүүд удирддаг",
+  "_general/meta/addonSettings": "Нэмэлт тохиргоо",
+  "_general/meta/message-from-sa": "Scratch Нэмэлтүүдээс ирсэн мессеж"
+}

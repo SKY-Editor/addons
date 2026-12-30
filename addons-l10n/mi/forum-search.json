@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Uta ana...",
+  "forum-search/error": "Hapa te uta mai i ScratchDB!",
+  "forum-search/none": "Karekau he hua i puta mai i to rapunga",
+  "forum-search/username": "Ingoa Kaiwhakamahi:",
+  "forum-search/posts-here": "Nga Whakairanga Kaiwhakamahi I Konei",
+  "forum-search/posts-sitewide": "Whakairi Kaiwhakamahi Pae-whanui",
+  "forum-search/last-edited-by": "He mea whakatika whakamutunga na {username} ({datetime})",
+  "forum-search/placeholder": "Rapu pou",
+  "forum-search/relevance": "hāngaitanga",
+  "forum-search/newest": "hōu",
+  "forum-search/oldest": "tawhito rawa",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

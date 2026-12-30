@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Đặt hình thu nhỏ",
+  "animated-thumb/dropdown-upload": "Tải lên hình thu nhỏ tùy chỉnh",
+  "animated-thumb/added-by": "Nút được thêm bởi Scratch Tiện ích mở rộng trình duyệt Addons",
+  "animated-thumb/close": "Đóng",
+  "animated-thumb/successful": "Hình thu nhỏ đã được tải lên.",
+  "animated-thumb/server-error": "Không thể tải lên hình thu nhỏ do lỗi máy chủ Scratch. Vui lòng thử lại sau.",
+  "animated-thumb/error": "Không thể tải lên hình thu nhỏ.",
+  "animated-thumb/too-big": "Tệp quá lớn.",
+  "animated-thumb/gif": "Các dự án có hình thu nhỏ động có thể không xuất hiện trên trang đầu Scratch và kết quả tìm kiếm. Vẫn tải lên?",
+  "animated-thumb/if-unsuccessful": "Nếu đây không phải là hình thu nhỏ bạn vừa tải lên thì máy chủ Scratch có thể đang gặp sự cố. Vui lòng đợi vài giờ và thử lại."
+}

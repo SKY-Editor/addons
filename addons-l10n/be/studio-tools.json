@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Прасоўвайце куратараў",
+  "studio-tools/remove-new": "Выдаліць куратараў",
+  "studio-tools/leave": "Сыходзь",
+  "studio-tools/leave-new": "Пакінуць студыю",
+  "studio-tools/promote-btn": "Прасоўваць",
+  "studio-tools/remove-btn": "Выдаліць",
+  "studio-tools/leave-confirm": "Вы ўпэўнены, што хочаце пакінуць гэту студыю?",
+  "studio-tools/added-by": "Кнопка дададзена пашырэннем браўзера Scratch Addons",
+  "studio-tools/invalid-username": "Імя карыстальніка несапраўднае.",
+  "studio-tools/not-curator": "Карыстальнік не з'яўляецца куратарам.",
+  "studio-tools/401": "Хм, здаецца, вам гэта забаронена. Пераканайцеся, што вы ўвайшлі ў сістэму.",
+  "studio-tools/server-down": "Здаецца, сервер Scratch не працуе.",
+  "studio-tools/unknown-error": "Нешта пайшло не так, паўтарыце спробу.",
+  "studio-tools/promoted": "Павышаны {username} да кіраўніка.",
+  "studio-tools/removed": "Выдалілі {username} са студыі.",
+  "studio-tools/max-managers-reached": "Гэта студыя дасягнула ліміту {max} кіраўнікоў.",
+  "studio-tools/too-many-managers": "Вы павінны выдаліць некаторых кіраўнікоў перад павышэннем."
+}

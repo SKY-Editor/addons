@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Importera och byt namn",
+  "asset-conflict-dialog/replace": "Importera och ersätt",
+  "asset-conflict-dialog/skip": "Hoppa över och importera inte",
+  "asset-conflict-dialog/applyToAll": "Gör detta för alla konflikter",
+  "asset-conflict-dialog/dialogText": "En tillgång med namnet {fileName} finns redan.",
+  "asset-conflict-dialog/title": "Byt namn, ersätt eller hoppa över tillgångar"
+}

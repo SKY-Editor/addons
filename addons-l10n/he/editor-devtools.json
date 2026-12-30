@@ -1,0 +1,12 @@
+{
+  "editor-devtools/var-not-exist": "המשתנה הזה לא קיים...",
+  "editor-devtools/replace": "כלים למפתחים: החלף את כל {name} בספרייט הזה עבור המשתנה בשם:",
+  "editor-devtools/paste": "הדבק",
+  "editor-devtools/copy-all": "העתק הכל",
+  "editor-devtools/copy-block": "העתק בלוק",
+  "editor-devtools/cut-block": "חתוך בלוק",
+  "editor-devtools/make-space": "צור מקום",
+  "editor-devtools/swap": "החלף {var} בספרייט",
+  "editor-devtools/lists": "רשימות",
+  "editor-devtools/variables": "משתנים"
+}

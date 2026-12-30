@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Otsige projekte",
+  "search-my-stuff/studio-placeholder": "Otsige stuudioid",
+  "search-my-stuff/trash-placeholder": "Otsige prügikasti",
+  "search-my-stuff/search-by": "Otsingu järgi",
+  "search-my-stuff/progress-header": "Otsimine...",
+  "search-my-stuff/progress-tip": "{number, plural, one {Siiani on otsitud 1 üksust.} other {# üksust on seni otsitud.}}",
+  "search-my-stuff/load-more-header": "See on kõik, mida oleme seni leidnud.",
+  "search-my-stuff/load-more-tip": "Kui te ei leidnud seda, mida otsisite, proovige laadida rohkem või muuta rippmenüüd Otsingu alusel, et otsida erinevatest projektikomplektidest.\nKui saate palju soovimatuid tulemusi, proovige muuta oma otsing täpsemaks.",
+  "search-my-stuff/end-header": "See on kõik, mida me teie otsingu jaoks leidsime.",
+  "search-my-stuff/end-tip": "Kui te ei leidnud seda, mida otsisite, kontrollige kirjavigu või muutke otsingu sõnastust.",
+  "search-my-stuff/no-results-header": "Me ei leidnud teie otsingule ühtegi vastet.",
+  "search-my-stuff/no-results-tip": "Kontrollige kirjavigu või proovige oma otsingutermineid muuta."
+}

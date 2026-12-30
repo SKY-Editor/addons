@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "Անգլերեն",
+  "_general/blocks/green-flag": "դրոշ",
+  "_general/blocks/clockwise": "ժամացույցի սլաքի ուղղությամբ",
+  "_general/blocks/anticlockwise": "հակառակ ժամացույցի սլաքի ուղղությամբ",
+  "_general/restore/sprites": "Վերականգնել Sprites-ը",
+  "_general/restore/costumes": "Վերականգնել տարազները",
+  "_general/restore/sounds": "Վերականգնել հնչյունները",
+  "_general/meta/managedBySa": "Կառավարվում է Scratch Addons-ի կողմից",
+  "_general/meta/addonSettings": "Հավելվածի կարգավորումներ",
+  "_general/meta/message-from-sa": "Հաղորդագրություն Scratch հավելվածներից"
+}

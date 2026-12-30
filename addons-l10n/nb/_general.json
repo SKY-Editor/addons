@@ -1,0 +1,13 @@
+{
+  "_locale": "no",
+  "_locale_name": "engelsk",
+  "_general/blocks/green-flag": "flagg",
+  "_general/blocks/clockwise": "med klokken",
+  "_general/blocks/anticlockwise": "mot klokken",
+  "_general/restore/sprites": "Gjenopprett Sprites",
+  "_general/restore/costumes": "Gjenopprett kostymer",
+  "_general/restore/sounds": "Gjenopprett lyder",
+  "_general/meta/managedBySa": "Administrert av Scratch Addons",
+  "_general/meta/addonSettings": "Addon-innstillinger",
+  "_general/meta/message-from-sa": "Melding fra Scratch tillegg"
+}

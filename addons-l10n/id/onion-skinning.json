@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Alihkan Menguliti Bawang",
+  "onion-skinning/settings": "Pengaturan Menguliti Bawang",
+  "onion-skinning/previous": "Kostum sebelumnya",
+  "onion-skinning/next": "Kostum selanjutnya",
+  "onion-skinning/opacity": "Opasitas (%)",
+  "onion-skinning/opacityStep": "Langkah opasitas (%)",
+  "onion-skinning/mode": "Modus",
+  "onion-skinning/merge": "Gabungkan",
+  "onion-skinning/tint": "Warna",
+  "onion-skinning/layering": "Pelapisan",
+  "onion-skinning/front": "Depan",
+  "onion-skinning/behind": "Di belakang"
+}

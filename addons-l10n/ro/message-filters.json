@@ -1,1 +1,12 @@
-{"message-filters/studio":"Activitate în Studiouri","message-filters/remix":"Amestecări","message-filters/follow":"Urmăriri","message-filters/invite":"Invitații la Studiouri","message-filters/forum":"Activitate pe Forumuri"}
+{
+  "message-filters/messages": "Afișați mesaje de la:",
+  "message-filters/studio": "Activitate în Studiouri",
+  "message-filters/comment": "Comentarii",
+  "message-filters/favorite": "Favorite",
+  "message-filters/love": "Iubiri",
+  "message-filters/remix": "Amestecări",
+  "message-filters/follow": "Urmăriri",
+  "message-filters/invite": "Invitații la Studiouri",
+  "message-filters/forum": "Activitate pe Forumuri",
+  "message-filters/promotion": "Promoții studio"
+}

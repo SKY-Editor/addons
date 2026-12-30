@@ -1,0 +1,14 @@
+{
+  "search-my-stuff/project-placeholder": "Bincika ayyukan",
+  "search-my-stuff/studio-placeholder": "Bincika ɗakunan karatu",
+  "search-my-stuff/trash-placeholder": "Bincika shara",
+  "search-my-stuff/search-by": "Bincika ta",
+  "search-my-stuff/progress-header": "Neman...",
+  "search-my-stuff/progress-tip": "{number, plural, one {abu 1 da aka bincika ya zuwa yanzu.} other {# abubuwan da aka bincika zuwa yanzu.}}",
+  "search-my-stuff/load-more-header": "Wannan shine abin da muka samu ya zuwa yanzu.",
+  "search-my-stuff/load-more-tip": "Idan baku sami abin da kuke nema ba, gwada ƙara ƙara ko canza Bincika Ta hanyar zazzagewa don bincika nau'ikan ayyuka daban-daban.\n Idan kuna samun sakamako da yawa waɗanda ba'a so, gwada yin takamaiman bincikenku.",
+  "search-my-stuff/end-header": "Abin da muka samo ke nan don neman ku.",
+  "search-my-stuff/end-tip": "Idan baku sami abin da kuke nema ba, bincika rubutun rubutu ko canza kalmomin bincikenku.",
+  "search-my-stuff/no-results-header": "Ba mu sami wani matches don neman ku ba.",
+  "search-my-stuff/no-results-tip": "Bincika rubutun rubutu ko gwada canza sharuddan neman ku."
+}

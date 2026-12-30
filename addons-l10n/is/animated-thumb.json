@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Stilltu smámynd",
+  "animated-thumb/dropdown-upload": "Hladdu upp sérsniðinni smámynd",
+  "animated-thumb/added-by": "Hnappi bætt við af Scratch Viðbót vafraviðbót",
+  "animated-thumb/close": "Loka",
+  "animated-thumb/successful": "Smámynd var hlaðið upp.",
+  "animated-thumb/server-error": "Ekki var hægt að hlaða upp smámynd vegna Scratch netþjónsvillu. Vinsamlegast reyndu aftur síðar.",
+  "animated-thumb/error": "Ekki var hægt að hlaða upp smámynd.",
+  "animated-thumb/too-big": "Skráin er of stór.",
+  "animated-thumb/gif": "Verkefni með hreyfimyndum birtast hugsanlega ekki á Scratch forsíðu og leitarniðurstöðum. Hlaða upp samt?",
+  "animated-thumb/if-unsuccessful": "Ef þetta er ekki smámyndin sem þú hlóðst upp núna, gæti Scratch þjónninn átt í vandræðum. Bíddu í nokkrar klukkustundir og reyndu aftur."
+}

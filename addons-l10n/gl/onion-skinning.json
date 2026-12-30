@@ -1,0 +1,14 @@
+{
+  "onion-skinning/toggle": "Activar/desactivar a pel de cebola",
+  "onion-skinning/settings": "Configuración de pelado de cebola",
+  "onion-skinning/previous": "Traxes anteriores",
+  "onion-skinning/next": "Próximos disfraces",
+  "onion-skinning/opacity": "Opacidade (%)",
+  "onion-skinning/opacityStep": "Paso de opacidade (%)",
+  "onion-skinning/mode": "Modo",
+  "onion-skinning/merge": "Combinar",
+  "onion-skinning/tint": "Tinte",
+  "onion-skinning/layering": "Estratificación",
+  "onion-skinning/front": "Fronte",
+  "onion-skinning/behind": "Detrás"
+}

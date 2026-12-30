@@ -1,0 +1,20 @@
+{
+  "folders/open-folder": "باز شد",
+  "folders/closed-folder": "پوشه",
+  "folders/create-folder": "پوشه ایجاد کنید",
+  "folders/add-to-folder": "افزودن به پوشه: {folder}",
+  "folders/rename-folder": "تغییر نام پوشه",
+  "folders/remove-folder": "پوشه را حذف کنید",
+  "folders/remove-from-folder": "حذف از پوشه",
+  "folders/rename-folder-prompt-title": "تغییر نام پوشه",
+  "folders/rename-folder-prompt": "تغییر نام پوشه به:",
+  "folders/name-prompt-title": "پوشه ایجاد کنید",
+  "folders/name-prompt": "نام پوشه:",
+  "folders/name-not-allowed": "نام پوشه نامعتبر است",
+  "folders/confirm-backpack-folder": "کل پوشه در کوله پشتی ذخیره شود؟",
+  "folders/delete-folder-contents": "همه را در پوشه حذف کنید",
+  "folders/delete-folder-contents-prompt-title": "حذف همه در پوشه",
+  "folders/delete-sprites-folder-contents-prompt": "آیا مطمئن هستید که می‌خواهید همه اسپرایت‌های موجود در پوشه را حذف کنید؟\n\nاسپرایت‌های حذف‌شده را می‌توان با رفتن به Edit → Restore Sprites بازیابی کرد.",
+  "folders/delete-costumes-folder-contents-prompt": "آیا مطمئن هستید که می‌خواهید همه لباس‌های موجود در پوشه را حذف کنید؟\n\nلباس‌های حذف‌شده را می‌توانید با رفتن به Edit → Restore Costumes بازیابی کنید.",
+  "folders/delete-sounds-folder-contents-prompt": "آیا مطمئن هستید که می خواهید همه صداهای موجود در پوشه را حذف کنید؟\n\nصداهای حذف شده را می توان با رفتن به Edit → Restore Sounds بازیابی کرد."
+}

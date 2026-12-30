@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Konverti al \"Nur por ĉi tiu sprite\"",
+  "swap-local-global/to-global": "Konverti al \"Por ĉiuj spritaĵoj\"",
+  "swap-local-global/cant-convert-to-local": "Ne povas konverti ĉar ĝi estas uzata de pluraj sprites: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Nubaj variabloj ne povas esti konvertitaj nur al ĉi tiu sprite.",
+  "swap-local-global/cant-convert-stage": "La scenejo ne povas havi variablojn por ĉi tiu sprite nur.",
+  "swap-local-global/cant-convert-conflict": "Ne povas konverti ĉar ĝi konfliktus kun variabloj en alia sprite: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Ne povas konverti ĉar ĝi estas uzata de alia sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Alinomi aŭ redakti variablon",
+  "swap-local-global/edit-list-option": "Alinomi aŭ redakti liston",
+  "swap-local-global/edit-variable-header": "Redakti Variablo",
+  "swap-local-global/edit-list-header": "Redakti Listo",
+  "swap-local-global/edit": "Redaktu ecojn:"
+}

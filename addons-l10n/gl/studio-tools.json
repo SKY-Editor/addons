@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "Promover Comisarios",
+  "studio-tools/remove-new": "Eliminar curadores",
+  "studio-tools/leave": "Saír",
+  "studio-tools/leave-new": "Deixa o estudio",
+  "studio-tools/promote-btn": "Promover",
+  "studio-tools/remove-btn": "Eliminar",
+  "studio-tools/leave-confirm": "Estás seguro de que queres deixar este estudo?",
+  "studio-tools/added-by": "Botón engadido pola extensión do navegador Scratch Complementos",
+  "studio-tools/invalid-username": "O nome de usuario non é válido.",
+  "studio-tools/not-curator": "O usuario non é un comisario.",
+  "studio-tools/401": "Hmm, parece que non tes permiso para facelo. Asegúrate de iniciar sesión.",
+  "studio-tools/server-down": "Parece que o servidor Scratch está inactivo.",
+  "studio-tools/unknown-error": "Produciuse un erro, téntao de novo.",
+  "studio-tools/promoted": "Ascendido {username} a xestor.",
+  "studio-tools/removed": "Eliminouse {username} do estudo.",
+  "studio-tools/max-managers-reached": "Este estudo alcanzou o límite de {max} xestores.",
+  "studio-tools/too-many-managers": "Tes que eliminar algúns xestores antes de promocionar."
+}

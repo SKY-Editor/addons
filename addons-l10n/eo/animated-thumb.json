@@ -1,0 +1,12 @@
+{
+  "animated-thumb/set-thumbnail": "Agordu Bildeton",
+  "animated-thumb/dropdown-upload": "Alŝutu Propran Bildeton",
+  "animated-thumb/added-by": "Butono aldonita de Scratch Aldonaĵoj-retumila etendo",
+  "animated-thumb/close": "Fermu",
+  "animated-thumb/successful": "Bildeto estis alŝutita.",
+  "animated-thumb/server-error": "Bildeto ne povis esti alŝutita pro Scratch servila eraro. Bonvolu provi denove poste.",
+  "animated-thumb/error": "Bildeto ne eblis alŝuti.",
+  "animated-thumb/too-big": "La dosiero estas tro granda.",
+  "animated-thumb/gif": "Projektoj kun vigla bildeto eble ne aperos sur la Scratch ĉefpaĝo kaj serĉrezultoj. Ĉu alŝuti ĉiukaze?",
+  "animated-thumb/if-unsuccessful": "Se ĉi tio ne estas la bildeto, kiun vi ĵus alŝutis, la Scratch servilo eble havas problemon. Bonvolu atendi kelkajn horojn kaj provi denove."
+}

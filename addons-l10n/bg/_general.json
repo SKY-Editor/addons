@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "английски",
+  "_general/blocks/green-flag": "знаме",
+  "_general/blocks/clockwise": "по часовниковата стрелка",
+  "_general/blocks/anticlockwise": "обратно на часовниковата стрелка",
+  "_general/restore/sprites": "Възстановяване на спрайтове",
+  "_general/restore/costumes": "Възстановяване на костюми",
+  "_general/restore/sounds": "Възстановяване на звуци",
+  "_general/meta/managedBySa": "Управлява се от Scratch добавки",
+  "_general/meta/addonSettings": "Настройки на добавките",
+  "_general/meta/message-from-sa": "Съобщение от Scratch добавки"
+}

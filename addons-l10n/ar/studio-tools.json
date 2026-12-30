@@ -1,0 +1,19 @@
+{
+  "studio-tools/promote-new": "تعزيز القيمين",
+  "studio-tools/remove-new": "إزالة القيمين",
+  "studio-tools/leave": "غادر",
+  "studio-tools/leave-new": "مغادرة الاستوديو",
+  "studio-tools/promote-btn": "تعزيز",
+  "studio-tools/remove-btn": "إزالة",
+  "studio-tools/leave-confirm": "هل أنت متأكد أنك تريد مغادرة هذا الاستوديو؟",
+  "studio-tools/added-by": "تمت إضافة الزر بواسطة Scratch ملحق المتصفح Addons",
+  "studio-tools/invalid-username": "اسم المستخدم غير صالح.",
+  "studio-tools/not-curator": "المستخدم ليس أمينا.",
+  "studio-tools/401": "حسنًا، يبدو أنه غير مسموح لك بفعل ذلك. تأكد من تسجيل الدخول.",
+  "studio-tools/server-down": "يبدو أن الخادم Scratch معطل.",
+  "studio-tools/unknown-error": "حدث خطأ ما، حاول مرة أخرى.",
+  "studio-tools/promoted": "تمت ترقيته {username} إلى المدير.",
+  "studio-tools/removed": "تمت إزالة {username} من الاستوديو.",
+  "studio-tools/max-managers-reached": "لقد وصل هذا الاستوديو إلى الحد الأقصى لعدد {max} من المديرين.",
+  "studio-tools/too-many-managers": "يجب عليك إزالة بعض المديرين قبل الترقية."
+}

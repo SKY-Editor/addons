@@ -1,0 +1,8 @@
+{
+  "asset-conflict-dialog/rename": "Импорттау және атын өзгерту",
+  "asset-conflict-dialog/replace": "Импорттау және ауыстыру",
+  "asset-conflict-dialog/skip": "Өткізіп жіберіңіз және импорттамаңыз",
+  "asset-conflict-dialog/applyToAll": "Мұны барлық қақтығыстар үшін жасаңыз",
+  "asset-conflict-dialog/dialogText": "{fileName} деп аталатын актив бұрыннан бар.",
+  "asset-conflict-dialog/title": "Активтердің атын өзгерту, ауыстыру немесе өткізіп жіберу"
+}

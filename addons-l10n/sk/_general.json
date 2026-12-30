@@ -1,0 +1,13 @@
+{
+  "_locale": "en",
+  "_locale_name": "angličtina",
+  "_general/blocks/green-flag": "vlajka",
+  "_general/blocks/clockwise": "v smere hodinových ručičiek",
+  "_general/blocks/anticlockwise": "proti smeru hodinových ručičiek",
+  "_general/restore/sprites": "Obnoviť Sprites",
+  "_general/restore/costumes": "Obnoviť kostýmy",
+  "_general/restore/sounds": "Obnoviť zvuky",
+  "_general/meta/managedBySa": "Spravuje Scratch Addons",
+  "_general/meta/addonSettings": "Nastavenia doplnku",
+  "_general/meta/message-from-sa": "Správa od Scratch Addons"
+}

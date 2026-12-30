@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Complementos - Jogos na nuvem",
+  "cloud-games/no-users": "Nenhum usuário jogando no momento",
+  "cloud-games/loading": "Carregando...",
+  "cloud-games/general-error": "Não foi possível carregar projetos.",
+  "cloud-games/server-error": "Parece que o servidor Scratch está com problemas.",
+  "cloud-games/no-projects": "Não há projetos para exibir.",
+  "cloud-games/change-display": "Você pode selecionar quais projetos ou estúdios exibir aqui no {settings}.",
+  "cloud-games/change-display-open": "Você também pode clicar em \"{buttonName}\" abaixo para adicionar da guia atual.",
+  "cloud-games/change-display-2": "Você também pode abrir um projeto ou estúdio e clicar no botão \"Adicionar este projeto\" ou \"Adicionar este estúdio\" neste pop-up.",
+  "cloud-games/addon-settings": "configurações de complemento",
+  "cloud-games/add-project": "Adicionar este projeto",
+  "cloud-games/add-project-desc": "Clique para adicionar o projeto da guia atual à lista.",
+  "cloud-games/add-studio": "Adicionar este estúdio",
+  "cloud-games/add-studio-desc": "Clique para adicionar o estúdio da guia atual à lista.",
+  "cloud-games/added": "Adicionado!",
+  "cloud-games/fetch-error": "Não foi possível carregar os dados da nuvem para este projeto:"
+}

@@ -1,0 +1,17 @@
+{
+  "forum-search/loading": "Yüklənir...",
+  "forum-search/error": "ScratchDB-dən yükləmə xətası!",
+  "forum-search/none": "Axtarışınız heç bir nəticə vermədi",
+  "forum-search/username": "İstifadəçi adı:",
+  "forum-search/posts-here": "İstifadəçi Yazıları Burada",
+  "forum-search/posts-sitewide": "İstifadəçi Yazıları Sayt boyu",
+  "forum-search/last-edited-by": "Sonuncu redaktə edən {username} ({datetime})",
+  "forum-search/placeholder": "Yazıları axtarın",
+  "forum-search/relevance": "aktuallıq",
+  "forum-search/newest": "ən yeni",
+  "forum-search/oldest": "ən qədim",
+  "forum-search/filter-placeholder": {
+    "string": "Filter (e.g. username = \"\")",
+    "developer_comment": "Do not translate 'username' word"
+  }
+}

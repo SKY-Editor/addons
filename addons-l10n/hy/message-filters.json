@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "Ցույց տալ հաղորդագրությունները՝",
+  "message-filters/studio": "Ստուդիայի գործունեություն",
+  "message-filters/comment": "Մեկնաբանություններ",
+  "message-filters/favorite": "Ֆավորիտներ",
+  "message-filters/love": "Սերեր",
+  "message-filters/remix": "Ռեմիքսներ",
+  "message-filters/follow": "Հետևում է",
+  "message-filters/invite": "Ստուդիան հրավիրում է",
+  "message-filters/forum": "Ֆորումի գործունեությունը",
+  "message-filters/promotion": "Ստուդիայի առաջխաղացումներ"
+}

@@ -1,0 +1,8 @@
+{
+  "disable-auto-save/alert-title": "צא לדף הפרויקט",
+  "disable-auto-save/alert-subtitle": "הודעה מהתוסף \"השבת שמירה אוטומטית\".",
+  "disable-auto-save/unsaved-changes": "האם ברצונך לשמור את השינויים שלך לפני שתעזוב את העורך?",
+  "disable-auto-save/save": "שמור",
+  "disable-auto-save/discard": "אל תחסוך",
+  "disable-auto-save/cancel": "חזרה"
+}

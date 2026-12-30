@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Konvertovať na „Iba pre tohto sprite“",
+  "swap-local-global/to-global": "Konvertovať na „Pre všetkých spritov“",
+  "swap-local-global/cant-convert-to-local": "Nedá sa konvertovať, pretože ho používa viacero sprite: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Cloudové premenné nie je možné konvertovať iba na tento sprite.",
+  "swap-local-global/cant-convert-stage": "Stage nemôže mať premenné iba pre tohto sprite.",
+  "swap-local-global/cant-convert-conflict": "Nedá sa konvertovať, pretože by to bolo v konflikte s premennými v inom sprite: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Nedá sa konvertovať, pretože ho používa iný sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Premenujte alebo upravte premennú",
+  "swap-local-global/edit-list-option": "Premenujte alebo upravte zoznam",
+  "swap-local-global/edit-variable-header": "Upraviť premennú",
+  "swap-local-global/edit-list-header": "Upraviť zoznam",
+  "swap-local-global/edit": "Upraviť vlastnosti:"
+}

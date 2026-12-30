@@ -1,0 +1,12 @@
+{
+  "message-filters/messages": "نمایش پیام ها از:",
+  "message-filters/studio": "فعالیت استودیویی",
+  "message-filters/comment": "نظرات",
+  "message-filters/favorite": "موارد دلخواه",
+  "message-filters/love": "دوست دارد",
+  "message-filters/remix": "ریمیکس ها",
+  "message-filters/follow": "دنبال می کند",
+  "message-filters/invite": "استودیو دعوت می کند",
+  "message-filters/forum": "فعالیت انجمن",
+  "message-filters/promotion": "تبلیغات استودیو"
+}

@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Dodaci - igre u oblaku",
+  "cloud-games/no-users": "Trenutno nema korisnika koji igraju",
+  "cloud-games/loading": "Učitavanje...",
+  "cloud-games/general-error": "Nije moguće učitati projekte.",
+  "cloud-games/server-error": "Čini se da poslužitelj Scratch ima problema.",
+  "cloud-games/no-projects": "Nema projekata za prikaz.",
+  "cloud-games/change-display": "Ovdje u {settings} možete odabrati koje ćete projekte ili studije prikazati.",
+  "cloud-games/change-display-open": "Također možete kliknuti \"{buttonName}\" ispod za dodavanje s trenutne kartice.",
+  "cloud-games/change-display-2": "Također možete otvoriti projekt ili studio i kliknuti gumb \"Dodaj ovaj projekt\" ili \"Dodaj ovaj studio\" u ovom skočnom prozoru.",
+  "cloud-games/addon-settings": "postavke dodataka",
+  "cloud-games/add-project": "Dodajte ovaj projekt",
+  "cloud-games/add-project-desc": "Kliknite za dodavanje projekta s trenutne kartice na popis.",
+  "cloud-games/add-studio": "Dodajte ovaj studio",
+  "cloud-games/add-studio-desc": "Kliknite za dodavanje studija iz trenutne kartice na popis.",
+  "cloud-games/added": "Dodano!",
+  "cloud-games/fetch-error": "Nije moguće učitati podatke u oblaku za ovaj projekt:"
+}

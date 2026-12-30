@@ -1,1 +1,22 @@
-{"mediarecorder/record":"录制","mediarecorder/stop":"停止录制","mediarecorder/option-title":"录制选项","mediarecorder/starting-in":"即将开始：{secs}...","mediarecorder/record-audio-description":"这不包含文字转语音功能。","mediarecorder/start":"开始","mediarecorder/cancel":"取消","mediarecorder/added-by":"由Scratch插件添加的浏览器扩展","mediarecorder/click-flag":"等待……","mediarecorder/record-until-stop-disabled":"你需要开启“{afterFlagOption}”来使用该选项。","mediarecorder/@name":"作品录制工具","mediarecorder/@update":"最大录制时间已增加到10分钟（600秒）。"}
+{
+  "mediarecorder/record": "录制",
+  "mediarecorder/stop": "停止录制",
+  "mediarecorder/option-title": "录制选项",
+  "mediarecorder/record-duration": "在以下时间后结束录制：",
+  "mediarecorder/start-delay": "之后开始录制：",
+  "mediarecorder/seconds": "秒",
+  "mediarecorder/starting-in": "即将开始：{secs}...",
+  "mediarecorder/record-audio": "录制项目音频",
+  "mediarecorder/record-mic": "录制麦克风音频",
+  "mediarecorder/record-audio-description": "这不包含文字转语音功能。",
+  "mediarecorder/record-after-flag": "等待直到点击绿旗",
+  "mediarecorder/record-until-stop": "项目停止时结束录制",
+  "mediarecorder/record-description": "录制舞台视频，并在录制完成后将其作为 {extension} 文件保存到计算机中。",
+  "mediarecorder/record-note": "注意：变量、列表和报告监视器以及询问提示在录制中将不可见。",
+  "mediarecorder/start": "开始",
+  "mediarecorder/cancel": "取消",
+  "mediarecorder/added-by": "由Scratch插件添加的浏览器扩展",
+  "mediarecorder/click-flag": "等待……",
+  "mediarecorder/click-flag-description": "单击绿旗开始录制。单击此处中止录制。",
+  "mediarecorder/record-until-stop-disabled": "你需要开启“{afterFlagOption}”来使用该选项。"
+}

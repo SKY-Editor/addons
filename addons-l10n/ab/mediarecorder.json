@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "Record",
+  "mediarecorder/stop": "Stop Recording",
+  "mediarecorder/option-title": "Record Options",
+  "mediarecorder/record-duration": "End recording after:",
+  "mediarecorder/start-delay": "Аҭаҩра алагара ашьҭахь:",
+  "mediarecorder/seconds": "Асекундқәа",
+  "mediarecorder/starting-in": "{secs} инаркны...",
+  "mediarecorder/record-audio": "Апроект аудио аҭаҩра",
+  "mediarecorder/record-mic": "Record microphone audio",
+  "mediarecorder/record-audio-description": "Уахь иаҵанакӡом Атекст-ажәа.",
+  "mediarecorder/record-after-flag": "Абираҟ иаҵәа ақәыӷәӷәара уазыԥшыз",
+  "mediarecorder/record-until-stop": "Апроект аанкылаха аҭаҩра аанкылатәуп",
+  "mediarecorder/record-description": "Асцена авидео ҭажәгал, насгьы аҭаҩра анҵәамҭазы {extension} фаилҵас шәкомпиутер аҿы иҵәахтәуп.",
+  "mediarecorder/record-note": "Хшыҩҵак: Аҽеиҭакқәа, ахьӡынҵа, аҳасабырбаҩцәа рмониторқәа, иара убасгьы азҵаара аҳәарақәа аҭаҩраҿы иубарҭахаӡом.",
+  "mediarecorder/start": "Start",
+  "mediarecorder/cancel": "Аԥыхра",
+  "mediarecorder/added-by": "Иацҵоуп Scratch Абраузер анарҭбаара Ацҵақәа",
+  "mediarecorder/click-flag": "Waiting...",
+  "mediarecorder/click-flag-description": "Аҭаҩра алагаразы абираҟ аҵла ақәыӷәӷәара. Аҭаҩра аанкыларазы абра шәақәыӷәӷәа.",
+  "mediarecorder/record-until-stop-disabled": "Ари апараметр ахархәаразы \"{afterFlagOption}\" аус арура аҭахуп."
+}

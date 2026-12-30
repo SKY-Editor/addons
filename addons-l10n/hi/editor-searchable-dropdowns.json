@@ -1,0 +1,8 @@
+{
+  "editor-searchable-dropdowns/createGlobalVariable": "सभी स्प्राइट के लिए वेरिएबल \"{name}\" बनाएं",
+  "editor-searchable-dropdowns/createLocalVariable": "केवल इस स्प्राइट के लिए वेरिएबल \"{name}\" बनाएं",
+  "editor-searchable-dropdowns/createGlobalList": "सभी स्प्राइट के लिए \"{name}\" सूची बनाएं",
+  "editor-searchable-dropdowns/createLocalList": "केवल इस स्प्राइट के लिए \"{name}\" सूची बनाएं",
+  "editor-searchable-dropdowns/createBroadcast": "संदेश बनाएं \"{name}\"",
+  "editor-searchable-dropdowns/noResults": "कोई परिणाम नहीं"
+}

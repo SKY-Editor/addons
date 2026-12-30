@@ -1,0 +1,14 @@
+{
+  "swap-local-global/to-local": "Pretvori u \"Samo za ovaj duh\"",
+  "swap-local-global/to-global": "Pretvori u \"Za sve duhove\"",
+  "swap-local-global/cant-convert-to-local": "Nije moguće pretvoriti jer ga koristi više spriteova: {sprites}",
+  "swap-local-global/cant-convert-cloud": "Varijable oblaka ne mogu se pretvoriti samo u ovaj sprite.",
+  "swap-local-global/cant-convert-stage": "Pozornica ne može imati varijable samo za ovaj duh.",
+  "swap-local-global/cant-convert-conflict": "Nije moguće pretvoriti jer bi bilo u sukobu s varijablama u drugom spriteu: {sprites}",
+  "swap-local-global/cant-convert-used-elsewhere": "Nije moguće pretvoriti jer ga koristi drugi sprite: {sprite}",
+  "swap-local-global/edit-variable-option": "Preimenujte ili uredite varijablu",
+  "swap-local-global/edit-list-option": "Preimenujte ili uredite popis",
+  "swap-local-global/edit-variable-header": "Uredi varijablu",
+  "swap-local-global/edit-list-header": "Uredi popis",
+  "swap-local-global/edit": "Uredi svojstva:"
+}

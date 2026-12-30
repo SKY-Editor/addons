@@ -1,0 +1,18 @@
+{
+  "cloud-games/popup-title": "Scratch Addons - የደመና ጨዋታዎች",
+  "cloud-games/no-users": "በአሁኑ ጊዜ ምንም ተጠቃሚ የለም።",
+  "cloud-games/loading": "በመጫን ላይ...",
+  "cloud-games/general-error": "ፕሮጀክቶችን መጫን አልተቻለም።",
+  "cloud-games/server-error": "Scratch አገልጋይ ችግር ያለበት ይመስላል።",
+  "cloud-games/no-projects": "የሚታዩ ፕሮጀክቶች የሉም።",
+  "cloud-games/change-display": "እዚህ {settings} ውስጥ የትኞቹን ፕሮጀክቶች ወይም ስቱዲዮዎች እንደሚያሳዩ መምረጥ ይችላሉ.",
+  "cloud-games/change-display-open": "ከአሁኑ ትር ለመጨመር ከታች \"{buttonName}\" የሚለውን ጠቅ ማድረግ ይችላሉ።",
+  "cloud-games/change-display-2": "በተጨማሪም ፕሮጀክት ወይም ስቱዲዮ በመክፈት በዚህ ብቅ ባይ ውስጥ \"ይህን ፕሮጀክት አክል\" ወይም \"ይህን ስቱዲዮ አክል\" የሚለውን ቁልፍ ጠቅ ማድረግ ይችላሉ.",
+  "cloud-games/addon-settings": "addon ቅንብሮች",
+  "cloud-games/add-project": "ይህን ፕሮጀክት ያክሉ",
+  "cloud-games/add-project-desc": "ፕሮጀክቱን ከአሁኑ ትር ወደ ዝርዝሩ ለመጨመር ጠቅ ያድርጉ።",
+  "cloud-games/add-studio": "ይህን ስቱዲዮ ያክሉ",
+  "cloud-games/add-studio-desc": "ስቱዲዮውን አሁን ካለው ትር ወደ ዝርዝሩ ለመጨመር ጠቅ ያድርጉ።",
+  "cloud-games/added": "ታክሏል!",
+  "cloud-games/fetch-error": "ለዚህ ፕሮጀክት የደመና ውሂብን መጫን አልተቻለም፡-"
+}

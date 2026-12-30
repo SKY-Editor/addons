@@ -1,0 +1,22 @@
+{
+  "mediarecorder/record": "הקלט",
+  "mediarecorder/stop": "עצור את ההקלטה",
+  "mediarecorder/option-title": "אפשרויות הקלטה",
+  "mediarecorder/record-duration": "סיום ההקלטה לאחר:",
+  "mediarecorder/start-delay": "התחל להקליט לאחר:",
+  "mediarecorder/seconds": "שניות",
+  "mediarecorder/starting-in": "החל בעוד {secs}...",
+  "mediarecorder/record-audio": "הקלט אודיו של הפרויקט",
+  "mediarecorder/record-mic": "הקלט אודיו של מיקרופון",
+  "mediarecorder/record-audio-description": "זה לא כולל טקסט לדיבור.",
+  "mediarecorder/record-after-flag": "המתן עד שתלחץ על הדגל הירוק",
+  "mediarecorder/record-until-stop": "סיום ההקלטה כאשר הפרויקט מופסק",
+  "mediarecorder/record-description": "הקלט סרטון של הבמה ושמור אותו במחשב שלך כקובץ {extension} לאחר סיום ההקלטה.",
+  "mediarecorder/record-note": "הערה: צגי משתנים, רשימה ומדווחים, כמו גם הנחיות לשאלות, לא יהיו גלויים בהקלטה.",
+  "mediarecorder/start": "התחל",
+  "mediarecorder/cancel": "בטל",
+  "mediarecorder/added-by": "הוספה על ידי Scratch תוסף דפדפן Addons",
+  "mediarecorder/click-flag": "מחכה...",
+  "mediarecorder/click-flag-description": "לחץ על הדגל הירוק כדי להתחיל בהקלטה. לחץ כאן כדי לבטל את ההקלטה.",
+  "mediarecorder/record-until-stop-disabled": "עליך להפעיל את \"{afterFlagOption}\" כדי להשתמש באפשרות זו."
+}

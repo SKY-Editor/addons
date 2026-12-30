@@ -1,0 +1,16 @@
+{
+  "confirm-actions/yes": "Arí",
+  "confirm-actions/no": "Manan",
+  "confirm-actions/share": "¿Listochu kashanki proyectoykita willanaykipaq?",
+  "confirm-actions/unshare": "¿Segurochu kanki mana rakiyta munasqaykimanta?",
+  "confirm-actions/follow": "¿Segurochu kanki kay user qatiyta munanki?",
+  "confirm-actions/unfollow": "¿Segurochu kanki kay usuariota manaña qatipayta munankichu?",
+  "confirm-actions/accept-invite": "Invitacionta chaskiy",
+  "confirm-actions/joinstudio": "¿Segurochu kanki kay estudioman yaykuyta munasqaykimanta?",
+  "confirm-actions/closetopic-title": "Wichqay Tema",
+  "confirm-actions/closetopic": "¿Segurochu kanki kay tema wisq’ayta munanki?",
+  "confirm-actions/cancelcomment-title": "Comentariota wikch’uy",
+  "confirm-actions/cancelcomment": "¿Segurochu kanki comentarioykita wischuyta munasqaykimanta?",
+  "confirm-actions/removeproject-title": "Proyecto Borrar",
+  "confirm-actions/removeproject": "¿Segurochu kanki kay proyectota chinkachiyta munanki?"
+}
